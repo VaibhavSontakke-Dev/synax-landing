@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { slug } from "@/i18n/slug";
-import { ArrowRight, Check, Plus } from "lucide-react";
+import { ArrowRight, Check, Plus, Sparkles } from "lucide-react";
 import { hrefFor, routeFor, type ProductKey } from "../../_data/products";
 import { LIVE_FAQ } from "../../_data/live";
 import type { SolutionKey } from "../../_data/solutions";
@@ -10,6 +10,7 @@ import { Block, Breadcrumb, CtaBand, Faq } from "../site-page";
 import { SectionTag } from "../section-tag";
 import { TourButton } from "../demo-buttons";
 import { HeroBackdrop } from "../home-hero";
+import { HeroFit } from "../hero-fit";
 
 /**
  * Pieces shared by the six product pages. Each product page builds its own hero and body (they are meant to
@@ -30,6 +31,7 @@ export function HeroBand({ productKey, children }: { productKey: ProductKey; chi
   const tpr = useTranslations("Products");
   return (
     <section aria-labelledby="product-heading" className="relative isolate overflow-hidden lg:flex lg:min-h-[calc(100svh-4.1rem)]">
+      <HeroFit />
       <HeroBackdrop />
       <div className="mx-auto flex w-full max-w-7xl flex-col px-4 py-8 sm:px-6 lg:px-8 lg:py-5">
         <Breadcrumb items={[{ label: t("breadcrumbProducts"), href: "/products" }, { label: tpr(`${productKey}.name`) }]} />
@@ -150,6 +152,14 @@ export function relatedProduct(key: ProductKey, note: string): Related {
   return { label: routeFor(key).name, note, href: hrefFor(key), key };
 }
 
+/** Desktop columns and width of the "Works with" grid by card count (full literal class names so Tailwind keeps them). */
+const WORKS_WITH_COLS: Record<number, string> = {
+  1: "max-w-sm sm:grid-cols-1",
+  2: "max-w-3xl",
+  3: "lg:grid-cols-3",
+  4: "lg:grid-cols-4",
+};
+
 /** Portal FAQ entries by question, followed by any extra ones written for this product. */
 export function faqItems(portalQuestions: string[], extra: { q: string; a: string }[] = []) {
   const portal = portalQuestions.map((q) => LIVE_FAQ.find((f) => f.q === q)).filter((f): f is { q: string; a: string } => Boolean(f));
@@ -201,8 +211,29 @@ export function ProductTail({
         </ol>
       </Block>
 
+      {/* AI is a feature of every product (our own LLM), not a product of its own. */}
+      <Block id="ai" tag={t("ai.tag")} title={t("ai.title", { name })} lead={t("ai.lead")}>
+        <div className="mx-auto max-w-4xl">
+          <ul className="grid gap-3 sm:grid-cols-3">
+            {(["p1", "p2", "p3"] as const).map((p) => (
+              <li key={p} className="flex items-start gap-2.5 rounded-2xl border border-orange-200 bg-orange-50/60 p-4 text-sm text-slate-700">
+                <Sparkles className="mt-0.5 size-4 shrink-0 text-accent-strong" aria-hidden="true" />
+                <span>{t(`ai.${p}`)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-center">
+            <Link href={hrefFor("ai")} className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline">
+              {t("ai.cta")}
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          </p>
+        </div>
+      </Block>
+
       <Block id="works-with" tag={t("worksWith.tag")} title={t("worksWith.title")} lead={t("worksWith.lead")}>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {/* As many columns as cards (up to four), centred, so three cards do not leave an empty slot on the right. */}
+        <ul className={`mx-auto grid gap-3 sm:grid-cols-2 ${WORKS_WITH_COLS[Math.min(related.length, 4)] ?? WORKS_WITH_COLS[4]}`}>
           {related.map((r) => (
             <li key={r.href}>
               <Link

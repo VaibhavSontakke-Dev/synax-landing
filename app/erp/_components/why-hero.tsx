@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
 import { TourButton } from "./demo-buttons";
+import { HeroFit } from "./hero-fit";
 
 /**
  * Hero of /why-synax, in the same family as the Security & Trust hero (bluish background, copy and ticks on the
@@ -49,7 +50,8 @@ export function WhyHero({ proof }: { proof: WhyProof[] }) {
   const live = useTranslations("Live");
   const nav = useTranslations("Nav");
   return (
-    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+      <HeroFit />
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="synax-stars absolute inset-0" />
           <div className="absolute inset-0 [background-image:radial-gradient(var(--grid-dot)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_bottom,#000,transparent_90%)]" />

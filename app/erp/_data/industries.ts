@@ -298,7 +298,24 @@ export function industryBySlug(slug: string): IndustryPage | undefined {
   return INDUSTRY_PAGES.find((i) => i.slug === slug);
 }
 
-export const industryHref = (slug: string) => `/solutions/${slug}`;
+/**
+ * Pages that belong to a product rather than to Solutions: the two kinds of manufacturing Manufacturing ERP is built
+ * for. They are served at /products/manufacturing-erp/<sub-slug>; their old /solutions/<slug> addresses redirect there
+ * (next.config.ts) and they are left out of the Solutions menu and the footer's solution columns.
+ */
+export const ERP_SUB_PAGES: Record<string, string> = {
+  "precision-cnc-machining": "precision-components",
+  "rubber-polymer-moulding": "rubber-manufacturing",
+};
+
+export const isProductHosted = (slug: string) => slug in ERP_SUB_PAGES;
+
+export const industryHref = (slug: string) =>
+  isProductHosted(slug) ? `/products/manufacturing-erp/${ERP_SUB_PAGES[slug]}` : `/solutions/${slug}`;
+
+export function industryBySubSlug(sub: string): IndustryPage | undefined {
+  return INDUSTRY_PAGES.find((i) => ERP_SUB_PAGES[i.slug] === sub);
+}
 
 /** The tour's name. Tours are looked up by this English title (`_data/tours.ts`), so it never changes with the language. */
 export const tourTitleOf = (slug: string) => `${industryBySlug(slug)?.name ?? ""} Tour`;

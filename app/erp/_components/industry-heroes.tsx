@@ -1,14 +1,19 @@
+import { Fragment } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ChevronRight, Users } from "lucide-react";
 import { PRODUCT_DATA, hrefFor } from "../_data/products";
 import { WORKFLOW_STAGES } from "../_data/content";
-import { industryBySlug, tourTitleOf, type IndustryPage } from "../_data/industries";
+import { industryBySlug, isProductHosted, tourTitleOf, type IndustryPage } from "../_data/industries";
 import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
 import { TourButton } from "./demo-buttons";
 import { Reveal } from "./reveal";
+import { HeroFit } from "./hero-fit";
+import { FlareFlame } from "./flare-flame";
+import { JetTrails } from "./jet-trails";
+import { MachineMotion } from "./machine-motion";
 
 /**
  * One hero per industry page, each with its own composition (they are meant to look different from each
@@ -32,18 +37,36 @@ function splitTitle(page: IndustryPage) {
   return cut > 0 ? { head: page.title.slice(0, cut + 5), tail: page.title.slice(cut + 5) } : { head: page.title, tail: "" };
 }
 
+/** Parent links above the page name: Solutions, or Products › Manufacturing ERP for the pages that belong to it. */
+function useCrumbParents(page: IndustryPage): { label: string; href: string }[] {
+  const t = useTranslations("SolutionPage.hero");
+  const tps = useTranslations("ProductShared");
+  const tpr = useTranslations("Products");
+  return isProductHosted(page.slug)
+    ? [
+        { label: tps("breadcrumbProducts"), href: "/products" },
+        { label: tpr("precision.name"), href: hrefFor("precision") },
+      ]
+    : [{ label: t("crumbSolutions"), href: "/solutions" }];
+}
+
 function DarkCrumbs({ page }: { page: IndustryPage }) {
   const t = useTranslations("SolutionPage.hero");
   const ts = useTranslations("Shared");
+  const parents = useCrumbParents(page);
   return (
     <nav aria-label={ts("breadcrumb")} className="mb-8 flex flex-wrap items-center gap-1.5 text-xs text-slate-300">
       <Link href="/" className="hover:text-white hover:underline">
         {t("crumbHome")}
       </Link>
-      <ChevronRight className="size-3.5" aria-hidden="true" />
-      <Link href="/solutions" className="hover:text-white hover:underline">
-        {t("crumbSolutions")}
-      </Link>
+      {parents.map((p) => (
+        <Fragment key={p.href}>
+          <ChevronRight className="size-3.5" aria-hidden="true" />
+          <Link href={p.href} className="hover:text-white hover:underline">
+            {p.label}
+          </Link>
+        </Fragment>
+      ))}
       <ChevronRight className="size-3.5" aria-hidden="true" />
       <span aria-current="page" className="font-semibold text-white">
         {page.name}
@@ -53,8 +76,8 @@ function DarkCrumbs({ page }: { page: IndustryPage }) {
 }
 
 function LightCrumbs({ page }: { page: IndustryPage }) {
-  const t = useTranslations("SolutionPage.hero");
-  return <Breadcrumb items={[{ label: t("crumbSolutions"), href: "/solutions" }, { label: page.name }]} />;
+  const parents = useCrumbParents(page);
+  return <Breadcrumb items={[...parents, { label: page.name }]} />;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -70,16 +93,10 @@ function FlightDeckHero({ page }: { page: IndustryPage }) {
   const gate = found >= 0 ? found : 0;
   const bracket = "absolute hidden size-6 border-orange-300 sm:block";
   return (
-    <section aria-labelledby="page-heading" className="keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
-      <Image
-        src="/images/aerospace.webp"
-        alt={ta("heroAlt")}
-        fill
-        priority
-        sizes="100vw"
-        quality={75}
-        className="-z-20 object-cover object-[70%_50%]"
-      />
+    <section aria-labelledby="page-heading" className="synax-screen-hero keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
+      <HeroFit />
+      {/* The photo, drifting gently with exhaust trails from the jets' engines (jet-trails.tsx). */}
+      <JetTrails alt={ta("heroAlt")} />
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 bg-blue-950/80 lg:hidden" />
         <div className="absolute inset-0 hidden bg-gradient-to-r from-blue-950/95 via-blue-950/60 to-blue-950/5 lg:block" />
@@ -145,7 +162,8 @@ function DrawingHero({ page }: { page: IndustryPage }) {
   const ta = useTranslations("Industries.precision-cnc-machining");
   const { head, tail } = splitTitle(page);
   return (
-    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-slate-200 bg-slate-50">
+    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-slate-200 bg-slate-50">
+      <HeroFit />
       <div className="pointer-events-none absolute inset-0 -z-10 [background-image:linear-gradient(var(--grid-line)_1px,transparent_1px),linear-gradient(90deg,var(--grid-line)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:linear-gradient(to_right,#000,transparent_60%)]" aria-hidden="true" />
 
       {/* Photo panel, cut on a diagonal (large screens) */}
@@ -224,7 +242,8 @@ function PipelineHero({ page }: { page: IndustryPage }) {
   const { head, tail } = splitTitle(page);
   const last = page.flow.length - 1;
   return (
-    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+      <HeroFit />
       {/* Device photo as a soft accent on the right edge */}
       <div
         className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-1/2 opacity-40 [mask-image:linear-gradient(to_right,transparent,#000_65%)] lg:block"
@@ -290,7 +309,8 @@ function PosterHero({ page }: { page: IndustryPage }) {
   const { head, tail } = splitTitle(page);
   const active = Math.min(3, page.flow.length - 1);
   return (
-    <section aria-labelledby="page-heading" className="keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
+    <section aria-labelledby="page-heading" className="synax-screen-hero keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
+      <HeroFit />
       <Image
         src={page.heroImage?.src ?? "/images/robot-floor.webp"}
         alt={page.heroImage?.alt ?? "Industrial robot arms on a factory floor"}
@@ -300,8 +320,23 @@ function PosterHero({ page }: { page: IndustryPage }) {
         quality={75}
         className="-z-20 object-cover object-[60%_40%]"
       />
+      {/* The gas flare in the Oil & Gas photo burns (it is placed for this photo and its 60% 40% crop). */}
+      {page.slug === "oil-gas-energy" ? <FlareFlame /> : null}
+      {/* The pump and gears in the Machinery blueprint turn (placed for this picture and its 60% 40% crop). */}
+      {page.slug === "industrial-machinery-equipment" ? <MachineMotion /> : null}
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-        <div className="absolute inset-0 bg-gradient-to-b from-blue-950/55 via-blue-950/75 to-blue-950/95" />
+        {page.slug === "industrial-machinery-equipment" ? (
+          // Machinery: dark only behind the copy on the left, clear on the right, so the working machines show in full
+          // colour (an even wash greyed out the orange). The bottom fade keeps the step line readable. Phones keep a
+          // light even wash, since the copy runs across the whole width there.
+          <>
+            <div className="absolute inset-0 bg-blue-950/60 lg:hidden" />
+            <div className="absolute inset-0 hidden bg-gradient-to-r from-blue-950/90 via-blue-950/55 to-transparent lg:block" />
+            <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-blue-950/85 to-transparent" />
+          </>
+        ) : (
+          <div className="absolute inset-0 bg-gradient-to-b from-blue-950/55 via-blue-950/75 to-blue-950/95" />
+        )}
         <div className="absolute inset-0 [background-image:radial-gradient(rgba(148,163,184,0.1)_1px,transparent_1px)] [background-size:24px_24px]" />
       </div>
 
@@ -375,7 +410,8 @@ function RosterHero({ page }: { page: IndustryPage }) {
   const overtime = page.flow[english.findIndex((s) => /overtime/i.test(s.title))];
   const payroll = page.flow[english.findIndex((s) => /payroll/i.test(s.title))];
   return (
-    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-slate-200 bg-slate-100">
+    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-slate-200 bg-slate-100">
+      <HeroFit />
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 [background-image:radial-gradient(var(--grid-line)_1px,transparent_1px)] [background-size:22px_22px]" />
         <div className="absolute -right-24 -bottom-24 size-96 rounded-full bg-orange-200/30 blur-3xl" />

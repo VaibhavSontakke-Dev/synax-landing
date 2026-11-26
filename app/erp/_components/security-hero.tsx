@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
 import { TourButton } from "./demo-buttons";
+import { HeroFit } from "./hero-fit";
 
 /**
  * Hero of /security: the headline and three tick points on the left, a shield inside concentric "tenant" rings
@@ -28,7 +29,8 @@ export function SecurityHero({ gates }: { gates: { id: string; title: string; co
   const nav = useTranslations("Nav");
   const last = gates.length - 1;
   return (
-    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+      <HeroFit />
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="synax-stars absolute inset-0" />
           <div className="absolute inset-0 [background-image:radial-gradient(var(--grid-dot)_1px,transparent_1px)] [background-size:22px_22px] [mask-image:linear-gradient(to_bottom,#000,transparent_90%)]" />
@@ -76,12 +78,15 @@ export function SecurityHero({ gates }: { gates: { id: string; title: string; co
             <span className="synax-sec-halo absolute inset-[36%] flex items-center justify-center rounded-full bg-brand-solid text-white shadow-xl">
               <ShieldCheck className="size-1/2" aria-hidden="true" />
             </span>
-            {CHIPS.map((c) => (
+            {/* The controls in order, clockwise. The active one (orange, with a pulse) moves to the next every 2 s, like
+                the Staffing hero ("Staffing hero orbit" in globals.css); "Audit history" stays orange when motion is off. */}
+            {CHIPS.map((c, i) => (
               <span
                 key={c.id}
-                className={`absolute ${c.pos} rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap shadow-md ${
-                  c.accent ? "bg-orange-300 text-blue-950" : "border border-slate-300 bg-surface text-brand"
+                className={`synax-orbit-chip synax-orbit-accent absolute z-10 ${c.pos} rounded-full border border-slate-300 bg-surface px-3 py-1 text-xs font-semibold whitespace-nowrap text-brand shadow-md ${
+                  c.accent ? "synax-orbit-current" : ""
                 }`}
+                style={{ animationDelay: `${-1.1 * i}s, ${i === 0 ? 0 : -(8 - 2 * i)}s` }}
               >
                 {t(`chips.${c.id}`)}
               </span>

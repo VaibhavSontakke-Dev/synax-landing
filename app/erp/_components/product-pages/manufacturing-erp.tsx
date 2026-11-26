@@ -6,6 +6,7 @@ import { ArrowRight, BookOpen, Check, FileCheck2, FileText, Layers, PackageCheck
 import type { LucideIcon } from "lucide-react";
 import { SOLUTION_PATHS } from "../../_data/solution-paths";
 import { industryHref } from "../../_data/industries";
+import { ERP_SUPPORTS } from "../../_data/products";
 import { Block } from "../site-page";
 import { SectionTag } from "../section-tag";
 import { HeroBand, HeroCopy, ModChips, ProductTail, StartPath, faqItems, relatedProduct } from "./shared";
@@ -45,6 +46,8 @@ export function ManufacturingErpPage() {
   const t = useTranslations("ProductPage.precision");
   const tm = useTranslations("Modules");
   const ti = useTranslations("Industries");
+  const tn = useTranslations("Nav");
+  const ts = useTranslations("Solutions");
   return (
     <main>
       {/* Hero: copy left, a framed workshop photo right with a passport card on its corner, the full part passport below */}
@@ -220,8 +223,11 @@ export function ManufacturingErpPage() {
       <ProductTail
         productKey="precision"
         related={[
-          relatedProduct("shopfloor", t("related.shopfloor")),
-          relatedProduct("ai", t("related.ai")),
+          ...ERP_SUPPORTS.map((s, i) => ({
+            label: tn(s.key),
+            note: ts(`${(["precision", "rubber"] as const)[i]}.short`),
+            href: s.href,
+          })),
           relatedProduct("hrms", t("related.hrms")),
           { label: ti("aerospace-defence.name"), note: t("related.aerospace"), href: industryHref("aerospace-defence") },
         ]}

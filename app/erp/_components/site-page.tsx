@@ -3,6 +3,7 @@ import { ChevronDown, ChevronRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { DemoButton, TourButton } from "./demo-buttons";
 import { SectionTag } from "./section-tag";
+import { HeroFit } from "./hero-fit";
 
 /**
  * Building blocks for the long-form marketing pages (/solutions, /why-synax, /security).
@@ -70,6 +71,7 @@ export function PageHero({
       className={`border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page ${fit ? "relative isolate overflow-hidden lg:flex lg:min-h-[calc(100svh-4.1rem)]" : ""}`}
       aria-labelledby="page-heading"
     >
+      {fit ? <HeroFit /> : null}
       {fit ? (
         // Same backdrop as the Security & Trust and Why Synax heroes: dot grid fading out, a soft sky glow, and a navy base line with a sky accent.
         <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">

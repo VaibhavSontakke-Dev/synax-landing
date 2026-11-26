@@ -584,6 +584,21 @@ export const PRODUCT_ROUTES: ProductRoute[] = [
   },
 ];
 
+/**
+ * The products Synax sells, as listed in the header, footer, home carousel and /products: Manufacturing ERP
+ * (for precision components and rubber manufacturing), HRMS, and Staffing & Resource Management. AI (Synax's
+ * own LLM) is a feature of all three, not a product. The other entries of PRODUCT_ROUTES keep their pages so
+ * existing links still work, but are not listed as products.
+ */
+export const MAIN_PRODUCTS: ProductKey[] = ["precision", "hrms", "staffing"];
+export const MAIN_PRODUCT_ROUTES: ProductRoute[] = MAIN_PRODUCTS.map((k) => PRODUCT_ROUTES.find((r) => r.key === k)!);
+
+/** The kinds of manufacturing Manufacturing ERP is built for: message key under "Nav" and the solution page it links to. */
+export const ERP_SUPPORTS = [
+  { key: "precisionComponents", href: "/products/manufacturing-erp/precision-components" },
+  { key: "rubberManufacturing", href: "/products/manufacturing-erp/rubber-manufacturing" },
+] as const;
+
 export const SOLUTION_ROUTES: ProductRoute[] = [
   {
     key: "aerospace",

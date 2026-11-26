@@ -4,6 +4,7 @@ import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
 import { LegalToc } from "./legal-toc";
 import { LEGAL_EMAIL, LEGAL_ENTITY, PRIVACY, TERMS, type LegalBlock, type LegalDoc } from "../_data/legal";
+import { HeroFit } from "./hero-fit";
 
 /**
  * The Privacy Policy and Terms pages (/privacy, /terms). One layout for both:
@@ -88,7 +89,8 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
   return (
     <main>
       {/* Hero */}
-      <section className="border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page" aria-labelledby="page-heading">
+      <section className="synax-screen-hero border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page" aria-labelledby="page-heading">
+      <HeroFit />
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
           <Breadcrumb items={[{ label: "Legal" }, { label: doc.title }]} />
           <div className="grid items-start gap-8 lg:grid-cols-[1fr_440px] lg:gap-14">

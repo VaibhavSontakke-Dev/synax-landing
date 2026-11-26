@@ -5,9 +5,9 @@ import type { LucideIcon } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { hrefFor } from "../../erp/_data/products";
-import { SOLUTIONS, SOLUTION_GROUPS, type Solution } from "../../erp/_data/solutions";
+import { MENU_SOLUTIONS as SOLUTIONS, MENU_SOLUTION_GROUPS as SOLUTION_GROUPS, type Solution } from "../../erp/_data/solutions";
 import { AREAS, SOLUTION_PATHS, type AreaName } from "../../erp/_data/solution-paths";
-import { INDUSTRY_PAGES, industryHref } from "../../erp/_data/industries";
+import { INDUSTRY_PAGES as ALL_INDUSTRY_PAGES, industryHref, isProductHosted } from "../../erp/_data/industries";
 import { WORKFLOW_STAGES } from "../../erp/_data/content";
 import { LIVE_FAQ, LIVE_MODULES } from "../../erp/_data/live";
 import { Block, CtaBand, Faq, PageHero } from "../../erp/_components/site-page";
@@ -20,6 +20,9 @@ import { SOLUTION_ICON } from "../../erp/_components/solution-icons";
 import { localizedAlternates } from "@/i18n/seo";
 import { slug } from "@/i18n/slug";
 import type { Locale } from "@/i18n/routing";
+
+// Precision and Rubber belong to Manufacturing ERP now (/products/manufacturing-erp/...), so this page leaves them out.
+const INDUSTRY_PAGES = ALL_INDUSTRY_PAGES.filter((p) => !isProductHosted(p.slug));
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = (await getLocale()) as Locale;
@@ -90,7 +93,8 @@ export default function SolutionsPage() {
       <PageHero
         fit
         foot={
-          <div className="hidden md:block">
+          // Jump links to the "starting points" section below; left out on short desktop screens so the hero fits.
+          <div className="synax-hide-short hidden md:block">
             <p className="mb-3 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("pickStart")}</p>
             <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
               {SOLUTIONS.map((s) => {

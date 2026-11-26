@@ -18,7 +18,14 @@
     "coreProducts": "Zentrale Geschäftsprodukte",
     "addOnProducts": "Eigenständige Produkte & Erweiterungen",
     "compareProducts": "Alle Produkte vergleichen",
-    "seeSolutions": "Alle Lösungen ansehen"
+    "seeSolutions": "Alle Lösungen ansehen",
+    "manufacturingGroup": "Fertigung",
+    "peopleGroup": "Personal & Workforce",
+    "erpSupports": "Entwickelt für",
+    "precisionComponents": "Fertigung von Präzisionskomponenten",
+    "rubberManufacturing": "Gummifertigung",
+    "aiFeatureTitle": "KI in jedem Produkt",
+    "aiFeatureText": "Mit unserem eigenen LLM – in Fertigungs-ERP, HRMS und Staffing"
   },
   "Buttons": {
     "scheduleDemo": "Demo vereinbaren",
@@ -66,7 +73,11 @@
     "privacy": "Datenschutzerklärung",
     "terms": "Allgemeine Geschäftsbedingungen",
     "security": "Sicherheit",
-    "backToTop": "Nach oben"
+    "backToTop": "Nach oben",
+    "supports": {
+      "precisionComponents": "Präzisionskomponenten",
+      "rubberManufacturing": "Gummifertigung"
+    }
   },
   "DemoForm": {
     "eyebrow": "Architekturberatung der Senwell Group",
@@ -198,7 +209,7 @@
       "inputPlaceholder": "Fragen Sie alles zu Ihren Unternehmensdaten …",
       "send": "Nachricht senden",
       "note": "Synax AI ist in jedem Enterprise-Tarif enthalten — ohne zusätzliche Einrichtung, ohne Drittanbieter-Integrationen.",
-      "explore": "KI & Business Intelligence entdecken"
+      "explore": "So funktioniert Synax KI"
     },
     "clients": {
       "tag": "Läuft mit Synax",
@@ -224,8 +235,8 @@
   },
   "Carousel": {
     "tag": "Marktreife Plattformen",
-    "title": "Sechs vernetzte Produkte für Fertigung und IT-Betrieb",
-    "lead": "Zwei zentrale ERP-Systeme bilden den Kern des Portfolios; HRMS, Personalvermittlung, Shop-Floor-Überwachung und KI sind je nach Paket als eigenständige Lösungen oder als integrierte Funktionen verfügbar.",
+    "title": "Drei vernetzte Produkte, mit integrierter KI",
+    "lead": "Fertigungs-ERP für Präzisionskomponenten und Gummifertigung, dazu HRMS sowie Personalvermittlung & Ressourcenmanagement. KI auf unserem eigenen LLM arbeitet in allen drei.",
     "jumpAria": "Zu einem Produkt springen",
     "position": "{current} von {total}",
     "progressAria": "Position im Produktkarussell",
@@ -387,7 +398,7 @@
       "p2": "Versandbereitschaft und Forderungsverfolgung",
       "p3": "Qualitätskonformität und Fertigungsüberwachung",
       "p4": "Vier-Augen-Freigabe mit vollständiger Ereignishistorie",
-      "cta": "KI & Business Intelligence entdecken",
+      "cta": "So funktioniert Synax KI",
       "alt": "Synax-Startbildschirm mit der Überblick-Karte und Synax AI",
       "altDark": "Synax-Startbildschirm mit der Überblick-Karte und Synax AI, im dunklen Design",
       "ask": "Fragen Sie alles zu Ihren ERP-Daten",
@@ -406,7 +417,7 @@
       "p2": "Live-Maschinentafel mit Alarmen und Stillstandsgründen",
       "p3": "Auch nicht anbindbare Maschinen funktionieren: Bediener bestätigen die Zählungen",
       "p4": "Biometrische Geräte synchronisieren Anwesenheit und Überstundenfreigaben",
-      "cta": "Shop Floor & Maschinenüberwachung entdecken",
+      "cta": "Maschinenüberwachung entdecken",
       "alt": "Live-Maschinentafel mit sechs Maschinen, ihren Zykluszählungen und einem Alarm an M-03 (Illustration)",
       "altDark": "Live-Maschinentafel mit sechs Maschinen, ihren Zykluszählungen und einem Alarm an M-03, im dunklen Design (Illustration)",
       "illustration": "Illustration",
@@ -721,7 +732,7 @@
   "Meta": {
     "products": {
       "title": "Produkte | Synax by Senwell",
-      "description": "Sechs Synax-Produkte: Fertigungs-ERP, Arbeits- und Lieferverwaltung, HRMS, Personalvermittlung & Ressourcenmanagement, Shop Floor & Maschinenüberwachung sowie KI & Business Intelligence."
+      "description": "Drei Synax-Produkte: Fertigungs-ERP (Präzisionskomponenten und Gummifertigung), HRMS sowie Personalvermittlung & Ressourcenmanagement, jeweils mit integrierter KI auf unserem eigenen LLM."
     },
     "solutions": {
       "title": "Lösungen nach Branche & Geschäftsbedarf | Synax by Senwell",
@@ -1280,10 +1291,16 @@
   },
   "ProductsPage": {
     "tag": "Marktreife Plattformen",
-    "title": "Sechs Produkte. Eine Plattform.",
+    "title": "Drei Produkte. Eine Plattform.",
     "lead": "Beginnen Sie mit dem Produkt, das Ihr Unternehmen heute braucht. Die Produkte sind für das Zusammenspiel gebaut, sodass das nächste nicht bedeutet, von vorn zu beginnen.",
     "allAria": "Alle Produkte",
-    "explore": "{name} entdecken"
+    "explore": "{name} entdecken",
+    "ai": {
+      "title": "KI in jedem Produkt",
+      "text": "Synax KI läuft auf unserem eigenen LLM. Sie ist Teil von Fertigungs-ERP, HRMS und Staffing, kein eigenes Produkt.",
+      "cta": "So funktioniert Synax KI"
+    },
+    "supports": "Entwickelt für"
   },
   "SolutionsPage": {
     "pickStart": "Wählen Sie Ihren Einstiegspunkt",
@@ -1292,7 +1309,7 @@
     "lead": "Wählen Sie das Problem, das vor Ihnen liegt. Für jede Lösung sehen Sie, welche Module Sie zuerst einschalten, was als Nächstes hinzukommt, wie weit sie über die Plattform reicht und das vollständige Modulverzeichnis.",
     "start": {
       "tag": "Wo Sie beginnen",
-      "title": "Acht Einstiegspunkte",
+      "title": "Sechs Einstiegspunkte",
       "lead": "Werke gehen Modul für Modul live, in einem Tempo, das von Größe und Datenreife bestimmt wird. Beginnen Sie mit den Modulen links in jedem Pfad.",
       "whatHurts": "Was schmerzt",
       "startWith": "Beginnen Sie mit",
@@ -1319,11 +1336,11 @@
       "title": "Was Sie einschalten können",
       "lead": "Das Verzeichnis des Portals, nach Bereich. Beginnen Sie mit dem, was am meisten schmerzt, und ergänzen Sie den Rest, wenn Sie bereit sind.",
       "coreTo": "Zentral für: {list}",
-      "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle sechs Produkte</link>."
+      "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle drei Produkte</link>."
     },
     "pages": {
       "tag": "Lösungsseiten",
-      "title": "Eine eigene Seite für Ihre Branche, Ihren Prozess oder Ihren Bedarf",
+      "title": "Eine eigene Seite für Ihre Branche oder Ihren Bedarf",
       "lead": "Für wen sie ist, die Herausforderungen, der Ablauf, der sie löst, und die Produkte dahinter."
     },
     "workflow": {
@@ -1568,7 +1585,7 @@
     },
     "pricing": {
       "tag": "Preise",
-      "cta": "Die sechs Produkte ansehen"
+      "cta": "Die drei Produkte ansehen"
     },
     "faq": {
       "tag": "FAQ",
@@ -2052,6 +2069,15 @@
     "cta": {
       "title": "Erleben Sie {name} mit Ihren Daten",
       "text": "Eine kurze Vorführung mit einem Systemingenieur der Senwell Group, konzentriert auf die Module, die für Sie wichtig sind."
+    },
+    "ai": {
+      "tag": "KI integriert",
+      "title": "KI auf unserem eigenen LLM, in {name}",
+      "lead": "Synax KI ist kein eigenes Produkt. Sie läuft auf unserem eigenen LLM und arbeitet in jedem Synax-Produkt, mit Ihren eigenen Daten.",
+      "p1": "Fragen zu Ihren Daten in normaler Sprache stellen",
+      "p2": "Agenten erkennen Probleme und schlagen den nächsten Schritt vor",
+      "p3": "Nichts ändert sich, bevor eine berechtigte Person zustimmt",
+      "cta": "So funktioniert Synax KI"
     }
   },
   "ProductPage": {
@@ -2839,7 +2865,7 @@
     },
     "reply": {
       "demo": "Gern. Es ist eine kurze Vorführung mit einem Systemingenieur der Senwell Group, anhand Ihrer eigenen Teile, Mitarbeiter und Prozesse.",
-      "products": "Synax bietet sechs Produkte in einem Arbeitsbereich. Manufacturing ERP deckt Kundenaufträge bis zur GST-Rechnung ab, Shop Floor & Maschinenüberwachung die Live-Maschinen, HRMS Anwesenheit und Lohnabrechnung, dazu kommen Produkte für Arbeit und Lieferung, Personalvermittlung und KI. Sagen Sie mir, was Sie tun, und ich nenne Ihnen das passende.",
+      "products": "Synax bietet drei Produkte in einem Arbeitsbereich. Manufacturing ERP deckt Kundenaufträge bis zur GST-Rechnung für Präzisionskomponenten und Gummifertigung ab, HRMS Anwesenheit und Lohnabrechnung, und Personalvermittlung & Ressourcenmanagement Kundenanforderungen bis zum Einsatz. KI auf unserem eigenen LLM ist in alle drei integriert. Sagen Sie mir, was Sie tun, und ich nenne Ihnen das passende.",
       "pricing": "Synax ist für kleine Fertigungsbetriebe kostenlos (KMU mit weniger als 50 Mitarbeitern). Für größere Teams hängt der Tarif von Modulen und Benutzern ab, das Team teilt Ihnen die Details mit.",
       "tally": "Sie müssen Ihre Buchhaltung nicht umziehen. Steuern Sie den Betrieb in Synax und führen Sie die Bücher in Tally weiter: Die Tally-Brücke überträgt die Belege.",
       "gst": "GST-Rechnungen, IRN und E-Way-Bills kommen aus demselben Ablauf wie Produktion und Versand, über Ihren GST-Suvidha-Anbieter.",
