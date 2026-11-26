@@ -127,7 +127,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     modulesFrom: "precision",
     faq: [Q_WHO, Q_MACHINES, Q_GST, Q_ONBOARD],
     demoName: "Manufacturing ERP",
-    heroImage: { src: "/images/industry-oil-gas.webp", alt: "Illustration of a refinery at dusk, with wind turbines on the horizon and a pipeline valve in front" },
+    heroImage: { src: "/images/industry-oil-gas-calm.webp", alt: "Illustration of a refinery at dusk, with wind turbines on the horizon and a pipeline valve in front" },
   },
   {
     slug: "precision-cnc-machining",

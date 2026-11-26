@@ -1817,12 +1817,17 @@ body {
   background-position: calc((var(--r) - var(--cx)) * var(--s)) calc((var(--r) - var(--cy)) * var(--s));
   mask-image: radial-gradient(circle closest-side, #000 calc(100% - 6px), transparent 100%);
 }
-/* About 28 teeth on the large gear and 18 on the small one: the small gear turns ~1.55× faster, the other way. */
+/*
+ * 26 teeth on the large gear and 16 on the small one (measured from the picture): the small gear turns 26/16 = 1.625×
+ * as fast, the other way. The large gear's copy uses a version of the picture with the pump shaft removed from inside
+ * the gear (industry-machinery-gear.webp), so no shaft line sweeps round with it; the shaft now ends at the gear.
+ */
 .erp-root .synax-mach-gear-lg {
+  background-image: url("/images/industry-machinery-gear.webp");
   animation: synax-mach-spin 30s linear infinite;
 }
 .erp-root .synax-mach-gear-sm {
-  animation: synax-mach-spin 19.4s linear infinite reverse;
+  animation: synax-mach-spin 18.46s linear infinite reverse;
 }
 .erp-root .synax-mach-impeller {
   animation: synax-mach-spin 2.6s linear infinite;
@@ -1854,6 +1859,107 @@ body {
   }
   .erp-root .synax-mach-ping {
     opacity: 0;
+  }
+}
+
+/* ==========================================================================
+   Oil & Gas scene (_components/oil-gas-motion.tsx)
+   Turning wind-turbine rotors (light blue with a light-orange border), sparks rising from the flare and twinkling
+   stars, over /images/industry-oil-gas-calm.webp (the 1920×1080 picture with its rotors removed, object-cover at
+   60% 40%). --s is one picture pixel on screen, --ox/--oy where the picture's top-left corner lands.
+   ========================================================================== */
+.erp-root .synax-oil-layer {
+  container-type: size;
+  overflow: hidden;
+}
+.erp-root .synax-oil-rotor,
+.erp-root .synax-oil-spark,
+.erp-root .synax-oil-star {
+  --s: max(calc(100cqw / 1920), calc(100cqh / 1080));
+  --ox: calc((100cqw - 1920 * var(--s)) * 0.6);
+  --oy: calc((100cqh - 1080 * var(--s)) * 0.4);
+  position: absolute;
+}
+/* The rotor's box spans the blades (viewBox ±104 for a 100-unit blade), centred on the hub. */
+.erp-root .synax-oil-rotor {
+  --box: calc(var(--len) * 2.08 * var(--s));
+  left: calc(var(--ox) + var(--x) * var(--s) - var(--box) / 2);
+  top: calc(var(--oy) + var(--y) * var(--s) - var(--box) / 2);
+  width: var(--box);
+  height: var(--box);
+  transform: rotate(var(--start));
+  animation: synax-oil-rotor 12s linear infinite;
+}
+@keyframes synax-oil-rotor {
+  from {
+    transform: rotate(var(--start));
+  }
+  to {
+    transform: rotate(calc(var(--start) + 360deg));
+  }
+}
+/* Above the dark overlay, so kept light: a soft blue fill and a light-orange border. */
+.erp-root .synax-oil-blade {
+  fill: rgb(120 160 225 / 0.28);
+  stroke: rgb(253 186 116 / 0.85);
+  stroke-width: 1.3px;
+  stroke-linejoin: round;
+}
+.erp-root .synax-oil-hub {
+  fill: rgb(150 185 235 / 0.7);
+  stroke: rgb(253 186 116 / 0.9);
+  stroke-width: 1.3px;
+}
+/* Sparks: tiny glowing embers that rise from the flare top (x 1110, y 160) and fade. */
+.erp-root .synax-oil-spark {
+  left: calc(var(--ox) + 1108 * var(--s));
+  top: calc(var(--oy) + 160 * var(--s));
+  width: calc(5 * var(--s));
+  height: calc(5 * var(--s));
+  border-radius: 9999px;
+  background: rgb(255 196 120);
+  box-shadow: 0 0 calc(6 * var(--s)) rgb(255 150 60 / 0.9);
+  opacity: 0;
+  animation: synax-oil-spark 2.8s ease-out infinite;
+}
+@keyframes synax-oil-spark {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(1);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--dx) * var(--s)), calc(-120 * var(--s))) scale(0.4);
+  }
+}
+.erp-root .synax-oil-star {
+  left: calc(var(--ox) + (var(--x) - 5) * var(--s));
+  top: calc(var(--oy) + (var(--y) - 5) * var(--s));
+  width: calc(10 * var(--s));
+  height: calc(10 * var(--s));
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(255 255 255 / 0.95) 0%, rgb(253 214 170 / 0.5) 35%, transparent 70%);
+  animation: synax-oil-star 3.4s ease-in-out infinite;
+}
+@keyframes synax-oil-star {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .erp-root .synax-oil-rotor,
+  .erp-root .synax-oil-spark,
+  .erp-root .synax-oil-star {
+    animation: none;
   }
 }
 

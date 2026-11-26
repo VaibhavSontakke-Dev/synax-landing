@@ -11,7 +11,7 @@ import { SectionTag } from "./section-tag";
 import { TourButton } from "./demo-buttons";
 import { Reveal } from "./reveal";
 import { HeroFit } from "./hero-fit";
-import { FlareFlame } from "./flare-flame";
+import { OilGasMotion } from "./oil-gas-motion";
 import { JetTrails } from "./jet-trails";
 import { MachineMotion } from "./machine-motion";
 
@@ -320,15 +320,16 @@ function PosterHero({ page }: { page: IndustryPage }) {
         quality={75}
         className="-z-20 object-cover object-[60%_40%]"
       />
-      {/* The gas flare in the Oil & Gas photo burns (it is placed for this photo and its 60% 40% crop). */}
-      {page.slug === "oil-gas-energy" ? <FlareFlame /> : null}
+      {/* Oil & Gas: the flare burns, the wind turbines turn, sparks rise and stars twinkle (placed for this picture and
+          its 60% 40% crop; the picture is the version without rotors). */}
+      {page.slug === "oil-gas-energy" ? <OilGasMotion /> : null}
       {/* The pump and gears in the Machinery blueprint turn (placed for this picture and its 60% 40% crop). */}
       {page.slug === "industrial-machinery-equipment" ? <MachineMotion /> : null}
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-        {page.slug === "industrial-machinery-equipment" ? (
-          // Machinery: dark only behind the copy on the left, clear on the right, so the working machines show in full
-          // colour (an even wash greyed out the orange). The bottom fade keeps the step line readable. Phones keep a
-          // light even wash, since the copy runs across the whole width there.
+        {page.slug === "industrial-machinery-equipment" || page.slug === "oil-gas-energy" ? (
+          // Machinery and Oil & Gas: dark only behind the copy on the left, clear on the right, so the animated scene
+          // shows in full colour (an even wash greyed out the orange). The bottom fade keeps the step line readable.
+          // Phones keep a light even wash, since the copy runs across the whole width there.
           <>
             <div className="absolute inset-0 bg-blue-950/60 lg:hidden" />
             <div className="absolute inset-0 hidden bg-gradient-to-r from-blue-950/90 via-blue-950/55 to-transparent lg:block" />
