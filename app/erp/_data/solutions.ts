@@ -255,3 +255,10 @@ export const SOLUTIONS: Solution[] = [
 ];
 
 export const solutionByKey = (key: SolutionKey) => SOLUTIONS.find((s) => s.key === key)!;
+
+/**
+ * Solutions shown in the header's Solutions menu and the footer's solution columns: all but the two that now live
+ * under Manufacturing ERP (Precision and Rubber, see ERP_SUB_PAGES), and only groups that still have an entry.
+ */
+export const MENU_SOLUTIONS = SOLUTIONS.filter((s) => !s.href.startsWith("/products/manufacturing-erp/"));
+export const MENU_SOLUTION_GROUPS = SOLUTION_GROUPS.filter((g) => MENU_SOLUTIONS.some((s) => s.group === g.id));

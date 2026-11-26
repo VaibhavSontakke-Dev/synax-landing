@@ -46,6 +46,13 @@ export function HomeMotion() {
     };
     scan();
     const later = [window.setTimeout(scan, 400), window.setTimeout(scan, 1800)];
+    // Elements React adds or replaces later (a re-render, a hot reload in development) are picked up too; without
+    // this, a replaced section would stay at opacity 0 forever.
+    let rescan = 0;
+    const mo = new MutationObserver(() => {
+      if (!rescan) rescan = window.setTimeout(() => ((rescan = 0), scan()), 100);
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
 
     // ---- Parallax ------------------------------------------------------------------------------------------
     const layers = reduced ? [] : Array.from(document.querySelectorAll<HTMLElement>("[data-parallax]"));
@@ -86,6 +93,8 @@ export function HomeMotion() {
 
     return () => {
       io?.disconnect();
+      mo.disconnect();
+      if (rescan) window.clearTimeout(rescan);
       layerObserver?.disconnect();
       later.forEach(window.clearTimeout);
       if (frame) cancelAnimationFrame(frame);

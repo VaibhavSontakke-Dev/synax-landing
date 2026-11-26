@@ -72,6 +72,14 @@ const nextConfig: NextConfig = {
         destination: "/:locale/products/manufacturing-erp",
         permanent: true,
       },
+      // Precision and Rubber moved from Solutions to under Manufacturing ERP (see ERP_SUB_PAGES in _data/industries.ts).
+      ...[
+        ["precision-cnc-machining", "precision-components"],
+        ["rubber-polymer-moulding", "rubber-manufacturing"],
+      ].flatMap(([from, to]) => [
+        { source: `/solutions/${from}`, destination: `/products/manufacturing-erp/${to}`, permanent: true },
+        { source: `/:locale(fr|de)/solutions/${from}`, destination: `/:locale/products/manufacturing-erp/${to}`, permanent: true },
+      ]),
       {
         // Automotive & Heavy Industrial became Industrial Machinery & Equipment (solutions restructure).
         source: "/solutions/automotive-heavy-industrial",

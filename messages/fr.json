@@ -18,7 +18,14 @@
     "coreProducts": "Produits métier principaux",
     "addOnProducts": "Produits autonomes et modules complémentaires",
     "compareProducts": "Comparer tous les produits",
-    "seeSolutions": "Voir toutes les solutions"
+    "seeSolutions": "Voir toutes les solutions",
+    "manufacturingGroup": "Fabrication",
+    "peopleGroup": "Personnel et effectifs",
+    "erpSupports": "Conçu pour",
+    "precisionComponents": "Fabrication de composants de précision",
+    "rubberManufacturing": "Fabrication de caoutchouc",
+    "aiFeatureTitle": "IA intégrée à chaque produit",
+    "aiFeatureText": "Propulsée par notre propre LLM, dans l’ERP de fabrication, le SIRH et le Staffing"
   },
   "Buttons": {
     "scheduleDemo": "Planifier une démo",
@@ -66,7 +73,11 @@
     "privacy": "Politique de confidentialité",
     "terms": "Conditions générales",
     "security": "Sécurité",
-    "backToTop": "Haut de page"
+    "backToTop": "Haut de page",
+    "supports": {
+      "precisionComponents": "Composants de précision",
+      "rubberManufacturing": "Caoutchouc"
+    }
   },
   "DemoForm": {
     "eyebrow": "Consultation d'architecture Senwell Group",
@@ -198,7 +209,7 @@
       "inputPlaceholder": "Posez une question sur les données de votre entreprise…",
       "send": "Envoyer le message",
       "note": "Synax AI est inclus dans chaque offre entreprise — sans configuration supplémentaire, sans intégrations tierces.",
-      "explore": "Découvrir l'IA et la Business Intelligence"
+      "explore": "Découvrir l'IA de Synax"
     },
     "clients": {
       "tag": "Fonctionne avec Synax",
@@ -224,8 +235,8 @@
   },
   "Carousel": {
     "tag": "Plateformes prêtes pour le marché",
-    "title": "Six produits connectés pour la fabrication et les opérations informatiques",
-    "lead": "Deux ERP principaux forment le socle de l'offre ; HRMS, recrutement, suivi de l'atelier et IA sont disponibles en solutions autonomes ou en fonctionnalités intégrées, selon la formule.",
+    "title": "Trois produits connectés, avec l’IA intégrée",
+    "lead": "L’ERP de fabrication pour les composants de précision et la fabrication de caoutchouc, ainsi que le SIRH et le Staffing et la gestion des ressources. L’IA, sur notre propre LLM, fonctionne dans les trois.",
     "jumpAria": "Aller à un produit",
     "position": "{current} sur {total}",
     "progressAria": "Position dans le carrousel de produits",
@@ -387,7 +398,7 @@
       "p2": "Préparation des expéditions et suivi des créances",
       "p3": "Conformité qualité et surveillance de l'atelier",
       "p4": "Validation à double contrôle avec historique complet des événements",
-      "cta": "Découvrir l'IA et la Business Intelligence",
+      "cta": "Découvrir l'IA de Synax",
       "alt": "Écran d'accueil de Synax avec la carte Aperçu et Synax AI",
       "altDark": "Écran d'accueil de Synax avec la carte Aperçu et Synax AI, en thème sombre",
       "ask": "Posez une question sur vos données ERP",
@@ -406,7 +417,7 @@
       "p2": "Tableau des machines en direct avec alarmes et motifs d'arrêt",
       "p3": "Les machines non connectables fonctionnent aussi : les opérateurs confirment les comptages",
       "p4": "Les appareils biométriques synchronisent présences et validations d'heures supplémentaires",
-      "cta": "Découvrir l'atelier et le suivi des machines",
+      "cta": "Découvrir le suivi des machines",
       "alt": "Tableau des machines en direct avec six machines, leurs comptages de cycles et une alarme sur M-03 (illustration)",
       "altDark": "Tableau des machines en direct avec six machines, leurs comptages de cycles et une alarme sur M-03, en thème sombre (illustration)",
       "illustration": "Illustration",
@@ -721,7 +732,7 @@
   "Meta": {
     "products": {
       "title": "Produits | Synax by Senwell",
-      "description": "Six produits Synax : ERP de fabrication, gestion des travaux et des livraisons, HRMS, recrutement et gestion des ressources, atelier et suivi des machines, et IA et Business Intelligence."
+      "description": "Trois produits Synax : ERP de fabrication (composants de précision et fabrication de caoutchouc), HRMS, et recrutement et gestion des ressources, avec une IA sur notre propre LLM intégrée à chacun."
     },
     "solutions": {
       "title": "Solutions par secteur et besoin métier | Synax by Senwell",
@@ -1280,10 +1291,16 @@
   },
   "ProductsPage": {
     "tag": "Plateformes prêtes pour le marché",
-    "title": "Six produits. Une seule plateforme.",
+    "title": "Trois produits. Une seule plateforme.",
     "lead": "Commencez par le produit dont votre entreprise a besoin aujourd'hui. Ils sont conçus pour fonctionner ensemble : ajouter le suivant ne signifie pas tout recommencer.",
     "allAria": "Tous les produits",
-    "explore": "Découvrir {name}"
+    "explore": "Découvrir {name}",
+    "ai": {
+      "title": "L’IA intégrée à chaque produit",
+      "text": "L’IA de Synax fonctionne sur notre propre LLM. Elle fait partie de l’ERP de fabrication, du HRMS et du Staffing ; ce n’est pas un produit à part.",
+      "cta": "Découvrir l'IA de Synax"
+    },
+    "supports": "Conçu pour"
   },
   "SolutionsPage": {
     "pickStart": "Choisissez votre point de départ",
@@ -1292,7 +1309,7 @@
     "lead": "Choisissez le problème auquel vous faites face. Pour chaque solution, vous verrez les modules à activer en premier, ce qu'il faut ajouter ensuite, jusqu'où elle s'étend sur la plateforme et l'annuaire complet des modules.",
     "start": {
       "tag": "Par où commencer",
-      "title": "Huit points de départ",
+      "title": "Six points de départ",
       "lead": "Les usines passent en production module par module, à un rythme fixé par leur taille et la qualité de leurs données. Commencez par les modules à gauche de chaque parcours.",
       "whatHurts": "Ce qui pèse",
       "startWith": "Commencez par",
@@ -1319,11 +1336,11 @@
       "title": "Ce que vous pouvez activer",
       "lead": "L'annuaire du portail, par domaine. Commencez par ce qui pèse le plus et ajoutez le reste le moment venu.",
       "coreTo": "Essentiel pour : {list}",
-      "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les six produits</link>."
+      "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les trois produits</link>."
     },
     "pages": {
       "tag": "Pages de solutions",
-      "title": "Une page dédiée à votre secteur, à votre processus ou à votre besoin",
+      "title": "Une page dédiée à votre secteur ou à votre besoin",
       "lead": "À qui elle s'adresse, les défis, le flux qui y répond et les produits qui la soutiennent."
     },
     "workflow": {
@@ -1568,7 +1585,7 @@
     },
     "pricing": {
       "tag": "Tarifs",
-      "cta": "Voir les six produits"
+      "cta": "Voir les trois produits"
     },
     "faq": {
       "tag": "FAQ",
@@ -2052,6 +2069,15 @@
     "cta": {
       "title": "Voyez {name} fonctionner avec vos données",
       "text": "Une courte présentation avec un ingénieur systèmes du groupe Senwell, centrée sur les modules qui comptent pour vous."
+    },
+    "ai": {
+      "tag": "IA intégrée",
+      "title": "L’IA sur notre propre LLM, dans {name}",
+      "lead": "L’IA de Synax n’est pas un produit à part. Elle fonctionne sur notre propre LLM, dans chaque produit Synax, sur vos propres données.",
+      "p1": "Posez vos questions sur vos données en langage courant",
+      "p2": "Des agents repèrent les problèmes et proposent l’étape suivante",
+      "p3": "Rien ne change tant qu’un approbateur habilité n’a pas dit oui",
+      "cta": "Découvrir l'IA de Synax"
     }
   },
   "ProductPage": {
@@ -2840,7 +2866,7 @@
     },
     "reply": {
       "demo": "Avec plaisir. C'est une courte présentation avec un ingénieur systèmes du groupe Senwell, sur vos propres pièces, personnes et process.",
-      "products": "Synax réunit six produits dans un seul espace de travail. L'ERP de production couvre des commandes clients à la facture GST, Atelier et suivi des machines couvre les machines en direct, le HRMS couvre la présence et la paie, et il existe des produits pour le travail et la livraison, le recrutement et l'IA. Dites-moi ce que vous faites et je vous orienterai vers le bon.",
+      "products": "Synax réunit trois produits dans un seul espace de travail. L'ERP de production couvre des commandes clients à la facture GST pour les composants de précision et la fabrication de caoutchouc, le HRMS couvre la présence et la paie, et le recrutement et la gestion des ressources couvre les besoins clients jusqu'au déploiement. L'IA sur notre propre LLM est intégrée aux trois. Dites-moi ce que vous faites et je vous orienterai vers le bon.",
       "pricing": "Synax est gratuit pour les petits industriels (PME de moins de 50 salariés). Pour les équipes plus grandes, l'offre dépend des modules et des utilisateurs : l'équipe vous communiquera les détails.",
       "tally": "Inutile de déplacer votre comptabilité. Pilotez les opérations dans Synax et gardez vos livres dans Tally : la passerelle Tally transmet les écritures.",
       "gst": "Les factures GST, l'IRN et les e-way bills viennent du même flux que la production et l'expédition, via votre fournisseur GST suvidha.",

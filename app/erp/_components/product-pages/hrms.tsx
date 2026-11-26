@@ -218,7 +218,6 @@ export function HrmsPage() {
         productKey="hrms"
         related={[
           relatedProduct("precision", t("related.precision")),
-          relatedProduct("it", t("related.it")),
           relatedProduct("staffing", t("related.staffing")),
           { label: ti("plant-workforce-hcm.name"), note: t("related.plant"), href: industryHref("plant-workforce-hcm") },
         ]}

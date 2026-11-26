@@ -5,10 +5,10 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { usePathname } from "@/i18n/navigation";
-import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
+import { ArrowRight, ChevronDown, ChevronRight, Menu, Sparkles, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { PRODUCT_DATA, PRODUCT_ROUTES, type ProductRoute } from "../_data/products";
-import { SOLUTIONS, SOLUTION_GROUPS } from "../_data/solutions";
+import { ERP_SUPPORTS, MAIN_PRODUCT_ROUTES, PRODUCT_DATA, routeFor, type ProductRoute } from "../_data/products";
+import { MENU_SOLUTIONS as SOLUTIONS, MENU_SOLUTION_GROUPS as SOLUTION_GROUPS } from "../_data/solutions";
 import { SOLUTION_ICON } from "./solution-icons";
 import { useDemo } from "./demo-provider";
 import { TONE } from "./route-tone";
@@ -35,6 +35,14 @@ const SECTION_LINKS = [
   { key: "whySynax", href: "/why-synax" },
   { key: "security", href: "/security" },
 ] as const;
+
+/**
+ * The Products menu: Manufacturing ERP (with the manufacturing types it supports), HRMS, and Staffing & Resource
+ * Management. AI (our own LLM) is shown as a feature of all of them, not as a product.
+ */
+const ERP_ROUTE = routeFor("precision");
+const PEOPLE_ROUTES = MAIN_PRODUCT_ROUTES.filter((r) => r.key !== "precision");
+const MENU_PRODUCT_COUNT = MAIN_PRODUCT_ROUTES.length;
 
 /** The Products and Solutions panels are wide (two columns), so they are centred under their trigger instead of hanging off its left edge. */
 const SOLUTIONS_PANEL_OFFSET = "left-1/2 -translate-x-1/2";
@@ -104,7 +112,7 @@ function headerTone(path: string): HeaderTone {
   if (path === "/" || /^\/products\/[^/]+$/.test(path)) return "cream";
   if (path === "/security" || path === "/why-synax" || path === "/solutions") return "skyglow";
   if (path === "/products" || path === "/privacy" || path === "/terms" || path === "/solutions/it-services-staffing") return "sky";
-  if (path === "/solutions/precision-cnc-machining") return "paper";
+  if (path === "/products/manufacturing-erp/precision-components") return "paper";
   if (path === "/solutions/plant-workforce-hcm") return "grey";
   return "none";
 }
@@ -192,31 +200,64 @@ export function SiteNav() {
                 aria-current={onProducts ? "true" : undefined}
                 className={`flex items-center gap-1 py-1 ${barClass(onProducts)}`}
               >
-                {t("products", { count: PRODUCT_ROUTES.length })}
+                {t("products", { count: MENU_PRODUCT_COUNT })}
                 <ChevronDown className="size-3.5 text-slate-400 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
               </button>
               <div className={`${SOLUTIONS_PANEL} w-[640px]`}>
-                {/* Same two-column layout as Solutions. Left: core products. Right: add-on products. */}
+                {/* Left: Manufacturing ERP and the manufacturing types it supports. Right: HRMS and Staffing. */}
                 <div className="grid grid-cols-2 gap-x-2">
-                  {[
-                    { label: t("coreProducts"), routes: PRODUCT_ROUTES.slice(0, 2) },
-                    { label: t("addOnProducts"), routes: PRODUCT_ROUTES.slice(2) },
-                  ].map((col) => (
-                    <div key={col.label}>
-                      <MenuLabel>{col.label}</MenuLabel>
-                      {col.routes.map((r) => (
-                        <MenuItem
-                          key={r.key}
-                          href={productHref(r)}
-                          active={isActive(productHref(r))}
-                          tone={r.tone}
-                          Icon={PRODUCT_DATA[r.key].icon}
-                          name={tp(`${r.key}.name`)}
-                          menu={tp(`${r.key}.menu`)}
-                        />
-                      ))}
+                  <div>
+                    <MenuLabel>{t("manufacturingGroup")}</MenuLabel>
+                    <MenuItem
+                      href={productHref(ERP_ROUTE)}
+                      active={isActive(productHref(ERP_ROUTE))}
+                      tone={ERP_ROUTE.tone}
+                      Icon={PRODUCT_DATA[ERP_ROUTE.key].icon}
+                      name={tp(`${ERP_ROUTE.key}.name`)}
+                      menu={tp(`${ERP_ROUTE.key}.menu`)}
+                    />
+                    <div className="mt-1 ml-7 border-l-2 border-emerald-100 pl-3">
+                      <div className="pb-1 text-[10px] font-semibold tracking-wide text-slate-400 uppercase">{t("erpSupports")}</div>
+                      {ERP_SUPPORTS.map((s) => {
+                        const active = isActive(s.href);
+                        return (
+                          <Link
+                            key={s.key}
+                            href={s.href}
+                            aria-current={active ? "page" : undefined}
+                            className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50 hover:text-emerald-700 ${active ? "bg-emerald-50 text-emerald-700" : ""}`}
+                          >
+                            <ChevronRight className="size-3 text-emerald-500" aria-hidden="true" />
+                            {t(s.key)}
+                          </Link>
+                        );
+                      })}
                     </div>
-                  ))}
+                  </div>
+                  <div>
+                    <MenuLabel>{t("peopleGroup")}</MenuLabel>
+                    {PEOPLE_ROUTES.map((r) => (
+                      <MenuItem
+                        key={r.key}
+                        href={productHref(r)}
+                        active={isActive(productHref(r))}
+                        tone={r.tone}
+                        Icon={PRODUCT_DATA[r.key].icon}
+                        name={tp(`${r.key}.name`)}
+                        menu={tp(`${r.key}.menu`)}
+                      />
+                    ))}
+                  </div>
+                </div>
+                {/* AI is a feature of every product, not a product of its own. */}
+                <div className="mt-2 flex items-center gap-3 rounded-xl border border-orange-100 bg-orange-50/60 p-2.5">
+                  <span className="rounded-lg border border-orange-200 bg-white p-2 text-orange-600">
+                    <Sparkles className="size-4" aria-hidden="true" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-xs font-bold text-slate-900">{t("aiFeatureTitle")}</span>
+                    <span className="block text-[11px] text-slate-500">{t("aiFeatureText")}</span>
+                  </span>
                 </div>
                 <Link
                   href="/products"
@@ -321,20 +362,23 @@ export function SiteNav() {
             </MobileLink>
 
             <div className="space-y-1 border-l-2 border-brand-line py-1 pl-3">
-              <div className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">{t("coreProducts")}</div>
-              {PRODUCT_ROUTES.slice(0, 2).map((r) => (
-                <MobileLink key={r.key} href={productHref(r)} active={isActive(productHref(r))} onClick={close} className="py-1">
-                  <span className={`block text-xs font-semibold ${TONE[r.tone].text}`}>Synax {tp(`${r.key}.name`)}</span>
-                  <span className="block text-[10px] text-slate-500">{tp(`${r.key}.menu`)}</span>
+              <div className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">{t("manufacturingGroup")}</div>
+              <MobileLink href={productHref(ERP_ROUTE)} active={isActive(productHref(ERP_ROUTE))} onClick={close} className="py-1">
+                <span className={`block text-xs font-semibold ${TONE[ERP_ROUTE.tone].text}`}>Synax {tp(`${ERP_ROUTE.key}.name`)}</span>
+                <span className="block text-[10px] text-slate-500">{tp(`${ERP_ROUTE.key}.menu`)}</span>
+              </MobileLink>
+              {ERP_SUPPORTS.map((s) => (
+                <MobileLink key={s.key} href={s.href} active={isActive(s.href)} onClick={close} className="ml-3 py-1 text-xs font-semibold text-slate-700">
+                  {t(s.key)}
                 </MobileLink>
               ))}
             </div>
 
             <div className="space-y-1 border-l-2 border-orange-500 py-1 pl-3">
               <div className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">
-                {t("addOnProducts")}
+                {t("peopleGroup")}
               </div>
-              {PRODUCT_ROUTES.slice(2).map((r) => (
+              {PEOPLE_ROUTES.map((r) => (
                 <MobileLink key={r.key} href={productHref(r)} active={isActive(productHref(r))} onClick={close} className="py-1">
                   <span className={`block text-xs font-semibold ${TONE[r.tone].text}`}>Synax {tp(`${r.key}.name`)}</span>
                   <span className="block text-[10px] text-slate-500">{tp(`${r.key}.menu`)}</span>
@@ -343,6 +387,14 @@ export function SiteNav() {
               <MobileLink href="/products" active={pathname === "/products"} onClick={close} className="py-1 text-xs font-bold text-brand">
                 {t("compareProducts")} &rarr;
               </MobileLink>
+            </div>
+
+            <div className="flex items-start gap-2 rounded-lg bg-orange-50/60 px-3 py-2">
+              <Sparkles className="mt-0.5 size-3.5 shrink-0 text-orange-600" aria-hidden="true" />
+              <span>
+                <span className="block text-xs font-bold text-slate-900">{t("aiFeatureTitle")}</span>
+                <span className="block text-[10px] text-slate-500">{t("aiFeatureText")}</span>
+              </span>
             </div>
 
             <div className="space-y-1 border-l-2 border-emerald-500 py-1 pl-3">

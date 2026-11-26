@@ -5,8 +5,10 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useDemo } from "./demo-provider";
-import { hrefFor, type ProductKey } from "../_data/products";
-import { SOLUTIONS, type SolutionGroup } from "../_data/solutions";
+// The three products, in the same order as the header's Products menu. The manufacturing types are in the Operations column.
+import { ERP_SUPPORTS, MAIN_PRODUCTS, hrefFor } from "../_data/products";
+import { Fragment } from "react";
+import { MENU_SOLUTIONS as SOLUTIONS, type SolutionGroup } from "../_data/solutions";
 
 /**
  * Site footer (dark navy), the same on every page. From top to bottom:
@@ -21,9 +23,6 @@ import { SOLUTIONS, type SolutionGroup } from "../_data/solutions";
  * A faint "SYNAX" watermark runs along the bottom. Everything is real navigation inside labelled <nav>s; the
  * columns stack on phones.
  */
-
-// Same destinations and order as the header's Products menu. Names come from messages/*.json ("Products.<key>.name").
-const PRODUCTS: ProductKey[] = ["precision", "it", "hrms", "staffing", "shopfloor", "ai"];
 
 /** Solution groups shown in the Industries and Operations columns. */
 const INDUSTRY_GROUPS: SolutionGroup[] = ["industry"];
@@ -73,7 +72,7 @@ export function Footer() {
     ));
 
   return (
-    <footer className="keep-light-palette relative isolate overflow-hidden bg-blue-950 text-slate-300">
+    <footer className="keep-light-palette relative isolate overflow-hidden bg-blue-950 lg:flex lg:min-h-[calc(100svh-65px)] lg:flex-col text-slate-300">
       {/* Decorative: top accent line, glows, big faint wordmark */}
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-orange-300 via-orange-300/40 to-transparent" />
@@ -84,9 +83,9 @@ export function Footer() {
         </p>
       </div>
 
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:flex lg:flex-1 lg:flex-col lg:px-8">
         {/* Demo band */}
-        <div className="flex flex-col gap-5 border-b border-white/10 py-8 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-5 border-b border-white/10 py-8 sm:flex-row lg:py-5 sm:items-center sm:justify-between">
           <div>
             <p className="text-lg font-bold text-white sm:text-xl">{t("ctaTitle")}</p>
             <p className="mt-1 text-sm text-slate-400">{t("ctaBody")}</p>
@@ -111,21 +110,19 @@ export function Footer() {
         </div>
 
         {/* Main block: brand column and four link columns */}
-        <div className="grid gap-10 py-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.5fr)_repeat(4,minmax(0,1fr))] lg:gap-x-8">
+        <div className="grid gap-10 py-10 lg:flex-1 lg:content-center lg:py-7 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1.15fr)_repeat(3,minmax(0,1fr))] lg:gap-x-8">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link href="/" aria-label={nav("homeAria")} className={`inline-block rounded-lg ${FOCUS}`}>
               <Image src="/images/synax-pro-light.webp" alt="" width={480} height={132} sizes="117px" className="h-8 w-auto object-contain" />
             </Link>
-            <p className="mt-4 text-sm font-semibold text-orange-300">{t("tagline")}</p>
+            <p className="mt-4 text-sm lg:mt-3 font-semibold text-orange-300">{t("tagline")}</p>
             <p className="mt-2 max-w-sm text-sm leading-relaxed text-slate-400">{t("introShort")}</p>
 
-            <ul className="mt-5 space-y-2.5 text-sm">
+            <ul className="mt-5 space-y-2.5 lg:mt-4 lg:space-y-2 text-sm">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-sky-300" aria-hidden="true" />
                 <address className="leading-relaxed text-slate-300 not-italic">
-                  Gera&apos;s Imperium Alpha, Near EON IT Park,
-                  <br />
-                  Kharadi, Pune, Maharashtra, India-411014.
+                  Gera&apos;s Imperium Alpha, Near EON IT Park, Kharadi, Pune, Maharashtra, India-411014.
                 </address>
               </li>
               <li className="flex items-center gap-2.5">
@@ -141,12 +138,27 @@ export function Footer() {
           <nav aria-label={t("productsAria")}>
             <ColumnHeading>{t("products")}</ColumnHeading>
             <ul className="space-y-2.5">
-              {PRODUCTS.map((key) => (
-                <li key={key}>
-                  <Link href={hrefFor(key)} className={linkClass}>
-                    {tp(`${key}.name`)}
-                  </Link>
-                </li>
+              {MAIN_PRODUCTS.map((key) => (
+                <Fragment key={key}>
+                  <li>
+                    <Link href={hrefFor(key)} className={linkClass}>
+                      {tp(`${key}.name`)}
+                    </Link>
+                  </li>
+                  {/* The kinds of manufacturing Manufacturing ERP is built for, as plain links in the same rhythm. */}
+                  {key === "precision"
+                    ? ERP_SUPPORTS.map((s) => (
+                        <li key={s.key} className="flex items-baseline gap-2 pl-3">
+                          <span className="text-slate-500" aria-hidden="true">
+                            –
+                          </span>
+                          <Link href={s.href} className={linkClass}>
+                            {t(`supports.${s.key}`)}
+                          </Link>
+                        </li>
+                      ))
+                    : null}
+                </Fragment>
               ))}
             </ul>
           </nav>
@@ -196,7 +208,7 @@ export function Footer() {
         </div>
 
         {/* Compliance strip */}
-        <div className="flex flex-col gap-3 border-t border-white/10 py-5 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-3 border-t border-white/10 py-5 sm:flex-row lg:py-4 sm:items-center">
           <p className="shrink-0 text-xs font-semibold text-slate-500">{t("complianceHeading")}</p>
           <ul className="flex flex-wrap gap-2">
             {COMPLIANCE.map(({ Icon, key }) => (
@@ -212,7 +224,7 @@ export function Footer() {
         </div>
 
         {/* Legal bar */}
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-5 pb-24 text-xs text-slate-400 sm:flex-row lg:pb-6">
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-5 pb-24 lg:pt-4 text-xs text-slate-400 sm:flex-row lg:pb-5">
           <p>{t("copyright", { year: COPYRIGHT_YEAR })}</p>
           <nav aria-label={t("legalAria")} className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             <Link href="/privacy" className={`rounded-sm transition-colors hover:text-orange-300 ${FOCUS}`}>

@@ -4,9 +4,9 @@ import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { LucideIcon } from "lucide-react";
-import { Activity, Bot, Briefcase, Building2, Check, ChevronLeft, ChevronRight, Factory, Users } from "lucide-react";
+import { ArrowRight, Building2, Check, ChevronLeft, ChevronRight, Factory, Sparkles, Users } from "lucide-react";
 import { SectionTag } from "./section-tag";
-import { hrefFor, type ProductKey } from "../_data/products";
+import { ERP_SUPPORTS, hrefFor, type ProductKey } from "../_data/products";
 
 /**
  * "Market-Ready Platforms" — the six-product carousel.
@@ -52,13 +52,11 @@ interface Product {
 }
 
 // Listed in carousel order. Names come from "Products.<key>.name"; everything else from "Carousel.items.<key>".
+// The three products (see MAIN_PRODUCTS in _data/products.ts). AI is a feature of all three, shown below the cards.
 const PRODUCTS: Product[] = [
   { Icon: Factory, tone: "emerald", key: "precision", demoName: "Manufacturing ERP" },
   { Icon: Building2, tone: "navy", key: "hrms", demoName: "HRMS" },
-  { Icon: Activity, tone: "emerald", key: "shopfloor", demoName: "Shop Floor & Machine Monitoring" },
-  { Icon: Briefcase, tone: "navy", key: "it", demoName: "Work & Delivery Management" },
   { Icon: Users, tone: "orange", key: "staffing", demoName: "Staffing & Resource Management" },
-  { Icon: Bot, tone: "orange", key: "ai", demoName: "AI & Business Intelligence" },
 ];
 
 const BULLETS = ["b1", "b2", "b3", "b4"] as const;
@@ -66,6 +64,8 @@ const BULLETS = ["b1", "b2", "b3", "b4"] as const;
 export function Products() {
   const t = useTranslations("Carousel");
   const tp = useTranslations("Products");
+  const tn = useTranslations("Nav");
+  const tpp = useTranslations("ProductsPage");
   const trackRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -194,7 +194,7 @@ export function Products() {
         onScroll={onScroll}
         onKeyDown={onKeyDown}
         data-anim="rise-lg"
-        className="grid auto-cols-[84%] grid-flow-col grid-rows-[minmax(32rem,auto)] snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[22%] [&::-webkit-scrollbar]:hidden"
+        className="grid auto-cols-[84%] grid-flow-col grid-rows-[minmax(32rem,auto)] snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] [&::-webkit-scrollbar]:hidden"
       >
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
@@ -232,6 +232,22 @@ export function Products() {
                 ))}
               </ul>
 
+              {p.key === "precision" ? (
+                <div className="mt-3 rounded-lg border border-emerald-100 bg-emerald-50/50 px-3 py-2">
+                  <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">{tn("erpSupports")}</p>
+                  <ul className="mt-1 space-y-1">
+                    {ERP_SUPPORTS.map((s) => (
+                      <li key={s.key}>
+                        <Link href={s.href} className="flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline">
+                          <ChevronRight className="size-3" aria-hidden="true" />
+                          {tn(s.key)}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+
               <div className="mt-auto flex items-center gap-2 border-t border-slate-100 pt-4">
                 <Link
                   href={hrefFor(p.key)}
@@ -245,6 +261,23 @@ export function Products() {
             </article>
           );
         })}
+      </div>
+
+      {/* AI is a feature of every product, not a product of its own. */}
+      <div data-anim="rise" className="mt-2 flex flex-col gap-3 rounded-2xl border border-orange-200 bg-orange-50/60 p-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-start gap-3">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-orange-200 bg-surface text-accent-strong">
+            <Sparkles className="size-5" aria-hidden="true" />
+          </span>
+          <div>
+            <p className="text-sm font-bold text-slate-900">{tn("aiFeatureTitle")}</p>
+            <p className="text-xs text-slate-600">{tn("aiFeatureText")}</p>
+          </div>
+        </div>
+        <Link href={hrefFor("ai")} className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-brand hover:underline">
+          {tpp("ai.cta")}
+          <ArrowRight className="size-3.5" aria-hidden="true" />
+        </Link>
       </div>
     </section>
   );

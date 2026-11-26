@@ -18,7 +18,14 @@
     "coreProducts": "Core Business Products",
     "addOnProducts": "Standalone & Add-On Products",
     "compareProducts": "Compare all products",
-    "seeSolutions": "See all solutions"
+    "seeSolutions": "See all solutions",
+    "manufacturingGroup": "Manufacturing",
+    "peopleGroup": "People & Workforce",
+    "erpSupports": "Built for",
+    "precisionComponents": "Precision Components Manufacturing",
+    "rubberManufacturing": "Rubber Manufacturing",
+    "aiFeatureTitle": "AI built into every product",
+    "aiFeatureText": "Powered by our own LLM, across Manufacturing ERP, HRMS and Staffing"
   },
   "Buttons": {
     "scheduleDemo": "Schedule a Demo",
@@ -66,7 +73,11 @@
     "privacy": "Privacy Policy",
     "terms": "Terms and Conditions",
     "security": "Security",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "supports": {
+      "precisionComponents": "Precision Components",
+      "rubberManufacturing": "Rubber Manufacturing"
+    }
   },
   "DemoForm": {
     "eyebrow": "Senwell Group Architecture Consultation",
@@ -198,7 +209,7 @@
       "inputPlaceholder": "Ask anything about your enterprise data...",
       "send": "Send message",
       "note": "Synax AI is included in every enterprise plan — no extra setup, no third-party integrations.",
-      "explore": "Explore AI & Business Intelligence"
+      "explore": "See how Synax AI works"
     },
     "clients": {
       "tag": "Running on Synax",
@@ -224,8 +235,8 @@
   },
   "Carousel": {
     "tag": "Market-Ready Platforms",
-    "title": "Six connected products for manufacturing and IT operations",
-    "lead": "Two core ERPs anchor the portfolio, with HRMS, staffing, shop-floor monitoring, and AI available as standalone solutions or integrated capabilities, depending on packaging.",
+    "title": "Three connected products, with AI built in",
+    "lead": "Manufacturing ERP for precision components and rubber manufacturing, plus HRMS and Staffing & Resource Management. AI on our own LLM runs inside all three.",
     "jumpAria": "Jump to a product",
     "position": "{current} of {total}",
     "progressAria": "Product carousel position",
@@ -387,7 +398,7 @@
       "p2": "Dispatch readiness and receivables follow-up",
       "p3": "Quality compliance and shop-floor watch",
       "p4": "Maker-checker approval with a full event history",
-      "cta": "Explore AI & Business Intelligence",
+      "cta": "See how Synax AI works",
       "alt": "Synax home screen with the Overview card and Synax AI",
       "altDark": "Synax home screen with the Overview card and Synax AI, in the dark theme",
       "ask": "Ask anything about your ERP data",
@@ -406,7 +417,7 @@
       "p2": "Live machine board with alarms and downtime reasons",
       "p3": "Machines that cannot connect still work: operators confirm counts",
       "p4": "Biometric devices sync attendance and overtime approvals",
-      "cta": "Explore Shop Floor & Machine Monitoring",
+      "cta": "Explore machine monitoring",
       "alt": "Live machine board with six machines, their cycle counts and an alarm on M-03 (illustration)",
       "altDark": "Live machine board with six machines, their cycle counts and an alarm on M-03, in the dark theme (illustration)",
       "illustration": "Illustration",
@@ -721,7 +732,7 @@
   "Meta": {
     "products": {
       "title": "Products | Synax by Senwell",
-      "description": "Six Synax products: Manufacturing ERP, Work & Delivery Management, HRMS, Staffing & Resource Management, Shop Floor & Machine Monitoring, and AI & Business Intelligence."
+      "description": "Three Synax products: Manufacturing ERP (precision components and rubber manufacturing), HRMS, and Staffing & Resource Management, with AI on our own LLM built into each."
     },
     "solutions": {
       "title": "Solutions by Industry & Business Need | Synax by Senwell",
@@ -1280,10 +1291,16 @@
   },
   "ProductsPage": {
     "tag": "Market-Ready Platforms",
-    "title": "Six products. One platform.",
+    "title": "Three products. One platform.",
     "lead": "Start with the product your business needs today. They are built to work together, so adding the next one does not mean starting over.",
     "allAria": "All products",
-    "explore": "Explore {name}"
+    "explore": "Explore {name}",
+    "ai": {
+      "title": "AI built into every product",
+      "text": "Synax AI runs on our own LLM. It is part of Manufacturing ERP, HRMS and Staffing, not a separate product.",
+      "cta": "See how Synax AI works"
+    },
+    "supports": "Built for"
   },
   "SolutionsPage": {
     "pickStart": "Pick your starting point",
@@ -1292,7 +1309,7 @@
     "lead": "Pick the problem in front of you. For each solution you will see the modules to switch on first, what to add next, how far it reaches across the platform, and the full module directory.",
     "start": {
       "tag": "Where to start",
-      "title": "Eight starting points",
+      "title": "Six starting points",
       "lead": "Plants go live module by module, at a pace set by their size and data readiness. Begin with the modules on the left of each path.",
       "whatHurts": "What hurts",
       "startWith": "Start with",
@@ -1319,11 +1336,11 @@
       "title": "What you can switch on",
       "lead": "The portal's own directory, by area. Start with what hurts most and add the rest when you are ready.",
       "coreTo": "Core to: {list}",
-      "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all six products</link>."
+      "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all three products</link>."
     },
     "pages": {
       "tag": "Solution pages",
-      "title": "A dedicated page for your industry, process or need",
+      "title": "A dedicated page for your industry or need",
       "lead": "Who it is for, the challenges, the flow that answers them, and the products behind it."
     },
     "workflow": {
@@ -1568,7 +1585,7 @@
     },
     "pricing": {
       "tag": "Pricing",
-      "cta": "See the six products"
+      "cta": "See the three products"
     },
     "faq": {
       "tag": "FAQ",
@@ -2052,6 +2069,15 @@
     "cta": {
       "title": "See {name} working with your data",
       "text": "A short walkthrough with a Senwell Group systems engineer, focused on the modules that matter to you."
+    },
+    "ai": {
+      "tag": "AI built in",
+      "title": "AI on our own LLM, inside {name}",
+      "lead": "Synax AI is not a separate product. It runs on our own LLM and works inside every Synax product, on your own records.",
+      "p1": "Ask questions about your data in plain language",
+      "p2": "Agents watch for problems and propose the next step",
+      "p3": "Nothing changes until an approver with the right role says yes",
+      "cta": "See how Synax AI works"
     }
   },
   "ProductPage": {
@@ -2840,7 +2866,7 @@
     },
     "reply": {
       "demo": "Happy to set that up. It is a short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes.",
-      "products": "Synax has six products in one workspace. Manufacturing ERP covers customer orders to the GST invoice, Shop Floor & Machine Monitoring covers live machines, HRMS covers attendance and payroll, and there are products for work and delivery, staffing, and AI. Tell me what you do and I will point you to the right one.",
+      "products": "Synax has three products in one workspace. Manufacturing ERP covers customer orders to the GST invoice for precision components and rubber manufacturing, HRMS covers attendance and payroll, and Staffing & Resource Management covers customer requirements to deployment. AI on our own LLM is built into all three. Tell me what you do and I will point you to the right one.",
       "pricing": "Synax is free for small manufacturers (SMEs under 50 employees). For larger teams the plan depends on the modules and users, so the team will share the details with you.",
       "tally": "No need to move your accounts. Run operations in Synax and keep your books in Tally: the Tally bridge sends the vouchers across.",
       "gst": "GST invoices, the IRN and e-way bills come from the same flow as production and dispatch, using your GST suvidha provider.",
