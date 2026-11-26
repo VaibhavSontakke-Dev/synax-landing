@@ -1963,6 +1963,152 @@ body {
   }
 }
 
+/* ==========================================================================
+   Rubber moulding cycle (_components/rubber-motion.tsx)
+   One SVG in picture coordinates over /images/industry-rubber-open.webp (1920×1080, object-cover at 60% 40%): the
+   press closes and opens on a 6 s cycle (down 160 px, hold with a cure glow, back up), the finished part pulses as it
+   opens, an inspection highlight sweeps round the O-ring, and a dot runs along the step line.
+   ========================================================================== */
+.erp-root .synax-rub-layer {
+  container-type: size;
+  overflow: hidden;
+}
+.erp-root .synax-rub-svg {
+  --s: max(calc(100cqw / 1920), calc(100cqh / 1080));
+  position: absolute;
+  left: calc((100cqw - 1920 * var(--s)) * 0.6);
+  top: calc((100cqh - 1080 * var(--s)) * 0.4);
+  width: calc(1920 * var(--s));
+  height: calc(1080 * var(--s));
+}
+.erp-root .synax-rub-press {
+  animation: synax-rub-press 6s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+@keyframes synax-rub-press {
+  0%,
+  12% {
+    transform: translateY(0);
+  }
+  38%,
+  58% {
+    transform: translateY(160px);
+  }
+  84%,
+  100% {
+    transform: translateY(0);
+  }
+}
+.erp-root .synax-rub-cure {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-rub-cure 6s ease-in-out infinite;
+}
+@keyframes synax-rub-cure {
+  0%,
+  36% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  44% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  52% {
+    opacity: 0.75;
+    transform: scale(0.92);
+  }
+  60%,
+  100% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+.erp-root .synax-rub-part {
+  fill: rgb(253 186 116 / 0.25);
+  stroke: rgb(253 186 116);
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-rub-part 6s ease-out infinite;
+}
+@keyframes synax-rub-part {
+  0%,
+  60% {
+    transform: scale(1);
+    fill: rgb(253 186 116 / 0.15);
+  }
+  68% {
+    transform: scale(1.35);
+    fill: rgb(253 186 116 / 0.8);
+  }
+  80%,
+  100% {
+    transform: scale(1);
+    fill: rgb(253 186 116 / 0.15);
+  }
+}
+/* A 70° highlight on the O-ring's outer edge, turning once every 7 s. */
+.erp-root .synax-rub-sweep {
+  transform-origin: 800px 520px;
+  animation: synax-rub-spin 7s linear infinite;
+}
+.erp-root .synax-rub-sweep-arc {
+  fill: none;
+  stroke: rgb(253 186 116 / 0.9);
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 330 1366;
+  filter: drop-shadow(0 0 8px rgb(255 160 70 / 0.8));
+}
+@keyframes synax-rub-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.erp-root .synax-rub-ping {
+  fill: none;
+  stroke: rgb(253 186 116 / 0.9);
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-rub-ping 2.4s ease-out infinite;
+}
+.erp-root .synax-rub-ping-slow {
+  animation-duration: 3.6s;
+  animation-delay: -1.2s;
+}
+@keyframes synax-rub-ping {
+  0% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  80%,
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+.erp-root .synax-rub-runner {
+  fill: rgb(255 214 160);
+  filter: drop-shadow(0 0 6px rgb(255 160 70 / 0.95));
+}
+@media (prefers-reduced-motion: reduce) {
+  .erp-root .synax-rub-press,
+  .erp-root .synax-rub-cure,
+  .erp-root .synax-rub-part,
+  .erp-root .synax-rub-sweep,
+  .erp-root .synax-rub-ping {
+    animation: none;
+  }
+  .erp-root .synax-rub-cure,
+  .erp-root .synax-rub-ping,
+  .erp-root .synax-rub-sweep,
+  .erp-root .synax-rub-runner {
+    display: none;
+  }
+}
+
 /* Hero extras that are left out on short desktop screens (under ~760 px tall) so the hero fits; see HeroFit too. */
 @media (min-width: 1024px) and (max-height: 760px) {
   .erp-root .synax-hide-short {

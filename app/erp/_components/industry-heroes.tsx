@@ -14,6 +14,7 @@ import { HeroFit } from "./hero-fit";
 import { OilGasMotion } from "./oil-gas-motion";
 import { JetTrails } from "./jet-trails";
 import { MachineMotion } from "./machine-motion";
+import { RubberMotion } from "./rubber-motion";
 
 /**
  * One hero per industry page, each with its own composition (they are meant to look different from each
@@ -325,8 +326,10 @@ function PosterHero({ page }: { page: IndustryPage }) {
       {page.slug === "oil-gas-energy" ? <OilGasMotion /> : null}
       {/* The pump and gears in the Machinery blueprint turn (placed for this picture and its 60% 40% crop). */}
       {page.slug === "industrial-machinery-equipment" ? <MachineMotion /> : null}
+      {/* Rubber: a moulding cycle runs on the blueprint (the picture is the version without the mould's top plate). */}
+      {page.slug === "rubber-polymer-moulding" ? <RubberMotion /> : null}
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-        {page.slug === "industrial-machinery-equipment" || page.slug === "oil-gas-energy" ? (
+        {page.slug === "industrial-machinery-equipment" || page.slug === "oil-gas-energy" || page.slug === "rubber-polymer-moulding" ? (
           // Machinery and Oil & Gas: dark only behind the copy on the left, clear on the right, so the animated scene
           // shows in full colour (an even wash greyed out the orange). The bottom fade keeps the step line readable.
           // Phones keep a light even wash, since the copy runs across the whole width there.

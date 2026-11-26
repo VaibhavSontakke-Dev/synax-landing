@@ -191,7 +191,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     modulesFrom: "precision",
     faq: [Q_WHO, Q_GST, Q_TALLY, Q_ONBOARD],
     demoName: "Manufacturing ERP",
-    heroImage: { src: "/images/industry-rubber.webp", alt: "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould" },
+    heroImage: { src: "/images/industry-rubber-open.webp", alt: "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould" },
   },
   {
     slug: "it-services-staffing",
