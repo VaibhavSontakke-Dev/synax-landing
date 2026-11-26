@@ -1898,17 +1898,17 @@ body {
     transform: rotate(calc(var(--start) + 360deg));
   }
 }
-/* Above the dark overlay, so kept light: a soft blue fill and a light-orange border. */
+/* Above the dark overlay, so kept light: a soft blue fill and a very thin, pale-orange border. */
 .erp-root .synax-oil-blade {
   fill: rgb(120 160 225 / 0.28);
-  stroke: rgb(253 186 116 / 0.85);
-  stroke-width: 1.3px;
+  stroke: rgb(255 222 186 / 0.8);
+  stroke-width: 0.6px;
   stroke-linejoin: round;
 }
 .erp-root .synax-oil-hub {
   fill: rgb(150 185 235 / 0.7);
-  stroke: rgb(253 186 116 / 0.9);
-  stroke-width: 1.3px;
+  stroke: rgb(255 222 186 / 0.85);
+  stroke-width: 0.6px;
 }
 /* Sparks: tiny glowing embers that rise from the flare top (x 1110, y 160) and fade. */
 .erp-root .synax-oil-spark {
