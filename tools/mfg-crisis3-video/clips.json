@@ -1,0 +1,31 @@
+{
+  "voices": {
+    "nar": { "recipe": "hm_omega", "accent": "standard", "speed": 0.97 },
+    "pm": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 1.06 },
+    "disp": { "recipe": "hm_psi", "accent": "standard", "speed": 1.14 },
+    "op": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "store": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.04 },
+    "qi": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.04 },
+    "acc": { "recipe": "hf_alpha:0.35+hf_beta:0.35+af_heart:0.3", "accent": "soft", "speed": 1.06, "pitch": 0.97 }
+  },
+  "clips": [
+    { "who": "disp", "lines": [{ "text": "Four hundred and sixty. No, count again!", "pause": 0.15 }, { "text": "The order is for five hundred!", "pause": 0 }] },
+    { "who": "disp", "lines": [{ "text": "Sir, the truck leaves in thirty minutes, and forty pieces are missing!", "pause": 0 }], "speed": 1.18 },
+    { "who": "cust", "lines": [{ "text": "Our assembly line stops tonight without those parts.", "pause": 0.25 }, { "text": "And that is our material. Where is it?", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "Hold the truck! Nobody goes home until we find those forty pieces.", "pause": 0 }] },
+    { "who": "op", "lines": [{ "text": "My machine ran five hundred cycles, sir. I finished the full lot.", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "I issued material for five hundred. It is written here, in my register.", "pause": 0 }] },
+    { "who": "qi", "lines": [{ "text": "Some parts needed rework. I wrote it on a slip, and kept them aside.", "pause": 0 }] },
+    { "who": "acc", "lines": [{ "text": "The invoice says five hundred. I cannot change it without a reason!", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "Five departments. Five records.", "pause": 0.25 }, { "text": "And not one of them tells me where the parts are!", "pause": 0 }] },
+    { "who": "disp", "lines": [{ "text": "Sir, the driver cannot wait any more!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "That morning, forty parts were set aside for rework, and the only record was a paper slip.", "pause": 0.35 }, { "text": "The crate was moved. The slip fell off.", "pause": 0.35 }, { "text": "And forty pieces of the customer's material vanished from every register.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The parts were never lost. The information was.", "pause": 0.7 }, { "text": "Synax ERP keeps every piece on one connected record, from the machine to the GST invoice.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Customer material comes in on a challan, with its own Material ID.", "pause": 0.3 }, { "text": "The machine reports the count, and the operator confirms it.", "pause": 0.3 }, { "text": "Inspection records every rejection against the job.", "pause": 0.3 }, { "text": "So the balance is always clear: received, finished, in rework, returned.", "pause": 0.35 }, { "text": "Synax AI flags a mismatch before dispatch, and you approve the next step.", "pause": 0.3 }, { "text": "Then packing, GST invoice, IRN and e-way bill follow, in one flow.", "pause": 0 }] },
+    { "who": "disp", "lines": [{ "text": "Five hundred of five hundred, sir. Invoice and e-way bill are ready.", "pause": 0 }], "speed": 1.04 },
+    { "who": "pm", "lines": [{ "text": "Very good. Let the truck go.", "pause": 0 }], "speed": 0.98 },
+    { "who": "nar", "lines": [{ "text": "Same plant. Same people. Now, everyone sees the same record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Don't search for answers. See them.", "pause": 0.5 }, { "text": "Synax ERP. From the machine, to the GST invoice.", "pause": 0 }] }
+  ]
+}

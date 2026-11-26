@@ -1,0 +1,14 @@
+{
+  "name": "synax-voice-kit",
+  "private": true,
+  "description": "Makes narration on this computer with Kokoro (Apache 2.0). Not part of the website build.",
+  "type": "module",
+  "scripts": {
+    "samples": "node make-voice.mjs samples",
+    "film": "node make-voice.mjs film"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.5.1",
+    "kokoro-js": "1.2.1"
+  }
+}

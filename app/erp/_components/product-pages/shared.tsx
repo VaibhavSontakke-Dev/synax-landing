@@ -50,6 +50,7 @@ export function HeroCopy({
   centerBelowLg = false,
   compact = false,
   secondTourLabel,
+  thirdTourLabel,
 }: {
   productKey: ProductKey;
   eyebrow: string;
@@ -64,6 +65,8 @@ export function HeroCopy({
   compact?: boolean;
   /** Label of an optional second tour button; it opens the tour titled "<product> Tour 2" in `TOURS`. */
   secondTourLabel?: string;
+  /** The same for a third tour button ("<product> Tour 3"). */
+  thirdTourLabel?: string;
 }) {
   // The tour is looked up by its English title (`_data/tours.ts`); only the visible name is translated.
   const route = routeFor(productKey);
@@ -82,6 +85,7 @@ export function HeroCopy({
       <div className={`mt-7 flex flex-wrap gap-3 ${center ? "justify-center" : centerBelowLg ? "justify-center lg:justify-start" : ""}`}>
         <TourButton title={`${route.name} Tour`} />
         {secondTourLabel ? <TourButton title={`${route.name} Tour 2`}>{secondTourLabel}</TourButton> : null}
+        {thirdTourLabel ? <TourButton title={`${route.name} Tour 3`}>{thirdTourLabel}</TourButton> : null}
       </div>
     </div>
   );

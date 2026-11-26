@@ -56,6 +56,7 @@ export function ManufacturingErpPage() {
             subtitle={t("subtitle")}
             lead={t("lead")}
             secondTourLabel={t("second")}
+            thirdTourLabel={t("third")}
           />
           <div className="relative mx-auto w-full max-w-xl pb-6 lg:max-w-none">
             <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl bg-brand-solid" aria-hidden="true" />

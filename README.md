@@ -23,6 +23,24 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Manufacturing ERP: "Watch overview 3" with film 3, "The Missing Forty", in Indian voices
+Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with Indian voices`
+- **What**: the Manufacturing ERP hero has a third button, **Watch overview 3** (German and French labels too). It plays a new 2 min 16 s cinematic 2.5D film, 1920×1080 at 30 fps, no subtitles. Watch overview and Watch overview 2 and their videos are unchanged.
+- **Story**: the truck leaves in 30 minutes and 40 of the customer's 500 parts are missing. Dispatch, machine, stores, quality and accounts each have a different record. The cause is a paper rework slip that fell off a crate (flashback). Synax then keeps one record: customer challan and Material ID, machine count confirmed by the operator, inspection, material balance, Synax AI proposing the next step (the manager approves), then packing, GST invoice, IRN and e-way bill. The film ends with 500 of 500 and the truck leaving.
+- **Voices**: new Indian voices for the narrator (Omega, sample 1) and seven speakers, made on this computer with Kokoro (Apache 2.0, commercial use allowed), not the unofficial Edge service. GST, PO, IRN and ERP are said as natural words.
+- **Claims**: only what the site already states. The solution panels are illustrations with demo data, not portal screenshots. No names and no money amounts.
+- **Code**:
+  - `app/erp/_data/tours.ts`: `manufacturingVideoTour3` and its `TOURS` entry.
+  - `product-pages/shared.tsx`: optional `thirdTourLabel`; `manufacturing-erp.tsx` passes it.
+  - `messages/en.json`, `de.json`, `fr.json`: `ProductPage.precision.third`.
+- **Files**:
+  - `public/videos/manufacturing-crisis-3.mp4` (720p, about 12 MB) and `manufacturing-crisis-3-poster.webp`; the 1080p master is `video-exports/synax-manufacturing-crisis-3-1080p.mp4` (git-ignored).
+  - Film source: `tools/mfg-crisis3-video/`.
+  - Voice tool: `tools/voice-kit/` (the model, packages and recordings are git-ignored). Its packages and licences are listed in `tools/voice-kit/LICENSES.md`: no paid licence is needed, and the audio can be used commercially.
+  - `tools/mfg-overview-film/get-clips.mjs` downloads stock clips for a separate film idea; this film does not use them.
+- **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
+- **Rollback**: revert the commit (the button, the labels and the video go away).
+
 ### Pending (next commit) — /why-synax: the three pillar cards bob gently in place
 Commit subject: `why-synax hero: slow in-place bob on the three pillar cards`
 - **What**: the three cards on the right of the /why-synax hero (Job-work native, Machine to invoice, AI that acts) now float slowly up and down on the spot, like something resting on water. Each card has its own speed, start offset and height (6.5 s / 6 px, 7.5 s / 8 px, 5.5 s / 5 px, plus a 1 px sideways drift), so they never move together. Hovering a card pauses it so the text can be read, and brings that card forward above the other two: it is raised a layer (`hover:z-20`) and, with a 0.5 s soft ease, lifts 8 px, grows 4%, straightens its tilt and gets a deeper shadow and border (the `translate`, `scale` and `rotate` properties, which add to the bob); when the pointer leaves it eases back to its own place and layer and keeps bobbing. (A layer change itself cannot be animated, so the lift and growth are what make it feel smooth.) The same happens on keyboard focus inside a card. It is off for `prefers-reduced-motion`.

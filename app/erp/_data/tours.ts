@@ -509,6 +509,16 @@ const manufacturingVideoTour2: Tour = {
   video: { src: "/videos/manufacturing-crisis-2-full.mp4", poster: "/videos/manufacturing-crisis-2-full-poster.webp" },
 };
 
+/**
+ * The Manufacturing ERP page's "Watch overview 3": film 3, "The Missing Forty", another dialogue film with Indian voices
+ * (the truck is about to leave and 40 of the customer's 500 parts are missing; five departments have five records; Synax
+ * keeps one, from the challan to the GST invoice). Source: tools/mfg-crisis3-video/ (voices: tools/voice-kit/).
+ */
+const manufacturingVideoTour3: Tour = {
+  ...manufacturing,
+  video: { src: "/videos/manufacturing-crisis-3.mp4", poster: "/videos/manufacturing-crisis-3-poster.webp" },
+};
+
 /** Tour title (as passed to the Watch overview button) -> its video. */
 export const TOURS: Record<string, Tour> = {
   "Synax Platform Overview": overviewVideoTour,
@@ -516,6 +526,7 @@ export const TOURS: Record<string, Tour> = {
   "Assets Module Tour": assetsTour,
   [`${routeFor("precision").name} Tour`]: manufacturingVideoTour,
   [`${routeFor("precision").name} Tour 2`]: manufacturingVideoTour2,
+  [`${routeFor("precision").name} Tour 3`]: manufacturingVideoTour3,
   [`${routeFor("it").name} Tour`]: workDelivery,
   [`${routeFor("hrms").name} Tour`]: hrmsVideoTour,
   [`${routeFor("staffing").name} Tour`]: staffing,

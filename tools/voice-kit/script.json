@@ -1,0 +1,41 @@
+{
+  "_note": "One entry per scene. pause is the silence after a line, in seconds. Write acronyms normally (GST, PO, ERP): they are said as one natural word. To change how a word is said, edit SAY in make-voice.mjs.",
+  "scenes": [
+    { "name": "1-journey", "lines": [
+      { "text": "Every part you machine has a journey.", "pause": 0.5 },
+      { "text": "It begins with a customer's order, and a challan of their material.", "pause": 0.3 },
+      { "text": "It moves through your machines, past your inspectors, and ends on a GST invoice.", "pause": 0.6 },
+      { "text": "The trouble is, that journey usually lives in registers, spreadsheets, and people's memory.", "pause": 0.6 }
+    ] },
+    { "name": "2-one-system", "lines": [
+      { "text": "Synax Precision and Job-Work ERP brings it into one place.", "pause": 0.4 },
+      { "text": "Each document carries the one before it, from the customer's PO to the invoice.", "pause": 0.6 }
+    ] },
+    { "name": "3-manufacturing", "lines": [
+      { "text": "Material comes in at the gate, against a PO or a challan, and reaches the stock ledger.", "pause": 0.35 },
+      { "text": "Purchase requisitions and vendor POs sit right beside it.", "pause": 0.5 },
+      { "text": "A route card releases the job, and the machine reports its own count.", "pause": 0.35 },
+      { "text": "Your operator confirms it, with a reason for any difference.", "pause": 0.5 },
+      { "text": "Inspection, stage buy-offs and the certificate of conformance follow the same part.", "pause": 0.6 }
+    ] },
+    { "name": "4-job-work", "lines": [
+      { "text": "In job work, the material belongs to your customer, so every piece has to be answered for.", "pause": 0.45 },
+      { "text": "Synax keeps the balance: what came in, what was used, what went back, and what was scrapped.", "pause": 0.45 },
+      { "text": "The ITC-04 data pack comes from those same records.", "pause": 0.6 }
+    ] },
+    { "name": "5-accounts-gst", "lines": [
+      { "text": "Packing, GST invoice, IRN and e-way bill move in one flow.", "pause": 0.4 },
+      { "text": "Your books stay in Tally, and Synax sends the vouchers across.", "pause": 0.45 },
+      { "text": "An AI agent proposes the receivables follow-up.", "pause": 0.3 },
+      { "text": "Nothing goes out until you approve.", "pause": 0.6 }
+    ] },
+    { "name": "6-insight", "lines": [
+      { "text": "Dashboards and reports show where production, stock and dispatch stand,", "pause": 0.2 },
+      { "text": "so you can act before a small delay becomes a missed delivery.", "pause": 0.7 }
+    ] },
+    { "name": "7-close", "lines": [
+      { "text": "One ERP. Complete manufacturing control.", "pause": 0.5 },
+      { "text": "From the machine, to the GST invoice.", "pause": 0.4 }
+    ] }
+  ]
+}
