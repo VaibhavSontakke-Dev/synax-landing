@@ -1149,7 +1149,9 @@ body {
   display: none;
 }
 
-:root[data-theme="dark"] .synax-stars {
+/* `synax-stars-always` shows them in both themes, for heroes that are dark in both (IT Services). */
+:root[data-theme="dark"] .synax-stars,
+.synax-stars.synax-stars-always {
   display: block;
   background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27600%27 height=%27420%27%3E%3Ccircle cx=%270%27 cy=%27387%27 r=%270.7%27 fill=%27rgb(226,232,240)%27 opacity=%270.46%27/%3E%3Ccircle cx=%27438%27 cy=%27224%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.73%27/%3E%3Ccircle cx=%27453%27 cy=%27228%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.67%27/%3E%3Ccircle cx=%27490%27 cy=%27102%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.70%27/%3E%3Ccircle cx=%27419%27 cy=%2723%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.58%27/%3E%3Ccircle cx=%27553%27 cy=%27339%27 r=%270.6%27 fill=%27rgb(226,232,240)%27 opacity=%270.61%27/%3E%3Ccircle cx=%27554%27 cy=%27289%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.64%27/%3E%3Ccircle cx=%27547%27 cy=%27382%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.52%27/%3E%3Ccircle cx=%27502%27 cy=%27140%27 r=%270.6%27 fill=%27rgb(226,232,240)%27 opacity=%270.50%27/%3E%3Ccircle cx=%27257%27 cy=%27124%27 r=%271.2%27 fill=%27rgb(226,232,240)%27 opacity=%270.63%27/%3E%3Ccircle cx=%27438%27 cy=%27369%27 r=%270.5%27 fill=%27rgb(226,232,240)%27 opacity=%270.49%27/%3E%3Ccircle cx=%27336%27 cy=%27214%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.45%27/%3E%3Ccircle cx=%27545%27 cy=%2723%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.52%27/%3E%3Ccircle cx=%27399%27 cy=%27388%27 r=%270.9%27 fill=%27rgb(226,232,240)%27 opacity=%270.43%27/%3E%3Ccircle cx=%27243%27 cy=%27119%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.56%27/%3E%3Ccircle cx=%27200%27 cy=%27223%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.47%27/%3E%3Ccircle cx=%27544%27 cy=%27192%27 r=%271.2%27 fill=%27rgb(226,232,240)%27 opacity=%270.67%27/%3E%3Ccircle cx=%27381%27 cy=%27217%27 r=%270.9%27 fill=%27rgb(226,232,240)%27 opacity=%270.69%27/%3E%3Ccircle cx=%27564%27 cy=%27167%27 r=%271.1%27 fill=%27rgb(226,232,240)%27 opacity=%270.48%27/%3E%3Ccircle cx=%27352%27 cy=%27147%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.55%27/%3E%3Ccircle cx=%27477%27 cy=%27369%27 r=%270.6%27 fill=%27rgb(226,232,240)%27 opacity=%270.76%27/%3E%3Ccircle cx=%2747%27 cy=%27171%27 r=%270.6%27 fill=%27rgb(226,232,240)%27 opacity=%270.39%27/%3E%3Ccircle cx=%27598%27 cy=%2792%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.42%27/%3E%3Ccircle cx=%27274%27 cy=%27249%27 r=%270.6%27 fill=%27rgb(226,232,240)%27 opacity=%270.81%27/%3E%3Ccircle cx=%27531%27 cy=%27374%27 r=%271.2%27 fill=%27rgb(226,232,240)%27 opacity=%270.80%27/%3E%3Ccircle cx=%27457%27 cy=%27116%27 r=%270.5%27 fill=%27rgb(226,232,240)%27 opacity=%270.47%27/%3E%3Ccircle cx=%2746%27 cy=%271%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.47%27/%3E%3Ccircle cx=%27445%27 cy=%27206%27 r=%271.1%27 fill=%27rgb(226,232,240)%27 opacity=%270.47%27/%3E%3Ccircle cx=%27529%27 cy=%2799%27 r=%270.8%27 fill=%27rgb(226,232,240)%27 opacity=%270.80%27/%3E%3Ccircle cx=%2771%27 cy=%27205%27 r=%270.5%27 fill=%27rgb(226,232,240)%27 opacity=%270.81%27/%3E%3Ccircle cx=%27382%27 cy=%27387%27 r=%270.5%27 fill=%27rgb(226,232,240)%27 opacity=%270.80%27/%3E%3Ccircle cx=%27113%27 cy=%27407%27 r=%271.0%27 fill=%27rgb(226,232,240)%27 opacity=%270.69%27/%3E%3Ccircle cx=%27160%27 cy=%2794%27 r=%270.7%27 fill=%27rgb(226,232,240)%27 opacity=%270.63%27/%3E%3Ccircle cx=%2731%27 cy=%27323%27 r=%271.1%27 fill=%27rgb(226,232,240)%27 opacity=%270.71%27/%3E%3Ccircle cx=%27299%27 cy=%2714%27 r=%273.5%27 fill=%27rgb(199,210,254)%27 opacity=%270.2%27/%3E%3Ccircle cx=%27299%27 cy=%2714%27 r=%271.3%27 fill=%27rgb(248,250,252)%27 opacity=%270.95%27/%3E%3Ccircle cx=%2766%27 cy=%27386%27 r=%273.5%27 fill=%27rgb(199,210,254)%27 opacity=%270.2%27/%3E%3Ccircle cx=%2766%27 cy=%27386%27 r=%271.3%27 fill=%27rgb(248,250,252)%27 opacity=%270.95%27/%3E%3Ccircle cx=%2778%27 cy=%27289%27 r=%273.5%27 fill=%27rgb(199,210,254)%27 opacity=%270.2%27/%3E%3Ccircle cx=%2778%27 cy=%27289%27 r=%271.3%27 fill=%27rgb(248,250,252)%27 opacity=%270.95%27/%3E%3C/svg%3E");
   background-size: 600px 420px;
@@ -2105,6 +2107,328 @@ body {
   .erp-root .synax-rub-ping,
   .erp-root .synax-rub-sweep,
   .erp-root .synax-rub-runner {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   CNC cutting (_components/cnc-cutting.tsx)
+   Over the Precision hero photo (/images/precision.webp, 1920×960, object-cover at 55% 50%): a flickering hot spot
+   where the cutter meets the metal (945, 598), chips flying off in falling arcs, and a highlight sweeping round the
+   cutter (x 905–985, y 500–588). --s is one photo pixel on screen, --ox/--oy where the photo's corner lands.
+   ========================================================================== */
+.erp-root .synax-cnc-layer {
+  container-type: size;
+  overflow: hidden;
+}
+.erp-root .synax-cnc-hot,
+.erp-root .synax-cnc-chip,
+.erp-root .synax-cnc-spin {
+  --s: max(calc(100cqw / 1920), calc(100cqh / 960));
+  --ox: calc((100cqw - 1920 * var(--s)) * 0.55);
+  --oy: calc((100cqh - 960 * var(--s)) * 0.5);
+  position: absolute;
+}
+.erp-root .synax-cnc-hot {
+  left: calc(var(--ox) + (945 - 34) * var(--s));
+  top: calc(var(--oy) + (598 - 34) * var(--s));
+  width: calc(68 * var(--s));
+  height: calc(68 * var(--s));
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgb(255 255 240 / 0.95) 0%, rgb(255 200 110 / 0.75) 22%, rgb(255 140 40 / 0.3) 50%, transparent 72%);
+  mix-blend-mode: screen;
+  animation: synax-cnc-hot 0.6s linear infinite;
+}
+@keyframes synax-cnc-hot {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.85);
+  }
+  20% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  40% {
+    opacity: 0.8;
+    transform: scale(0.95);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  80% {
+    opacity: 0.7;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 0.95;
+    transform: scale(1.05);
+  }
+}
+/* A chip: a short bright streak that flies out from the cut and falls as it fades. */
+.erp-root .synax-cnc-chip {
+  left: calc(var(--ox) + 945 * var(--s));
+  top: calc(var(--oy) + 598 * var(--s));
+  /* Visible but small: about 12×4 photo px, never under 6×2 screen px. */
+  width: max(6px, calc(12 * var(--s)));
+  height: max(2px, calc(4 * var(--s)));
+  border-radius: 9999px;
+  background: rgb(255 226 160);
+  box-shadow: 0 0 max(4px, calc(7 * var(--s))) rgb(255 160 60 / 0.95);
+  opacity: 0;
+  animation: synax-cnc-chip 0.9s cubic-bezier(0.2, 0.7, 0.4, 1) infinite;
+}
+@keyframes synax-cnc-chip {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  /* Out and slightly up first, then falling (a short arc). */
+  45% {
+    transform: translate(calc(var(--dx) * 0.6 * var(--s)), calc(var(--dy) * -0.15 * var(--s))) rotate(160deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--dx) * var(--s)), calc(var(--dy) * var(--s))) rotate(420deg);
+  }
+}
+/* The cutter body, with a narrow bright band sliding across it again and again. */
+.erp-root .synax-cnc-spin {
+  left: calc(var(--ox) + 905 * var(--s));
+  top: calc(var(--oy) + 500 * var(--s));
+  width: calc(80 * var(--s));
+  height: calc(88 * var(--s));
+  border-radius: 0 0 calc(30 * var(--s)) calc(30 * var(--s));
+  background: linear-gradient(90deg, transparent 0%, rgb(255 236 200 / 0.55) 50%, transparent 100%) no-repeat;
+  background-size: 35% 100%;
+  mix-blend-mode: screen;
+  opacity: 0.8;
+  animation: synax-cnc-spin 0.45s linear infinite;
+}
+@keyframes synax-cnc-spin {
+  from {
+    background-position: -40% 0;
+  }
+  to {
+    background-position: 140% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .erp-root .synax-cnc-layer {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   IT services pipeline (industry-heroes.tsx, PipelineHero)
+   The requirement-to-billing flow runs step by step: each card is active for --pipe-step (2 s) of a loop of
+   --pipe-steps (6) steps, lit in orange, and a dot runs along the track above at a steady pace, so it is over each
+   card while that card is lit. Card i runs its loop i steps behind card 1 (a negative inline delay). The keyframes assume six
+   steps (the page's flow). With reduced motion the last step stays lit and the dot is hidden.
+   ========================================================================== */
+.erp-root .synax-pipe-card {
+  transition: none;
+  animation: synax-pipe-card calc(var(--pipe-steps) * var(--pipe-step)) ease-in-out infinite;
+}
+@keyframes synax-pipe-card {
+  0%,
+  15% {
+    border-color: rgb(253 186 116 / 0.95);
+    background-color: rgb(251 146 60 / 0.16);
+    box-shadow: 0 0 0 1px rgb(253 186 116 / 0.35), 0 10px 30px -8px rgb(251 146 60 / 0.55);
+    transform: translateY(-3px);
+  }
+  18%,
+  100% {
+    border-color: rgb(255 255 255 / 0.15);
+    background-color: rgb(255 255 255 / 0.06);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.15);
+    transform: translateY(0);
+  }
+}
+.erp-root .synax-pipe-num {
+  animation: synax-pipe-num calc(var(--pipe-steps) * var(--pipe-step)) ease-in-out infinite;
+  animation-delay: inherit;
+}
+@keyframes synax-pipe-num {
+  0%,
+  15% {
+    color: rgb(253 186 116);
+  }
+  18%,
+  100% {
+    color: rgb(186 230 253 / 0.8);
+  }
+}
+.erp-root .synax-pipe-runner {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 9999px;
+  background: rgb(255 214 160);
+  box-shadow: 0 0 0 3px rgb(251 146 60 / 0.25), 0 0 14px rgb(251 146 60 / 0.9);
+  animation: synax-pipe-run calc(var(--pipe-steps) * var(--pipe-step)) linear infinite;
+}
+@keyframes synax-pipe-run {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+/* The part of the track already covered glows. */
+.erp-root .synax-pipe-track::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: linear-gradient(90deg, transparent, rgb(253 186 116 / 0.7));
+  animation: synax-pipe-trail calc(var(--pipe-steps) * var(--pipe-step)) linear infinite;
+}
+@keyframes synax-pipe-trail {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .erp-root .synax-pipe-card,
+  .erp-root .synax-pipe-num {
+    animation: none;
+  }
+  .erp-root .synax-pipe-runner,
+  .erp-root .synax-pipe-track::before {
+    display: none;
+  }
+  .erp-root .synax-pipe-current {
+    border-color: rgb(253 186 116 / 0.95);
+    background-color: rgb(251 146 60 / 0.16);
+  }
+}
+
+/* ==========================================================================
+   IT staffing scene (_components/it-staffing-scene.tsx)
+   The IT Services hero's night backdrop: lit office windows (some flicker), a tower beacon that blinks and sends out
+   signal rings, and a talent network whose nodes breathe and whose links carry orange pulses.
+   ========================================================================== */
+.erp-root .synax-its-window {
+  fill: rgb(253 186 116 / 0.8);
+}
+.erp-root .synax-its-window-flicker {
+  animation: synax-its-flicker 6s steps(1, end) infinite;
+}
+@keyframes synax-its-flicker {
+  0%,
+  42% {
+    fill-opacity: 1;
+  }
+  44%,
+  58% {
+    fill-opacity: 0.15;
+  }
+  60%,
+  100% {
+    fill-opacity: 1;
+  }
+}
+.erp-root .synax-its-tower {
+  fill: none;
+  stroke: rgb(147 197 253 / 0.55);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.erp-root .synax-its-beacon {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-its-beacon 2s ease-in-out infinite;
+}
+@keyframes synax-its-beacon {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+.erp-root .synax-its-signal {
+  fill: none;
+  stroke: rgb(253 186 116 / 0.7);
+  stroke-width: 1.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-its-signal 2.7s ease-out infinite;
+}
+@keyframes synax-its-signal {
+  0% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(5);
+  }
+}
+.erp-root .synax-its-link {
+  fill: none;
+  stroke: rgb(147 197 253 / 0.28);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 5;
+}
+.erp-root .synax-its-pulse {
+  fill: rgb(255 214 160);
+  filter: drop-shadow(0 0 4px rgb(251 146 60 / 0.95));
+}
+.erp-root .synax-its-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-its-node 4s ease-in-out infinite;
+}
+@keyframes synax-its-node {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+.erp-root .synax-its-node-halo {
+  fill: rgb(96 165 250 / 0.12);
+}
+.erp-root .synax-its-node-ring {
+  fill: rgb(15 30 70 / 0.85);
+  stroke: rgb(253 186 116 / 0.8);
+  stroke-width: 1.2;
+}
+.erp-root .synax-its-person {
+  fill: rgb(191 219 254 / 0.9);
+}
+.erp-root .synax-its-person-body {
+  fill: none;
+  stroke: rgb(191 219 254 / 0.9);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+@media (prefers-reduced-motion: reduce) {
+  .erp-root .synax-its-window-flicker,
+  .erp-root .synax-its-beacon,
+  .erp-root .synax-its-signal,
+  .erp-root .synax-its-node {
+    animation: none;
+  }
+  .erp-root .synax-its-pulse,
+  .erp-root .synax-its-signal {
     display: none;
   }
 }

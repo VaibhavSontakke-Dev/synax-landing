@@ -111,7 +111,7 @@ type HeaderTone = "cream" | "skyglow" | "sky" | "paper" | "grey" | "none";
 function headerTone(path: string): HeaderTone {
   if (path === "/" || /^\/products\/[^/]+$/.test(path)) return "cream";
   if (path === "/security" || path === "/why-synax" || path === "/solutions") return "skyglow";
-  if (path === "/products" || path === "/privacy" || path === "/terms" || path === "/solutions/it-services-staffing") return "sky";
+  if (path === "/products" || path === "/privacy" || path === "/terms") return "sky";
   if (path === "/products/manufacturing-erp/precision-components") return "paper";
   if (path === "/solutions/plant-workforce-hcm") return "grey";
   return "none";

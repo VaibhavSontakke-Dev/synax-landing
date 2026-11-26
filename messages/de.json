@@ -1547,10 +1547,9 @@
       }
     },
     "jump": {
-      "difference": "Der Unterschied",
-      "pillars": "Säulen",
-      "flow": "Ablauf",
-      "reasons": "Gründe",
+      "why": "Warum Synax",
+      "vs": "Vs SAP & andere",
+      "industries": "Branchen",
       "compare": "Vergleich",
       "pricing": "Preise",
       "faq": "FAQ"
@@ -1598,6 +1597,129 @@
     "cta": {
       "title": "Sehen Sie, warum es in Ihrem eigenen Prozess funktioniert",
       "text": "Ein kurzer Rundgang mit einem Systemingenieur der Senwell Group, mit Ihren Abläufen statt einer Standarddemo."
+    },
+    "choose": {
+      "tag": "Warum Synax",
+      "title": "Sechs Gründe für Synax",
+      "lead": "Ein Arbeitsbereich für Werk, Mitarbeitende und Projekte, gebaut für die tatsächliche Arbeitsweise indischer Fertiger und Dienstleister.",
+      "workspace": {
+        "title": "Ein Arbeitsbereich, drei Produkte",
+        "copy": "Fertigungs-ERP, HRMS und Personalvermittlung teilen dieselben Personen, Daten und Freigaben – nichts wird zwischen Systemen doppelt erfasst."
+      },
+      "compliance": {
+        "title": "Indische Compliance eingebaut",
+        "copy": "GST-E-Rechnung (IRN) und E-Way-Bill im Versandablauf, ITC-04-Lohnfertigungsnachweise und eine Tally-Brücke, damit Ihre Buchhaltung in Tally bleiben kann."
+      },
+      "jobwork": {
+        "title": "Lohnfertigung richtig gemacht",
+        "copy": "Beigestelltes Kundenmaterial wird nach Lieferschein, Auftragsposition und Material-ID verfolgt – vom Eingang über den Verbrauch bis zur Rückgabe oder zum Ausschuss."
+      },
+      "machines": {
+        "title": "Maschinen, die berichten",
+        "copy": "Zählerstände, Alarme und Stillstände kommen über die OEM-Anbindung oder offenes FOCAS von den CNC-Maschinen, ohne separates MES."
+      },
+      "ai": {
+        "title": "KI auf unserem eigenen LLM, mit Freigabe",
+        "copy": "Fragen Sie Ihre Daten in normaler Sprache. Agenten schlagen den nächsten Schritt vor, und nichts ändert sich ohne Zustimmung einer berechtigten Person."
+      },
+      "price": {
+        "title": "Preise für wachsende Unternehmen",
+        "copy": "Kostenlos für KMU mit weniger als 50 Beschäftigten, danach Pläne pro Nutzer mit Erweiterungen, eingeführt Modul für Modul."
+      }
+    },
+    "vs": {
+      "tag": "Synax vs. große ERP-Suiten",
+      "title": "Synax im Vergleich zu SAP und anderen globalen ERPs",
+      "lead": "Globale Suiten wie SAP, Oracle und Microsoft Dynamics sind für Großunternehmen in jedem Land und jeder Branche gebaut. Hier spürt ein indisches KMU oder mittelständisches Unternehmen meist den Unterschied.",
+      "caption": "Synax im Vergleich zu typischen großen globalen ERP-Suiten",
+      "topic": "Thema",
+      "suite": "Typische große ERP-Suite (z. B. SAP)",
+      "note": "Die Suite-Spalte beschreibt typische Konstellationen großer Suiten, kein bestimmtes Produkt oder eine Edition. Fragen Sie uns nach einem Abgleich mit Ihrem aktuellen System.",
+      "rows": {
+        "fit": {
+          "topic": "Für wen",
+          "synax": "Indische KMU und mittelständische Fertiger, Lohnfertiger und Dienstleister",
+          "suite": "Großunternehmen in jedem Land und jeder Branche"
+        },
+        "start": {
+          "topic": "Einstieg",
+          "synax": "Schrittweise Einführung, Modul für Modul, mit dem Synax-Team",
+          "suite": "Meist ein langes Einführungsprojekt durch einen Partner"
+        },
+        "cost": {
+          "topic": "Startkosten",
+          "synax": "Kostenlos unter 50 Beschäftigten, danach Pläne pro Nutzer",
+          "suite": "Lizenzen plus Partnereinführung und Anpassung"
+        },
+        "gst": {
+          "topic": "GST, E-Way-Bill und ITC-04",
+          "synax": "Im Versand und in den Lohnfertigungsnachweisen eingebaut",
+          "suite": "Meist über Lokalisierungspakete oder Partner-Erweiterungen"
+        },
+        "tally": {
+          "topic": "Tally",
+          "synax": "Buchhaltung bleibt in Tally, über die Belegbrücke",
+          "suite": "Ersetzt meist Ihre Buchhaltung oder braucht eine eigene Schnittstelle"
+        },
+        "material": {
+          "topic": "Beigestelltes Kundenmaterial",
+          "synax": "Verfolgt nach Lieferschein, Auftragsposition und Material-ID",
+          "suite": "Braucht für Lohnfertigung meist eine eigene Konfiguration"
+        },
+        "machines": {
+          "topic": "Maschinen in der Fertigung",
+          "synax": "Live-Zählerstände über OEM-Anbindung oder FOCAS, ohne separates MES",
+          "suite": "Meist ein separates MES oder ein Integrationsprojekt"
+        },
+        "people": {
+          "topic": "HR, Personalvermittlung und Projekte",
+          "synax": "Im selben Arbeitsbereich wie die Fertigung",
+          "suite": "Separate Module oder Drittprodukte, die integriert werden müssen"
+        },
+        "ai": {
+          "topic": "KI",
+          "synax": "Eingebaut, auf unserem eigenen LLM, mit Freigabe",
+          "suite": "Je nach Edition, oft eine separate Erweiterung"
+        }
+      }
+    },
+    "gaps": {
+      "tag": "Für Ihre Branche gebaut",
+      "title": "Was generische ERPs auslassen – und Synax abdeckt",
+      "lead": "Jede Branche hat Arbeit, die ein Einheits-ERP den Tabellen überlässt. Das deckt Synax in jeder Branche ab, die wir bedienen.",
+      "gapLabel": "Die Lücke:",
+      "coverLabel": "Synax deckt ab:",
+      "more": "Zur Seite",
+      "precision": {
+        "name": "Präzisions-CNC & Lohnfertigung",
+        "gap": "Kundenmaterial und Maschinenzählerstände in getrennten Tabellen.",
+        "cover": "Ein Register nach Lieferschein und Material-ID, maschinenbestätigte Laufkarten und ein Konformitätszertifikat aus dem Datensatz."
+      },
+      "rubber": {
+        "name": "Gummi- & Kunststoffformteile",
+        "gap": "Lohnfertigungsrückgaben und Ausschuss jede Periode von Hand rekonstruiert.",
+        "cover": "ITC-04-Lohnfertigungsnachweise, Ausschuss am Auftrag erfasst und GST-Versand."
+      },
+      "aerospace": {
+        "name": "Luft- & Raumfahrt und Verteidigung",
+        "gap": "Auditnachweise erst nach dem Versand des Teils zusammengetragen.",
+        "cover": "AS9100D-QMS-Kontrollen an den Prüfpunkten, FAIR-Register und Konformitätszertifikat im selben Ablauf."
+      },
+      "energy": {
+        "name": "Öl, Gas & Energie",
+        "gap": "Materialchargen und Prüfergebnisse getrennt vom Auftrag.",
+        "cover": "Rückverfolgung vom Eingang bis zum Versand, NCR und CAPA bei Fehlprüfung und Zertifikat aus dem Datensatz."
+      },
+      "machinery": {
+        "name": "Industriemaschinen & Anlagen",
+        "gap": "Stücklisten, Arbeitspläne und Maschinenauslastung in Tabellen geplant.",
+        "cover": "Teilestämme und Stücklisten, Maschinenplanung mit Live-Zählerständen und GST-Rechnung mit Tally-Brücke."
+      },
+      "services": {
+        "name": "IT-Dienstleistungen & Personalvermittlung",
+        "gap": "Stunden und Bankzeiten nicht dem zugehörigen Projekt zugeordnet.",
+        "cover": "Von der Kundenanforderung bis zum Einsatz, Zeiterfassung und Arbeitsnachweise sowie Projektabrechnung mit Rentabilität."
+      }
     }
   },
   "WhyRace": {

@@ -1,19 +1,17 @@
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
-import { ArrowRight, BadgeIndianRupee, Check, Cpu, FileCheck2, PackageCheck, Receipt, Sparkles, X } from "lucide-react";
+import { ArrowRight, BadgeIndianRupee, Check, Cpu, FileCheck2, Layers, PackageCheck, Receipt, Sparkles, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { BENCHMARK } from "../../erp/_data/benchmark";
-import { PLATFORM_BENEFITS } from "../../erp/_data/content";
+import { industryHref } from "../../erp/_data/industries";
 import { LIVE_CLIENTS, LIVE_FAQ } from "../../erp/_data/live";
 import { TONE } from "../../erp/_components/route-tone";
 import { Block, CtaBand, Faq } from "../../erp/_components/site-page";
 import { WhyHero } from "../../erp/_components/why-hero";
-import { WhyRace } from "../../erp/_components/why-race";
 import { Reveal } from "../../erp/_components/reveal";
 import { SectionTag } from "../../erp/_components/section-tag";
-import { ReasonTabs } from "../../erp/_components/reason-tabs";
 import { JumpBar } from "../../erp/_components/jump-bar";
 import { ModuleIcon } from "../../erp/_components/icons";
 import { localizedAlternates } from "@/i18n/seo";
@@ -34,15 +32,31 @@ export async function generateMetadata(): Promise<Metadata> {
 /** Benchmark row icon -> the module icon set used elsewhere on the site. */
 const ROW_ICON = { cpu: "machine", filecheck: "badge", clock: "device", sparkles: "bolt", receipt: "box" } as const;
 
-/** One icon + colour per pillar (messages "Live.pillars.p1..p3", same order). */
-const PILLAR_STYLE: { id: "p1" | "p2" | "p3"; icon: LucideIcon; tone: keyof typeof TONE }[] = [
-  { id: "p1", icon: PackageCheck, tone: "navy" },
-  { id: "p2", icon: Cpu, tone: "orange" },
-  { id: "p3", icon: Sparkles, tone: "emerald" },
+/** Why choose Synax: six reasons (messages "Why.choose.<id>"). */
+const CHOOSE: { id: string; icon: LucideIcon; tone: keyof typeof TONE }[] = [
+  { id: "workspace", icon: Layers, tone: "navy" },
+  { id: "compliance", icon: Receipt, tone: "emerald" },
+  { id: "jobwork", icon: PackageCheck, tone: "orange" },
+  { id: "machines", icon: Cpu, tone: "navy" },
+  { id: "ai", icon: Sparkles, tone: "orange" },
+  { id: "price", icon: BadgeIndianRupee, tone: "emerald" },
 ];
 
-const POINTS = ["a", "b", "c", "d"] as const;
-const FLOW_IDS = ["f1", "f2", "f3", "f4", "f5", "f6"] as const;
+/**
+ * Synax compared with SAP and other global ERP suites (messages "Why.vs.rows.<id>"). The suite column describes
+ * typical large-suite setups, never a specific product edition (see "Why.vs.note").
+ */
+const VS_ROWS = ["fit", "start", "cost", "gst", "tally", "material", "machines", "people", "ai"] as const;
+
+/** What generic ERPs leave out, by industry (messages "Why.gaps.<id>"), each linking to its page. */
+const GAPS: { id: string; href: string }[] = [
+  { id: "precision", href: industryHref("precision-cnc-machining") },
+  { id: "rubber", href: industryHref("rubber-polymer-moulding") },
+  { id: "aerospace", href: industryHref("aerospace-defence") },
+  { id: "energy", href: industryHref("oil-gas-energy") },
+  { id: "machinery", href: industryHref("industrial-machinery-equipment") },
+  { id: "services", href: industryHref("it-services-staffing") },
+];
 
 /** Facts on the hero card (all from the live portal; see _data/live.ts). Words: messages "Why.proof.<id>". */
 const PROOF: { id: "free" | "tally" | "gst" | "qms"; icon: LucideIcon; accent?: boolean }[] = [
@@ -52,17 +66,17 @@ const PROOF: { id: "free" | "tally" | "gst" | "qms"; icon: LucideIcon; accent?: 
   { id: "qms", icon: Check },
 ];
 
-const JUMP_IDS = ["difference", "pillars", "flow", "reasons", "compare", "pricing", "faq"] as const;
+const JUMP_IDS = ["why", "vs", "industries", "compare", "pricing", "faq"] as const;
 
 /**
- * /why-synax — same layout language as /solutions: hero + card, sky band of cards, then alternating blocks.
- * Structure comes from the data files; every word comes from messages/*.json ("Why", "Live", "Benefits", "Benchmark",
- * "Comparison", "Faq", "Home").
+ * /why-synax — the hero, then only the case for Synax: why choose it (six reasons), how it compares with SAP and
+ * other global ERP suites, what generic ERPs leave out in each industry we serve, the benchmark against legacy suites
+ * and point tools, pricing (free under 50 employees), FAQ and heritage. Every word comes from messages/*.json ("Why",
+ * "Live", "Benchmark", "Comparison", "Faq", "Home").
  */
 export default function WhySynaxPage() {
   const t = useTranslations("Why");
   const live = useTranslations("Live");
-  const tb = useTranslations("Benefits");
   const bm = useTranslations("Benchmark");
   const tc = useTranslations("Comparison");
   const tf = useTranslations("Faq");
@@ -73,17 +87,6 @@ export default function WhySynaxPage() {
 
   const proof = PROOF.map((p) => ({ icon: p.icon, accent: p.accent, value: t(`proof.${p.id}.value`), label: t(`proof.${p.id}.label`) }));
   const jump = JUMP_IDS.map((id) => ({ id, label: t(`jump.${id}`) }));
-  const reasons = PLATFORM_BENEFITS.map((b) => {
-    const key = b.id.replace("benefit-", "");
-    return {
-      id: b.id,
-      tab: tb(`${key}.tab`),
-      question: tb(`${key}.question`),
-      answer: tb(`${key}.answer`),
-      points: (["p1", "p2", "p3"] as const).map((p) => tb(`${key}.${p}`)),
-      icon: b.icon,
-    };
-  });
 
   return (
     <main>
@@ -92,53 +95,33 @@ export default function WhySynaxPage() {
       {/* Jump bar: the current section is navy */}
       <JumpBar items={jump} />
 
-      {/* The animated comparison: one part, two ways to run it */}
-      <Block id="difference" tag={t("difference.tag")} title={t("difference.title")} lead={t("difference.lead")} tone="white">
-        <WhyRace />
-      </Block>
-
-      {/* Pillars */}
-      <section id="pillars" aria-labelledby="pillars-heading" className="scroll-mt-32 border-b border-sky-200 bg-sky-50">
+      {/* Why choose Synax: six reasons */}
+      <section id="why" aria-labelledby="why-heading" className="scroll-mt-32 border-b border-sky-200 bg-sky-50">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
           <div className="mx-auto mb-8 max-w-2xl space-y-3 text-center">
-            <SectionTag>{t("pillars.tag")}</SectionTag>
-            <h2 id="pillars-heading" className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-              {t("pillars.title")}
+            <SectionTag>{t("choose.tag")}</SectionTag>
+            <h2 id="why-heading" className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+              {t("choose.title")}
             </h2>
-            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">{t("pillars.lead")}</p>
+            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">{t("choose.lead")}</p>
           </div>
-
-          <ul className="grid gap-5 lg:grid-cols-3">
-            {PILLAR_STYLE.map((p, i) => {
-              const tone = TONE[p.tone];
-              const Icon = p.icon;
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {CHOOSE.map((c, i) => {
+              const tone = TONE[c.tone];
+              const Icon = c.icon;
               return (
-                <Reveal key={p.id} as="li" delay={i * 70} className="flex">
+                <Reveal key={c.id} as="li" delay={i * 60} className="flex">
                   <article
-                    aria-labelledby={`pillar-${i}-title`}
+                    aria-labelledby={`choose-${c.id}`}
                     className={`flex w-full flex-col rounded-2xl border border-t-4 border-slate-200 bg-surface p-5 shadow-sm transition-shadow hover:shadow-md ${tone.bar}`}
                   >
-                    <div className="flex items-center gap-3">
-                      <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
-                        <Icon className="size-5" aria-hidden="true" />
-                      </span>
-                      <p className="text-[11px] font-bold tracking-wider text-slate-500 uppercase">{live(`pillars.${p.id}.kicker`)}</p>
-                    </div>
-                    <h3 id={`pillar-${i}-title`} className="mt-4 text-base leading-snug font-bold text-slate-900">
-                      {live(`pillars.${p.id}.title`)}
+                    <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
+                      <Icon className="size-5" aria-hidden="true" />
+                    </span>
+                    <h3 id={`choose-${c.id}`} className="mt-4 text-base leading-snug font-bold text-slate-900">
+                      {t(`choose.${c.id}.title`)}
                     </h3>
-                    <p className="mt-3 rounded-xl border border-orange-200 bg-orange-50/70 px-3 py-2.5 text-[13px] leading-snug text-slate-700">
-                      {live(`pillars.${p.id}.copy`)}
-                    </p>
-                    <p className="mt-4 text-[11px] font-bold tracking-wider text-brand uppercase">{t("pillars.whatYouGet")}</p>
-                    <ul className="mt-2 space-y-1.5">
-                      {POINTS.map((pt) => (
-                        <li key={pt} className="flex items-start gap-2.5 text-[13px] leading-snug font-medium text-slate-800">
-                          <Check className="mt-0.5 size-3.5 shrink-0 text-orange-500" aria-hidden="true" />
-                          <span>{live(`pillars.${p.id}.${pt}`)}</span>
-                        </li>
-                      ))}
-                    </ul>
+                    <p className="mt-2 text-[13.5px] leading-relaxed text-slate-600">{t(`choose.${c.id}.copy`)}</p>
                   </article>
                 </Reveal>
               );
@@ -147,37 +130,95 @@ export default function WhySynaxPage() {
         </div>
       </section>
 
-      {/* Flow */}
-      <Block id="flow" tag={t("flow.tag")} title={t("flow.title")} lead={live("flow.lead")} tone="white">
-        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
-          {FLOW_IDS.map((id, i) => {
-            const emphasis = i === 3;
-            return (
-              <li
-                key={id}
-                className={`flex flex-col rounded-2xl border border-t-4 bg-surface p-4 shadow-sm ${
-                  emphasis ? "border-slate-200 border-t-orange-500" : "border-slate-200 border-t-blue-900"
-                }`}
-              >
-                <span
-                  className={`flex size-8 items-center justify-center rounded-full font-mono text-sm font-semibold ${
-                    emphasis ? "bg-orange-300 text-orange-950" : "bg-brand-solid text-white"
-                  }`}
-                >
-                  {i + 1}
+      {/* Synax compared with SAP and other global ERP suites */}
+      <Block id="vs" tag={t("vs.tag")} title={t("vs.title")} lead={t("vs.lead")} tone="white">
+        <div className="hidden overflow-hidden rounded-2xl border border-slate-200 md:block">
+          <table className="w-full border-collapse text-left text-sm">
+            <caption className="sr-only">{t("vs.caption")}</caption>
+            <thead>
+              <tr className="bg-slate-50 text-xs font-bold text-slate-600">
+                <th scope="col" className="w-[24%] px-5 py-3.5">{t("vs.topic")}</th>
+                <th scope="col" className="bg-brand-solid px-5 py-3.5 text-white">Synax</th>
+                <th scope="col" className="px-5 py-3.5">{t("vs.suite")}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200">
+              {VS_ROWS.map((r) => (
+                <tr key={r}>
+                  <th scope="row" className="px-5 py-4 font-bold text-slate-900">{t(`vs.rows.${r}.topic`)}</th>
+                  <td className="bg-sky-50 px-5 py-4 font-semibold text-slate-900">
+                    <span className="flex gap-2">
+                      <Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
+                      {t(`vs.rows.${r}.synax`)}
+                    </span>
+                  </td>
+                  <td className="px-5 py-4 text-slate-600">{t(`vs.rows.${r}.suite`)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="space-y-4 md:hidden">
+          {VS_ROWS.map((r) => (
+            <li key={r} className="rounded-2xl border border-slate-200 bg-surface p-4 shadow-sm">
+              <h3 className="text-sm font-bold text-slate-900">{t(`vs.rows.${r}.topic`)}</h3>
+              <p className="mt-2 flex gap-2 rounded-lg bg-sky-50 p-2.5 text-sm font-semibold text-slate-900">
+                <Check className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
+                <span>
+                  <span className="sr-only">Synax: </span>
+                  {t(`vs.rows.${r}.synax`)}
                 </span>
-                <h3 className="mt-3 text-sm leading-snug font-bold text-slate-900">{live(`flow.${id}.title`)}</h3>
-                <p className="mt-1.5 text-[13px] leading-relaxed text-slate-600">{live(`flow.${id}.copy`)}</p>
-              </li>
-            );
-          })}
-        </ol>
+              </p>
+              <p className="mt-2 text-sm text-slate-600">
+                <span className="font-semibold">{t("vs.suite")}:</span> {t(`vs.rows.${r}.suite`)}
+              </p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-center text-xs text-slate-500">{t("vs.note")}</p>
       </Block>
 
-      {/* Reasons */}
-      <Block id="reasons" tag={t("reasons.tag")} title={t("reasons.title")} lead={t("reasons.lead")}>
-        <ReasonTabs items={reasons} />
-      </Block>
+      {/* What generic ERPs leave out, by industry */}
+      <section id="industries" aria-labelledby="industries-heading" className="scroll-mt-32 border-y border-sky-200 bg-sky-50">
+        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+          <div className="mx-auto mb-8 max-w-2xl space-y-3 text-center">
+            <SectionTag>{t("gaps.tag")}</SectionTag>
+            <h2 id="industries-heading" className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+              {t("gaps.title")}
+            </h2>
+            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">{t("gaps.lead")}</p>
+          </div>
+          <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {GAPS.map((g, i) => (
+              <Reveal key={g.id} as="li" delay={i * 60} className="flex">
+                <article
+                  aria-labelledby={`gap-${g.id}`}
+                  className="flex w-full flex-col rounded-2xl border border-slate-200 bg-surface p-5 shadow-sm transition-shadow hover:shadow-md"
+                >
+                  <h3 id={`gap-${g.id}`} className="text-base font-bold text-slate-900">
+                    {t(`gaps.${g.id}.name`)}
+                  </h3>
+                  <p className="mt-3 flex gap-2 text-[13px] leading-snug text-slate-600">
+                    <X className="mt-0.5 size-4 shrink-0 text-slate-400" aria-hidden="true" />
+                    <span>
+                      <span className="font-semibold text-slate-700">{t("gaps.gapLabel")}</span> {t(`gaps.${g.id}.gap`)}
+                    </span>
+                  </p>
+                  <p className="mt-2.5 flex flex-1 gap-2 rounded-xl border border-orange-200 bg-orange-50/70 px-3 py-2.5 text-[13px] leading-snug text-slate-800">
+                    <Check className="mt-0.5 size-4 shrink-0 text-orange-500" aria-hidden="true" />
+                    <span>
+                      <span className="font-semibold">{t("gaps.coverLabel")}</span> {t(`gaps.${g.id}.cover`)}
+                    </span>
+                  </p>
+                  <Link href={g.href} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline">
+                    {t("gaps.more")} <ArrowRight className="size-4" aria-hidden="true" />
+                  </Link>
+                </article>
+              </Reveal>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* Comparison */}
       <Block id="compare" tag={t("compare.tag")} title={t("compare.title")} lead={t("compare.lead")} tone="white">

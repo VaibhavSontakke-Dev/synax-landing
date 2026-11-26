@@ -1547,10 +1547,9 @@
       }
     },
     "jump": {
-      "difference": "La différence",
-      "pillars": "Piliers",
-      "flow": "Flux",
-      "reasons": "Raisons",
+      "why": "Pourquoi Synax",
+      "vs": "Vs SAP et autres",
+      "industries": "Secteurs",
       "compare": "Comparer",
       "pricing": "Tarifs",
       "faq": "FAQ"
@@ -1598,6 +1597,129 @@
     "cta": {
       "title": "Voyez pourquoi cela fonctionne sur votre propre processus",
       "text": "Une courte présentation avec un ingénieur systèmes de Senwell Group, avec vos propres flux de travail plutôt qu'une démo préenregistrée."
+    },
+    "choose": {
+      "tag": "Pourquoi choisir Synax",
+      "title": "Six raisons de choisir Synax",
+      "lead": "Un seul espace de travail pour l'usine, les équipes et les projets, conçu pour la façon dont travaillent réellement les industriels et sociétés de services indiens.",
+      "workspace": {
+        "title": "Un espace de travail, trois produits",
+        "copy": "L'ERP de production, le HRMS et le Staffing partagent les mêmes personnes, données et validations : rien n'est ressaisi d'un système à l'autre."
+      },
+      "compliance": {
+        "title": "Conformité indienne intégrée",
+        "copy": "Facture électronique GST (IRN) et e-way bill dans le flux d'expédition, registres de sous-traitance ITC-04 et passerelle Tally pour garder votre comptabilité dans Tally."
+      },
+      "jobwork": {
+        "title": "La sous-traitance bien gérée",
+        "copy": "La matière fournie par le client est suivie par bon de livraison, ligne de commande et identifiant matière, de la réception à la consommation, au retour ou au rebut."
+      },
+      "machines": {
+        "title": "Des machines qui remontent les données",
+        "copy": "Comptages, alarmes et arrêts arrivent des machines CNC via la connexion constructeur ou FOCAS, sans MES séparé."
+      },
+      "ai": {
+        "title": "Une IA sur notre propre LLM, avec validation",
+        "copy": "Interrogez vos données en langage courant. Les agents proposent l'étape suivante, et rien ne change sans l'accord d'une personne habilitée."
+      },
+      "price": {
+        "title": "Des tarifs pour les entreprises en croissance",
+        "copy": "Gratuit pour les PME de moins de 50 salariés, puis des formules par utilisateur avec modules complémentaires, déployées module par module."
+      }
+    },
+    "vs": {
+      "tag": "Synax face aux grands ERP",
+      "title": "Synax comparé à SAP et aux autres ERP mondiaux",
+      "lead": "Les grandes suites comme SAP, Oracle ou Microsoft Dynamics sont conçues pour les grandes entreprises de tous pays et secteurs. Voici où une PME ou ETI indienne ressent généralement la différence.",
+      "caption": "Synax comparé aux grandes suites ERP mondiales habituelles",
+      "topic": "Sujet",
+      "suite": "Grande suite ERP type (ex. SAP)",
+      "note": "La colonne suite décrit des configurations habituelles de grandes suites, pas un produit ou une édition précis. Demandez-nous de passer en revue votre système actuel.",
+      "rows": {
+        "fit": {
+          "topic": "Pour qui",
+          "synax": "PME et ETI industrielles, ateliers de sous-traitance et sociétés de services en Inde",
+          "suite": "Grandes entreprises de tous pays et secteurs"
+        },
+        "start": {
+          "topic": "Démarrage",
+          "synax": "Un déploiement par étapes, module par module, avec l'équipe Synax",
+          "suite": "Généralement un long projet d'intégration mené par un partenaire"
+        },
+        "cost": {
+          "topic": "Coût de départ",
+          "synax": "Gratuit sous 50 salariés, puis formules par utilisateur",
+          "suite": "Licences plus intégration et personnalisation par un partenaire"
+        },
+        "gst": {
+          "topic": "GST, e-way bill et ITC-04",
+          "synax": "Intégrés à l'expédition et aux registres de sous-traitance",
+          "suite": "Généralement via des packs de localisation ou des modules partenaires"
+        },
+        "tally": {
+          "topic": "Tally",
+          "synax": "Gardez votre comptabilité dans Tally grâce à la passerelle",
+          "suite": "Remplace généralement votre comptabilité ou exige une interface sur mesure"
+        },
+        "material": {
+          "topic": "Matière fournie par le client",
+          "synax": "Suivie par bon de livraison, ligne de commande et identifiant matière",
+          "suite": "Exige généralement un paramétrage sur mesure pour la sous-traitance"
+        },
+        "machines": {
+          "topic": "Machines d'atelier",
+          "synax": "Comptages en direct via la connexion constructeur ou FOCAS, sans MES séparé",
+          "suite": "Généralement un MES séparé ou un projet d'intégration"
+        },
+        "people": {
+          "topic": "RH, staffing et projets",
+          "synax": "Dans le même espace que la production",
+          "suite": "Modules séparés ou produits tiers à intégrer"
+        },
+        "ai": {
+          "topic": "IA",
+          "synax": "Intégrée, sur notre propre LLM, avec validation",
+          "suite": "Variable selon l'édition, souvent un module en option"
+        }
+      }
+    },
+    "gaps": {
+      "tag": "Conçu pour votre secteur",
+      "title": "Ce que les ERP génériques oublient, et que Synax couvre",
+      "lead": "Chaque secteur a un travail qu'un ERP universel laisse aux tableurs. Voici ce que Synax couvre dans chaque secteur que nous servons.",
+      "gapLabel": "Le manque :",
+      "coverLabel": "Synax couvre :",
+      "more": "Voir la page",
+      "precision": {
+        "name": "Usinage CNC de précision et sous-traitance",
+        "gap": "Matière du client et comptages machine tenus dans des tableurs séparés.",
+        "cover": "Un registre par bon de livraison et identifiant matière, des gammes confirmées par la machine et un certificat de conformité issu du dossier."
+      },
+      "rubber": {
+        "name": "Moulage caoutchouc et polymères",
+        "gap": "Retours de sous-traitance et rebuts reconstitués à la main à chaque période.",
+        "cover": "Registres de sous-traitance ITC-04, rebuts enregistrés sur l'ordre et expédition GST."
+      },
+      "aerospace": {
+        "name": "Aéronautique et défense",
+        "gap": "Preuves d'audit rassemblées après l'expédition de la pièce.",
+        "cover": "Contrôles QMS AS9100D aux points clés du flux, registre FAIR et certificat de conformité dans le même flux."
+      },
+      "energy": {
+        "name": "Pétrole, gaz et énergie",
+        "gap": "Lots matière et résultats d'inspection séparés de l'ordre.",
+        "cover": "Généalogie de la réception à l'expédition, NCR et CAPA en cas d'échec, et certificat émis depuis le dossier."
+      },
+      "machinery": {
+        "name": "Machines et équipements industriels",
+        "gap": "Nomenclatures, gammes et charge machine planifiées dans des tableurs.",
+        "cover": "Articles et nomenclatures, planification machine avec comptages en direct, et facture GST avec passerelle Tally."
+      },
+      "services": {
+        "name": "Services IT et staffing",
+        "gap": "Heures et intercontrats non rattachés au projet concerné.",
+        "cover": "Du besoin client au déploiement, feuilles de temps et suivi d'activité, et facturation de projet avec rentabilité."
+      }
     }
   },
   "WhyRace": {

@@ -15,6 +15,8 @@ import { OilGasMotion } from "./oil-gas-motion";
 import { JetTrails } from "./jet-trails";
 import { MachineMotion } from "./machine-motion";
 import { RubberMotion } from "./rubber-motion";
+import { CncCutting } from "./cnc-cutting";
+import { ItStaffingScene } from "./it-staffing-scene";
 
 /**
  * One hero per industry page, each with its own composition (they are meant to look different from each
@@ -182,6 +184,8 @@ function DrawingHero({ page }: { page: IndustryPage }) {
           className="object-cover object-[55%_50%]"
         />
         <div className="absolute inset-0 bg-blue-950/35" />
+        {/* The cutter at work: heat, flying chips and a spinning highlight (cnc-cutting.tsx). */}
+        <CncCutting />
         <svg className="absolute inset-0 size-full" aria-hidden="true">
           {DRAWING_CALLOUTS.map((c) => (
             <line key={c.id} x1={`${c.x}%`} y1={`${c.y}%`} x2="52%" y2="56%" stroke="rgba(255,255,255,0.7)" strokeWidth="1" />
@@ -237,63 +241,85 @@ function DrawingHero({ page }: { page: IndustryPage }) {
 /* 3 · IT Services & Staffing — "Pipeline"                                    */
 /* -------------------------------------------------------------------------- */
 
+/** Seconds each step of the IT services flow stays active. */
+const PIPE_STEP_S = 2;
+
 function PipelineHero({ page }: { page: IndustryPage }) {
   const t = useTranslations("SolutionPage.hero");
   const ts = useTranslations("Industries.it-services-staffing.samples");
   const { head, tail } = splitTitle(page);
   const last = page.flow.length - 1;
+  // The flow runs step by step: each card is active for STEP_S seconds, and a dot on the track above reaches the middle
+  // of each card while it is active (globals.css, "IT services pipeline").
+  const steps = page.flow.length;
   return (
-    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-sky-200 bg-gradient-to-b from-sky-100 via-sky-50 to-page">
+    <section
+      aria-labelledby="page-heading"
+      className="synax-screen-hero keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white"
+      style={{ "--pipe-steps": steps, "--pipe-step": `${PIPE_STEP_S}s` } as React.CSSProperties}
+    >
       <HeroFit />
-      {/* Device photo as a soft accent on the right edge */}
-      <div
-        className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-1/2 opacity-40 [mask-image:linear-gradient(to_right,transparent,#000_65%)] lg:block"
-        aria-hidden="true"
-      >
-        <Image src="/images/modern-ui-v2.webp" alt="" fill sizes="50vw" quality={70} className="object-cover object-[50%_35%]" />
+      {/* Night-sky backdrop in the Oil & Gas colours: stars, a soft dot grid and a warm orange glow, with an
+          illustrated IT staffing scene (skyline, tower, talent network; it-staffing-scene.tsx) along the bottom. */}
+      <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div className="absolute inset-0 bg-gradient-to-b from-blue-950 via-blue-950 to-[#1b2a5c]" />
+        <div className="synax-stars synax-stars-always absolute inset-0 opacity-70" />
+        <div className="absolute inset-0 [background-image:radial-gradient(rgba(148,163,184,0.12)_1px,transparent_1px)] [background-size:24px_24px]" />
+        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-[radial-gradient(ellipse_70%_60%_at_65%_100%,rgba(251,146,60,0.32),rgba(251,146,60,0.08)_45%,transparent_75%)]" />
+        <ItStaffingScene />
+        <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-transparent via-orange-300/60 to-transparent" />
       </div>
-      <div className="pointer-events-none absolute inset-0 -z-10 [background-image:radial-gradient(var(--grid-dot)_1px,transparent_1px)] [background-size:24px_24px] [mask-image:linear-gradient(to_bottom,#000,transparent_85%)]" aria-hidden="true" />
 
       <div className="mx-auto max-w-7xl px-4 pt-8 pb-12 sm:px-6 lg:px-8 lg:pt-10 lg:pb-14">
-        <LightCrumbs page={page} />
+        <DarkCrumbs page={page} />
         <div className="mx-auto max-w-3xl text-center">
-          <SectionTag lines="both">{page.tag}</SectionTag>
-          <h1 id="page-heading" className="mt-3 text-3xl leading-[1.12] font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+          <SectionTag tone="dark" lines="both">
+            {page.tag}
+          </SectionTag>
+          <h1 id="page-heading" className="mt-3 text-3xl leading-[1.12] font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
             {head}
-            {tail ? <span className="text-brand">{tail}</span> : null}
+            {tail ? <span className="text-sky-200">{tail}</span> : null}
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-700 sm:text-base">{page.lead}</p>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">{page.lead}</p>
           <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <TourButton title={tourTitleOf(page.slug)} />
+            <TourButton title={tourTitleOf(page.slug)} onDark />
           </div>
         </div>
 
         <div className="mt-10">
-          <p className="mb-2 text-center text-xs font-semibold tracking-wider text-slate-500 uppercase">{page.flowTitle}</p>
-          <ol className="grid gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
-            {page.flow.map((s, i) => {
-              const end = i === last;
-              return (
+          <p className="mb-3 text-center text-xs font-semibold tracking-wider text-slate-300 uppercase">{page.flowTitle}</p>
+          <div className="relative">
+            {/* The track and the dot that runs along it, one card per step (desktop, where the cards sit in a row). */}
+            <div className="synax-pipe-track absolute inset-x-0 -top-2.5 hidden h-px bg-white/15 lg:block" aria-hidden="true">
+              <span className="synax-pipe-runner" />
+            </div>
+            <ol className="grid gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+              {page.flow.map((s, i) => (
                 <Reveal key={s.title} as="li" delay={i * 60} className="flex">
                   <div
-                    className={`relative flex w-full flex-col rounded-xl border p-3.5 shadow-sm ${
-                      end ? "keep-light-palette border-brand-line bg-brand-solid text-white" : "border-slate-200 bg-surface text-slate-900"
+                    className={`synax-pipe-card relative flex w-full flex-col rounded-xl border border-white/15 bg-white/[0.06] p-3.5 text-white shadow-sm backdrop-blur-sm ${
+                      i === last ? "synax-pipe-current" : ""
                     }`}
+                    // Already mid-loop from the start (a negative delay), so only the card whose turn it is is lit.
+                    style={{ animationDelay: `${i === 0 ? 0 : -(steps - i) * PIPE_STEP_S}s` }}
                   >
-                    <p className={`font-mono text-[11px] font-semibold ${end ? "text-sky-200" : "text-brand/60"}`}>{String(i + 1).padStart(2, "0")}</p>
+                    <p className="synax-pipe-num font-mono text-[11px] font-semibold text-sky-200/80">{String(i + 1).padStart(2, "0")}</p>
                     <p className="mt-1 text-sm leading-snug font-bold">{s.title}</p>
-                    <p className={`mt-2.5 rounded-md px-2 py-1 text-[11px] font-medium ${end ? "bg-white/15 text-white" : "bg-slate-100 text-slate-700"}`}>
+                    <p className="mt-2.5 rounded-md bg-white/10 px-2 py-1 text-[11px] font-medium text-slate-200">
                       {i < 6 ? ts(`s${i + 1}`) : t("inProgress")}
                     </p>
                     {i < last ? (
-                      <ChevronRight className="absolute top-1/2 -right-2.5 z-10 hidden size-4 -translate-y-1/2 rounded-full bg-surface text-brand shadow lg:block" aria-hidden="true" />
+                      <ChevronRight
+                        className="absolute top-1/2 -right-2.5 z-10 hidden size-4 -translate-y-1/2 rounded-full border border-white/20 bg-blue-950 text-orange-300 shadow lg:block"
+                        aria-hidden="true"
+                      />
                     ) : null}
                   </div>
                 </Reveal>
-              );
-            })}
-          </ol>
-          <p className="mt-2 text-center text-[11px] text-slate-500">{t("sample")}</p>
+              ))}
+            </ol>
+          </div>
+          <p className="mt-2 text-center text-[11px] text-slate-400">{t("sample")}</p>
         </div>
       </div>
     </section>

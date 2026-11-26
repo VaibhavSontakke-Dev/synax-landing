@@ -1547,10 +1547,9 @@
       }
     },
     "jump": {
-      "difference": "The difference",
-      "pillars": "Pillars",
-      "flow": "Flow",
-      "reasons": "Reasons",
+      "why": "Why Synax",
+      "vs": "Vs SAP & others",
+      "industries": "Industries",
       "compare": "Compare",
       "pricing": "Pricing",
       "faq": "FAQ"
@@ -1598,6 +1597,129 @@
     "cta": {
       "title": "See why it works on your own process",
       "text": "A short walkthrough with a Senwell Group systems engineer, using your workflows rather than a canned demo."
+    },
+    "choose": {
+      "tag": "Why choose Synax",
+      "title": "Six reasons teams pick Synax",
+      "lead": "One workspace for the plant, the people and the projects, built for how Indian manufacturers and service firms actually work.",
+      "workspace": {
+        "title": "One workspace, three products",
+        "copy": "Manufacturing ERP, HRMS and Staffing & Resource Management share the same people, records and approvals, so nothing is re-keyed between systems."
+      },
+      "compliance": {
+        "title": "Indian compliance built in",
+        "copy": "GST e-invoice (IRN) and e-way bill in the dispatch flow, ITC-04 job-work records, and a Tally bridge so your books can stay in Tally."
+      },
+      "jobwork": {
+        "title": "Job work done properly",
+        "copy": "Customer-supplied material is tracked by challan, PO line and Material ID, from receipt through consumption to return or scrap."
+      },
+      "machines": {
+        "title": "Machines that report",
+        "copy": "Cycle counts, alarms and downtime come from CNC machines through the OEM connection or open FOCAS, without a separate MES."
+      },
+      "ai": {
+        "title": "AI on our own LLM, with an approver",
+        "copy": "Ask about your data in plain language. Agents propose the next step, and nothing changes until someone with the right role approves."
+      },
+      "price": {
+        "title": "Priced for growing businesses",
+        "copy": "Free for SMEs with fewer than 50 employees, then per-seat plans with add-ons, rolled out module by module."
+      }
+    },
+    "vs": {
+      "tag": "Synax vs large ERP suites",
+      "title": "Synax compared with SAP and other global ERPs",
+      "lead": "Global suites such as SAP, Oracle and Microsoft Dynamics are built for large enterprises in every country and industry. Here is where an Indian SME or mid-size firm usually feels the difference.",
+      "caption": "Synax compared with typical large global ERP suites",
+      "topic": "Topic",
+      "suite": "Typical large ERP suite (e.g. SAP)",
+      "note": "The suite column describes typical large-suite setups, not a specific product or edition. Ask us to walk through your current system.",
+      "rows": {
+        "fit": {
+          "topic": "Who it is built for",
+          "synax": "Indian SME and mid-size manufacturers, job shops and service firms",
+          "suite": "Large enterprises across every country and industry"
+        },
+        "start": {
+          "topic": "Getting started",
+          "synax": "A phased rollout, module by module, set up with the Synax team",
+          "suite": "Usually a long implementation project run by a partner"
+        },
+        "cost": {
+          "topic": "Cost to start",
+          "synax": "Free under 50 employees, then per-seat plans",
+          "suite": "Licences plus partner implementation and customisation"
+        },
+        "gst": {
+          "topic": "GST, e-way bill and ITC-04",
+          "synax": "Built into dispatch and job-work records",
+          "suite": "Usually through localisation packs or partner add-ons"
+        },
+        "tally": {
+          "topic": "Tally",
+          "synax": "Keep your books in Tally with the voucher bridge",
+          "suite": "Usually replaces your accounting, or needs a custom interface"
+        },
+        "material": {
+          "topic": "Customer-supplied material",
+          "synax": "Tracked by challan, PO line and Material ID",
+          "suite": "Usually needs custom configuration for job work"
+        },
+        "machines": {
+          "topic": "Shop-floor machines",
+          "synax": "Live counts through the OEM connection or FOCAS, no separate MES",
+          "suite": "Usually a separate MES or an integration project"
+        },
+        "people": {
+          "topic": "HR, staffing and projects",
+          "synax": "In the same workspace as manufacturing",
+          "suite": "Separate modules or third-party products to integrate"
+        },
+        "ai": {
+          "topic": "AI",
+          "synax": "Built in, on our own LLM, approval-first",
+          "suite": "Varies by edition, often a separate add-on"
+        }
+      }
+    },
+    "gaps": {
+      "tag": "Built for your industry",
+      "title": "What generic ERPs leave out, and Synax covers",
+      "lead": "Every industry has work that a one-size-fits-all ERP leaves to spreadsheets. Here is what Synax covers in each industry we serve.",
+      "gapLabel": "The gap:",
+      "coverLabel": "Synax covers:",
+      "more": "See the page",
+      "precision": {
+        "name": "Precision CNC & job work",
+        "gap": "Customer-owned material and machine counts kept in separate sheets.",
+        "cover": "A challan and Material ID ledger, machine-confirmed route cards and a certificate of conformance from the record."
+      },
+      "rubber": {
+        "name": "Rubber & polymer moulding",
+        "gap": "Job-work returns and rejections rebuilt by hand each period.",
+        "cover": "ITC-04 job-work records, rejections recorded against the job, and GST dispatch."
+      },
+      "aerospace": {
+        "name": "Aerospace & defence",
+        "gap": "Audit evidence assembled after the part has shipped.",
+        "cover": "AS9100D QMS controls at workflow checkpoints, a FAIR register and the certificate of conformance in the same flow."
+      },
+      "energy": {
+        "name": "Oil, gas & energy",
+        "gap": "Material lots and inspection results kept apart from the job.",
+        "cover": "Genealogy from receipt to dispatch, NCR and CAPA when a check fails, and the certificate issued from the record."
+      },
+      "machinery": {
+        "name": "Industrial machinery & equipment",
+        "gap": "BOMs, routings and machine load planned in spreadsheets.",
+        "cover": "Part masters and BOMs, machine scheduling with live counts, and the GST invoice with the Tally bridge."
+      },
+      "services": {
+        "name": "IT services & staffing",
+        "gap": "Hours and bench time not tied to the project they belong to.",
+        "cover": "Client requirements to deployment, timesheets and work logs, and project billing with profitability."
+      }
     }
   },
   "WhyRace": {
