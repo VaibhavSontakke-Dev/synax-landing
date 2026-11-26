@@ -16,12 +16,15 @@ import Image from "next/image";
  * loaded, so they never float on the empty navy background.
  */
 const TRAILS = [
-  // Business jet, upper and lower rear engines (climbing at about 9°).
-  { x: 716, y: 303, len: 330, h: 15, angle: -9, delay: 0 },
-  { x: 667, y: 387, len: 310, h: 15, angle: -9, delay: -0.9 },
-  // Rafale, twin engines (climbing at about 11°).
-  { x: 788, y: 718, len: 380, h: 19, angle: -11, delay: -0.4 },
-  { x: 806, y: 760, len: 360, h: 19, angle: -11, delay: -1.3 },
+  // Business jet: the exhausts at the BACK of its two side engines, where each casing tapers into the tail (the round
+  // openings at the front are the air intakes). Climbing at about 9°.
+  // Upper engine: its rear end, on the engine's centre line where it tucks under the tail stripe.
+  { x: 600, y: 327, len: 330, h: 15, angle: -9, delay: 0 },
+  // Lower engine: the small dark exhaust oval at the back of the casing (left of the registration).
+  { x: 550, y: 405, len: 310, h: 15, angle: -9, delay: -0.9 },
+  // Rafale: the lips of its twin rear-facing nozzles. Climbing at about 11°.
+  { x: 770, y: 724, len: 380, h: 19, angle: -11, delay: -0.4 },
+  { x: 791, y: 766, len: 360, h: 19, angle: -11, delay: -1.3 },
 ];
 
 const vars = (tr: (typeof TRAILS)[number]) =>
