@@ -1,4 +1,4 @@
-{
+  {
   "_note": "One entry per scene. pause is the silence after a line, in seconds. Write acronyms normally (GST, PO, ERP): they are said as one natural word. To change how a word is said, edit SAY in make-voice.mjs.",
   "scenes": [
     { "name": "1-journey", "lines": [
