@@ -42,10 +42,10 @@ before a public launch:
 - Watch overview (`manufacturing-crisis.mp4`)
 - Watch overview 2 (`manufacturing-crisis-2-full.mp4`)
 - The home page overview film (`synax-overview-crisis-v2.mp4`)
-- The HRMS explainer (`hrms-explainer.mp4`)
+- The old HRMS explainer (`hrms-explainer.mp4`, no longer on the site)
 - The Assets explainer (`assets-tour-v5.mp4`)
 
-Watch overview 3 (`manufacturing-crisis-3.mp4`) already uses this kit.
+Watch overview 3 (`manufacturing-crisis-3.mp4`, the only film on the Manufacturing ERP page) the HRMS film "The Payday Shift" (`hrms-payday-shift.mp4`) and the Staffing film "The Monday Go-Live" (`staffing-monday-golive.mp4`) already use this kit.
 
 ## Sources
 

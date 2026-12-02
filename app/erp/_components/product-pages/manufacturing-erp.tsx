@@ -58,8 +58,9 @@ export function ManufacturingErpPage() {
             eyebrow={t("eyebrow")}
             subtitle={t("subtitle")}
             lead={t("lead")}
-            secondTourLabel={t("second")}
-            thirdTourLabel={t("third")}
+            // Only film 3 ("The Missing Forty") is voiced with the licence-clear Kokoro voices; films 1 and 2 stay in
+            // tours.ts and public/videos but have no button until they are re-voiced.
+            soleTour={3}
           />
           <div className="relative mx-auto w-full max-w-xl pb-6 lg:max-w-none">
             <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl bg-brand-solid" aria-hidden="true" />
@@ -223,6 +224,7 @@ export function ManufacturingErpPage() {
 
       <ProductTail
         productKey="precision"
+        soleTour={3}
         related={[
           ...ERP_SUPPORTS.map((s, i) => ({
             label: tn(s.key),

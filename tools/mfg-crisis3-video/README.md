@@ -26,8 +26,8 @@ Kokoro (Apache 2.0), run on this computer with `tools/voice-kit`. `clips.json` h
 
 | Role | Voice |
 | --- | --- |
-| Narrator | Omega (the chosen voice, sample 1) |
-| Plant Manager | Lewis with Omega (sample 14) |
+| Narrator | Lewis with Omega (sample 14, lewis-indian, the house voice) |
+| Plant Manager | George with Omega, a little faster |
 | Dispatch In-charge | Psi (sample 3), faster |
 | Machine Operator | Psi with George (sample 4), slightly higher |
 | Customer, on the phone | Omega with Michael (sample 2), slightly lower, phone filter |

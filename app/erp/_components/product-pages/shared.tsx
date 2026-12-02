@@ -53,6 +53,7 @@ export function HeroCopy({
   compact = false,
   secondTourLabel,
   thirdTourLabel,
+  soleTour,
 }: {
   productKey: ProductKey;
   eyebrow: string;
@@ -69,6 +70,11 @@ export function HeroCopy({
   secondTourLabel?: string;
   /** The same for a third tour button ("<product> Tour 3"). */
   thirdTourLabel?: string;
+  /**
+   * Show one tour button only, with the usual "Watch overview" label, opening "<product> Tour <n>" in `TOURS`
+   * (the second and third labels are then ignored).
+   */
+  soleTour?: number;
 }) {
   // The tour is looked up by its English title (`_data/tours.ts`); only the visible name is translated.
   const route = routeFor(productKey);
@@ -85,9 +91,15 @@ export function HeroCopy({
       <p className="mt-2 text-base font-semibold text-slate-700">{subtitle}</p>
       <p className="mt-4 text-sm leading-relaxed text-slate-700 sm:text-base">{lead}</p>
       <div className={`mt-7 flex flex-wrap gap-3 ${center ? "justify-center" : centerBelowLg ? "justify-center lg:justify-start" : ""}`}>
-        <TourButton title={`${route.name} Tour`} />
-        {secondTourLabel ? <TourButton title={`${route.name} Tour 2`}>{secondTourLabel}</TourButton> : null}
-        {thirdTourLabel ? <TourButton title={`${route.name} Tour 3`}>{thirdTourLabel}</TourButton> : null}
+        {soleTour ? (
+          <TourButton title={`${route.name} Tour ${soleTour}`} />
+        ) : (
+          <>
+            <TourButton title={`${route.name} Tour`} />
+            {secondTourLabel ? <TourButton title={`${route.name} Tour 2`}>{secondTourLabel}</TourButton> : null}
+            {thirdTourLabel ? <TourButton title={`${route.name} Tour 3`}>{thirdTourLabel}</TourButton> : null}
+          </>
+        )}
       </div>
     </div>
   );
@@ -179,10 +191,13 @@ export function ProductTail({
   productKey,
   related,
   faq,
+  soleTour,
 }: {
   productKey: ProductKey;
   related: Related[];
   faq: { q: string; a: string }[];
+  /** The tour number the closing band plays ("<product> Tour <n>"), as in HeroCopy. */
+  soleTour?: number;
 }) {
   const route = routeFor(productKey);
   const t = useTranslations("ProductShared");
@@ -261,7 +276,7 @@ export function ProductTail({
 
       <CtaBand
         tone="light"
-        tourTitle={`${route.name} Tour`}
+        tourTitle={soleTour ? `${route.name} Tour ${soleTour}` : `${route.name} Tour`}
         product={route.name}
         title={t("cta.title", { name })}
         text={t("cta.text")}

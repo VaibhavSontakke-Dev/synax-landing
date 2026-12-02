@@ -18,11 +18,14 @@ const TICKS = ["india", "audit", "tally"] as const;
 /** The three pillars, in order (messages "Live.pillars.<id>"). */
 const PILLARS = ["p1", "p2", "p3"] as const;
 
-/** Position and tilt of each pillar card on large screens (index = pillar order: 1, 2, 3). */
+/**
+ * Sideways nudge and tilt of each pillar card on large screens (index = pillar order: 1, 2, 3). The cards are stacked in order
+ * with a gap (never overlapping at rest); the nudge and the small tilt keep the "fanned" look.
+ */
 const FAN = [
-  "lg:top-[15.5rem] lg:right-3 lg:rotate-[1.5deg]",
-  "lg:top-[8rem] lg:right-12 lg:-rotate-2",
-  "lg:top-[0.5rem] lg:right-0 lg:rotate-3",
+  "lg:mr-0 lg:rotate-[-1deg]",
+  "lg:mr-10 lg:rotate-[1deg]",
+  "lg:mr-4 lg:rotate-[-0.5deg]",
 ];
 
 /**
@@ -33,9 +36,9 @@ const FAN = [
  * `translate`, `scale` and `rotate` properties, so they add to the bob), then eases back when the pointer leaves; reduced motion: no animation.
  */
 const BOB = [
-  "[--bob-t:6.5s] [--bob-d:-1.5s] [--bob-y:-6px] [--bob-x:1px]",
-  "[--bob-t:7.5s] [--bob-d:-4s] [--bob-y:-8px] [--bob-x:-1px]",
-  "[--bob-t:5.5s] [--bob-d:-2.5s] [--bob-y:-5px] [--bob-x:1px]",
+  "[--bob-t:6.5s] [--bob-d:-1.5s] [--bob-y:-4px] [--bob-x:1px]",
+  "[--bob-t:7.5s] [--bob-d:-4s] [--bob-y:-5px] [--bob-x:-1px]",
+  "[--bob-t:5.5s] [--bob-d:-2.5s] [--bob-y:-3px] [--bob-x:1px]",
 ];
 
 export interface WhyProof {
@@ -60,7 +63,7 @@ export function WhyHero({ proof }: { proof: WhyProof[] }) {
         <div className="absolute bottom-0 left-0 h-1 w-32 bg-sky-400" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:pt-10 lg:pb-12">
+      <div className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:pt-6 lg:pb-8">
         <Breadcrumb items={[{ label: nav("whySynax") }]} />
 
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
@@ -88,15 +91,15 @@ export function WhyHero({ proof }: { proof: WhyProof[] }) {
           </div>
 
           {/* The three pillars, fanned out (stacked on small screens) */}
-          <div className="relative lg:h-[26rem]">
-            <span className="mb-3 inline-block rounded-full bg-orange-300 px-3 py-1 text-xs font-bold text-blue-950 shadow-md lg:absolute lg:top-0 lg:left-0 lg:z-10 lg:mb-0">
+          <div className="relative flex flex-col lg:items-end">
+            <span className="mb-3 inline-block rounded-full bg-orange-300 px-3 py-1 text-xs font-bold text-blue-950 shadow-md lg:mb-3 lg:self-start">
               {t("free")}
             </span>
-            <ol className="space-y-3 lg:space-y-0" aria-label={t("pillarsAria")}>
+            <ol className="flex w-full flex-col gap-3 lg:items-end lg:gap-4" aria-label={t("pillarsAria")}>
               {PILLARS.map((p, i) => (
                 <li
                   key={p}
-                  className={`synax-why-bob rounded-xl border border-slate-300 bg-surface p-4 shadow-lg shadow-brand-line/10 transition-[box-shadow,border-color,scale,translate,rotate] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:z-20 hover:-translate-y-2 hover:scale-[1.04] hover:border-brand-line/50 hover:shadow-2xl focus-within:z-20 motion-reduce:transition-none lg:hover:rotate-0 lg:absolute lg:w-[19.5rem] ${FAN[i] ?? ""} ${BOB[i] ?? ""}`}
+                  className={`synax-why-bob rounded-xl border border-slate-300 bg-surface p-3.5 shadow-lg shadow-brand-line/10 transition-[box-shadow,border-color,scale,translate,rotate] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:z-20 hover:-translate-y-2 hover:scale-[1.04] hover:border-brand-line/50 hover:shadow-2xl focus-within:z-20 motion-reduce:transition-none lg:hover:rotate-0 lg:w-[24rem] ${FAN[i] ?? ""} ${BOB[i] ?? ""}`}
                 >
                   <div className="flex items-center gap-2.5">
                     <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-solid font-mono text-xs font-semibold text-white">{i + 1}</span>
@@ -111,8 +114,8 @@ export function WhyHero({ proof }: { proof: WhyProof[] }) {
         </div>
 
         {/* Synax at a glance */}
-        <div className="mt-10">
-          <p className="mb-3 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("glance")}</p>
+        <div className="mt-6 lg:mt-5">
+          <p className="mb-2 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("glance")}</p>
           <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label={t("factsAria")}>
             {proof.map((p) => {
               const Icon = p.icon;

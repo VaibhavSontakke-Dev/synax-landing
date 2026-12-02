@@ -466,13 +466,31 @@ const assetsTour: Tour = {
 };
 
 /**
- * The HRMS page's Watch overview: the animated explainer (problem, then the Synax solution, for each HRMS area; no portal
- * screens), MP4 with AI voice and sound design, no subtitles. The animated `hrms` scenes stay defined above; the `video`
- * field makes the modal play the MP4 instead.
+ * The HRMS page's Watch overview: "The Payday Shift", a cinematic 2.5D dialogue film like the manufacturing films. Payday at
+ * the plant gate: the morning shift will not start Line 2 because last month's overtime is missing from their salary;
+ * supervisor, HR, payroll and the gate register disagree (paper overtime slips, a hand-signed register). Synax HRMS then
+ * shows biometric attendance, overtime approval, break pass, leave policies, payroll with approval and a code lock, and the
+ * compliance dashboard (all from the portal's HRMS module). Indian voices made with tools/voice-kit (Kokoro), narrator
+ * lewis-indian, no subtitles. Source: tools/hrms-crisis-video/. The earlier explainer (hrms-explainer.mp4, an Edge voice)
+ * stays in public/videos, unused. The animated `hrms` scenes stay defined above.
  */
 const hrmsVideoTour: Tour = {
   ...hrms,
-  video: { src: "/videos/hrms-explainer.mp4", poster: "/videos/hrms-explainer-poster.webp" },
+  video: { src: "/videos/hrms-payday-shift.mp4", poster: "/videos/hrms-payday-shift-poster.webp" },
+};
+
+/**
+ * The Staffing & Resource Management page's Watch overview: "The Monday Go-Live", a cinematic 2.5D dialogue film at an IT
+ * services firm. A client goes live at eleven, two consultants have not joined, a contract ended unnoticed and the invoice
+ * bills unapproved hours; recruitment, onboarding, accounts and the client disagree (an email requirement, a chat promise,
+ * reply-all timesheets). Synax Staffing then shows requirements and SOW, the candidate pipeline, onboarding and
+ * deployments, timesheets, invoices and payments, and performance, risk, replacements and approvals (the portal's Staffing
+ * menu). Indian voices made with tools/voice-kit (Kokoro), narrator lewis-indian, no subtitles. Source:
+ * tools/staffing-crisis-video/. The animated `staffing` scenes and their audio stay defined above, unused.
+ */
+const staffingVideoTour: Tour = {
+  ...staffing,
+  video: { src: "/videos/staffing-monday-golive.mp4", poster: "/videos/staffing-monday-golive-poster.webp" },
 };
 
 /**
@@ -529,7 +547,7 @@ export const TOURS: Record<string, Tour> = {
   [`${routeFor("precision").name} Tour 3`]: manufacturingVideoTour3,
   [`${routeFor("it").name} Tour`]: workDelivery,
   [`${routeFor("hrms").name} Tour`]: hrmsVideoTour,
-  [`${routeFor("staffing").name} Tour`]: staffing,
+  [`${routeFor("staffing").name} Tour`]: staffingVideoTour,
   [`${routeFor("shopfloor").name} Tour`]: shopFloor,
   [`${routeFor("ai").name} Tour`]: aiBi,
   ...Object.fromEntries(INDUSTRY_PAGES.map((p) => [`${p.name} Tour`, industryTour(p)])),

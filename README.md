@@ -23,6 +23,42 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Staffing: new Watch overview film, "The Monday Go-Live"
+Commit subject: `Staffing: The Monday Go-Live, a dialogue film with Indian voices`
+- **What**: the Staffing & Resource Management page's Watch overview now plays a new 2 min 11 s cinematic 2.5D film (1920×1080, 30 fps, no subtitles) set at an IT services firm, in the style of the manufacturing and HRMS films. The old animated staffing tour stays in `tours.ts`, unused.
+- **Story**: Monday 09:30, a client goes live at eleven; two consultants have not joined, a contract ended unnoticed, and the invoice bills unapproved hours. Recruitment, onboarding, accounts and the client disagree. Flashback: an email requirement with the SOW in a folder, a chat promise, reply-all timesheets. Synax Staffing then shows requirements and SOW, the candidate pipeline, onboarding and deployments, timesheets, invoices and payments, and performance, risk and approved replacements. The go-live happens.
+- **Claims**: the portal's Staffing pages did not open for this login, so the film shows only the Staffing menu items and what the site already says; panels are illustrations with demo data, no names, no money amounts.
+- **Voices**: Kokoro via `tools/voice-kit`; narrator lewis-indian, seven Indian voices. `make-voice.mjs` now says SOW as letters.
+- **Files**: `tools/staffing-crisis-video/` (new: `art-s.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `app/erp/_data/tours.ts` (`staffingVideoTour`), `public/videos/staffing-monday-golive.mp4` and its poster, `tools/voice-kit/make-voice.mjs`, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the Staffing page plays the animated tour again.
+
+### Pending (next commit) — HRMS: new Watch overview film, "The Payday Shift"
+Commit subject: `HRMS: The Payday Shift, a dialogue film with Indian voices`
+- **What**: the HRMS page's Watch overview now plays a new 2 min 13 s cinematic 2.5D film (1920×1080, 30 fps, no subtitles) in the style of the manufacturing films. The old explainer (`hrms-explainer.mp4`, Edge voice) keeps its file but is no longer used.
+- **Story**: payday, 06:50 at the plant gate. The morning shift will not start Line 2 because last month's overtime is missing from their salary; supervisor, HR, payroll and the gate register disagree. Flashback: paper overtime slips pinned to a notice board, and a register signed by hand for a friend. Synax HRMS then shows biometric attendance, overtime approval, break pass, leave and holiday policies, payroll with approval and a code lock, and the compliance dashboard. The line starts on time.
+- **Claims**: only features seen in the portal's HRMS module on 2 December 2026. Panels are illustrations with demo data; no names, no money amounts.
+- **Voices**: Kokoro via `tools/voice-kit` (Apache 2.0); narrator lewis-indian, seven Indian voices in all. `make-voice.mjs` now says HR and HRMS as letters.
+- **Files**: `tools/hrms-crisis-video/` (new: `art-h.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the film 3 rig and scripts), `app/erp/_data/tours.ts` (`hrmsVideoTour` video), `public/videos/hrms-payday-shift.mp4` and its poster, `tools/voice-kit/make-voice.mjs` (SAY: HR, HRMS), `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the HRMS page plays `hrms-explainer.mp4` again.
+
+### Pending (next commit) — Film 3: narrator re-voiced in lewis-indian
+Commit subject: `Film 3: narrator in the lewis-indian house voice`
+- **What**: the narrator of "The Missing Forty" (`public/videos/manufacturing-crisis-3.mp4`) now speaks in voice 14, lewis-indian (`bm_lewis:0.7+hm_omega:0.3`, speed 0.97). The plant manager, who had that voice, now uses George with Omega (`bm_george:0.65+hm_omega:0.35`, 1.06) so the two stay distinct. The story, visuals and other voices are unchanged; the timeline follows the new recordings (2:15.0).
+- **Files**: `tools/mfg-crisis3-video/clips.json`, `audio/` (git-ignored), `durations.json`, `words.json`, `README.md`; `public/videos/manufacturing-crisis-3.mp4` and its poster.
+- **Rollback**: revert the commit (the old video and voice files return).
+
+### Pending (next commit) — Manufacturing ERP: one Watch overview button, film 3 only
+Commit subject: `Manufacturing ERP: show only the Kokoro-voiced overview film`
+- **What**: the Manufacturing ERP hero now has one **Watch overview** button, which plays film 3 ("The Missing Forty", Kokoro voices). The Watch overview 2 and Watch overview 3 buttons are gone, and the closing band's Watch overview also plays film 3. Films 1 and 2 (Edge voices, not cleared for commercial use) keep their files and `TOURS` entries but have no button.
+- **Files**: `product-pages/shared.tsx` (new optional `soleTour` on `HeroCopy` and `ProductTail`), `product-pages/manufacturing-erp.tsx` (`soleTour={3}` on both). The `second` and `third` messages stay in en/de/fr, unused.
+- **Rollback**: revert the commit, or put back `secondTourLabel={t("second")}` and `thirdTourLabel={t("third")}` in place of `soleTour={3}`.
+
+### Pending (next commit) — Voice kit: sample 14 (lewis-indian) is the house voice
+Commit subject: `Voice kit: make lewis-indian the default narrator`
+- **What**: every Synax video from now on is narrated in voice 14, **lewis-indian** (`bm_lewis:0.7+hm_omega:0.3`, standard Indian accent, speed 0.97). `node make-voice.mjs film` with no number now uses it. Existing videos are not re-voiced.
+- **Files**: `tools/voice-kit/make-voice.mjs` (`HOUSE_VOICE = 14`, usage comment).
+- **Rollback**: revert the commit; `film` then asks for a voice number again.
+
 ### Pending (next commit) — Manufacturing ERP: "Watch overview 3" with film 3, "The Missing Forty", in Indian voices
 Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with Indian voices`
 - **What**: the Manufacturing ERP hero has a third button, **Watch overview 3** (German and French labels too). It plays a new 2 min 16 s cinematic 2.5D film, 1920×1080 at 30 fps, no subtitles. Watch overview and Watch overview 2 and their videos are unchanged.
@@ -40,6 +76,14 @@ Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with I
   - `tools/mfg-overview-film/get-clips.mjs` downloads stock clips for a separate film idea; this film does not use them.
 - **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
 - **Rollback**: revert the commit (the button, the labels and the video go away).
+
+### Pending (next commit) — /why-synax hero: pillar cards no longer overlap, "Synax at a glance" fits the first screen
+Commit subject: `why-synax hero: stack the pillar cards without overlap and tighten the hero so the glance row is in view`
+- **Why**: in the fan on the right of the hero the cards covered each other (card 2 hid the heading of card 1), and the "Synax at a glance" row sat below the first screen.
+- **What changed**: the three cards now sit one under the other in reading order (1, 2, 3) with a 16 px gap and are 24 rem wide; each keeps a small sideways nudge (0, 40 and 16 px) and a tilt of about 1 degree, so the fanned look stays but nothing overlaps at rest. The cards are in normal flow (no absolute positions, no fixed 26 rem column), so they can never collide whatever the text length is in another language. The bob was reduced to 4, 5 and 3 px so neighbours never touch while moving; a hovered card still comes forward over the others. To make the glance row fit, the hero's top and bottom padding on desktop and the gap above the glance row were reduced (the existing `HeroFit` still scales the hero down on short screens as before).
+- **Changed**: `app/erp/_components/why-hero.tsx` only.
+- **Checks**: /why-synax and /fr/why-synax return 200 with the new classes. Not seen in a browser; no type check or lint, as agreed. Please look at a 1366x768 laptop and a 1920x1080 screen: if the glance row is still below the fold, say which screen and I will cut the card text or the card height further.
+- **Rollback**: revert the commit.
 
 ### Pending (next commit) — /why-synax hero: new headline in all three languages
 Commit subject: `why-synax hero: headline Built by manufacturers and corporates, in en/fr/de`

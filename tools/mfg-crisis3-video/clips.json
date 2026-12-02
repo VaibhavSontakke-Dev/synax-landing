@@ -1,7 +1,7 @@
 {
   "voices": {
-    "nar": { "recipe": "hm_omega", "accent": "standard", "speed": 0.97 },
-    "pm": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 1.06 },
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "pm": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
     "disp": { "recipe": "hm_psi", "accent": "standard", "speed": 1.14 },
     "op": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
     "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },

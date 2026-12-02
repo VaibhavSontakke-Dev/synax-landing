@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "dm": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "rec": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "con": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.06, "pitch": 1.06 },
+    "cli": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "hrx": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.04 },
+    "acc": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04 }
+  },
+  "clips": [
+    { "who": "rec", "lines": [{ "text": "Sir, two consultants have not joined the client project.", "pause": 0.2 }, { "text": "The go-live is at eleven!", "pause": 0 }], "speed": 1.12 },
+    { "who": "con", "lines": [{ "text": "And my contract ended on Friday, sir. Nobody told me what is next.", "pause": 0 }] },
+    { "who": "cli", "lines": [{ "text": "Your invoice bills hours we never approved.", "pause": 0.25 }, { "text": "And where is my team?", "pause": 0 }] },
+    { "who": "dm", "lines": [{ "text": "Get recruitment, onboarding and accounts in the meeting room. Now!", "pause": 0 }] },
+    { "who": "rec", "lines": [{ "text": "My sheet says both candidates joined last week. They accepted the offers.", "pause": 0 }] },
+    { "who": "hrx", "lines": [{ "text": "Onboarding was never finished. No laptop, and no client access.", "pause": 0 }] },
+    { "who": "acc", "lines": [{ "text": "I made the invoice from the timesheet emails. That is all I had.", "pause": 0 }] },
+    { "who": "hrx", "lines": [{ "text": "And his replacement was promised on a chat message. It was never raised.", "pause": 0 }] },
+    { "who": "dm", "lines": [{ "text": "Recruitment, onboarding, accounts, the client. Four teams.", "pause": 0.35 }, { "text": "And four versions of the truth!", "pause": 0 }] },
+    { "who": "rec", "lines": [{ "text": "Sir, it is ten thirty. The client is on the line again!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Three weeks ago, the requirement came in by email, and the statement of work sat in a folder.", "pause": 0.35 }, { "text": "A replacement was promised on a chat message.", "pause": 0.4 }, { "text": "And timesheets were approved in reply-all threads.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The people were ready. The process was not.", "pause": 0.7 }, { "text": "Synax Staffing keeps every requirement, every candidate and every deployment on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Customers, requirements and the SOW sit on one record.", "pause": 0.35 }, { "text": "Candidates move through interviews and offers as one pipeline.", "pause": 0.35 }, { "text": "Onboarding and deployments show who starts where, and when.", "pause": 0.3 }, { "text": "Work logs and timesheets are approved in the same flow.", "pause": 0.3 }, { "text": "Invoices and payments are tracked against them.", "pause": 0.35 }, { "text": "And performance and risk are tracked, with replacements, approvals and a full audit trail.", "pause": 0 }] },
+    { "who": "rec", "lines": [{ "text": "Replacement deployed, sir. The client approved the timesheets.", "pause": 0 }] },
+    { "who": "dm", "lines": [{ "text": "Good. Tell them we go live!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same Monday, with Synax.", "pause": 0.3 }, { "text": "Every consultant in place, and every hour accounted for.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop chasing updates. Start trusting them.", "pause": 0.5 }, { "text": "Synax Staffing. From requirement to invoice, on one record.", "pause": 0 }] }
+  ]
+}

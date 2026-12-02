@@ -3,6 +3,7 @@
 //   node make-voice.mjs list            the voices, by number
 //   node make-voice.mjs samples         a short sample of every voice in out/ (ones already there are skipped)
 //   node make-voice.mjs samples 7 12    only these numbers (made again)
+//   node make-voice.mjs film            the whole script.json in the house voice (14, lewis-indian)
 //   node make-voice.mjs film 7          the whole script.json in voice 7, one WAV per scene, plus out/film/timings.json
 //   node make-voice.mjs film 7 0.92     the same, slower (the default speed is each voice's own; 1 = normal)
 //   node make-voice.mjs cast <clips.json> <folder>   a film with several speakers: one WAV per clip, plus durations.json and
@@ -64,8 +65,9 @@ if (mode === "list") {
   VOICES.forEach(([name, recipe, acc], i) => console.log(`${String(i + 1).padStart(2)}  ${name.padEnd(20)} ${acc.padEnd(9)} ${recipe}`));
   process.exit(0);
 }
-const wanted = mode === "cast" ? [] : args.length ? (mode === "film" ? [pick(args[0])] : args.map(pick)) : VOICES.map((_, i) => i + 1);
-if (mode === "film" && !args.length) throw new Error("Which voice? For example: node make-voice.mjs film 7");
+// The house narrator for every Synax video from now on: 14, lewis-indian (chosen 2 December 2026).
+const HOUSE_VOICE = 14;
+const wanted = mode === "cast" ? [] : args.length ? (mode === "film" ? [pick(args[0])] : args.map(pick)) : mode === "film" ? [HOUSE_VOICE] : VOICES.map((_, i) => i + 1);
 
 /* ------------------------------------------------------------------------------------------------- pronunciation */
 // Special words, as phonemes (British base; the accent is applied afterwards). Acronyms run together as one word, the way
@@ -79,6 +81,9 @@ const SAY = {
   ITC: "ˌaɪtiːsˈiː",
   ERP: "ˌiːɑːɹpˈiː",
   AI: "ˌeɪˈaɪ",
+  HRMS: "ˌeɪtʃˌɑːɹɛmˈɛs",
+  HR: "ˌeɪtʃˈɑːɹ",
+  SOW: "ˌɛsˌəʊdˈʌbəljuː",
   Synax: "sˈaɪnaks",
   challan: "tʃəlˈɑːn",
   Tally: "tˈalɪ",
