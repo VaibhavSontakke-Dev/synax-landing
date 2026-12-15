@@ -38,7 +38,7 @@ const SECTION_LINKS = [
 
 /**
  * The Products menu: Manufacturing ERP (with the manufacturing types it supports), HRMS, and Staffing & Resource
- * Management. AI (our own LLM) is shown as a feature of all of them, not as a product.
+ * Management. AI (powered by Google Gemini) is shown as a feature of all of them, not as a product.
  */
 const ERP_ROUTE = routeFor("precision");
 const PEOPLE_ROUTES = MAIN_PRODUCT_ROUTES.filter((r) => r.key !== "precision");

@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "dh": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "pm": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "fin": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.02, "pitch": 0.95, "phone": true },
+    "dev": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "rm": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "pm", "lines": [{ "text": "Sir, the client has rejected this month's invoice!", "pause": 0 }], "speed": 1.12 },
+    { "who": "fin", "lines": [{ "text": "We billed twelve hundred and forty hours. They approved only ten eighty.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Your invoice does not match our approved timesheets.", "pause": 0.25 }, { "text": "Fix it before our review at four, or we hold the payment and the renewal.", "pause": 0 }] },
+    { "who": "dh", "lines": [{ "text": "Get delivery, resourcing and finance in the war room. Now!", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "My tracker says the sprint is on budget. The hours are in a spreadsheet.", "pause": 0 }] },
+    { "who": "dev", "lines": [{ "text": "I log my work in the team chat, sir. I fill the timesheet on Friday, from memory.", "pause": 0 }] },
+    { "who": "rm", "lines": [{ "text": "And three consultants have been on the bench for three weeks. Nobody moved them.", "pause": 0 }] },
+    { "who": "fin", "lines": [{ "text": "I billed from the estimate. That is all I had.", "pause": 0 }] },
+    { "who": "dh", "lines": [{ "text": "Delivery, resourcing, finance, the client. Four numbers.", "pause": 0.35 }, { "text": "And not one of them agrees!", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "Sir, it is three thirty. The client joins in thirty minutes!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "All month, the work was tracked in one place, and the hours in another.", "pause": 0.3 }, { "text": "Work logs lived in the chat.", "pause": 0.35 }, { "text": "Timesheets were filled from memory.", "pause": 0.35 }, { "text": "And finance billed from the estimate, not from the work.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The team delivered. The record did not.", "pause": 0.7 }, { "text": "Synax Work and Delivery keeps every task, every hour and every invoice on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The Work Tracker shows the day's work and the daily meetings, for every project.", "pause": 0.35 }, { "text": "Timesheets and work logs are recorded against the project, with development costs.", "pause": 0.35 }, { "text": "The project billing tracker follows the billed hours, and the budget planner shows where the money goes.", "pause": 0.3 }, { "text": "Resource allocation shows who is deployed, and who is on the bench.", "pause": 0.3 }, { "text": "And the PM dashboards show profitability, before the client asks.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "The hours match our approvals. We will release the payment.", "pause": 0 }] },
+    { "who": "dh", "lines": [{ "text": "Good. And move the three consultants to the new project!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same afternoon, with Synax.", "pause": 0.3 }, { "text": "Every hour, billed right.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop reconciling at month end. Start delivering on one record.", "pause": 0.5 }, { "text": "Synax Work and Delivery. From the first task to the invoice, on one record.", "pause": 0 }] }
+  ]
+}

@@ -589,6 +589,17 @@ numbers/currency decisions.
 Key-parity check in CI, pseudo-localisation, typed message keys (`declare module "next-intl" { interface AppConfig { Messages: typeof en } }`),
 trim the client message payload, translation management tool.
 
+## Turning French and German back on (they are hidden for now)
+
+While the English content is still being written, the header's language menu offers **only English** (and is hidden, since there is nothing to choose). The setting is
+`SWITCHER_LOCALES` in `i18n/routing.ts`. To turn the languages back on, when the translations are up to date and the site goes to production:
+
+1. Bring `messages/fr.json` and `messages/de.json` in line with `messages/en.json` (the content was changed in English after the translations were made, for
+   example "Solutions" became "Services", the AI now says "Google Gemini", the Why Synax headline and the chat text), then run `node tools/check-messages.mjs`.
+2. Set `SWITCHER_LOCALES = ["en", "fr", "de"]` (or just `routing.locales`).
+3. Decide about search engines: until then /fr and /de still exist if someone types the address, and they are in `sitemap.xml` and in the `hreflang` links. If they should stay
+   out of search while the English text changes, remove them from `routing.locales` temporarily (this also removes the routes) or mark them `noindex`.
+
 ## 14. How to add a new language
 
 Example: Spanish (`es`).

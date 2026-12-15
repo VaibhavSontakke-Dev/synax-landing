@@ -16,7 +16,7 @@ import { HeroBand, HeroCopy, ModChips, ProductTail, StartPath, faqItems, related
  */
 
 type Day = "p" | "l" | "w" | "o" | "-";
-/** A sample month (Monday first). p present, l leave, w work from home, o overtime, - weekend. */
+/** A sample month (Monday first). p present, l leave, w holiday (the letter is kept from the earlier legend), o overtime, - weekend. */
 const MONTH: Day[] = "ppppp--ppwpp--pppop--ppplp--pwppp--".split("") as Day[];
 const DAY_STYLE: Record<Day, string> = {
   p: "bg-brand-solid",
@@ -27,18 +27,20 @@ const DAY_STYLE: Record<Day, string> = {
 };
 const LEGEND: Day[] = ["p", "l", "w", "o"];
 
+// The modules are the portal's HRMS menu (checked 2 December 2026). Employee self-service, work-from-home and the budget
+// planner are not part of it, so they are not listed here.
 const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
   {
     icon: UserPlus,
-    modules: ["Recruitment and interviews"],
+    modules: ["Interviews & talent pool", "Employee referrals"],
   },
   {
     icon: UserRoundCheck,
-    modules: ["Employee records", "Employee self-service"],
+    modules: ["Employee records"],
   },
   {
     icon: CalendarCheck,
-    modules: ["Attendance, leave & WFH", "Biometric device sync", "Break pass management"],
+    modules: ["Attendance & leave", "Biometric device sync", "Break pass management"],
   },
   {
     icon: CircleCheck,
@@ -46,11 +48,11 @@ const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
   },
   {
     icon: Wallet,
-    modules: ["Payroll with approvals"],
+    modules: ["Payroll with approvals", "CTC templates"],
   },
   {
     icon: LogOut,
-    modules: ["Department KPIs", "Performance management", "Offboarding", "Budget planner"],
+    modules: ["Performance reviews", "Department KPIs", "Offboarding", "HRMS compliance"],
   },
 ];
 

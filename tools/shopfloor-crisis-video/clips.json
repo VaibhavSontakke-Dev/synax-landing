@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "plnr": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "sv": { "recipe": "hm_psi", "accent": "standard", "speed": 1.1 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "op": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "me": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 }
+  },
+  "clips": [
+    { "who": "plnr", "lines": [{ "text": "Sir, the customer wants two thousand flanges by Friday.", "pause": 0.2 }, { "text": "The load chart is full!", "pause": 0 }], "speed": 1.12 },
+    { "who": "sv", "lines": [{ "text": "Every machine ran all night, sir. The shift report says all running.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Confirm the order by five o'clock.", "pause": 0.25 }, { "text": "Otherwise it goes to another supplier.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Every machine running, and still no capacity? Show me where the hours went!", "pause": 0 }] },
+    { "who": "op", "lines": [{ "text": "My machine waited two hours for material, sir. I wrote running on the sheet.", "pause": 0 }] },
+    { "who": "me", "lines": [{ "text": "Machine five stopped three times for a coolant alarm. Nobody logged it.", "pause": 0 }] },
+    { "who": "sv", "lines": [{ "text": "And the setup on machine three took the whole morning.", "pause": 0 }] },
+    { "who": "plnr", "lines": [{ "text": "My chart only knows what you tell me after the shift.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Planning, the supervisor, the operator, maintenance. Four answers.", "pause": 0.35 }, { "text": "And not one of them from the machine!", "pause": 0 }] },
+    { "who": "plnr", "lines": [{ "text": "Sir, it is four o'clock. One hour to confirm!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Every shift, the sheets said running.", "pause": 0.3 }, { "text": "The machine waited for material.", "pause": 0.35 }, { "text": "A coolant alarm stopped it, again and again.", "pause": 0.35 }, { "text": "A setup took the morning. And nobody saw it until the shift was over.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The capacity was never missing. It was hidden.", "pause": 0.7 }, { "text": "Synax Shop Floor connects every machine and every operator to one live record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Live monitoring shows each machine running, idle or in alarm, as it happens.", "pause": 0.35 }, { "text": "Every stop and every alarm is logged, and the shift OEE report shows where the hours went.", "pause": 0.35 }, { "text": "Operators log in and start the job from their job card, with the machine's own count.", "pause": 0.3 }, { "text": "The load chart and schedules plan against what the machines really do.", "pause": 0.3 }, { "text": "And maintenance and NC programs sit in the same system.", "pause": 0 }] },
+    { "who": "plnr", "lines": [{ "text": "With the hidden hours back, we can make two thousand by Thursday.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Confirm the order!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same afternoon, with Synax.", "pause": 0.3 }, { "text": "The hidden hours, found.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop guessing capacity. Start seeing it.", "pause": 0.5 }, { "text": "Synax Shop Floor and Machine Monitoring. Every machine, every minute, on one record.", "pause": 0 }] }
+  ]
+}

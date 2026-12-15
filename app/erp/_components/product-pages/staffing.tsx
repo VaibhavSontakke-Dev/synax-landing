@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { ClipboardCheck, RefreshCw, ShieldCheck, Timer, UserRound, Users } from "lucide-react";
+import { ClipboardCheck, LayoutDashboard, RefreshCw, ShieldCheck, Timer, UserRound, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { SOLUTION_PATHS } from "../../_data/solution-paths";
 import { industryHref } from "../../_data/industries";
@@ -14,7 +14,9 @@ import { HeroBand, HeroCopy, ProductTail, StartPath, faqItems, relatedProduct } 
 
 const STAGE_WIDTHS = ["100%", "88%", "76%", "64%", "52%", "40%"];
 
-const AFTER: { icon: LucideIcon }[] = [{ icon: Users }, { icon: RefreshCw }, { icon: Timer }];
+// The portal's Staffing menu after deployment: Performance & Risk, Replacements, Work Logs, Timesheets, Invoices and
+// Payments, and the Dashboard, Reports and Audit Trail (seen 2 December 2026).
+const AFTER: { icon: LucideIcon }[] = [{ icon: Users }, { icon: RefreshCw }, { icon: Timer }, { icon: LayoutDashboard }];
 
 /**
  * The hiring stages round the hero photo, in flow order and clockwise. "Deployment" sits level with "Offer", above the
@@ -126,7 +128,7 @@ export function StaffingPage() {
 
       {/* After day one */}
       <Block id="after" tag={t("after.tag")} title={t("after.title")} lead={t("after.lead")} tone="white">
-        <ul className="grid gap-5 md:grid-cols-3">
+        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {AFTER.map((a, i) => {
             const Icon = a.icon;
             return (

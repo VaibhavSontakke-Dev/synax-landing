@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "qa": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.02, "pitch": 0.95, "phone": true },
+    "mix": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 },
+    "press": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "store": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "qa", "lines": [{ "text": "Sir, the customer's line has rejected our oil seals. They are cracking at fitment!", "pause": 0 }], "speed": 1.12 },
+    { "who": "qa", "lines": [{ "text": "Hardness is seventy-eight on every sample. The limit is seventy, plus or minus five.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "We have eight thousand of your seals on our line.", "pause": 0.25 }, { "text": "Tell us which ones are bad by eight o'clock, or we stop the line and send them all back.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get mixing, the press shop and the lab here. Now!", "pause": 0 }] },
+    { "who": "mix", "lines": [{ "text": "I weighed the batches by hand, sir. The register says every weight was right.", "pause": 0 }] },
+    { "who": "press", "lines": [{ "text": "Press four ran a shorter cure last week. The new time was on a sticky note.", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "And the lab result for that compound lot is on a paper slip. I cannot tell which seals it went into.", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "The lot labels were written by hand. Three batches went into one bin.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Mixing, the press, the lab, the store. Four records.", "pause": 0.35 }, { "text": "And not one of them traces a seal to its batch!", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "Sir, it is seven o'clock. One hour left!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Last week, the accelerator was weighed by hand, and written down from memory.", "pause": 0.3 }, { "text": "A cure time changed on a sticky note.", "pause": 0.35 }, { "text": "The lab result stayed on paper.", "pause": 0.35 }, { "text": "And three mix lots went into one bin.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The fault was in one batch. The record could not say which.", "pause": 0.7 }, { "text": "Synax ERP keeps every ingredient, every mix lot and every cure on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Compound formulas are versioned and approved, ingredient by ingredient.", "pause": 0.35 }, { "text": "Mixing orders are weighed on the live scale, within tolerance, and the weight comes from the scale itself.", "pause": 0.35 }, { "text": "The lab passes or rejects each compound lot before it is used.", "pause": 0.3 }, { "text": "Moulds and cure recipes are versioned, and every moulding and post-cure step is confirmed on the route card.", "pause": 0.3 }, { "text": "And rubber traceability takes any seal back to its mix lot, and its ingredient lots.", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "Only mix lot twelve is affected, sir. Six hundred seals, and we know exactly where they are.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Tell the customer to keep the line running!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same evening, with Synax.", "pause": 0.3 }, { "text": "One lot found, not eight thousand seals.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop guessing which batch. Start knowing.", "pause": 0.5 }, { "text": "Synax ERP for rubber. From the ingredient to the seal, on one record.", "pause": 0 }] }
+  ]
+}

@@ -7,9 +7,9 @@ import { industryHref } from "./industries";
  * copy. Plain data (no icons), so server pages can import it; icons live in _components/solution-icons.ts.
  *
  * Every statement comes from features the site already describes (products.ts, live.ts, industries.ts); no
- * certifications or numbers are added. Rubber & Polymer Moulding is described only by the Manufacturing ERP flow
- * (orders, customer material, route cards, inspection, job-work records, dispatch): Synax does not manage
- * compound recipes or press cure parameters, so the copy does not suggest it.
+ * certifications or numbers are added. Rubber & Polymer Moulding uses the portal's rubber suite (compound formulas,
+ * mixing and weighing on a live scale, lab release, moulds and cure recipes, the moulding and post-cure log, part-to-mix-lot
+ * traceability), switched on for rubber-industry companies; the Senwell Group's own rubber company runs on it.
  */
 
 export type SolutionKey =
@@ -68,12 +68,12 @@ export const SOLUTIONS: Solution[] = [
     challenge:
       "Audit evidence assembled by hand after the part has shipped, first-article reports and certificates kept in separate files, and customer-owned material that is hard to trace to a delivered part.",
     solution:
-      "AS9100D QMS controls attached at critical workflow checkpoints, a FAIR register and certificate of conformance in the same flow, material genealogy from entry to dispatch, and role-based access to drawings and records.",
+      "Contract review before the PO is accepted, part revisions and supersessions, AS9100D QMS controls at critical checkpoints, a FAIR register, calibration and supplier quality, NCR and CAPA, material genealogy from entry to dispatch, and the COC with a quality dispatch release.",
     capabilities: [
       "FAIR Register & First Article Records",
-      "Certificate of Conformance with the Machining Record",
+      "Contract Review & Part Revisions",
       "Material Entry Audit & Genealogy Trace",
-      "NCR / CAPA Quality Gateways",
+      "NCR / CAPA, Calibration & Dispatch Release",
     ],
     product: "precision",
     tone: "navy",
@@ -96,7 +96,7 @@ export const SOLUTIONS: Solution[] = [
     capabilities: [
       "Material Genealogy from Receipt to Dispatch",
       "Receiving, Stage & Final Inspection",
-      "NCR / CAPA Quality Gateways",
+      "NCR / CAPA, Calibration & Dispatch Release",
       "Certificate of Conformance with the Record",
     ],
     product: "precision",
@@ -182,19 +182,19 @@ export const SOLUTIONS: Solution[] = [
     key: "rubber",
     group: "process",
     title: "Rubber & Polymer Moulding",
-    short: "Job work, lots & inspection",
+    short: "Compounds, mixing & traceability",
     tag: "Moulded parts",
     description:
-      "For moulders of seals, gaskets, hoses and other rubber and polymer parts who work to customer POs and, often, customer-supplied material.",
+      "Moulders and extruders of seals, gaskets, hoses and other rubber and polymer parts, including those who mix their own compound, working to customer POs and, often, customer-supplied material.",
     challenge:
-      "Customer POs, material received on challan, production lots, rejections and dispatch are kept in separate registers, so material balances and job-work returns are rebuilt by hand each period.",
+      "Mix weights are written by hand, customer POs, challans, production lots and rejections sit in separate registers, and material balances and job-work returns are rebuilt each period.",
     solution:
-      "The same Manufacturing ERP flow: customer POs and challans, a route card for each job, receiving and final inspection, rejections recorded against the job, and ITC-04 job-work records with GST dispatch.",
+      "Versioned compound formulas, mixing orders weighed on the live scale within tolerance, lab release of the compound lot, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, traceability from part to mix lot, and ITC-04 job-work records with GST dispatch.",
     capabilities: [
-      "Customer POs, Challans & Material IDs",
-      "Route Cards & Production Tracking",
-      "Receiving & Final Inspection",
-      "ITC-04 Job-Work Records & GST Dispatch",
+      "Compound Formulas & Ingredients",
+      "Mixing & Weighing on a Live Scale",
+      "Moulds, Cure Recipes & Route Cards",
+      "Part-to-Mix-Lot Traceability & ITC-04",
     ],
     product: "precision",
     tone: "emerald",
@@ -215,11 +215,11 @@ export const SOLUTIONS: Solution[] = [
     challenge:
       "Buddy punching, unaccounted plant floor break passes leaving active machining lines unattended, and multi-day manual payroll calculations with complex shift differential and tax errors.",
     solution:
-      "Attendance, leave and work-from-home with overtime approvals, biometric device sync, payroll with approvals, and department KPIs, in the same workspace as operations.",
+      "Attendance with missing-punch and late-in flags, biometric attendance, leave policies and a holiday calendar, overtime approval, payroll with approvals and department KPIs, in the same workspace as operations.",
     capabilities: [
       "Employee Records & Lifecycle",
-      "Attendance, Leave & WFH",
-      "Biometric Attendance Sync & OT Approvals",
+      "Attendance, Leave & Holidays",
+      "Biometric Attendance & OT Approval",
       "Payroll with Approvals",
     ],
     product: "hrms",
@@ -243,7 +243,7 @@ export const SOLUTIONS: Solution[] = [
     capabilities: [
       "Customer Requirements & Candidate Management",
       "Interviews, Offers & Onboarding",
-      "Deployments & Resource Performance",
+      "Deployments, Performance & Risk",
       "Replacements & Approvals",
     ],
     product: "staffing",

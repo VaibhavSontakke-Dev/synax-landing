@@ -1,0 +1,29 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "sv": { "recipe": "hm_psi", "accent": "standard", "speed": 1.1 },
+    "op": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "hr": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "sv", "lines": [{ "text": "Line three has stopped! Two stations are empty,", "pause": 0.15 }, { "text": "and the press on station four ran on its own!", "pause": 0 }], "speed": 1.14 },
+    { "who": "op", "lines": [{ "text": "Sir, four of us went for tea at the same time. Nobody stopped us.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Our trucks load at six in the morning.", "pause": 0.25 }, { "text": "Is the night run on time?", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get the supervisor, HR and the canteen register here. Now!", "pause": 0 }] },
+    { "who": "hr", "lines": [{ "text": "The gate register says forty-eight inside. The biometric says forty-one.", "pause": 0 }] },
+    { "who": "sv", "lines": [{ "text": "The break register is a notebook. Anyone can go, any time.", "pause": 0 }] },
+    { "who": "hr", "lines": [{ "text": "And two operators were on leave tonight. The approval is still on my desk.", "pause": 0 }] },
+    { "who": "op", "lines": [{ "text": "Nobody planned a cover for station four.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "The gate, the canteen, the leave file, the roster. Four records.", "pause": 0.35 }, { "text": "And nobody knew who was on the line!", "pause": 0 }] },
+    { "who": "sv", "lines": [{ "text": "Sir, it is midnight. We are two hundred pieces behind!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Every night, the gate register was signed by hand.", "pause": 0.3 }, { "text": "Breaks went into a notebook, if at all.", "pause": 0.35 }, { "text": "Leave was approved on paper, after the shift began.", "pause": 0.35 }, { "text": "And the roster was made without knowing who was really in.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The people were there. The plan was not.", "pause": 0.7 }, { "text": "Synax HRMS puts every punch, every break and every approval on one live record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Biometric attendance shows who is really in, with missing punches and late arrivals flagged.", "pause": 0.35 }, { "text": "The break pass tracks who is on break, with a limit for the floor.", "pause": 0.35 }, { "text": "Leave is approved before the shift, against your own policies.", "pause": 0.3 }, { "text": "Overtime for cover is requested and approved in the system.", "pause": 0.3 }, { "text": "And department KPIs show how each team is doing.", "pause": 0 }] },
+    { "who": "sv", "lines": [{ "text": "Every station is covered, sir. We are back on plan.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Tell the customer the trucks load at six!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same night, with Synax.", "pause": 0.3 }, { "text": "Every station covered.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop counting heads. Start seeing them.", "pause": 0.5 }, { "text": "Synax HRMS for plant workforces. Every punch, every break, every shift, on one record.", "pause": 0 }] }
+  ]
+}

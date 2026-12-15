@@ -130,7 +130,7 @@ export const SOLUTION_PATHS: Record<SolutionKey, SolutionPath> = {
   },
   workforce: {
     pain: "Attendance, overtime and payroll are chased on paper.",
-    start: ["Employee records", "Attendance, leave & WFH"],
+    start: ["Employee records", "Attendance & leave"],
     then: ["Payroll with approvals", "Department KPIs"],
     coverage: {
       Sales: 0,

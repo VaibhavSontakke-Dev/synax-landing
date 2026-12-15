@@ -4,7 +4,6 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ChevronRight, Users } from "lucide-react";
 import { PRODUCT_DATA, hrefFor } from "../_data/products";
-import { WORKFLOW_STAGES } from "../_data/content";
 import { industryBySlug, isProductHosted, tourTitleOf, type IndustryPage } from "../_data/industries";
 import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
@@ -91,9 +90,8 @@ function FlightDeckHero({ page }: { page: IndustryPage }) {
   const t = useTranslations("SolutionPage.hero");
   const ta = useTranslations("Industries.aerospace-defence");
   const { head, tail } = splitTitle(page);
-  // The quality gate is the "inspect" step, found by id so it works in every language.
-  const found = WORKFLOW_STAGES.findIndex((s) => s.id === "inspect");
-  const gate = found >= 0 ? found : 0;
+  // The quality gate is the "Inspection & FAIR" step of the page's own six-step flow (industries.ts), the fifth one.
+  const gate = Math.min(4, page.flow.length - 1);
   const bracket = "absolute hidden size-6 border-orange-300 sm:block";
   return (
     <section aria-labelledby="page-heading" className="synax-screen-hero keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
@@ -128,7 +126,7 @@ function FlightDeckHero({ page }: { page: IndustryPage }) {
           </div>
         </div>
 
-        <ol aria-label={t("gatesAria")} className="grid grid-cols-2 gap-2 rounded-2xl border border-white/25 bg-white/10 p-2.5 backdrop-blur-md sm:grid-cols-4">
+        <ol aria-label={t("gatesAria")} className="grid grid-cols-2 gap-2 rounded-2xl border border-white/25 bg-white/10 p-2.5 backdrop-blur-md sm:grid-cols-3 lg:grid-cols-6">
           {page.flow.map((s, i) => {
             const on = i === gate;
             return (

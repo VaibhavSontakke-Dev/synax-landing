@@ -23,7 +23,7 @@ export function IndustryPageView({ page }: { page: IndustryPage }) {
   return (
     <main>
       <PageHero
-        crumbs={[{ label: "Solutions", href: "/solutions" }, { label: page.name }]}
+        crumbs={[{ label: "Services", href: "/solutions" }, { label: page.name }]}
         tag={page.tag}
         title={page.title}
         lead={page.lead}

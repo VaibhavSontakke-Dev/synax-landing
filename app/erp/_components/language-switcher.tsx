@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, ChevronDown, Globe } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
-import { LOCALE_NAMES, routing, type Locale } from "@/i18n/routing";
+import { LOCALE_NAMES, SWITCHER_LOCALES, routing, type Locale } from "@/i18n/routing";
 
 /**
  * Language switcher for the header: a globe button that shows the current language and opens a short list.
@@ -38,6 +38,10 @@ export function LanguageSwitcher() {
     };
   }, [open]);
 
+  // Only the languages switched on in SWITCHER_LOCALES (plus the one the visitor is on). With nothing to choose from, show nothing.
+  const choices = routing.locales.filter((l) => l === current || SWITCHER_LOCALES.includes(l));
+  if (choices.length < 2) return null;
+
   return (
     <div ref={box} className="relative">
       <button
@@ -58,7 +62,7 @@ export function LanguageSwitcher() {
           aria-label={t("label")}
           className="absolute right-0 top-full z-50 mt-2 w-40 overflow-hidden rounded-xl border border-slate-200 bg-surface p-1 shadow-xl"
         >
-          {routing.locales.map((l) => (
+          {choices.map((l) => (
             <li key={l}>
               <Link
                 href={pathname}

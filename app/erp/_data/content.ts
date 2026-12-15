@@ -67,7 +67,7 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: "Solutions",
+    label: "Services",
     href: "#modules",
     children: [
       {
@@ -255,7 +255,7 @@ export const TECH_HIGHLIGHTS = [
   },
   {
     title: "Biometric attendance sync",
-    copy: "Attendance logs and approvals sync from biometric devices into payroll and OT workflows.",
+    copy: "Attendance logs come from biometric devices and feed overtime approval and payroll.",
     icon: "device" as const,
   },
   {
@@ -304,7 +304,7 @@ export const IMPACT_STATS = [
 export const INTEGRATION_POINTS = [
   {
     title: "Biometric devices",
-    copy: "Attendance logs and overtime approvals sync from the readers already on site.",
+    copy: "Attendance logs come from the readers already on site, and overtime is then approved in Synax.",
     icon: "device" as const,
   },
   {

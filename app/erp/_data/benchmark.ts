@@ -32,7 +32,7 @@ export const BENCHMARK: BenchmarkRow[] = [
   {
     title: "Biometric Attendance & Shift Break Passes",
     icon: "clock",
-    synax: "Attendance logs and OT approvals sync from biometric devices",
+    synax: "Attendance comes from biometric devices; overtime is approved in Synax",
     legacy: "Separate HCM module with sync lags",
     point: "Isolated punch cards / buddy punching",
   },

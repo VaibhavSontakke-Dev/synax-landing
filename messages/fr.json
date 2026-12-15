@@ -10,7 +10,7 @@
     "homeAria": "Synax by Senwell — accueil",
     "overview": "Aperçu",
     "products": "Produits ({count})",
-    "solutions": "Solutions",
+    "solutions": "Services",
     "whySynax": "Pourquoi Synax",
     "security": "Sécurité et confiance",
     "scheduleDemo": "Planifier une démo",
@@ -18,14 +18,14 @@
     "coreProducts": "Produits métier principaux",
     "addOnProducts": "Produits autonomes et modules complémentaires",
     "compareProducts": "Comparer tous les produits",
-    "seeSolutions": "Voir toutes les solutions",
+    "seeSolutions": "Voir tous les services",
     "manufacturingGroup": "Fabrication",
     "peopleGroup": "Personnel et effectifs",
     "erpSupports": "Conçu pour",
     "precisionComponents": "Fabrication de composants de précision",
     "rubberManufacturing": "Fabrication de caoutchouc",
     "aiFeatureTitle": "IA intégrée à chaque produit",
-    "aiFeatureText": "Propulsée par notre propre LLM, dans l’ERP de fabrication, le SIRH et le Staffing"
+    "aiFeatureText": "Propulsée par Google Gemini, dans l’ERP de fabrication, le SIRH et le Staffing"
   },
   "Buttons": {
     "scheduleDemo": "Planifier une démo",
@@ -46,8 +46,6 @@
   "Footer": {
     "intro": "Synax est une suite d'entreprise unifiée de <link>Senwell Group</link> : fabrication, gestion des travaux et des livraisons, RH, recrutement, suivi de l'atelier et IA, au sein d'une même plateforme connectée et prête pour les audits.",
     "complianceHeading": "Alignement réglementaire",
-    "ctaTitle": "Découvrez Synax sur votre propre activité",
-    "ctaBody": "Une démonstration de 30 minutes avec vos produits, vos équipes et vos sites.",
     "tagline": "Une seule plateforme pour toutes vos opérations.",
     "introShort": "Production, delivery, RH et IA dans un seul système connecté et prêt pour l'audit, par Senwell Group.",
     "industries": "Secteurs",
@@ -63,8 +61,8 @@
     "productsAria": "Produits Synax",
     "products": "Produits",
     "platform": "Plateforme",
-    "solutions": "Solutions",
-    "allSolutions": "Toutes les solutions",
+    "solutions": "Services",
+    "allSolutions": "Tous les services",
     "companyAria": "Entreprise",
     "aboutSenwell": "À propos de Senwell",
     "contactSales": "Contacter les ventes",
@@ -236,7 +234,7 @@
   "Carousel": {
     "tag": "Plateformes prêtes pour le marché",
     "title": "Trois produits connectés, avec l’IA intégrée",
-    "lead": "L’ERP de fabrication pour les composants de précision et la fabrication de caoutchouc, ainsi que le SIRH et le Staffing et la gestion des ressources. L’IA, sur notre propre LLM, fonctionne dans les trois.",
+    "lead": "L’ERP de fabrication pour les composants de précision et la fabrication de caoutchouc, ainsi que le SIRH et le Staffing et la gestion des ressources. L’IA, propulsée par Google Gemini, fonctionne dans les trois.",
     "jumpAria": "Aller à un produit",
     "position": "{current} sur {total}",
     "progressAria": "Position dans le carrousel de produits",
@@ -490,7 +488,7 @@
     },
     "clock": {
       "title": "Présence biométrique et autorisations de pause par équipe",
-      "synax": "Les pointages et validations d'heures supplémentaires se synchronisent depuis les appareils biométriques",
+      "synax": "La présence vient des appareils biométriques ; les heures supplémentaires sont validées dans Synax",
       "legacy": "Module RH séparé avec des retards de synchronisation",
       "point": "Cartes de pointage isolées / pointage par un collègue"
     },
@@ -613,11 +611,11 @@
       "tag": "Contrôles QMS AS9100D",
       "description": "Conçu pour les fournisseurs de l'aéronautique et de la défense qui usinent de la matière fournie par le client.",
       "challenge": "Des preuves d'audit rassemblées à la main après l'expédition de la pièce, des rapports de première pièce et des certificats conservés dans des fichiers séparés, et une matière appartenant au client difficile à rattacher à une pièce livrée.",
-      "solution": "Des contrôles QMS AS9100D rattachés aux points critiques du flux de travail, un registre FAIR et un certificat de conformité dans le même flux, la généalogie de la matière de l'entrée à l'expédition, et un accès par rôle aux plans et aux enregistrements.",
+      "solution": "Revue de contrat avant acceptation de la commande, révisions et remplacements de pièces, contrôles QMS AS9100D aux points critiques, registre FAIR, étalonnage et qualité fournisseur, NCR et CAPA, généalogie matière de l'entrée à l'expédition, et le COC avec libération qualité.",
       "c1": "Registre FAIR et dossiers de première pièce",
-      "c2": "Certificat de conformité avec le dossier d'usinage",
+      "c2": "Revue de contrat et révisions de pièces",
       "c3": "Audit d'entrée matière et traçabilité de la généalogie",
-      "c4": "Points de contrôle qualité NCR / CAPA",
+      "c4": "NCR / CAPA, étalonnage et libération",
       "chip": "Aéronautique"
     },
     "energy": {
@@ -676,16 +674,16 @@
     },
     "rubber": {
       "title": "Moulage du caoutchouc et des polymères",
-      "short": "Sous-traitance, lots et contrôle",
+      "short": "Mélanges, malaxage et traçabilité",
       "footer": "Moulage du caoutchouc",
       "tag": "Pièces moulées",
-      "description": "Pour les mouleurs de joints, de garnitures, de tuyaux et d'autres pièces en caoutchouc et en polymère qui travaillent sur commande client et, souvent, avec de la matière fournie par le client.",
-      "challenge": "Les commandes clients, la matière reçue sur challan, les lots de production, les rebuts et les expéditions sont tenus dans des registres séparés ; les soldes matière et les retours de sous-traitance sont donc reconstitués à la main à chaque période.",
-      "solution": "Le même flux de l'ERP de fabrication : commandes clients et challans, une fiche de route par travail, contrôles à la réception et final, rebuts enregistrés sur le travail, et dossiers de sous-traitance ITC-04 avec expédition GST.",
-      "c1": "Commandes clients, challans et identifiants matière",
-      "c2": "Fiches de route et suivi de production",
-      "c3": "Contrôle à la réception et final",
-      "c4": "Dossiers de sous-traitance ITC-04 et expédition GST",
+      "description": "Mouleurs et extrudeurs de joints, garnitures, tuyaux et autres pièces en caoutchouc et polymère, y compris ceux qui préparent leur propre mélange, travaillant sur commandes clients et souvent avec la matière du client.",
+      "challenge": "Les pesées sont notées à la main, commandes clients, bons, lots de production et rebuts sont dans des registres séparés, et les soldes de matière et retours de sous-traitance sont reconstitués à chaque période.",
+      "solution": "Formules de mélange versionnées, ordres de malaxage pesés sur balance en direct dans la tolérance, libération du lot par le laboratoire, moules et recettes de cuisson, fiches suiveuses avec journal de moulage et post-cuisson, contrôle, traçabilité de la pièce au lot de mélange, et données ITC-04 avec expédition GST.",
+      "c1": "Formules de mélange et ingrédients",
+      "c2": "Malaxage et pesée sur balance en direct",
+      "c3": "Moules, recettes de cuisson et fiches suiveuses",
+      "c4": "Traçabilité pièce–lot de mélange et ITC-04",
       "chip": "Caoutchouc"
     },
     "workforce": {
@@ -694,10 +692,10 @@
       "tag": "Effectifs et HCM",
       "description": "Conçu pour les usines industrielles à forte activité, les entreprises de fabrication multi-sites et les équipes d'ingénierie travaillant par équipes.",
       "challenge": "Pointage par un collègue, autorisations de pause non suivies laissant des lignes d'usinage actives sans surveillance, et calculs de paie manuels sur plusieurs jours avec des erreurs de différentiel d'équipe et d'impôts.",
-      "solution": "Présence, congés et télétravail avec validation des heures supplémentaires, synchronisation des appareils biométriques, paie avec validations et indicateurs par service, dans le même espace de travail que les opérations.",
+      "solution": "Présence avec alertes de pointage manquant et de retard, présence biométrique, règles de congés et calendrier des jours fériés, validation des heures supplémentaires, paie avec validations et KPI par service, dans le même espace que les opérations.",
       "c1": "Dossiers et cycle de vie des employés",
-      "c2": "Présence, congés et télétravail",
-      "c3": "Synchronisation biométrique des présences et validation des heures supplémentaires",
+      "c2": "Présence, congés et jours fériés",
+      "c3": "Présence biométrique et validation des heures sup.",
       "c4": "Paie avec validations",
       "chip": "Effectifs"
     },
@@ -710,7 +708,7 @@
       "solution": "Besoins clients, candidats, entretiens, offres et intégration dans un seul flux, avec déploiements, remplacements et validations suivis pour chaque besoin.",
       "c1": "Besoins clients et gestion des candidats",
       "c2": "Entretiens, offres et intégration",
-      "c3": "Déploiements et performance des ressources",
+      "c3": "Affectations, performance et risques",
       "c4": "Remplacements et validations",
       "chip": "Recrutement"
     }
@@ -719,26 +717,26 @@
     "tag": "Secteurs et défis",
     "title": "Conçu pour votre secteur, vos processus et vos équipes",
     "lead": "Choisissez le marché que vous servez, votre façon de fabriquer ou le problème à résoudre. Chacun présente le défi, la façon dont Synax le traite et les produits concernés.",
-    "viewBy": "Afficher les solutions par",
+    "viewBy": "Afficher les services par",
     "poweredBy": "Propulsé par <b>{name}</b>",
     "challengeTitle": "Le défi métier",
     "solveTitle": "Comment Synax le résout",
     "capabilities": "Fonctionnalités clés",
     "worksWith": "Fonctionne avec",
-    "explore": "Découvrir cette solution",
+    "explore": "Découvrir ce service",
     "notListed": "Votre secteur n'est pas listé ?",
-    "seeAll": "Voir toutes les solutions en détail"
+    "seeAll": "Voir tous les services en détail"
   },
   "Meta": {
     "products": {
       "title": "Produits | Synax by Senwell",
-      "description": "Trois produits Synax : ERP de fabrication (composants de précision et fabrication de caoutchouc), HRMS, et recrutement et gestion des ressources, avec une IA sur notre propre LLM intégrée à chacun."
+      "description": "Trois produits Synax : ERP de fabrication (composants de précision et fabrication de caoutchouc), HRMS, et recrutement et gestion des ressources, avec une IA propulsée par Google Gemini intégrée à chacun."
     },
     "solutions": {
-      "title": "Solutions par secteur et besoin métier | Synax by Senwell",
-      "description": "Commencez par ce qui pèse le plus et ajoutez le reste le moment venu : par où commencer pour l'aéronautique et la défense, le pétrole, le gaz et l'énergie, les machines industrielles, les services informatiques, l'usinage de précision, le moulage du caoutchouc, les effectifs d'usine et le recrutement, jusqu'où va chaque solution, et l'annuaire complet des modules.",
-      "ogTitle": "Solutions par secteur et besoin métier | Synax",
-      "ogDescription": "Par où commencer pour chaque solution, ce qu'il faut ajouter ensuite, et l'annuaire des modules."
+      "title": "Services par secteur et besoin métier | Synax by Senwell",
+      "description": "Commencez par ce qui pèse le plus et ajoutez le reste le moment venu : par où commencer pour l'aéronautique et la défense, le pétrole, le gaz et l'énergie, les machines industrielles, les services informatiques, l'usinage de précision, le moulage du caoutchouc, les effectifs d'usine et le recrutement, jusqu'où va chaque service, et l'annuaire complet des modules.",
+      "ogTitle": "Services par secteur et besoin métier | Synax",
+      "ogDescription": "Par où commencer pour chaque service, ce qu'il faut ajouter ensuite, et l'annuaire des modules."
     },
     "why": {
       "title": "Pourquoi Synax | Synax by Senwell",
@@ -828,7 +826,40 @@
     "attendance-ot-approval": "Validation de la présence et des heures supplémentaires",
     "performance-management": "Gestion de la performance",
     "offboarding": "Départ",
-    "budget-planner": "Planificateur de budget"
+    "budget-planner": "Planificateur de budget",
+    "interviews-talent-pool": "Entretiens et vivier de talents",
+    "employee-referrals": "Cooptation",
+    "attendance-leave": "Présence et congés",
+    "ctc-templates": "Modèles de CTC",
+    "performance-reviews": "Évaluations de performance",
+    "hrms-compliance": "Conformité RH",
+    "interviews-referrals": "Entretiens et cooptation",
+    "break-pass-limits": "Plafond de pauses",
+    "contract-review": "Revue de contrat",
+    "mrp-run": "Calcul MRP",
+    "weighing-station": "Station de pesée",
+    "customer-returns-credit-notes": "Retours clients et avoirs",
+    "master-price-card": "Carte de prix",
+    "tool-inventory": "Inventaire des outils",
+    "load-chart-schedules": "Plan de charge et plannings",
+    "downtime-alarms-shift-oee": "Arrêts, alarmes et TRS par équipe",
+    "maintenance-nc-programs": "Maintenance et programmes CN",
+    "ppap": "PPAP",
+    "calibration": "Étalonnage",
+    "quality-genealogy": "Généalogie qualité",
+    "dispatch-release-gate-exit": "Libération et sortie portail",
+    "vendor-payables-debit-notes": "Dettes fournisseurs et notes de débit",
+    "ingredients-formulas": "Ingrédients et formules",
+    "mixing-weighing": "Malaxage et pesée",
+    "compound-lab-release": "Libération labo du mélange",
+    "moulds-cure-recipes": "Moules et recettes de cuisson",
+    "rubber-process-log": "Journal de moulage et post-cuisson",
+    "quality-planning": "Planification qualité",
+    "rubber-traceability": "Traçabilité caoutchouc",
+    "part-revisions-supersessions": "Révisions et remplacements de pièces",
+    "item-part-approvals": "Validation articles et pièces",
+    "supplier-quality": "Qualité fournisseur",
+    "nc-programs": "Programmes CN"
   },
   "Workflow": {
     "plan": {
@@ -907,21 +938,21 @@
   "Industries": {
     "aerospace-defence": {
       "name": "Aéronautique et défense",
-      "menu": "Contrôles QMS AS9100D, registre FAIR et COC",
+      "menu": "Contrôles AS9100D, FAIR, révisions et COC",
       "tag": "Aéronautique et défense",
       "titleHead": "ERP pour les ",
       "titleTail": "fournisseurs de l'aéronautique et de la défense",
-      "lead": "Conçu pour les fournisseurs de l'aéronautique, de la défense et de l'automobile qui usinent de la matière fournie par le client : contrôles QMS AS9100D aux points de contrôle qualité, registre FAIR et certificats de conformité dans le même flux, et un enregistrement derrière chaque pièce.",
+      "lead": "Conçu pour les fournisseurs de l'aéronautique, de la défense et de l'automobile qui usinent la matière du client : revue de contrat avant d'accepter la commande, la révision de plan en vigueur dans un seul dossier, un registre FAIR, l'étalonnage, NCR et CAPA, et un certificat de conformité libéré sur un dossier complet derrière chaque pièce.",
       "whoFor": "Fournisseurs de l'aéronautique, de la défense et de l'automobile qui usinent de la matière fournie par le client.",
       "seoTitle": "ERP pour l'aéronautique et la défense",
-      "seoDescription": "Contrôles QMS AS9100D aux points de contrôle du flux de travail, registre FAIR, certificats de conformité et traçabilité pour les fournisseurs de l'aéronautique, de la défense et de l'automobile.",
+      "seoDescription": "Revue de contrat, révisions et remplacements de pièces, registre FAIR, étalonnage, NCR, CAPA, qualité fournisseur, généalogie, certificats de conformité et libération d'expédition pour les fournisseurs de l'aéronautique, de la défense et de l'automobile.",
       "ch1": {
         "title": "Preuves d'audit reconstituées après coup",
         "text": "Les enregistrements sont rassemblés à la main une fois la pièce expédiée : chaque audit coûte des semaines de reconstitution."
       },
       "ch2": {
-        "title": "Des documents séparés du travail",
-        "text": "Les rapports de première pièce, les certificats et les enregistrements de contrôle sont dans des fichiers séparés, loin du travail qui les a produits."
+        "title": "La mauvaise révision à l'atelier",
+        "text": "Une modification de plan arrive à l'ingénierie par e-mail, tandis que la fiche suiveuse et le programme restent sur l'ancienne révision."
       },
       "ch3": {
         "title": "Une matière client difficile à tracer",
@@ -931,9 +962,35 @@
         "title": "Des contrôles qui reposent sur la mémoire",
         "text": "Quand un contrôle peut être sauté, la preuve manque le jour où un auditeur la demande."
       },
-      "flowTitle": "Planifier, exécuter, contrôler, libérer",
-      "flowLead": "Retenez la pièce au point de contrôle jusqu'à l'enregistrement du contrôle, puis libérez-la sur la base d'un enregistrement complet.",
-      "heroAlt": "Un jet d'affaires, un chasseur et un aéronef sans pilote en vol"
+      "flowTitle": "Du contrat à la libération",
+      "flowLead": "Chaque étape enregistre sa preuve pendant le travail, si bien que la pièce est libérée sur un dossier complet.",
+      "heroAlt": "Un jet d'affaires, un chasseur et un aéronef sans pilote en vol",
+      "flow": {
+        "f1": {
+          "title": "Contrat et exigences",
+          "copy": "La revue de contrat vérifie les exigences du client, la révision du plan et les conditions particulières avant d'accepter la commande."
+        },
+        "f2": {
+          "title": "Révisions et validations",
+          "copy": "Les révisions et remplacements de pièces montrent quel plan est en vigueur, et les nouvelles pièces et matières sont validées avant usage."
+        },
+        "f3": {
+          "title": "Matière et fournisseurs",
+          "copy": "La matière client est suivie par bon de livraison et Material ID, la tolérance de réception est contrôlée à l'entrée, et la qualité fournisseur est enregistrée."
+        },
+        "f4": {
+          "title": "Fiche suiveuse et usinage",
+          "copy": "La fiche suiveuse porte le travail, avec les validations par étape, les programmes CN dans le même système et les comptages confirmés par la machine."
+        },
+        "f5": {
+          "title": "Contrôle et FAIR",
+          "copy": "Planification qualité et lots de contrôle, registre FAIR, étalonnage des instruments, et NCR, décision sur rebut et CAPA quand un contrôle échoue."
+        },
+        "f6": {
+          "title": "Libération et traçabilité",
+          "copy": "Contrôle final et certificat de conformité, libération qualité pour expédition, et généalogie qualité avec la chronologie de la fiche suiveuse pour l'audit à venir."
+        }
+      }
     },
     "oil-gas-energy": {
       "name": "Pétrole, gaz et énergie",
@@ -1126,7 +1183,7 @@
       "tag": "Effectifs et HCM",
       "titleHead": "HRMS pour les ",
       "titleTail": "effectifs d'usine",
-      "lead": "Dossiers des employés, présence, congés et télétravail, paie avec validations et indicateurs par service, dans le même espace de travail que les opérations.",
+      "lead": "Dossiers des salariés, présence et congés, validation des heures supplémentaires, paie avec validations et KPI par service, dans le même espace que les opérations.",
       "whoFor": "Usines industrielles à forte activité, fabricants multi-sites et équipes d'ingénierie travaillant par équipes.",
       "seoTitle": "HRMS pour les effectifs d'usine",
       "seoDescription": "Dossiers des employés, présence et congés, synchronisation des appareils biométriques, validation des heures supplémentaires, paie avec validations et indicateurs par service pour les usines et les équipes par équipes.",
@@ -1154,8 +1211,8 @@
           "copy": "Un dossier par personne, du recrutement au départ."
         },
         "f2": {
-          "title": "Présence, congés et télétravail",
-          "copy": "Les pointages se synchronisent depuis les appareils biométriques vers la présence et les congés."
+          "title": "Présence et congés",
+          "copy": "La présence vient des appareils biométriques ou du registre quotidien, et les congés suivent vos propres règles et votre calendrier des jours fériés."
         },
         "f3": {
           "title": "Validation des heures supplémentaires",
@@ -1184,21 +1241,21 @@
     },
     "rubber-polymer-moulding": {
       "name": "Moulage du caoutchouc et des polymères",
-      "menu": "Sous-traitance, lots et contrôle",
+      "menu": "Mélanges, malaxage et traçabilité",
       "tag": "Moulage du caoutchouc et des polymères",
       "titleHead": "ERP pour les ",
       "titleTail": "mouleurs de caoutchouc et de polymères",
-      "lead": "Commandes clients et matière sur challan, une fiche de route pour chaque travail, contrôles à la réception et final avec rebuts enregistrés sur le travail, et dossiers de sous-traitance ITC-04 avec la facture GST : les soldes matière cessent d'être reconstitués à la main.",
-      "whoFor": "Mouleurs de joints, de garnitures, de tuyaux et d'autres pièces en caoutchouc et en polymère qui travaillent sur commande client et, souvent, avec de la matière fournie par le client.",
+      "lead": "Formules de mélange et malaxage sur balance en direct, moules et recettes de cuisson, fiches suiveuses avec le journal de moulage et de post-cuisson, contrôle et traçabilité de chaque pièce jusqu'à son lot de mélange, avec les commandes clients, les données ITC-04 et la facture GST.",
+      "whoFor": "Mouleurs et extrudeurs de joints, garnitures, tuyaux et autres pièces en caoutchouc et polymère, y compris ceux qui préparent leur propre mélange, travaillant sur commandes clients et souvent avec la matière du client.",
       "seoTitle": "ERP pour le moulage du caoutchouc et des polymères",
-      "seoDescription": "Commandes clients et challans matière, fiches de route, contrôles à la réception et final, rebuts, dossiers de sous-traitance ITC-04, expédition GST et Tally pour les mouleurs de caoutchouc et de polymères.",
+      "seoDescription": "Formules de mélange, malaxage et pesée sur balance en direct, moules et recettes de cuisson, fiches suiveuses avec journal de moulage et post-cuisson, contrôle, traçabilité de la pièce au lot de mélange, données ITC-04, expédition GST et Tally pour les mouleurs caoutchouc et polymère.",
       "ch1": {
         "title": "Soldes matière reconstitués à la main",
         "text": "La matière reçue sur challan, utilisée dans les lots de production et retournée en sous-traitance est rapprochée à la main à chaque période."
       },
       "ch2": {
-        "title": "Registres séparés",
-        "text": "Les commandes clients, les challans, les lots de production, les rebuts et les expéditions sont dans des registres séparés au lieu d'un seul flux."
+        "title": "Pesées notées à la main",
+        "text": "Les pesées des ingrédients sont notées sur une feuille, si bien qu'un lot ne peut pas être retracé jusqu'à ses lots d'ingrédients quand une pièce est défaillante."
       },
       "ch3": {
         "title": "Rebuts non rattachés au travail",
@@ -1208,28 +1265,28 @@
         "title": "Retours de sous-traitance compilés tardivement",
         "text": "Les détails de sous-traitance ITC-04 sont rassemblés en fin de période à partir d'enregistrements séparés."
       },
-      "flowTitle": "De la commande à l'expédition",
+      "flowTitle": "Du mélange à l'expédition",
       "flowLead": "Chaque étape enregistre ses preuves au fur et à mesure du travail : les soldes de matière et de sous-traitance découlent de l'enregistrement.",
       "flow": {
         "f1": {
-          "title": "Commande client",
-          "copy": "Enregistrez la commande du client et ses avenants, avec la pièce et la quantité commandées."
+          "title": "Commande et matière",
+          "copy": "La commande client et ses avenants, puis l'entrée au portail, la réception et l'entrée en magasin, avec la matière du client suivie par bon de livraison et Material ID."
         },
         "f2": {
-          "title": "Réception de la matière",
-          "copy": "Entrée portail, réception (GRN) et entrée en stock, avec la matière fournie par le client suivie par challan et identifiant matière."
+          "title": "Mélange et malaxage",
+          "copy": "Ingrédients et formules de mélange, avec versions et validation. Les ordres de malaxage partent de formules validées, chaque ingrédient est pesé sur la balance en direct dans sa bande de tolérance, et le laboratoire accepte ou rejette le lot de mélange."
         },
         "f3": {
-          "title": "Fiche de route",
-          "copy": "Lancez chaque travail sur une fiche de route rattachée à sa pièce et à sa gamme, et suivez-le en production."
+          "title": "Moule et fiche suiveuse",
+          "copy": "Chaque pièce client est liée à un article caoutchouc validé, avec son moule, sa recette de cuisson et sa spécification. La fiche suiveuse accompagne l'ordre, le moulage, l'extrusion, la post-cuisson et la finition sont confirmés sur ses étapes, et une empreinte de moule peut être bloquée avec un motif."
         },
         "f4": {
           "title": "Contrôle",
-          "copy": "Contrôles à la réception et final, avec les rebuts enregistrés sur le travail qui les a produits."
+          "copy": "Plans qualité pour le mélange et la matière entrante, contrôle de réception et final, et rebuts enregistrés contre l'ordre qui les a produits."
         },
         "f5": {
-          "title": "Dossiers de sous-traitance",
-          "copy": "Les soldes de matière client, les retours et les documents de rebut alimentent le dossier de données ITC-04."
+          "title": "Traçabilité et sous-traitance",
+          "copy": "Retracez chaque pièce jusqu'à son lot de mélange et ses lots d'ingrédients. Les soldes de matière client, les retours et les rebuts alimentent le dossier ITC-04."
         },
         "f6": {
           "title": "Expédition et GST",
@@ -1260,17 +1317,17 @@
       "badge": "Cycle de vie des employés, présence et paie",
       "subtitle": "Gestion des employés et administration des effectifs",
       "h1": "Cycle de vie des employés, recrutement et départs",
-      "h2": "Présence, congés et télétravail, avec validation des heures supplémentaires",
+      "h2": "Présence et congés, avec validation des heures supplémentaires",
       "h3": "Paie avec validations",
-      "h4": "Indicateurs par service et gestion de la performance"
+      "h4": "Évaluations de performance et KPI par service"
     },
     "staffing": {
       "badge": "Candidats, entretiens et déploiements",
       "subtitle": "Recherchez, déployez et gérez les besoins en personnel de vos clients",
-      "h1": "Besoins clients et gestion des candidats",
+      "h1": "Clients, besoins et SOW",
       "h2": "Entretiens, offres et intégration",
-      "h3": "Déploiements et performance des ressources",
-      "h4": "Remplacements et validations"
+      "h3": "Affectations, performance et risques",
+      "h4": "Feuilles de temps, factures et paiements"
     },
     "shopfloor": {
       "badge": "Exécution de la production",
@@ -1297,16 +1354,16 @@
     "explore": "Découvrir {name}",
     "ai": {
       "title": "L’IA intégrée à chaque produit",
-      "text": "L’IA de Synax fonctionne sur notre propre LLM. Elle fait partie de l’ERP de fabrication, du HRMS et du Staffing ; ce n’est pas un produit à part.",
+      "text": "L’IA de Synax est propulsée par Google Gemini. Elle fait partie de l’ERP de fabrication, du HRMS et du Staffing ; ce n’est pas un produit à part.",
       "cta": "Découvrir l'IA de Synax"
     },
     "supports": "Conçu pour"
   },
   "SolutionsPage": {
     "pickStart": "Choisissez votre point de départ",
-    "tag": "Solutions par secteur et besoin métier",
+    "tag": "Services par secteur et besoin métier",
     "title": "Commencez par ce qui vous pèse le plus. Ajoutez le reste quand vous êtes prêt.",
-    "lead": "Choisissez le problème auquel vous faites face. Pour chaque solution, vous verrez les modules à activer en premier, ce qu'il faut ajouter ensuite, jusqu'où elle s'étend sur la plateforme et l'annuaire complet des modules.",
+    "lead": "Choisissez le problème auquel vous faites face. Pour chaque service, vous verrez les modules à activer en premier, ce qu'il faut ajouter ensuite, jusqu'où il s'étend sur la plateforme et l'annuaire complet des modules.",
     "start": {
       "tag": "Par où commencer",
       "title": "Six points de départ",
@@ -1319,15 +1376,15 @@
     },
     "reach": {
       "tag": "Couverture",
-      "title": "Jusqu'où va chaque solution",
-      "lead": "Utilisation type sur les huit domaines de modules de la plateforme. Tout se trouve dans un seul espace de travail : vous pouvez donc étendre n'importe quelle solution plus tard.",
-      "caption": "Domaines de modules utilisés par chaque solution : essentiels, facultatifs ou peu courants",
-      "solution": "Solution",
+      "title": "Jusqu'où va chaque service",
+      "lead": "Utilisation type sur les huit domaines de modules de la plateforme. Tout se trouve dans un seul espace de travail : vous pouvez donc étendre n'importe quel service plus tard.",
+      "caption": "Domaines de modules utilisés par chaque service : essentiels, facultatifs ou peu courants",
+      "solution": "Service",
       "core": "Essentiel",
       "optional": "Facultatif",
       "notTypical": "Peu courant",
       "legendAria": "Légende",
-      "legendCore": "Essentiel pour la solution",
+      "legendCore": "Essentiel pour le service",
       "legendOptional": "Facultatif, à ajouter le moment venu",
       "legendNot": "Ne fait généralement pas partie de la solution"
     },
@@ -1339,12 +1396,12 @@
       "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les trois produits</link>."
     },
     "pages": {
-      "tag": "Pages de solutions",
+      "tag": "Pages de services",
       "title": "Une page dédiée à votre secteur ou à votre besoin",
       "lead": "À qui elle s'adresse, les défis, le flux qui y répond et les produits qui la soutiennent."
     },
     "workflow": {
-      "tag": "Un seul flux derrière chaque solution",
+      "tag": "Un seul flux derrière chaque service",
       "title": "Planifier, exécuter, contrôler, libérer",
       "lead": "Quel que soit le secteur, le travail passe par les mêmes quatre étapes et l'enregistrement se construit au fur et à mesure.",
       "modulesAria": "Modules : {title}"
@@ -1355,12 +1412,12 @@
       "lead": "Réponses du portail : intégration, Tally, GST, machines et tarifs."
     },
     "cta": {
-      "title": "Dites-nous le problème. Nous vous montrerons la solution.",
-      "text": "Une courte présentation avec un ingénieur systèmes de Senwell Group, centrée sur la solution adaptée à votre activité."
+      "title": "Dites-nous le problème. Nous vous montrerons le service.",
+      "text": "Une courte présentation avec un ingénieur systèmes de Senwell Group, centrée sur le service adapté à votre activité."
     }
   },
   "Scene": {
-    "description": "Aperçu animé : pour chaque solution, les modules à activer en premier, ce qu'il faut ajouter ensuite et combien des huit domaines de modules sont essentiels. Les mêmes informations figurent dans les sections ci-dessous.",
+    "description": "Aperçu animé : pour chaque service, les modules à activer en premier, ce qu'il faut ajouter ensuite et combien des huit domaines de modules sont essentiels. Les mêmes informations figurent dans les sections ci-dessous.",
     "whatHurts": "CE QUI PÈSE",
     "startWith": "COMMENCEZ PAR",
     "thenAdd": "PUIS AJOUTEZ",
@@ -1619,7 +1676,7 @@
         "copy": "Comptages, alarmes et arrêts arrivent des machines CNC via la connexion constructeur ou FOCAS, sans MES séparé."
       },
       "ai": {
-        "title": "Une IA sur notre propre LLM, avec validation",
+        "title": "Une IA propulsée par Google Gemini, avec validation",
         "copy": "Interrogez vos données en langage courant. Les agents proposent l'étape suivante, et rien ne change sans l'accord d'une personne habilitée."
       },
       "price": {
@@ -1678,7 +1735,7 @@
         },
         "ai": {
           "topic": "IA",
-          "synax": "Intégrée, sur notre propre LLM, avec validation",
+          "synax": "Intégrée, propulsée par Google Gemini, avec validation",
           "suite": "Variable selon l'édition, souvent un module en option"
         }
       }
@@ -1902,7 +1959,9 @@
         "i2": "Poste opérateur et connexion",
         "i3": "Calendrier d'ordonnancement des travaux",
         "i4": "Liste d'ordonnancement des travaux",
-        "i5": "Rapports d'exécution"
+        "i5": "Rapports d'exécution",
+        "i6": "Programmes CN",
+        "i7": "Surveillance en direct et TRS"
       },
       "g2": {
         "title": "Matière et approvisionnement",
@@ -1911,7 +1970,10 @@
         "i2": "Historique de la matière",
         "i3": "Gestion des sorties de stock",
         "i4": "Commande fournisseur et commande interne",
-        "i5": "Nomenclature"
+        "i5": "Nomenclature",
+        "i6": "Revue de contrat",
+        "i7": "Révisions et remplacements",
+        "i8": "Qualité fournisseur"
       },
       "g3": {
         "title": "Qualité et conformité",
@@ -1920,7 +1982,11 @@
         "i2": "Gestionnaire FAIR",
         "i3": "Tableau de bord d'étalonnage",
         "i4": "Traçabilité de la généalogie",
-        "i5": "Contrôles de libération avant expédition"
+        "i5": "Contrôles de libération avant expédition",
+        "i6": "Planification qualité et lots",
+        "i7": "Décision sur rebut",
+        "i8": "Chronologie de fiche suiveuse",
+        "i9": "Référentiel AS9100D"
       }
     },
     "hrms": {
@@ -1930,14 +1996,14 @@
         "title": "Cycle de vie de l'employé",
         "desc": "De l'embauche au départ, un dossier par personne.",
         "i1": "Dossiers des employés",
-        "i2": "Recrutement et entretiens",
+        "i2": "Entretiens et cooptation",
         "i3": "Départ",
-        "i4": "Libre-service employé"
+        "i4": "Conformité RH"
       },
       "g2": {
         "title": "Présence et paie",
         "desc": "Présence, congés et paie dans un seul flux, avec validations.",
-        "i1": "Présence, congés et télétravail",
+        "i1": "Présence et congés",
         "i2": "Validation de la présence et des heures supplémentaires",
         "i3": "Synchronisation des appareils biométriques",
         "i4": "Paie avec validations",
@@ -1948,8 +2014,8 @@
         "desc": "Planifiez le travail de la journée et voyez comment avancent les équipes.",
         "i1": "Gestion quotidienne du travail (DWM)",
         "i2": "Indicateurs par service",
-        "i3": "Gestion de la performance",
-        "i4": "Planificateur de budget"
+        "i3": "Évaluations de performance",
+        "i4": "Plafond de pauses"
       }
     },
     "staffing": {
@@ -1960,22 +2026,25 @@
         "desc": "Saisissez ce dont le client a besoin et qui peut y répondre.",
         "i1": "Exigences des clients",
         "i2": "Gestion des candidats",
-        "i3": "Entretiens"
+        "i3": "Entretiens",
+        "i4": "SOW"
       },
       "g2": {
         "title": "Offres et intégration",
         "desc": "Menez un candidat retenu jusqu'à son premier jour.",
         "i1": "Offres",
         "i2": "Intégration",
-        "i3": "Validations"
+        "i3": "Validations",
+        "i4": "Piste d'audit"
       },
       "g3": {
         "title": "Déploiements et performance",
         "desc": "Gardez la trace de qui est où, et de comment ils s'en sortent.",
         "i1": "Déploiements",
-        "i2": "Performance des ressources",
+        "i2": "Performance et risques",
         "i3": "Remplacements",
-        "i4": "Feuilles de temps et facturation des projets"
+        "i4": "Journaux et feuilles de temps",
+        "i5": "Factures et paiements"
       }
     },
     "it": {
@@ -2097,7 +2166,7 @@
     },
     "products": {
       "tag": "Fourni par",
-      "title": "Les produits derrière cette solution",
+      "title": "Les produits derrière ce service",
       "lead": "Commencez par le premier et ajoutez les autres quand vous êtes prêt.",
       "start": "Commencez ici",
       "explore": "Découvrir"
@@ -2123,7 +2192,7 @@
     },
     "hero": {
       "crumbHome": "Synax",
-      "crumbSolutions": "Solutions",
+      "crumbSolutions": "Services",
       "gatesAria": "Points de contrôle qualité",
       "flowAria": "Le flux",
       "stepsLine": "étapes, {title}",
@@ -2194,8 +2263,8 @@
     },
     "ai": {
       "tag": "IA intégrée",
-      "title": "L’IA sur notre propre LLM, dans {name}",
-      "lead": "L’IA de Synax n’est pas un produit à part. Elle fonctionne sur notre propre LLM, dans chaque produit Synax, sur vos propres données.",
+      "title": "L’IA propulsée par Google Gemini, dans {name}",
+      "lead": "L’IA de Synax n’est pas un produit à part. Elle est propulsée par Google Gemini et fonctionne dans chaque produit Synax, sur vos propres données.",
       "p1": "Posez vos questions sur vos données en langage courant",
       "p2": "Des agents repèrent les problèmes et proposent l’étape suivante",
       "p3": "Rien ne change tant qu’un approbateur habilité n’a pas dit oui",
@@ -2239,35 +2308,6 @@
         "p6": {
           "title": "Facture",
           "note": "IRN et e-way bill"
-        }
-      },
-      "chain": {
-        "tag": "De la machine à la facture",
-        "title": "Chaque document reprend le précédent",
-        "lead": "Toute pièce peut être remontée jusqu'à sa commande, son lot de matière, sa machine et son opérateur.",
-        "s1": {
-          "title": "Demande de prix et commande client",
-          "copy": "Chiffrez chaque ligne, conservez chaque révision et suivez la quantité ouverte de la commande pour toujours savoir ce qu'il reste à expédier."
-        },
-        "s2": {
-          "title": "Entrée portail et réception",
-          "copy": "La matière arrive sur une commande ou un challan client. La tolérance de réception est vérifiée et le contrôle est enregistré. La matière client est enregistrée avec sa plage d'identifiants matière et la référence de la ligne de commande."
-        },
-        "s3": {
-          "title": "Fiche de route",
-          "copy": "La fiche de route est lancée sur la nomenclature et la gamme d'opérations. La matière est réservée par unité RI : le même stock n'est donc pas promis à deux travaux."
-        },
-        "s4": {
-          "title": "Opérations confirmées par la machine",
-          "copy": "Démarrez un travail par numéro de fiche de route ou scan de code-barres. Les comptages de cycles de la machine sont proposés, l'opérateur les confirme avec un motif d'écart, et les validations sont enregistrées par étape."
-        },
-        "s5": {
-          "title": "Contrôle et COC",
-          "copy": "Contrôles à la réception et final, registre FAIR et certificat de conformité qui reprend l'historique d'usinage, y compris le TRS par travail."
-        },
-        "s6": {
-          "title": "Facture et expédition",
-          "copy": "L'emballage, la facture GST, l'IRN et l'e-way bill sont dans un seul flux. Les écritures comptables passent dans Tally."
         }
       },
       "material": {
@@ -2314,7 +2354,7 @@
         "lead": "Pilotez achats, stocks, production et expédition dans Synax. Les factures GST, l'IRN et les e-way bills viennent du même flux, et les écritures vont dans Tally : votre comptable ne change rien.",
         "inSynax": {
           "title": "Dans Synax",
-          "copy": "Achats, stocks, production, qualité, expédition et facture GST."
+          "copy": "Achats, magasin, production, qualité, expédition et facture GST, avec dettes fournisseurs, notes de débit et avoirs."
         },
         "inTally": {
           "title": "Dans Tally",
@@ -2336,7 +2376,7 @@
     "hrms": {
       "eyebrow": "Cycle de vie de l'employé, présence et paie",
       "subtitle": "Gestion des employés et administration des effectifs",
-      "lead": "Gérez les dossiers des employés, la présence, les congés et le télétravail, ainsi que la paie avec validations, dans le même espace de travail que les opérations. Les pointages et les validations d'heures supplémentaires se synchronisent depuis les appareils biométriques.",
+      "lead": "Gérez les dossiers des salariés, la présence, les congés, la validation des heures supplémentaires et la paie avec validations dans le même espace que les opérations. La présence peut venir directement des appareils biométriques.",
       "imgAlt": "Une équipe assise autour d'une longue table de réunion avec des ordinateurs portables",
       "monthTitle": "Un mois de présence",
       "sample": "Données d'exemple",
@@ -2349,16 +2389,16 @@
         "d6": "Sam",
         "d7": "Dim"
       },
-      "monthAria": "Exemple de mois de présence : jours de présence, de congé, de télétravail et d'heures supplémentaires",
+      "monthAria": "Exemple de mois de présence : présent, congé, jour férié et heures supplémentaires",
       "legendAria": "Légende",
       "legend": {
         "p": "Présent",
         "l": "Congé",
-        "w": "Télétravail",
+        "w": "Jour férié",
         "o": "Heures supplémentaires"
       },
       "pill": {
-        "a": "Synchro biométrique",
+        "a": "Présence biométrique",
         "b": "Validation des heures sup.",
         "c": "Paie avec validation"
       },
@@ -2369,27 +2409,27 @@
         "stage": "Étape {n}",
         "s1": {
           "title": "Recruter",
-          "copy": "Le recrutement et les entretiens se font au même endroit, et le candidat retenu passe directement dans un dossier d'employé."
+          "copy": "Entretiens, vivier de talents et cooptations au même endroit, chaque cooptation suivie de la candidature à l'arrivée."
         },
         "s2": {
-          "title": "Intégrer",
-          "copy": "Un dossier par personne dès le premier jour, avec un libre-service pour que chacun consulte et mette à jour ses propres informations."
+          "title": "Enregistrer",
+          "copy": "Une liste des salariés avec service, poste, date d'entrée, expérience et CTC, effectifs actifs et en intercontrat, et export Excel."
         },
         "s3": {
           "title": "Pointer",
-          "copy": "Présence, congés et télétravail dans un seul flux. Les appareils biométriques synchronisent les pointages, et les autorisations de pause sont gérées en parallèle."
+          "copy": "Un registre de présence quotidien signale les pointages manquants, les arrivées tardives et les départs anticipés. Les congés suivent vos propres règles et votre calendrier des jours fériés, et les pauses sont plafonnées pour l'atelier."
         },
         "s4": {
           "title": "Valider",
-          "copy": "La présence et les heures supplémentaires sont validées avant d'atteindre la paie : la paie part de données vérifiées."
+          "copy": "Les heures supplémentaires sont demandées et validées, avec qui et quand, et comparées à la productivité avant d'arriver en paie."
         },
         "s5": {
           "title": "Payer",
-          "copy": "La paie s'exécute avec validations, dans le même espace de travail que la présence et les opérations, avec une piste d'audit sur chaque écriture."
+          "copy": "La paie s'appuie sur des modèles de CTC avec validations. Elle ne s'ouvre qu'avec un code de vérification et se verrouille après 15 minutes d'inactivité."
         },
         "s6": {
           "title": "Évoluer et partir",
-          "copy": "Les indicateurs par service et la gestion de la performance montrent comment avancent les équipes, et le départ clôt le dossier de la personne."
+          "copy": "Cycles d'évaluation avec note et part variable, KPI par service, et départs avec validation RH, IT, administration et finance, solde de tout compte et entretien de sortie. Un tableau de bord de conformité montre ce qui reste en attente."
         }
       },
       "month": {
@@ -2397,10 +2437,10 @@
         "title": "À quoi ressemble un mois de paie dans Synax",
         "lead": "La présence, les congés et les heures supplémentaires sont validés d'abord : la paie part de données vérifiées.",
         "step": "Étape {n}",
-        "m1": "Les pointages biométriques se synchronisent",
-        "m2": "Congés et télétravail validés",
+        "m1": "Présence enregistrée, biométrique ou manuelle",
+        "m2": "Congés validés",
         "m3": "Heures supplémentaires validées",
-        "m4": "Paie exécutée avec validation",
+        "m4": "Paie validée et verrouillée",
         "m5": "Indicateurs par service examinés"
       },
       "plantOffice": {
@@ -2408,29 +2448,29 @@
         "title": "Utilisez-le seul, ou avec les opérations",
         "lead": "Le HRMS fonctionne seul, ou dans le même espace de travail que l'ERP de production et Travail et livraison : les données RH rejoignent la production et les projets.",
         "plantTitle": "Dans l'atelier",
-        "plantCopy": "Présence biométrique, validation des heures supplémentaires et gestion des autorisations de pause pour le personnel d'usine.",
+        "plantCopy": "Présence biométrique, alertes de pointage manquant et de retard, validation des heures supplémentaires et pauses plafonnées pour l'atelier.",
         "plantLink": "Voir la <link>page Effectifs d'usine</link>",
         "officeTitle": "Au bureau",
-        "officeCopy": "Gestion quotidienne du travail, planificateur de budget et performance des services pour les équipes.",
-        "officeNote": "Indicateurs par service et gestion de la performance"
+        "officeCopy": "Le tableau de travail quotidien, les cycles d'évaluation et les KPI par service pour les équipes de bureau.",
+        "officeNote": "Règles de congés, calendrier des jours fériés et paie pour les deux"
       },
       "related": {
         "precision": "La présence en usine rejoint la production.",
         "it": "Projets, feuilles de temps et facturation.",
         "staffing": "Candidats, offres et déploiements.",
-        "plant": "La page de solution pour les usines."
+        "plant": "La page de service pour les usines."
       },
       "faq": {
         "q1": "La présence se connecte-t-elle aux appareils biométriques ?",
-        "a1": "Oui. Les pointages et les validations d'heures supplémentaires se synchronisent depuis les appareils biométriques.",
-        "q2": "La paie est-elle validée avant d'être comptabilisée ?",
-        "a2": "La paie s'exécute avec validations, et une piste d'audit est conservée pour chaque écriture."
+        "a1": "Oui. La présence biométrique peut être activée pour votre organisation ; sinon, la présence est saisie dans le registre quotidien. Les heures supplémentaires sont ensuite validées dans Synax.",
+        "q2": "La paie est-elle validée avant d'être traitée ?",
+        "a2": "Oui. La paie passe par des validations, et son accès demande un code de vérification et se verrouille après 15 minutes d'inactivité."
       }
     },
     "staffing": {
       "eyebrow": "Candidats, entretiens et déploiements",
       "subtitle": "Recherchez, déployez et gérez les besoins en personnel de vos clients",
-      "lead": "Gérez les besoins clients et les candidats, menez les entretiens, les offres et l'intégration, et suivez les déploiements, les remplacements et la performance des ressources, avec des validations en cours de route.",
+      "lead": "Gérez les clients, leurs besoins et leurs SOW, faites passer les candidats par les entretiens, les offres et l'intégration, et suivez les affectations, les journaux de travail, les feuilles de temps, les factures et les paiements, avec performance et risques, remplacements et validations dans le même module.",
       "matchAria": "Une exigence mise en relation avec des candidats",
       "imgAlt": "Un recruteur prend des notes pendant qu'un candidat est assis en face de lui",
       "orbit": {
@@ -2449,22 +2489,22 @@
       "pipeline": {
         "tag": "Processus de recrutement",
         "title": "De l'exigence du client à la personne sur site",
-        "lead": "Chaque candidat reste lié à l'exigence qu'il comble.",
+        "lead": "Besoin, candidats, entretiens, offres, intégration et affectation sont dans un seul module.",
         "s1": {
-          "title": "Exigence du client",
-          "copy": "Saisissez ce dont le client a besoin : le poste, les compétences et le nombre de personnes."
+          "title": "Client et besoin",
+          "copy": "Le client et son besoin : le poste, les compétences et le nombre de personnes, avec le SOW à côté."
         },
         "s2": {
           "title": "Candidats",
-          "copy": "Gérez les personnes qui peuvent y répondre, chaque candidat étant lié à l'exigence concernée."
+          "copy": "Les personnes qui peuvent y répondre, dans le même module que le besoin."
         },
         "s3": {
           "title": "Entretiens",
-          "copy": "Planifiez les tours d'entretien et conservez les retours rattachés au candidat et à l'exigence."
+          "copy": "Les entretiens de chaque candidat, à côté du besoin concerné."
         },
         "s4": {
           "title": "Offre",
-          "copy": "Préparez l'offre et faites-la valider avant son envoi."
+          "copy": "Les offres pour les candidats retenus, avec les validations dans le même module."
         },
         "s5": {
           "title": "Intégration",
@@ -2480,26 +2520,30 @@
         "title": "Gardez le placement en bonne santé",
         "lead": "Placer une personne n'est que le début. Ces modules couvrent la suite.",
         "a1": {
-          "title": "Performance des ressources",
-          "copy": "Voyez comment chaque personne déployée se situe par rapport aux attentes du client."
+          "title": "Performance et risques",
+          "copy": "Voyez où en est chaque affectation, et où sont les risques."
         },
         "a2": {
           "title": "Remplacements",
-          "copy": "Remplacez une ressource et conservez l'historique de l'exigence, au lieu de repartir de zéro."
+          "copy": "Lancez et suivez les remplacements, avec validations."
         },
         "a3": {
-          "title": "Feuilles de temps et facturation des projets",
-          "copy": "Enregistrez les heures effectuées et facturez-les au client."
+          "title": "Journaux, feuilles de temps et factures",
+          "copy": "Saisissez journaux de travail et feuilles de temps, puis émettez les factures et suivez les paiements, dans le même module."
+        },
+        "a4": {
+          "title": "Tableau de bord, rapports et piste d'audit",
+          "copy": "Un tableau de bord et des rapports, avec une piste d'audit de qui a modifié quoi."
         }
       },
       "sides": {
         "tag": "Deux côtés, un seul enregistrement",
-        "title": "Rien n'avance sans la bonne validation",
-        "lead": "Les offres, l'intégration et les déploiements passent par des validations, et l'historique reste attaché à l'enregistrement.",
+        "title": "Validations et piste d'audit",
+        "lead": "Les validations et la piste d'audit sont dans le même module, si bien que les accords et les modifications restent tracés.",
         "customerTitle": "Côté client",
-        "customerCopy": "L'exigence, les retours d'entretien et l'état du déploiement au même endroit.",
+        "customerCopy": "Les clients, leurs besoins et leurs SOW, et les affectations correspondantes.",
         "candidateTitle": "Côté candidat",
-        "candidateCopy": "Le profil, les entretiens, l'offre et les étapes d'intégration."
+        "candidateCopy": "Les candidats, leurs entretiens, offres et intégration."
       },
       "related": {
         "hrms": "Dossiers des employés, présence et paie.",
@@ -2511,7 +2555,7 @@
         "q1": "Le recrutement est-il un système distinct ?",
         "a1": "Non. Il fonctionne dans le même espace de travail que le HRMS et Travail et livraison : les personnes, les projets et les validations sont partagés.",
         "q2": "Les feuilles de temps sont-elles facturées au client ?",
-        "a2": "Les feuilles de temps et la facturation des projets font partie de Recrutement et gestion des ressources."
+        "a2": "Oui. Les journaux de travail et les feuilles de temps sont à côté des factures et des paiements dans Staffing et gestion des ressources."
       }
     },
     "it": {
@@ -2960,7 +3004,7 @@
     "text": "L'adresse comporte peut-être une faute de frappe, ou la page a été déplacée. Ces pages sont un bon point de départ.",
     "home": "Retour à l'accueil",
     "products": "Produits",
-    "solutions": "Solutions",
+    "solutions": "Services",
     "why": "Pourquoi Synax",
     "security": "Sécurité et confiance"
   },
@@ -2988,12 +3032,12 @@
     },
     "reply": {
       "demo": "Avec plaisir. C'est une courte présentation avec un ingénieur systèmes du groupe Senwell, sur vos propres pièces, personnes et process.",
-      "products": "Synax réunit trois produits dans un seul espace de travail. L'ERP de production couvre des commandes clients à la facture GST pour les composants de précision et la fabrication de caoutchouc, le HRMS couvre la présence et la paie, et le recrutement et la gestion des ressources couvre les besoins clients jusqu'au déploiement. L'IA sur notre propre LLM est intégrée aux trois. Dites-moi ce que vous faites et je vous orienterai vers le bon.",
+      "products": "Synax réunit trois produits dans un seul espace de travail. L'ERP de production couvre des commandes clients à la facture GST pour les composants de précision et la fabrication de caoutchouc, le HRMS couvre la présence et la paie, et le recrutement et la gestion des ressources couvre les besoins clients jusqu'au déploiement. L'IA propulsée par Google Gemini est intégrée aux trois. Dites-moi ce que vous faites et je vous orienterai vers le bon.",
       "pricing": "Synax est gratuit pour les petits industriels (PME de moins de 50 salariés). Pour les équipes plus grandes, l'offre dépend des modules et des utilisateurs : l'équipe vous communiquera les détails.",
       "tally": "Inutile de déplacer votre comptabilité. Pilotez les opérations dans Synax et gardez vos livres dans Tally : la passerelle Tally transmet les écritures.",
       "gst": "Les factures GST, l'IRN et les e-way bills viennent du même flux que la production et l'expédition, via votre fournisseur GST suvidha.",
       "machines": "Les machines CNC peuvent se connecter via la connexion du constructeur ou FOCAS ouvert. Les machines qui ne peuvent pas se connecter fonctionnent quand même : les opérateurs confirment les comptages sur l'écran de l'atelier.",
-      "hr": "Le HRMS couvre les dossiers des employés, la présence, les congés et le télétravail, ainsi que la paie avec validations. Les pointages et les validations d'heures supplémentaires se synchronisent depuis les appareils biométriques.",
+      "hr": "Le module RH couvre les dossiers des salariés, les entretiens et la cooptation, la présence et les congés, la validation des heures supplémentaires, la paie avec validations, les évaluations et les départs. La présence peut venir directement des appareils biométriques.",
       "security": "Chaque entreprise fonctionne dans son propre espace, les mouvements de stock et changements de statut sont vérifiés sur le serveur, et un historique d'audit est conservé. Les détails sont sur la page Sécurité et confiance.",
       "person": "Pas le temps d'attendre une réponse ? Laissez votre adresse e-mail et nous vous recontacterons dès que possible.",
       "fallback": "Merci pour votre message. Je suis un assistant automatique : je le transmets à l'équipe. Laissez votre adresse e-mail et quelqu'un vous répondra."

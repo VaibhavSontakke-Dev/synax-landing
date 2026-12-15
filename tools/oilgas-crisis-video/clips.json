@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "qa": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "cust": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.02, "pitch": 0.95 },
+    "store": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 },
+    "test": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "disp": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "qa", "lines": [{ "text": "Sir, the refinery has stopped installing our valves. The heat number does not match the certificate!", "pause": 0 }], "speed": 1.12 },
+    { "who": "qa", "lines": [{ "text": "The valve body is stamped H forty-four seventy-one. Our certificate says H forty-four seventeen.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Your twelve valves are on our pipe rack, and the unit restarts at six tomorrow.", "pause": 0.25 }, { "text": "Prove the material and the tests by ten tonight, or we reject the whole lot.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get stores, the test bay and dispatch here. Now!", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "The heat numbers were copied from the mill certificates by hand, sir. Two bars came in the same day.", "pause": 0 }] },
+    { "who": "test", "lines": [{ "text": "Valve seven failed the pressure test on Tuesday. We reworked it and tested again. It is all in an email.", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "And the inspection reports are in three spreadsheets. Not one of them is on the route card.", "pause": 0 }] },
+    { "who": "disp", "lines": [{ "text": "The certificate was typed after packing. I copied the heat number from the last job.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Stores, the test bay, quality, dispatch. Four records.", "pause": 0.35 }, { "text": "And not one of them proves what we shipped!", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "Sir, it is eight o'clock. Two hours left!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Last month, a heat number was copied by hand from the mill certificate.", "pause": 0.3 }, { "text": "A failed pressure test was settled by email.", "pause": 0.35 }, { "text": "The inspection results stayed in spreadsheets.", "pause": 0.35 }, { "text": "And the certificate was typed after the valves were packed.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The valves were good. The record could not prove it.", "pause": 0.7 }, { "text": "Synax ERP keeps every material, every test and every certificate on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Material is received with its gate entry and GRN, and every bar keeps its Material ID, from the store to the finished part.", "pause": 0.35 }, { "text": "The job runs on a route card, and machines propose the counts for the operator to confirm.", "pause": 0.35 }, { "text": "Receiving, stage and final inspection are recorded on the job, and the part is held until they are.", "pause": 0.3 }, { "text": "A failed check raises an NCR, with its corrective and preventive action.", "pause": 0.3 }, { "text": "And the certificate of conformance is issued from the record, before the GST invoice and the e-way bill.", "pause": 0 }] },
+    { "who": "qa", "lines": [{ "text": "All twelve valves traced, sir. Heat forty-four seventy-one, every test passed, and valve seven's NCR is closed.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Send the corrected certificate to the refinery now!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same night, with Synax.", "pause": 0.3 }, { "text": "The valves were installed, and the unit restarted on time.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop proving it after shipping. Start proving it as you work.", "pause": 0.5 }, { "text": "Synax ERP for oil, gas and energy. From the material to the certificate, on one record.", "pause": 0 }] }
+  ]
+}

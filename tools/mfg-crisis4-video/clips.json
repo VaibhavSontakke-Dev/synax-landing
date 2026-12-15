@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "qm": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 },
+    "me": { "recipe": "hm_psi", "accent": "standard", "speed": 1.08 },
+    "op": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "aud": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.02, "pitch": 0.95, "phone": true },
+    "aud2": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.02, "pitch": 0.95 }
+  },
+  "clips": [
+    { "who": "qm", "lines": [{ "text": "Sir, the customer rejected last night's batch.", "pause": 0.2 }, { "text": "Forty pieces are oversize!", "pause": 0 }], "speed": 1.12 },
+    { "who": "op", "lines": [{ "text": "I ran them on machine two. It gave an alarm, but it kept running.", "pause": 0 }] },
+    { "who": "aud", "lines": [{ "text": "We will be there at eleven.", "pause": 0.25 }, { "text": "Show me the lot, the machine and the gauge.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get quality, maintenance and the shop floor here. We need every record!", "pause": 0 }] },
+    { "who": "me", "lines": [{ "text": "My log book says machine two was serviced last month. Nothing about an alarm.", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "And the gauge's calibration was due two weeks ago. Nobody noticed.", "pause": 0 }] },
+    { "who": "op", "lines": [{ "text": "The alarm is written in my notebook, sir. Nobody asked for it.", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "And I cannot trace this batch back to its material lot.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "The lot, the machine, the alarm, the gauge, the action. Five questions.", "pause": 0.35 }, { "text": "And no one record that answers them!", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "Sir, the auditor is at the gate!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Last Thursday, on the night shift, machine two raised a spindle alarm.", "pause": 0.3 }, { "text": "It was written in a notebook, and the machine kept running.", "pause": 0.35 }, { "text": "The gauge was past its calibration date.", "pause": 0.35 }, { "text": "And the batch was shipped.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The problem was found. The evidence was lost.", "pause": 0.7 }, { "text": "Synax ERP keeps every part, every machine and every check on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Quality genealogy traces each part to its route card, machine, operator and material lot.", "pause": 0.35 }, { "text": "Live monitoring records every alarm and every stop, with a shift OEE report.", "pause": 0.35 }, { "text": "Maintenance orders are raised and tracked, with each machine's history.", "pause": 0.3 }, { "text": "Calibration keeps every gauge and its due date in view.", "pause": 0.3 }, { "text": "NCR, CAPA and customer complaints sit together, with PPAP and FAIR on file.", "pause": 0.35 }, { "text": "And a quality dispatch release, then the gate exit, close every order.", "pause": 0 }] },
+    { "who": "aud2", "lines": [{ "text": "The trace is complete. We accept the corrective action.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Send the replacement batch!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same audit, with Synax.", "pause": 0.3 }, { "text": "Every question answered, from one record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop searching for evidence. Start showing it.", "pause": 0.5 }, { "text": "Synax ERP. Every part, every machine, every check, on one record.", "pause": 0 }] }
+  ]
+}

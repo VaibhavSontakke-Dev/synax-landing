@@ -10,7 +10,7 @@
     "homeAria": "Synax by Senwell — Startseite",
     "overview": "Überblick",
     "products": "Produkte ({count})",
-    "solutions": "Lösungen",
+    "solutions": "Leistungen",
     "whySynax": "Warum Synax",
     "security": "Sicherheit & Vertrauen",
     "scheduleDemo": "Demo vereinbaren",
@@ -18,14 +18,14 @@
     "coreProducts": "Zentrale Geschäftsprodukte",
     "addOnProducts": "Eigenständige Produkte & Erweiterungen",
     "compareProducts": "Alle Produkte vergleichen",
-    "seeSolutions": "Alle Lösungen ansehen",
+    "seeSolutions": "Alle Leistungen ansehen",
     "manufacturingGroup": "Fertigung",
     "peopleGroup": "Personal & Workforce",
     "erpSupports": "Entwickelt für",
     "precisionComponents": "Fertigung von Präzisionskomponenten",
     "rubberManufacturing": "Gummifertigung",
     "aiFeatureTitle": "KI in jedem Produkt",
-    "aiFeatureText": "Mit unserem eigenen LLM – in Fertigungs-ERP, HRMS und Staffing"
+    "aiFeatureText": "Angetrieben von Google Gemini – in Fertigungs-ERP, HRMS und Staffing"
   },
   "Buttons": {
     "scheduleDemo": "Demo vereinbaren",
@@ -46,8 +46,6 @@
   "Footer": {
     "intro": "Synax ist eine einheitliche Unternehmenssoftware von <link>Senwell Group</link>: Fertigung, Arbeits- und Lieferverwaltung, HR, Personalvermittlung, Shop-Floor-Überwachung und KI in einer vernetzten, auditfähigen Plattform.",
     "complianceHeading": "Compliance-Ausrichtung",
-    "ctaTitle": "Erleben Sie Synax in Ihrem eigenen Betrieb",
-    "ctaBody": "Eine 30-minütige Vorführung mit Ihren Produkten, Mitarbeitenden und Werken.",
     "tagline": "Eine Plattform für jeden Betriebsablauf.",
     "introShort": "Fertigung, Projektabwicklung, Personal und KI in einem vernetzten, prüfungssicheren System, von der Senwell Group.",
     "industries": "Branchen",
@@ -63,8 +61,8 @@
     "productsAria": "Synax-Produkte",
     "products": "Produkte",
     "platform": "Plattform",
-    "solutions": "Lösungen",
-    "allSolutions": "Alle Lösungen",
+    "solutions": "Leistungen",
+    "allSolutions": "Alle Leistungen",
     "companyAria": "Unternehmen",
     "aboutSenwell": "Über Senwell",
     "contactSales": "Vertrieb kontaktieren",
@@ -236,7 +234,7 @@
   "Carousel": {
     "tag": "Marktreife Plattformen",
     "title": "Drei vernetzte Produkte, mit integrierter KI",
-    "lead": "Fertigungs-ERP für Präzisionskomponenten und Gummifertigung, dazu HRMS sowie Personalvermittlung & Ressourcenmanagement. KI auf unserem eigenen LLM arbeitet in allen drei.",
+    "lead": "Fertigungs-ERP für Präzisionskomponenten und Gummifertigung, dazu HRMS sowie Personalvermittlung & Ressourcenmanagement. KI auf Basis von Google Gemini arbeitet in allen drei.",
     "jumpAria": "Zu einem Produkt springen",
     "position": "{current} von {total}",
     "progressAria": "Position im Produktkarussell",
@@ -490,7 +488,7 @@
     },
     "clock": {
       "title": "Biometrische Anwesenheit & Pausenscheine pro Schicht",
-      "synax": "Anwesenheitsdaten und Überstundenfreigaben werden von biometrischen Geräten synchronisiert",
+      "synax": "Anwesenheit kommt von biometrischen Geräten; Überstunden werden in Synax freigegeben",
       "legacy": "Separates HCM-Modul mit Synchronisationsverzögerungen",
       "point": "Isolierte Stechkarten / Stempeln für Kollegen"
     },
@@ -613,11 +611,11 @@
       "tag": "AS9100D-QMS-Kontrollen",
       "description": "Entwickelt für Zulieferer der Luft- und Raumfahrt und Verteidigung, die kundenbeigestelltes Material zerspanen.",
       "challenge": "Auditnachweise, die nach dem Versand des Teils von Hand zusammengestellt werden, Erstmusterberichte und Zertifikate in getrennten Dateien und Kundenmaterial, das sich nur schwer einem gelieferten Teil zuordnen lässt.",
-      "solution": "AS9100D-QMS-Kontrollen an kritischen Prüfpunkten des Ablaufs, FAIR-Register und Konformitätszertifikat im selben Ablauf, Materialrückverfolgung vom Eingang bis zum Versand und rollenbasierter Zugriff auf Zeichnungen und Aufzeichnungen.",
+      "solution": "Vertragsprüfung vor Annahme der Bestellung, Teilerevisionen und Ersetzungen, AS9100D-QMS-Kontrollen an kritischen Prüfpunkten, ein FAIR-Register, Kalibrierung und Lieferantenqualität, NCR und CAPA, Material-Genealogie vom Eingang bis zum Versand und das Konformitätszertifikat mit Qualitätsfreigabe zum Versand.",
       "c1": "FAIR-Register & Erstmusteraufzeichnungen",
-      "c2": "Konformitätszertifikat mit der Fertigungsaufzeichnung",
+      "c2": "Vertragsprüfung & Teilerevisionen",
       "c3": "Prüfung des Materialeingangs & Rückverfolgung",
-      "c4": "NCR- / CAPA-Qualitätsfreigaben",
+      "c4": "NCR / CAPA, Kalibrierung & Versandfreigabe",
       "chip": "Luftfahrt"
     },
     "energy": {
@@ -676,16 +674,16 @@
     },
     "rubber": {
       "title": "Gummi- & Polymerformung",
-      "short": "Lohnfertigung, Chargen & Prüfung",
+      "short": "Mischungen, Mischen & Rückverfolgung",
       "footer": "Gummiformung",
       "tag": "Formteile",
-      "description": "Für Hersteller von Dichtungen, Schläuchen und anderen Gummi- und Polymerteilen, die nach Kundenbestellungen und oft mit kundenbeigestelltem Material arbeiten.",
-      "challenge": "Kundenbestellungen, per Challan erhaltenes Material, Produktionschargen, Ausschuss und Versand werden in getrennten Registern geführt, sodass Materialbilanzen und Lohnfertigungsrückgaben jede Periode von Hand neu erstellt werden.",
-      "solution": "Derselbe Fertigungs-ERP-Ablauf: Kundenbestellungen und Challans, eine Laufkarte je Auftrag, Wareneingangs- und Endprüfung, dem Auftrag zugeordneter Ausschuss und ITC-04-Lohnfertigungsaufzeichnungen mit GST-Versand.",
-      "c1": "Kundenbestellungen, Challans & Material-IDs",
-      "c2": "Laufkarten & Produktionsverfolgung",
-      "c3": "Wareneingangs- & Endprüfung",
-      "c4": "ITC-04-Lohnfertigungsaufzeichnungen & GST-Versand",
+      "description": "Former und Extrudeure von Dichtungen, Flachdichtungen, Schläuchen und anderen Gummi- und Polymerteilen, auch mit eigener Mischerei, die nach Kundenbestellungen und oft mit beigestelltem Material arbeiten.",
+      "challenge": "Mischgewichte werden von Hand notiert, Kundenbestellungen, Lieferscheine, Fertigungslose und Ausschuss liegen in getrennten Registern, und Materialsalden und Lohnarbeitsrückläufe werden jede Periode neu aufgebaut.",
+      "solution": "Versionierte Mischungsrezepturen, an der Live-Waage innerhalb der Toleranz gewogene Mischaufträge, Laborfreigabe des Mischloses, Formen und Vulkanisationsrezepte, Laufkarten mit Form- und Nachheizprotokoll, Prüfung, Rückverfolgung vom Teil zum Mischlos und ITC-04-Lohnarbeitsdaten mit GST-Versand.",
+      "c1": "Mischungsrezepturen & Zutaten",
+      "c2": "Mischen & Wiegen an der Live-Waage",
+      "c3": "Formen, Vulkanisationsrezepte & Laufkarten",
+      "c4": "Rückverfolgung Teil–Mischlos & ITC-04",
       "chip": "Gummi"
     },
     "workforce": {
@@ -694,10 +692,10 @@
       "tag": "Personal & HCM",
       "description": "Entwickelt für hochausgelastete Industriewerke, Fertigungsunternehmen mit mehreren Standorten und Engineering-Teams im Schichtbetrieb.",
       "challenge": "Stempeln für Kollegen, nicht erfasste Pausenscheine, durch die laufende Bearbeitungslinien unbeaufsichtigt bleiben, und tagelange manuelle Lohnberechnungen mit komplexen Schichtzuschlägen und Steuerfehlern.",
-      "solution": "Anwesenheit, Urlaub und Homeoffice mit Überstundenfreigaben, Synchronisation biometrischer Geräte, Lohnabrechnung mit Freigaben und Abteilungskennzahlen im selben Arbeitsbereich wie der Betrieb.",
+      "solution": "Anwesenheit mit Markierungen für fehlende Stempelungen und spätes Kommen, biometrische Anwesenheit, Urlaubsregeln und Feiertagskalender, Überstundenfreigabe, Gehaltsabrechnung mit Freigaben und Abteilungs-KPIs, im selben Arbeitsbereich wie der Betrieb.",
       "c1": "Mitarbeiterdaten & Lebenszyklus",
-      "c2": "Anwesenheit, Urlaub & Homeoffice",
-      "c3": "Biometrische Anwesenheitssynchronisation & Überstundenfreigaben",
+      "c2": "Anwesenheit, Urlaub & Feiertage",
+      "c3": "Biometrische Anwesenheit & Überstundenfreigabe",
       "c4": "Lohnabrechnung mit Freigaben",
       "chip": "Personal"
     },
@@ -710,7 +708,7 @@
       "solution": "Kundenanforderungen, Kandidaten, Interviews, Angebote und Onboarding in einem Ablauf, mit Einsätzen, Ersatz und Freigaben je Anforderung.",
       "c1": "Kundenanforderungen & Kandidatenverwaltung",
       "c2": "Interviews, Angebote & Onboarding",
-      "c3": "Einsätze & Ressourcenleistung",
+      "c3": "Einsätze, Leistung & Risiko",
       "c4": "Ersatz & Freigaben",
       "chip": "Vermittlung"
     }
@@ -719,26 +717,26 @@
     "tag": "Branchen & Herausforderungen",
     "title": "Gemacht für Ihre Branche, Ihre Prozesse und Ihre Mitarbeitenden",
     "lead": "Wählen Sie den Markt, den Sie bedienen, Ihre Fertigungsweise oder das Problem, das Sie lösen müssen. Jeder Eintrag zeigt die Herausforderung, wie Synax sie angeht und welche Produkte beteiligt sind.",
-    "viewBy": "Lösungen anzeigen nach",
+    "viewBy": "Leistungen anzeigen nach",
     "poweredBy": "Angetrieben von <b>{name}</b>",
     "challengeTitle": "Die geschäftliche Herausforderung",
     "solveTitle": "Wie Synax es löst",
     "capabilities": "Zentrale Funktionen",
     "worksWith": "Funktioniert mit",
-    "explore": "Diese Lösung entdecken",
+    "explore": "Diese Leistung entdecken",
     "notListed": "Ihre Branche ist nicht dabei?",
-    "seeAll": "Alle Lösungen im Detail ansehen"
+    "seeAll": "Alle Leistungen im Detail ansehen"
   },
   "Meta": {
     "products": {
       "title": "Produkte | Synax by Senwell",
-      "description": "Drei Synax-Produkte: Fertigungs-ERP (Präzisionskomponenten und Gummifertigung), HRMS sowie Personalvermittlung & Ressourcenmanagement, jeweils mit integrierter KI auf unserem eigenen LLM."
+      "description": "Drei Synax-Produkte: Fertigungs-ERP (Präzisionskomponenten und Gummifertigung), HRMS sowie Personalvermittlung & Ressourcenmanagement, jeweils mit integrierter KI auf Basis von Google Gemini."
     },
     "solutions": {
-      "title": "Lösungen nach Branche & Geschäftsbedarf | Synax by Senwell",
-      "description": "Beginnen Sie mit dem, was am meisten schmerzt, und ergänzen Sie den Rest, wenn Sie bereit sind: wo Sie in Luft- und Raumfahrt und Verteidigung, Öl, Gas und Energie, Industriemaschinen, IT-Services, Präzisionsbearbeitung, Gummiformung, Werkspersonal und Personalvermittlung anfangen, wie weit jede Lösung reicht und das vollständige Modulverzeichnis.",
-      "ogTitle": "Lösungen nach Branche & Geschäftsbedarf | Synax",
-      "ogDescription": "Wo Sie bei jeder Lösung anfangen, was als Nächstes kommt, und das Modulverzeichnis."
+      "title": "Leistungen nach Branche & Geschäftsbedarf | Synax by Senwell",
+      "description": "Beginnen Sie mit dem, was am meisten schmerzt, und ergänzen Sie den Rest, wenn Sie bereit sind: wo Sie in Luft- und Raumfahrt und Verteidigung, Öl, Gas und Energie, Industriemaschinen, IT-Services, Präzisionsbearbeitung, Gummiformung, Werkspersonal und Personalvermittlung anfangen, wie weit jede Leistung reicht und das vollständige Modulverzeichnis.",
+      "ogTitle": "Leistungen nach Branche & Geschäftsbedarf | Synax",
+      "ogDescription": "Wo Sie bei jeder Leistung anfangen, was als Nächstes kommt, und das Modulverzeichnis."
     },
     "why": {
       "title": "Warum Synax | Synax by Senwell",
@@ -828,7 +826,40 @@
     "attendance-ot-approval": "Freigabe von Anwesenheit & Überstunden",
     "performance-management": "Leistungsmanagement",
     "offboarding": "Offboarding",
-    "budget-planner": "Budgetplaner"
+    "budget-planner": "Budgetplaner",
+    "interviews-talent-pool": "Interviews & Talentpool",
+    "employee-referrals": "Mitarbeiterempfehlungen",
+    "attendance-leave": "Anwesenheit & Urlaub",
+    "ctc-templates": "CTC-Vorlagen",
+    "performance-reviews": "Leistungsbeurteilungen",
+    "hrms-compliance": "HRMS-Compliance",
+    "interviews-referrals": "Interviews & Empfehlungen",
+    "break-pass-limits": "Pausenausweis-Limits",
+    "contract-review": "Vertragsprüfung",
+    "mrp-run": "MRP-Lauf",
+    "weighing-station": "Wiegestation",
+    "customer-returns-credit-notes": "Kundenrücksendungen & Gutschriften",
+    "master-price-card": "Preiskarte",
+    "tool-inventory": "Werkzeugbestand",
+    "load-chart-schedules": "Belegungsplan & Terminpläne",
+    "downtime-alarms-shift-oee": "Stillstände, Alarme & Schicht-OEE",
+    "maintenance-nc-programs": "Wartung & NC-Programme",
+    "ppap": "PPAP",
+    "calibration": "Kalibrierung",
+    "quality-genealogy": "Qualitäts-Genealogie",
+    "dispatch-release-gate-exit": "Versandfreigabe & Werkstor-Ausfahrt",
+    "vendor-payables-debit-notes": "Lieferantenverbindlichkeiten & Belastungen",
+    "ingredients-formulas": "Zutaten & Rezepturen",
+    "mixing-weighing": "Mischen & Wiegen",
+    "compound-lab-release": "Laborfreigabe der Mischung",
+    "moulds-cure-recipes": "Formen & Vulkanisationsrezepte",
+    "rubber-process-log": "Form- & Nachheizprotokoll",
+    "quality-planning": "Qualitätsplanung",
+    "rubber-traceability": "Gummi-Rückverfolgung",
+    "part-revisions-supersessions": "Teilerevisionen & Ersetzungen",
+    "item-part-approvals": "Artikel- & Teilefreigaben",
+    "supplier-quality": "Lieferantenqualität",
+    "nc-programs": "NC-Programme"
   },
   "Workflow": {
     "plan": {
@@ -907,21 +938,21 @@
   "Industries": {
     "aerospace-defence": {
       "name": "Luft- und Raumfahrt & Verteidigung",
-      "menu": "AS9100D-QMS-Kontrollen, FAIR-Register & COC",
+      "menu": "AS9100D-Kontrollen, FAIR, Revisionen & COC",
       "tag": "Luft- und Raumfahrt & Verteidigung",
       "titleHead": "ERP für ",
       "titleTail": "Zulieferer der Luft- und Raumfahrt und Verteidigung",
-      "lead": "Entwickelt für Zulieferer der Luft- und Raumfahrt, Verteidigung und Automobilindustrie, die kundenbeigestelltes Material zerspanen: AS9100D-QMS-Kontrollen an den Qualitätsprüfpunkten, FAIR-Register und Konformitätszertifikate im selben Ablauf und ein Nachweis hinter jedem Teil.",
+      "lead": "Für Zulieferer aus Luft- und Raumfahrt, Verteidigung und Automobil, die beigestelltes Material bearbeiten: Vertragsprüfung vor Annahme der Bestellung, die gültige Zeichnungsrevision in einem Datensatz, ein FAIR-Register, Kalibrierung, NCR und CAPA und ein Konformitätszertifikat, freigegeben gegen einen vollständigen Nachweis hinter jedem Teil.",
       "whoFor": "Zulieferer der Luft- und Raumfahrt, Verteidigung und Automobilindustrie, die kundenbeigestelltes Material zerspanen.",
       "seoTitle": "ERP für Luft- und Raumfahrt & Verteidigung",
-      "seoDescription": "AS9100D-QMS-Kontrollen an den Prüfpunkten des Ablaufs, FAIR-Register, Konformitätszertifikate und Rückverfolgbarkeit für Zulieferer der Luft- und Raumfahrt, Verteidigung und Automobilindustrie.",
+      "seoDescription": "Vertragsprüfung, Teilerevisionen und Ersetzungen, FAIR-Register, Kalibrierung, NCR, CAPA, Lieferantenqualität, Genealogie, Konformitätszertifikate und Versandfreigabe für Zulieferer aus Luft- und Raumfahrt, Verteidigung und Automobil.",
       "ch1": {
         "title": "Auditnachweise, die nachträglich neu erstellt werden",
         "text": "Aufzeichnungen werden erst nach dem Versand des Teils von Hand zusammengestellt, sodass jedes Audit Wochen an Nacharbeit kostet."
       },
       "ch2": {
-        "title": "Papiere, getrennt vom Auftrag",
-        "text": "Erstmusterberichte, Zertifikate und Prüfaufzeichnungen liegen in getrennten Dateien, fern vom Auftrag, der sie erzeugt hat."
+        "title": "Die falsche Revision in der Fertigung",
+        "text": "Eine Zeichnungsänderung erreicht die Konstruktion per E-Mail, während Laufzettel und Programm in der Fertigung auf der alten Revision bleiben."
       },
       "ch3": {
         "title": "Kundenmaterial, das schwer zu verfolgen ist",
@@ -931,9 +962,35 @@
         "title": "Prüfungen, die vom Gedächtnis abhängen",
         "text": "Wenn eine Prüfung übersprungen werden kann, fehlt der Nachweis an dem Tag, an dem ein Auditor danach fragt."
       },
-      "flowTitle": "Planen, ausführen, prüfen, freigeben",
-      "flowLead": "Halten Sie das Teil am Prüfpunkt zurück, bis die Prüfung erfasst ist, und geben Sie es dann anhand eines vollständigen Datensatzes frei.",
-      "heroAlt": "Ein Businessjet, ein Kampfflugzeug und ein unbemanntes Luftfahrzeug im Flug"
+      "flowTitle": "Vom Vertrag zur Freigabe",
+      "flowLead": "Jeder Schritt erfasst seinen Nachweis während der Arbeit, sodass das Teil gegen einen vollständigen Nachweis freigegeben wird.",
+      "heroAlt": "Ein Businessjet, ein Kampfflugzeug und ein unbemanntes Luftfahrzeug im Flug",
+      "flow": {
+        "f1": {
+          "title": "Vertrag & Anforderungen",
+          "copy": "Die Vertragsprüfung kontrolliert Kundenanforderungen, Zeichnungsrevision und Sonderbedingungen, bevor die Bestellung angenommen wird."
+        },
+        "f2": {
+          "title": "Revisionen & Freigaben",
+          "copy": "Teilerevisionen und Ersetzungen zeigen, welche Zeichnung gilt, und neue Teile und Materialien werden vor dem Einsatz freigegeben."
+        },
+        "f3": {
+          "title": "Material & Lieferanten",
+          "copy": "Kundenmaterial wird nach Lieferschein und Material-ID verfolgt, die Annahmetoleranz am Tor geprüft, und die Lieferantenqualität ist dokumentiert."
+        },
+        "f4": {
+          "title": "Laufkarte & Bearbeitung",
+          "copy": "Die Laufkarte trägt den Auftrag, mit Abnahmen je Stufe, NC-Programmen im selben System und von der Maschine bestätigten Stückzahlen."
+        },
+        "f5": {
+          "title": "Prüfung & FAIR",
+          "copy": "Qualitätsplanung und Prüflose, das FAIR-Register, Kalibrierung der Messmittel sowie NCR, Ausschussentscheid und CAPA, wenn eine Prüfung scheitert."
+        },
+        "f6": {
+          "title": "Freigabe & Rückverfolgung",
+          "copy": "Endprüfung und Konformitätszertifikat, die Qualitätsfreigabe zum Versand und die Qualitäts-Genealogie mit Laufzettel-Zeitachse für das spätere Audit."
+        }
+      }
     },
     "oil-gas-energy": {
       "name": "Öl, Gas & Energie",
@@ -1126,7 +1183,7 @@
       "tag": "Personal & HCM",
       "titleHead": "HRMS für ",
       "titleTail": "Werkspersonal",
-      "lead": "Mitarbeiterdaten, Anwesenheit, Urlaub und Homeoffice, Lohnabrechnung mit Freigaben und Abteilungskennzahlen, im selben Arbeitsbereich wie der Betrieb.",
+      "lead": "Mitarbeiterdaten, Anwesenheit und Urlaub, Überstundenfreigabe, Gehaltsabrechnung mit Freigaben und Abteilungs-KPIs, im selben Arbeitsbereich wie der Betrieb.",
       "whoFor": "Hochausgelastete Industriewerke, Fertigungsunternehmen mit mehreren Standorten und Engineering-Teams im Schichtbetrieb.",
       "seoTitle": "HRMS für Werkspersonal",
       "seoDescription": "Mitarbeiterdaten, Anwesenheit und Urlaub, Synchronisation biometrischer Geräte, Überstundenfreigaben, Lohnabrechnung mit Freigaben und Abteilungskennzahlen für Werke und Schichtteams.",
@@ -1154,8 +1211,8 @@
           "copy": "Ein Datensatz pro Person, vom Recruiting bis zum Offboarding."
         },
         "f2": {
-          "title": "Anwesenheit, Urlaub & Homeoffice",
-          "copy": "Anwesenheitsdaten werden von biometrischen Geräten in Anwesenheit und Urlaub synchronisiert."
+          "title": "Anwesenheit & Urlaub",
+          "copy": "Die Anwesenheit kommt von biometrischen Geräten oder aus dem Tagesprotokoll, und Urlaub folgt Ihren eigenen Regeln und Ihrem Feiertagskalender."
         },
         "f3": {
           "title": "Überstundenfreigabe",
@@ -1184,21 +1241,21 @@
     },
     "rubber-polymer-moulding": {
       "name": "Gummi- & Polymerformung",
-      "menu": "Lohnfertigung, Chargen & Prüfung",
+      "menu": "Mischungen, Mischen & Rückverfolgung",
       "tag": "Gummi- & Polymerformung",
       "titleHead": "ERP für ",
       "titleTail": "Gummi- und Polymerformer",
-      "lead": "Kundenbestellungen und Material per Challan, eine Laufkarte für jeden Auftrag, Wareneingangs- und Endprüfung mit dem Auftrag zugeordnetem Ausschuss und ITC-04-Lohnfertigungsaufzeichnungen mit GST-Rechnung, sodass Materialbilanzen nicht mehr von Hand neu erstellt werden.",
-      "whoFor": "Hersteller von Dichtungen, Schläuchen und anderen Gummi- und Polymerteilen, die nach Kundenbestellungen und oft mit kundenbeigestelltem Material arbeiten.",
+      "lead": "Mischungsrezepturen und Mischen an der Live-Waage, Formen und Vulkanisationsrezepte, Laufkarten mit Form- und Nachheizprotokoll, Prüfung und Rückverfolgung jedes Teils bis zu seinem Mischlos, zusammen mit Kundenbestellungen, ITC-04-Lohnarbeitsdaten und der GST-Rechnung.",
+      "whoFor": "Former und Extrudeure von Dichtungen, Flachdichtungen, Schläuchen und anderen Gummi- und Polymerteilen, auch mit eigener Mischerei, die nach Kundenbestellungen und oft mit beigestelltem Material arbeiten.",
       "seoTitle": "ERP für Gummi- & Polymerformung",
-      "seoDescription": "Kundenbestellungen und Material-Challans, Laufkarten, Wareneingangs- und Endprüfung, Ausschuss, ITC-04-Lohnfertigungsaufzeichnungen, GST-Versand und Tally für Gummi- und Polymerformer.",
+      "seoDescription": "Mischungsrezepturen, Mischen und Wiegen an der Live-Waage, Formen und Vulkanisationsrezepte, Laufkarten mit Form- und Nachheizprotokoll, Prüfung, Rückverfolgung vom Teil zum Mischlos, ITC-04-Lohnarbeitsdaten, GST-Versand und Tally für Gummi- und Polymerformer.",
       "ch1": {
         "title": "Materialbilanzen, von Hand neu erstellt",
         "text": "Per Challan erhaltenes Material, in Produktionschargen verbraucht und als Lohnfertigung zurückgegeben, wird jede Periode von Hand abgeglichen."
       },
       "ch2": {
-        "title": "Getrennte Register",
-        "text": "Kundenbestellungen, Challans, Produktionschargen, Ausschuss und Versand liegen in getrennten Registern statt in einem Ablauf."
+        "title": "Mischgewichte von Hand notiert",
+        "text": "Zutatengewichte landen auf einem Zettel, sodass eine Charge bei einem Teilefehler nicht bis zu ihren Zutatenlosen zurückverfolgt werden kann."
       },
       "ch3": {
         "title": "Ausschuss ohne Auftragsbezug",
@@ -1208,28 +1265,28 @@
         "title": "Lohnfertigungsrückgaben, spät zusammengestellt",
         "text": "ITC-04-Lohnfertigungsangaben werden am Ende der Periode aus getrennten Aufzeichnungen zusammengestellt."
       },
-      "flowTitle": "Von der Bestellung zum Versand",
+      "flowTitle": "Von der Mischung zum Versand",
       "flowLead": "Jeder Schritt hält seine Nachweise fest, während die Arbeit geschieht, sodass Material- und Lohnfertigungsbilanzen aus dem Datensatz folgen.",
       "flow": {
         "f1": {
-          "title": "Kundenbestellung",
-          "copy": "Erfassen Sie die Bestellung des Kunden und ihre Änderungen, mit Teil und bestellter Menge."
+          "title": "Auftrag & Material",
+          "copy": "Die Kundenbestellung mit ihren Änderungen sowie Werkstor, Wareneingang und Einlagerung, mit beigestelltem Material nach Lieferschein und Material-ID."
         },
         "f2": {
-          "title": "Materialeingang",
-          "copy": "Werkseingang, Wareneingangsschein (GRN) und Lagereingang, mit kundenbeigestelltem Material, das per Challan und Material-ID verfolgt wird."
+          "title": "Mischung & Mischen",
+          "copy": "Zutaten und Mischungsrezepturen mit Versionen und Freigabe. Mischaufträge entstehen aus freigegebenen Rezepturen, jede Zutat wird an der Live-Waage innerhalb ihres Toleranzbands gewogen, und das Labor gibt das Mischlos frei oder sperrt es."
         },
         "f3": {
-          "title": "Laufkarte",
-          "copy": "Geben Sie jeden Auftrag auf einer Laufkarte gegen sein Teil und seinen Arbeitsplan frei und verfolgen Sie ihn durch die Produktion."
+          "title": "Form & Laufkarte",
+          "copy": "Jedes Kundenteil ist mit einem freigegebenen Gummiartikel verknüpft, mit Form, Vulkanisationsrezept und Teilespezifikation. Die Laufkarte begleitet den Auftrag, Formen, Extrudieren, Nachheizen und Endbearbeitung werden auf ihren Stufen bestätigt, und ein Formnest kann mit Begründung gesperrt werden."
         },
         "f4": {
           "title": "Prüfung",
-          "copy": "Wareneingangs- und Endprüfung, mit dem Auftrag zugeordnetem Ausschuss."
+          "copy": "Qualitätspläne für Mischung und Wareneingang, Eingangs- und Endprüfung und Ausschuss, der dem verursachenden Auftrag zugeordnet wird."
         },
         "f5": {
-          "title": "Lohnfertigungsaufzeichnungen",
-          "copy": "Kundenmaterialbestände, Rückgaben und Ausschussbelege speisen das ITC-04-Datenpaket."
+          "title": "Rückverfolgung & Lohnarbeit",
+          "copy": "Jedes Teil bis zu Mischlos und Zutatenlosen zurückverfolgen. Kundenmaterialsalden, Rücksendungen und Ausschussbelege speisen das ITC-04-Datenpaket."
         },
         "f6": {
           "title": "Versand & GST",
@@ -1260,17 +1317,17 @@
       "badge": "Mitarbeiterlebenszyklus, Anwesenheit & Lohnabrechnung",
       "subtitle": "Mitarbeiterprozesse und Personaladministration",
       "h1": "Mitarbeiterlebenszyklus, Recruiting und Offboarding",
-      "h2": "Anwesenheit, Urlaub und Homeoffice, mit Überstundenfreigaben",
+      "h2": "Anwesenheit und Urlaub, mit Überstundenfreigaben",
       "h3": "Lohnabrechnung mit Freigaben",
-      "h4": "Abteilungskennzahlen und Leistungsmanagement"
+      "h4": "Leistungsbeurteilungen und Abteilungs-KPIs"
     },
     "staffing": {
       "badge": "Kandidaten, Interviews & Einsätze",
       "subtitle": "Kundenanforderungen an Personal finden, einsetzen und verwalten",
-      "h1": "Kundenanforderungen und Kandidatenverwaltung",
+      "h1": "Kunden, Anforderungen und SOWs",
       "h2": "Interviews, Angebote und Onboarding",
-      "h3": "Einsätze und Ressourcenleistung",
-      "h4": "Ersatz und Freigaben"
+      "h3": "Einsätze, Leistung und Risiko",
+      "h4": "Zeitnachweise, Rechnungen und Zahlungen"
     },
     "shopfloor": {
       "badge": "Produktionsausführung",
@@ -1297,16 +1354,16 @@
     "explore": "{name} entdecken",
     "ai": {
       "title": "KI in jedem Produkt",
-      "text": "Synax KI läuft auf unserem eigenen LLM. Sie ist Teil von Fertigungs-ERP, HRMS und Staffing, kein eigenes Produkt.",
+      "text": "Synax KI basiert auf Google Gemini. Sie ist Teil von Fertigungs-ERP, HRMS und Staffing, kein eigenes Produkt.",
       "cta": "So funktioniert Synax KI"
     },
     "supports": "Entwickelt für"
   },
   "SolutionsPage": {
     "pickStart": "Wählen Sie Ihren Einstiegspunkt",
-    "tag": "Lösungen nach Branche & Geschäftsbedarf",
+    "tag": "Leistungen nach Branche & Geschäftsbedarf",
     "title": "Beginnen Sie mit dem, was am meisten schmerzt. Fügen Sie den Rest hinzu, wenn Sie bereit sind.",
-    "lead": "Wählen Sie das Problem, das vor Ihnen liegt. Für jede Lösung sehen Sie, welche Module Sie zuerst einschalten, was als Nächstes hinzukommt, wie weit sie über die Plattform reicht und das vollständige Modulverzeichnis.",
+    "lead": "Wählen Sie das Problem, das vor Ihnen liegt. Für jede Leistung sehen Sie, welche Module Sie zuerst einschalten, was als Nächstes hinzukommt, wie weit sie über die Plattform reicht und das vollständige Modulverzeichnis.",
     "start": {
       "tag": "Wo Sie beginnen",
       "title": "Sechs Einstiegspunkte",
@@ -1319,15 +1376,15 @@
     },
     "reach": {
       "tag": "Abdeckung",
-      "title": "Wie weit jede Lösung reicht",
-      "lead": "Typische Nutzung über die acht Modulbereiche der Plattform. Alles liegt in einem Arbeitsbereich, sodass Sie jede Lösung später erweitern können.",
-      "caption": "Von jeder Lösung genutzte Modulbereiche: zentral, optional oder nicht üblich",
-      "solution": "Lösung",
+      "title": "Wie weit jede Leistung reicht",
+      "lead": "Typische Nutzung über die acht Modulbereiche der Plattform. Alles liegt in einem Arbeitsbereich, sodass Sie jede Leistung später erweitern können.",
+      "caption": "Von jeder Leistung genutzte Modulbereiche: zentral, optional oder nicht üblich",
+      "solution": "Leistung",
       "core": "Zentral",
       "optional": "Optional",
       "notTypical": "Nicht üblich",
       "legendAria": "Legende",
-      "legendCore": "Zentral für die Lösung",
+      "legendCore": "Zentral für die Leistung",
       "legendOptional": "Optional, bei Bedarf ergänzen",
       "legendNot": "Gehört üblicherweise nicht dazu"
     },
@@ -1339,12 +1396,12 @@
       "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle drei Produkte</link>."
     },
     "pages": {
-      "tag": "Lösungsseiten",
+      "tag": "Leistungsseiten",
       "title": "Eine eigene Seite für Ihre Branche oder Ihren Bedarf",
       "lead": "Für wen sie ist, die Herausforderungen, der Ablauf, der sie löst, und die Produkte dahinter."
     },
     "workflow": {
-      "tag": "Ein Ablauf hinter jeder Lösung",
+      "tag": "Ein Ablauf hinter jeder Leistung",
       "title": "Planen, ausführen, prüfen, freigeben",
       "lead": "Egal in welcher Branche: Die Arbeit durchläuft dieselben vier Stufen, und die Aufzeichnung entsteht dabei laufend.",
       "modulesAria": "Module: {title}"
@@ -1355,12 +1412,12 @@
       "lead": "Antworten aus dem Portal: Onboarding, Tally, GST, Maschinen und Preise."
     },
     "cta": {
-      "title": "Nennen Sie uns das Problem. Wir zeigen Ihnen die Lösung.",
-      "text": "Ein kurzer Rundgang mit einem Systemingenieur der Senwell Group, ausgerichtet auf die Lösung, die zu Ihrem Unternehmen passt."
+      "title": "Nennen Sie uns das Problem. Wir zeigen Ihnen die Leistung.",
+      "text": "Ein kurzer Rundgang mit einem Systemingenieur der Senwell Group, ausgerichtet auf die Leistung, die zu Ihrem Unternehmen passt."
     }
   },
   "Scene": {
-    "description": "Animierte Übersicht: für jede Lösung die Module, die zuerst eingeschaltet werden, was als Nächstes hinzukommt und wie viele der acht Modulbereiche zentral sind. Dieselben Informationen stehen in den Abschnitten unten.",
+    "description": "Animierte Übersicht: für jede Leistung die Module, die zuerst eingeschaltet werden, was als Nächstes hinzukommt und wie viele der acht Modulbereiche zentral sind. Dieselben Informationen stehen in den Abschnitten unten.",
     "whatHurts": "WAS SCHMERZT",
     "startWith": "BEGINNEN SIE MIT",
     "thenAdd": "DANN ERGÄNZEN",
@@ -1619,7 +1676,7 @@
         "copy": "Zählerstände, Alarme und Stillstände kommen über die OEM-Anbindung oder offenes FOCAS von den CNC-Maschinen, ohne separates MES."
       },
       "ai": {
-        "title": "KI auf unserem eigenen LLM, mit Freigabe",
+        "title": "KI auf Basis von Google Gemini, mit Freigabe",
         "copy": "Fragen Sie Ihre Daten in normaler Sprache. Agenten schlagen den nächsten Schritt vor, und nichts ändert sich ohne Zustimmung einer berechtigten Person."
       },
       "price": {
@@ -1678,7 +1735,7 @@
         },
         "ai": {
           "topic": "KI",
-          "synax": "Eingebaut, auf unserem eigenen LLM, mit Freigabe",
+          "synax": "Eingebaut, auf Basis von Google Gemini, mit Freigabe",
           "suite": "Je nach Edition, oft eine separate Erweiterung"
         }
       }
@@ -1902,7 +1959,9 @@
         "i2": "Bedienerpanel & Anmeldung",
         "i3": "Auftragsplanungskalender",
         "i4": "Auftragsplanliste",
-        "i5": "Ausführungsberichte"
+        "i5": "Ausführungsberichte",
+        "i6": "NC-Programme",
+        "i7": "Live-Überwachung & Schicht-OEE"
       },
       "g2": {
         "title": "Material & Beschaffung",
@@ -1911,7 +1970,10 @@
         "i2": "Materialhistorie",
         "i3": "Lagerentnahme-Verwaltung",
         "i4": "Lieferantenbestellung & interne Bestellung",
-        "i5": "Stückliste"
+        "i5": "Stückliste",
+        "i6": "Vertragsprüfung",
+        "i7": "Teilerevisionen & Ersetzungen",
+        "i8": "Lieferantenqualität"
       },
       "g3": {
         "title": "Qualität & Compliance",
@@ -1920,7 +1982,11 @@
         "i2": "FAIR-Manager",
         "i3": "Kalibrier-Dashboard",
         "i4": "Genealogie-Rückverfolgung",
-        "i5": "Versandfreigabe-Kontrollen"
+        "i5": "Versandfreigabe-Kontrollen",
+        "i6": "Qualitätsplanung & Prüflose",
+        "i7": "Ausschussentscheid",
+        "i8": "Laufzettel-Zeitachse",
+        "i9": "AS9100D-Referenz"
       }
     },
     "hrms": {
@@ -1930,14 +1996,14 @@
         "title": "Mitarbeiter-Lebenszyklus",
         "desc": "Von der Einstellung bis zum Offboarding, ein Datensatz pro Person.",
         "i1": "Mitarbeiterdaten",
-        "i2": "Recruiting und Interviews",
+        "i2": "Interviews & Empfehlungen",
         "i3": "Offboarding",
-        "i4": "Mitarbeiter-Self-Service"
+        "i4": "HRMS-Compliance"
       },
       "g2": {
         "title": "Anwesenheit & Lohnabrechnung",
         "desc": "Anwesenheit, Urlaub und Lohnabrechnung in einem Ablauf, mit Freigaben.",
-        "i1": "Anwesenheit, Urlaub & Homeoffice",
+        "i1": "Anwesenheit & Urlaub",
         "i2": "Freigabe von Anwesenheit & Überstunden",
         "i3": "Synchronisation biometrischer Geräte",
         "i4": "Lohnabrechnung mit Freigaben",
@@ -1948,8 +2014,8 @@
         "desc": "Planen Sie die Tagesarbeit und sehen Sie, wie die Teams abschneiden.",
         "i1": "Tägliches Arbeitsmanagement (DWM)",
         "i2": "Abteilungskennzahlen",
-        "i3": "Leistungsmanagement",
-        "i4": "Budgetplaner"
+        "i3": "Leistungsbeurteilungen",
+        "i4": "Pausenausweis-Limits"
       }
     },
     "staffing": {
@@ -1960,22 +2026,25 @@
         "desc": "Erfassen Sie, was der Kunde braucht und wer es erfüllen kann.",
         "i1": "Kundenanforderungen",
         "i2": "Kandidatenverwaltung",
-        "i3": "Interviews"
+        "i3": "Interviews",
+        "i4": "SOW"
       },
       "g2": {
         "title": "Angebote & Onboarding",
         "desc": "Führen Sie einen ausgewählten Kandidaten bis zum ersten Tag.",
         "i1": "Angebote",
         "i2": "Onboarding",
-        "i3": "Freigaben"
+        "i3": "Freigaben",
+        "i4": "Audit-Trail"
       },
       "g3": {
         "title": "Einsätze & Leistung",
         "desc": "Behalten Sie im Blick, wer wo ist und wie es läuft.",
         "i1": "Einsätze",
-        "i2": "Ressourcenleistung",
+        "i2": "Leistung & Risiko",
         "i3": "Ersatz",
-        "i4": "Zeiterfassung & Projektabrechnung"
+        "i4": "Arbeitsprotokolle & Zeitnachweise",
+        "i5": "Rechnungen & Zahlungen"
       }
     },
     "it": {
@@ -2097,7 +2166,7 @@
     },
     "products": {
       "tag": "Geliefert von",
-      "title": "Die Produkte hinter dieser Lösung",
+      "title": "Die Produkte hinter dieser Leistung",
       "lead": "Beginnen Sie mit dem ersten und ergänzen Sie die anderen, wenn Sie so weit sind.",
       "start": "Hier starten",
       "explore": "Entdecken"
@@ -2123,7 +2192,7 @@
     },
     "hero": {
       "crumbHome": "Synax",
-      "crumbSolutions": "Lösungen",
+      "crumbSolutions": "Leistungen",
       "gatesAria": "Qualitätsprüfpunkte",
       "flowAria": "Der Ablauf",
       "stepsLine": "Schritte, {title}",
@@ -2194,8 +2263,8 @@
     },
     "ai": {
       "tag": "KI integriert",
-      "title": "KI auf unserem eigenen LLM, in {name}",
-      "lead": "Synax KI ist kein eigenes Produkt. Sie läuft auf unserem eigenen LLM und arbeitet in jedem Synax-Produkt, mit Ihren eigenen Daten.",
+      "title": "KI auf Basis von Google Gemini, in {name}",
+      "lead": "Synax KI ist kein eigenes Produkt. Sie basiert auf Google Gemini und arbeitet in jedem Synax-Produkt, mit Ihren eigenen Daten.",
       "p1": "Fragen zu Ihren Daten in normaler Sprache stellen",
       "p2": "Agenten erkennen Probleme und schlagen den nächsten Schritt vor",
       "p3": "Nichts ändert sich, bevor eine berechtigte Person zustimmt",
@@ -2239,35 +2308,6 @@
         "p6": {
           "title": "Rechnung",
           "note": "IRN und E-Way-Bill"
-        }
-      },
-      "chain": {
-        "tag": "Von der Maschine zur Rechnung",
-        "title": "Jedes Dokument übernimmt das vorherige",
-        "lead": "Jedes Teil lässt sich bis zu Bestellung, Materialcharge, Maschine und Bediener zurückverfolgen.",
-        "s1": {
-          "title": "Anfrage und Kundenbestellung",
-          "copy": "Bepreisen Sie jede Position, behalten Sie jede Revision und beobachten Sie die offene Menge der Bestellung, damit Sie stets wissen, was noch zu liefern ist."
-        },
-        "s2": {
-          "title": "Werkseingang und Wareneingangsschein",
-          "copy": "Material trifft gegen eine Bestellung oder einen Kunden-Challan ein. Die Annahmetoleranz wird geprüft und die Prüfung festgehalten. Kundenmaterial wird mit seinem Material-ID-Bereich und der Bestellpositionsreferenz eingebucht."
-        },
-        "s3": {
-          "title": "Laufkarte",
-          "copy": "Die Laufkarte wird gegen Stückliste und Arbeitsplan freigegeben. Material wird je RI-Einheit reserviert, sodass derselbe Bestand nicht zwei Aufträgen zugesagt wird."
-        },
-        "s4": {
-          "title": "Maschinenbestätigte Arbeitsgänge",
-          "copy": "Starten Sie einen Auftrag per Laufkartennummer oder Barcode-Scan. Die Zykluszählungen der Maschine werden vorgeschlagen, der Bediener bestätigt sie mit einem Abweichungsgrund, und Freigaben werden je Stufe festgehalten."
-        },
-        "s5": {
-          "title": "Prüfung und COC",
-          "copy": "Wareneingangs- und Endprüfung, das FAIR-Register und ein Konformitätszertifikat, das den Bearbeitungsnachweis einschließlich OEE je Auftrag enthält."
-        },
-        "s6": {
-          "title": "Rechnung und Versand",
-          "copy": "Verpackung, GST-Rechnung, IRN und E-Way-Bill liegen in einem Ablauf. Buchungsbelege gehen an Tally."
         }
       },
       "material": {
@@ -2314,7 +2354,7 @@
         "lead": "Steuern Sie Einkauf, Lager, Produktion und Versand in Synax. GST-Rechnungen, IRN und E-Way-Bills kommen aus demselben Ablauf, und die Belege gehen an Tally, sodass Ihr Buchhalter nichts umstellen muss.",
         "inSynax": {
           "title": "In Synax",
-          "copy": "Einkauf, Lager, Produktion, Qualität, Versand und die GST-Rechnung."
+          "copy": "Einkauf, Lager, Produktion, Qualität, Versand und die GST-Rechnung, mit Lieferantenverbindlichkeiten, Belastungs- und Gutschriften."
         },
         "inTally": {
           "title": "In Tally",
@@ -2336,7 +2376,7 @@
     "hrms": {
       "eyebrow": "Mitarbeiter-Lebenszyklus, Anwesenheit & Lohnabrechnung",
       "subtitle": "Mitarbeiterprozesse und Personalverwaltung",
-      "lead": "Führen Sie Mitarbeiterdaten, Anwesenheit, Urlaub und Homeoffice sowie die Lohnabrechnung mit Freigaben im selben Arbeitsbereich wie den Betrieb. Anwesenheitsdaten und Überstundenfreigaben werden von biometrischen Geräten synchronisiert.",
+      "lead": "Führen Sie Mitarbeiterdaten, Anwesenheit, Urlaub, Überstundenfreigabe und Gehaltsabrechnung mit Freigaben im selben Arbeitsbereich wie den Betrieb. Die Anwesenheit kann direkt von biometrischen Geräten kommen.",
       "imgAlt": "Ein Team sitzt mit Laptops um einen langen Besprechungstisch",
       "monthTitle": "Ein Monat Anwesenheit",
       "sample": "Beispieldaten",
@@ -2349,16 +2389,16 @@
         "d6": "Sa",
         "d7": "So"
       },
-      "monthAria": "Beispielmonat Anwesenheit: Tage mit Anwesenheit, Urlaub, Homeoffice und Überstunden",
+      "monthAria": "Beispielmonat der Anwesenheit: anwesend, Urlaub, Feiertag und Überstunden",
       "legendAria": "Legende",
       "legend": {
         "p": "Anwesend",
         "l": "Urlaub",
-        "w": "Homeoffice",
+        "w": "Feiertag",
         "o": "Überstunden"
       },
       "pill": {
-        "a": "Biometrie-Sync",
+        "a": "Biometrische Anwesenheit",
         "b": "Überstundenfreigabe",
         "c": "Lohnabrechnung mit Freigabe"
       },
@@ -2369,27 +2409,27 @@
         "stage": "Phase {n}",
         "s1": {
           "title": "Einstellen",
-          "copy": "Recruiting und Interviews laufen am selben Ort, und der gewählte Kandidat geht direkt in einen Mitarbeiterdatensatz über."
+          "copy": "Interviews, Talentpool und Mitarbeiterempfehlungen an einem Ort, jede Empfehlung verfolgt von der Bewerbung bis zum Eintritt."
         },
         "s2": {
-          "title": "Einarbeiten",
-          "copy": "Ein Datensatz pro Person ab dem ersten Tag, mit Self-Service, damit Mitarbeiter ihre eigenen Angaben sehen und aktualisieren können."
+          "title": "Erfassen",
+          "copy": "Eine Mitarbeiterliste mit Abteilung, Position, Eintrittsdatum, Erfahrung und CTC, aktiven und Bench-Zahlen und Export nach Excel."
         },
         "s3": {
           "title": "Anwesenheit",
-          "copy": "Anwesenheit, Urlaub und Homeoffice in einem Ablauf. Biometrische Geräte synchronisieren die Daten, und Pausenscheine werden nebenbei verwaltet."
+          "copy": "Ein tägliches Anwesenheitsprotokoll markiert fehlende Stempelungen, spätes Kommen und frühes Gehen. Urlaub folgt Ihren eigenen Regeln und Ihrem Feiertagskalender, und Pausenausweise sind für die Halle begrenzt."
         },
         "s4": {
           "title": "Freigeben",
-          "copy": "Anwesenheit und Überstunden werden freigegeben, bevor sie die Lohnabrechnung erreichen, sodass diese mit geprüften Daten beginnt."
+          "copy": "Überstunden werden beantragt und freigegeben, mit wer und wann, und vor der Abrechnung der Produktivität gegenübergestellt."
         },
         "s5": {
           "title": "Bezahlen",
-          "copy": "Die Lohnabrechnung läuft mit Freigaben, im selben Arbeitsbereich wie Anwesenheit und Betrieb, mit Prüfpfad bei jeder Buchung."
+          "copy": "Die Gehaltsabrechnung läuft auf CTC-Vorlagen mit Freigaben. Sie öffnet nur mit einem Bestätigungscode und sperrt nach 15 Minuten Inaktivität wieder."
         },
         "s6": {
           "title": "Entwickeln und Austritt",
-          "copy": "Abteilungskennzahlen und Leistungsmanagement zeigen, wie die Teams abschneiden, und das Offboarding schließt den Datensatz der Person ab."
+          "copy": "Beurteilungszyklen mit Bewertung und variabler Vergütung, Abteilungs-KPIs und Offboarding mit Freigabe durch HR, IT, Verwaltung und Finanzen, Endabrechnung und Austrittsgespräch. Ein Compliance-Dashboard zeigt, was noch offen ist."
         }
       },
       "month": {
@@ -2397,10 +2437,10 @@
         "title": "So sieht ein Abrechnungsmonat in Synax aus",
         "lead": "Anwesenheit, Urlaub und Überstunden werden zuerst freigegeben, sodass die Lohnabrechnung mit geprüften Daten beginnt.",
         "step": "Schritt {n}",
-        "m1": "Biometrie-Daten werden synchronisiert",
-        "m2": "Urlaub und Homeoffice freigegeben",
+        "m1": "Anwesenheit erfasst, biometrisch oder manuell",
+        "m2": "Urlaub freigegeben",
         "m3": "Überstunden freigegeben",
-        "m4": "Lohnabrechnung mit Freigabe",
+        "m4": "Abrechnung freigegeben und gesperrt",
         "m5": "Abteilungskennzahlen geprüft"
       },
       "plantOffice": {
@@ -2408,29 +2448,29 @@
         "title": "Allein nutzen oder zusammen mit dem Betrieb",
         "lead": "HRMS läuft eigenständig oder im selben Arbeitsbereich wie Manufacturing ERP und Work & Delivery, sodass Personaldaten auf Produktion und Projekte treffen.",
         "plantTitle": "In der Fertigung",
-        "plantCopy": "Biometrische Anwesenheit, Überstundenfreigabe und Verwaltung von Pausenscheinen für Werkspersonal.",
+        "plantCopy": "Biometrische Anwesenheit, Markierungen für fehlende Stempelungen und spätes Kommen, Überstundenfreigabe und Pausenausweise mit Limit für die Halle.",
         "plantLink": "Siehe die <link>Seite Werkspersonal</link>",
         "officeTitle": "Im Büro",
-        "officeCopy": "Tägliches Arbeitsmanagement, Budgetplaner und Abteilungsleistung für Teams.",
-        "officeNote": "Abteilungskennzahlen und Leistungsmanagement"
+        "officeCopy": "Das tägliche Arbeitsboard, Beurteilungszyklen und Abteilungs-KPIs für Büroteams.",
+        "officeNote": "Urlaubsregeln, Feiertagskalender und Gehaltsabrechnung für beide"
       },
       "related": {
         "precision": "Werksanwesenheit trifft auf Produktion.",
         "it": "Projekte, Zeiterfassung und Abrechnung.",
         "staffing": "Kandidaten, Angebote und Einsätze.",
-        "plant": "Die Lösungsseite für Werke."
+        "plant": "Die Leistungsseite für Werke."
       },
       "faq": {
         "q1": "Lässt sich die Anwesenheit mit biometrischen Geräten verbinden?",
-        "a1": "Ja. Anwesenheitsdaten und Überstundenfreigaben werden von biometrischen Geräten synchronisiert.",
-        "q2": "Wird die Lohnabrechnung freigegeben, bevor sie gebucht wird?",
-        "a2": "Die Lohnabrechnung läuft mit Freigaben, und bei jeder Buchung wird ein Prüfpfad geführt."
+        "a1": "Ja. Biometrische Anwesenheit kann für Ihre Organisation eingeschaltet werden; ohne sie wird die Anwesenheit im täglichen Anwesenheitsprotokoll erfasst. Überstunden werden dann in Synax freigegeben.",
+        "q2": "Wird die Gehaltsabrechnung vor der Verarbeitung freigegeben?",
+        "a2": "Ja. Die Abrechnung läuft mit Freigaben, und der Zugriff braucht einen Bestätigungscode und sperrt nach 15 Minuten Inaktivität wieder."
       }
     },
     "staffing": {
       "eyebrow": "Kandidaten, Interviews & Einsätze",
       "subtitle": "Kundenbedarf an Personal finden, einsetzen und verwalten",
-      "lead": "Verwalten Sie Kundenanforderungen und Kandidaten, führen Sie Interviews, Angebote und Onboarding durch und verfolgen Sie Einsätze, Ersatz und Ressourcenleistung, mit Freigaben unterwegs.",
+      "lead": "Verwalten Sie Kunden, ihre Anforderungen und SOWs, führen Sie Kandidaten durch Interviews, Angebote und Onboarding, und verfolgen Sie Einsätze, Arbeitsprotokolle, Zeitnachweise, Rechnungen und Zahlungen, mit Leistung und Risiko, Ersatz und Freigaben im selben Modul.",
       "matchAria": "Eine Anforderung, Kandidaten zugeordnet",
       "imgAlt": "Eine Interviewerin macht sich Notizen, während ihr ein Kandidat gegenübersitzt",
       "orbit": {
@@ -2449,22 +2489,22 @@
       "pipeline": {
         "tag": "Recruiting-Pipeline",
         "title": "Von der Kundenanforderung bis zur Person vor Ort",
-        "lead": "Jeder Kandidat bleibt mit der Anforderung verknüpft, die er erfüllt.",
+        "lead": "Anforderung, Kandidaten, Interviews, Angebote, Onboarding und Einsatz liegen in einem Modul.",
         "s1": {
-          "title": "Kundenanforderung",
-          "copy": "Erfassen Sie, was der Kunde braucht: die Rolle, die Fähigkeiten und die Anzahl der Personen."
+          "title": "Kunde & Anforderung",
+          "copy": "Der Kunde und sein Bedarf: Rolle, Fähigkeiten und Anzahl der Personen, mit dem SOW daneben."
         },
         "s2": {
           "title": "Kandidaten",
-          "copy": "Verwalten Sie die Personen, die es erfüllen können, wobei jeder Kandidat mit seiner Anforderung verknüpft ist."
+          "copy": "Die Personen, die ihn besetzen können, im selben Modul wie die Anforderung."
         },
         "s3": {
           "title": "Interviews",
-          "copy": "Planen Sie Interviewrunden und halten Sie das Feedback beim Kandidaten und bei der Anforderung fest."
+          "copy": "Interviews für jeden Kandidaten, neben der Anforderung, für die er vorgesehen ist."
         },
         "s4": {
           "title": "Angebot",
-          "copy": "Bereiten Sie das Angebot vor und lassen Sie es freigeben, bevor es hinausgeht."
+          "copy": "Angebote für die ausgewählten Kandidaten, mit Freigaben im selben Modul."
         },
         "s5": {
           "title": "Onboarding",
@@ -2480,26 +2520,30 @@
         "title": "Den Einsatz gesund halten",
         "lead": "Eine Person einzusetzen ist erst der Anfang. Diese Module decken ab, was danach geschieht.",
         "a1": {
-          "title": "Ressourcenleistung",
-          "copy": "Sehen Sie, wie jede eingesetzte Person im Vergleich zu den Erwartungen des Kunden abschneidet."
+          "title": "Leistung & Risiko",
+          "copy": "Sehen Sie, wie jeder Einsatz läuft und wo die Risiken liegen."
         },
         "a2": {
           "title": "Ersatz",
-          "copy": "Ersetzen Sie eine Ressource und behalten Sie die Historie der Anforderung, statt von vorn zu beginnen."
+          "copy": "Ersatz anstoßen und verfolgen, mit Freigaben."
         },
         "a3": {
-          "title": "Zeiterfassung und Projektabrechnung",
-          "copy": "Erfassen Sie die geleisteten Stunden und stellen Sie sie dem Kunden in Rechnung."
+          "title": "Arbeitsprotokolle, Zeitnachweise & Rechnungen",
+          "copy": "Arbeitsprotokolle und Zeitnachweise erfassen, dann Rechnungen stellen und Zahlungen verfolgen, im selben Modul."
+        },
+        "a4": {
+          "title": "Dashboard, Berichte & Audit-Trail",
+          "copy": "Ein Staffing-Dashboard und Berichte, mit einem Audit-Trail, wer was geändert hat."
         }
       },
       "sides": {
         "tag": "Zwei Seiten, ein Datensatz",
-        "title": "Nichts bewegt sich ohne die richtige Freigabe",
-        "lead": "Angebote, Onboarding und Einsätze durchlaufen Freigaben, und die Historie bleibt beim Datensatz.",
+        "title": "Freigaben und ein Audit-Trail",
+        "lead": "Freigaben und Audit-Trail liegen im selben Modul, so bleiben Freigaben und Änderungen nachvollziehbar.",
         "customerTitle": "Kundenseite",
-        "customerCopy": "Die Anforderung, das Interview-Feedback und der Einsatzstatus an einem Ort.",
+        "customerCopy": "Kunden, ihre Anforderungen und SOWs und die Einsätze dazu.",
         "candidateTitle": "Kandidatenseite",
-        "candidateCopy": "Das Profil, die Interviews, das Angebot und die Onboarding-Schritte."
+        "candidateCopy": "Kandidaten, ihre Interviews, Angebote und das Onboarding."
       },
       "related": {
         "hrms": "Mitarbeiterdaten, Anwesenheit und Lohnabrechnung.",
@@ -2511,7 +2555,7 @@
         "q1": "Ist Personalvermittlung ein separates System?",
         "a1": "Nein. Es läuft im selben Arbeitsbereich wie HRMS und Work & Delivery, sodass Personen, Projekte und Freigaben gemeinsam genutzt werden.",
         "q2": "Werden Zeiterfassungen dem Kunden in Rechnung gestellt?",
-        "a2": "Zeiterfassung und Projektabrechnung sind Teil von Staffing & Resource Management."
+        "a2": "Ja. Arbeitsprotokolle und Zeitnachweise liegen neben Rechnungen und Zahlungen in Staffing & Ressourcenmanagement."
       }
     },
     "it": {
@@ -2960,7 +3004,7 @@
     "text": "Die Adresse enthält vielleicht einen Tippfehler, oder die Seite wurde verschoben. Mit diesen Seiten können Sie neu starten.",
     "home": "Zur Startseite",
     "products": "Produkte",
-    "solutions": "Lösungen",
+    "solutions": "Leistungen",
     "why": "Warum Synax",
     "security": "Sicherheit & Vertrauen"
   },
@@ -2988,12 +3032,12 @@
     },
     "reply": {
       "demo": "Gern. Es ist eine kurze Vorführung mit einem Systemingenieur der Senwell Group, anhand Ihrer eigenen Teile, Mitarbeiter und Prozesse.",
-      "products": "Synax bietet drei Produkte in einem Arbeitsbereich. Manufacturing ERP deckt Kundenaufträge bis zur GST-Rechnung für Präzisionskomponenten und Gummifertigung ab, HRMS Anwesenheit und Lohnabrechnung, und Personalvermittlung & Ressourcenmanagement Kundenanforderungen bis zum Einsatz. KI auf unserem eigenen LLM ist in alle drei integriert. Sagen Sie mir, was Sie tun, und ich nenne Ihnen das passende.",
+      "products": "Synax bietet drei Produkte in einem Arbeitsbereich. Manufacturing ERP deckt Kundenaufträge bis zur GST-Rechnung für Präzisionskomponenten und Gummifertigung ab, HRMS Anwesenheit und Lohnabrechnung, und Personalvermittlung & Ressourcenmanagement Kundenanforderungen bis zum Einsatz. KI auf Basis von Google Gemini ist in alle drei integriert. Sagen Sie mir, was Sie tun, und ich nenne Ihnen das passende.",
       "pricing": "Synax ist für kleine Fertigungsbetriebe kostenlos (KMU mit weniger als 50 Mitarbeitern). Für größere Teams hängt der Tarif von Modulen und Benutzern ab, das Team teilt Ihnen die Details mit.",
       "tally": "Sie müssen Ihre Buchhaltung nicht umziehen. Steuern Sie den Betrieb in Synax und führen Sie die Bücher in Tally weiter: Die Tally-Brücke überträgt die Belege.",
       "gst": "GST-Rechnungen, IRN und E-Way-Bills kommen aus demselben Ablauf wie Produktion und Versand, über Ihren GST-Suvidha-Anbieter.",
       "machines": "CNC-Maschinen können sich über die Herstellerverbindung oder offenes FOCAS anbinden. Maschinen ohne Verbindung funktionieren trotzdem: Bediener bestätigen die Zählungen am Fertigungsbildschirm.",
-      "hr": "HRMS deckt Mitarbeiterdaten, Anwesenheit, Urlaub und Homeoffice sowie die Lohnabrechnung mit Freigaben ab. Anwesenheitsdaten und Überstundenfreigaben werden von biometrischen Geräten synchronisiert.",
+      "hr": "HRMS umfasst Mitarbeiterdaten, Interviews und Empfehlungen, Anwesenheit und Urlaub, Überstundenfreigabe, Gehaltsabrechnung mit Freigaben, Leistungsbeurteilungen und Offboarding. Die Anwesenheit kann direkt von biometrischen Geräten kommen.",
       "security": "Jedes Unternehmen läuft in einem eigenen Mandanten, Bestands- und Statusänderungen werden auf dem Server geprüft, und ein Prüfverlauf wird geführt. Die Details stehen auf der Seite Sicherheit & Vertrauen.",
       "person": "Keine Zeit, auf eine Antwort zu warten? Hinterlassen Sie Ihre E-Mail-Adresse, und wir melden uns so bald wie möglich.",
       "fallback": "Danke für Ihre Nachricht. Ich bin ein automatischer Assistent und gebe sie an das Team weiter. Hinterlassen Sie Ihre E-Mail-Adresse, dann antwortet Ihnen jemand."

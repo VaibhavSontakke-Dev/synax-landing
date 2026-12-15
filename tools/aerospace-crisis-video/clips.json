@@ -1,0 +1,31 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "qm": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "rep": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.0, "pitch": 0.97 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "eng": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 },
+    "mach": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "store": { "recipe": "hf_alpha:0.35+hf_beta:0.35+af_heart:0.3", "accent": "soft", "speed": 1.06, "pitch": 0.97 }
+  },
+  "clips": [
+    { "who": "rep", "lines": [{ "text": "This bore is out. It is machined to revision C.", "pause": 0.25 }, { "text": "The drawing is revision D!", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "Sir, without this first article sign-off, the four o'clock shipment cannot go!", "pause": 0 }], "speed": 1.14 },
+    { "who": "cust", "lines": [{ "text": "Our assembly line needs those brackets tomorrow morning.", "pause": 0.25 }, { "text": "Do not miss this shipment.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get engineering, production and stores here. Now!", "pause": 0 }] },
+    { "who": "eng", "lines": [{ "text": "We released revision D two weeks ago. I sent the email to everyone.", "pause": 0 }] },
+    { "who": "mach", "lines": [{ "text": "My traveler says revision C, sir. I ran the program that was on the machine.", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "The material certificate is in a box file. I cannot match it to this lot.", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "And I signed a paper traveler. I never saw the new drawing.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Engineering, production, stores, quality. Two revisions.", "pause": 0.35 }, { "text": "And no proof of either!", "pause": 0 }] },
+    { "who": "qm", "lines": [{ "text": "Sir, the inspector leaves at four. We have two hours!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Two weeks ago, revision D arrived by email.", "pause": 0.3 }, { "text": "The old traveler was printed from a shared folder.", "pause": 0.35 }, { "text": "The machine program was never updated.", "pause": 0.35 }, { "text": "And the material certificate went into a box file.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The part was made right. To the wrong revision.", "pause": 0.7 }, { "text": "Synax ERP keeps every revision, every part and every certificate on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Contract review checks the customer's requirements before the PO is accepted.", "pause": 0.35 }, { "text": "Part revisions and supersessions show which drawing is current.", "pause": 0.35 }, { "text": "The route card carries the work, with stage buy-offs and NC programs in the same system.", "pause": 0.3 }, { "text": "The FAIR register holds the first article inspection, against the current revision.", "pause": 0.3 }, { "text": "Genealogy traces each part to its material lot and supplier, with calibration and supplier quality on file.", "pause": 0.35 }, { "text": "Then NCR, CAPA and a quality dispatch release with the COC close the order.", "pause": 0 }] },
+    { "who": "rep", "lines": [{ "text": "Revision D, first article complete. I am signing it off.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Load the shipment!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same day, with Synax.", "pause": 0.3 }, { "text": "The shipment leaves on time.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop proving it after the fact. Start proving it as you build.", "pause": 0.5 }, { "text": "Synax ERP. Every revision, every part, every certificate, on one record.", "pause": 0 }] }
+  ]
+}

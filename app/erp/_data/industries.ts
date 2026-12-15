@@ -1,7 +1,6 @@
 import type { ProductKey, RouteTone } from "./products";
 import type { SolutionGroup } from "./solutions";
 import { LIVE_FLOW } from "./live";
-import { WORKFLOW_STAGES } from "./content";
 
 /**
  * Solution pages: /solutions/<slug>. Each has a `group` (an industry we serve, how you manufacture, or a business
@@ -69,25 +68,33 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "aerospace-defence",
     group: "industry",
     name: "Aerospace & Defence",
-    menu: "AS9100D QMS controls, FAIR register & COC",
+    menu: "AS9100D controls, FAIR, revisions & COC",
     tone: "navy",
     icon: "aerospace",
     tag: "Aerospace & Defence",
     title: "ERP for aerospace and defence suppliers",
-    lead: "Built for aerospace, defence and automotive suppliers who machine customer-supplied material: AS9100D QMS controls at the quality checkpoints, a FAIR register and certificates of conformance in the same flow, and a record behind every part.",
+    lead: "Built for aerospace, defence and automotive suppliers who machine customer-supplied material: contract review before the PO is accepted, the current drawing revision on one record, a FAIR register, calibration, NCR and CAPA, and a certificate of conformance released against a complete record behind every part.",
     whoFor: "Aerospace, defence and automotive suppliers who machine customer-supplied material.",
     seoTitle: "ERP for Aerospace & Defence",
     seoDescription:
-      "AS9100D QMS controls at workflow checkpoints, FAIR register, certificates of conformance and traceability for aerospace, defence and automotive suppliers.",
+      "Contract review, part revisions and supersessions, FAIR register, calibration, NCR, CAPA, supplier quality, genealogy, certificates of conformance and dispatch release for aerospace, defence and automotive suppliers.",
     challenges: [
       { title: "Audit evidence rebuilt after the fact", text: "Records are assembled by hand once the part has shipped, so every audit costs weeks of reassembly." },
-      { title: "Paperwork kept apart from the job", text: "First-article reports, certificates and inspection records sit in separate files, away from the job that produced them." },
+      { title: "The wrong revision on the floor", text: "A drawing change reaches engineering by email, while the traveler and the program on the shop floor stay on the old revision." },
       { title: "Customer material that is hard to trace", text: "Customer-owned material has to be followed from challan to delivered part, by Material ID." },
       { title: "Checks that depend on memory", text: "When a check can be skipped, the evidence is missing on the day an auditor asks for it." },
     ],
-    flowTitle: "Plan, execute, inspect, release",
-    flowLead: "Hold the part at the gate until the check is recorded, then release against a complete record.",
-    flow: WORKFLOW_STAGES.map((s) => ({ title: s.title, copy: s.copy, chips: s.modules })),
+    flowTitle: "Contract to release",
+    flowLead: "Each step records its evidence as the work happens, so the part is released against a complete record.",
+    // Its own flow from the portal's Manufacturing modules for AS9100D work (read 2 December 2026).
+    flow: [
+      { title: "Contract & requirements", copy: "Contract review checks the customer's requirements, the drawing revision and special conditions before the PO is accepted.", chips: ["Contract review","Customer PO & amendments"] },
+      { title: "Revisions & approvals", copy: "Part revisions and supersessions show which drawing is current, and new parts and materials are approved before they are used.", chips: ["Part revisions & supersessions","Item & part approvals"] },
+      { title: "Material & suppliers", copy: "Customer material is tracked by challan and Material ID, receipt tolerance is checked at the gate, and supplier quality is on file.", chips: ["Gate entry, GRN & store inward","Supplier quality"] },
+      { title: "Route card & machining", copy: "The route card carries the work, with stage buy-offs, NC programs in the same system and machine-confirmed counts.", chips: ["Route card production order","Stage buy-offs","NC programs"] },
+      { title: "Inspection & FAIR", copy: "Quality planning and inspection lots, the FAIR register, gauge calibration, and NCR, reject disposition and CAPA when a check fails.", chips: ["FAIR register","Calibration","NCR / CAPA"] },
+      { title: "Release & trace", copy: "Final inspection and the COC, the quality dispatch release, and quality genealogy with the traveler timeline for the audit that comes later.", chips: ["Certificate of conformance","Dispatch release & gate exit","Quality genealogy"] },
+    ],
     products: ["precision", "shopfloor", "ai"],
     modulesFrom: "aerospace",
     faq: [Q_WHO, Q_MACHINES, Q_AI, Q_ONBOARD],
@@ -161,30 +168,31 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "rubber-polymer-moulding",
     group: "process",
     name: "Rubber & Polymer Moulding",
-    menu: "Job work, lots & inspection",
+    menu: "Compounds, mixing & traceability",
     tone: "emerald",
     icon: "layers",
     tag: "Rubber & Polymer Moulding",
     title: "ERP for rubber and polymer moulders",
-    lead: "Customer POs and material on challan, a route card for every job, receiving and final inspection with rejections recorded against the job, and ITC-04 job-work records with the GST invoice, so material balances stop being rebuilt by hand.",
-    whoFor: "Moulders of seals, gaskets, hoses and other rubber and polymer parts who work to customer POs and, often, customer-supplied material.",
+    lead: "Compound formulas and mixing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, and traceability from every part to its mix lot, together with customer POs, ITC-04 job-work records and the GST invoice.",
+    whoFor: "Moulders and extruders of seals, gaskets, hoses and other rubber and polymer parts, including those who mix their own compound, working to customer POs and, often, customer-supplied material.",
     seoTitle: "ERP for Rubber & Polymer Moulding",
     seoDescription:
-      "Customer POs and material challans, route cards, receiving and final inspection, rejections, ITC-04 job-work records, GST dispatch and Tally for rubber and polymer moulders.",
+      "Compound formulas, mixing and weighing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, part-to-mix-lot traceability, ITC-04 job-work records, GST dispatch and Tally for rubber and polymer moulders.",
     challenges: [
       { title: "Material balances rebuilt by hand", text: "Material received on challan, used in production lots and returned as job work is reconciled by hand each period." },
-      { title: "Registers kept apart", text: "Customer POs, challans, production lots, rejections and dispatch sit in separate registers instead of one flow." },
+      { title: "Mix weights written by hand", text: "Ingredient weights go on a sheet, so a batch cannot be traced back to its ingredient lots when a part fails." },
       { title: "Rejections not tied to the job", text: "Rejected pieces are counted on a sheet instead of being recorded against the job that produced them." },
       { title: "Job-work returns compiled late", text: "ITC-04 job-work details are put together at the end of the period from separate records." },
     ],
-    flowTitle: "Order to dispatch",
+    flowTitle: "Compound to dispatch",
     flowLead: "Each step records its evidence as the work happens, so material and job-work balances follow from the record.",
+    // The rubber suite of the portal (switched on for rubber-industry companies, read 2 December 2026).
     flow: [
-      { title: "Customer PO", copy: "Record the customer's PO and its amendments, with the part and quantity ordered.", chips: ["Customer PO & amendments"] },
-      { title: "Material receipt", copy: "Gate entry, GRN and store inward, with customer-supplied material tracked by challan and Material ID.", chips: ["Gate entry, GRN & store inward"] },
-      { title: "Route card", copy: "Release each job on a route card against its part and routing, and follow it through production.", chips: ["Route card production order"] },
-      { title: "Inspection", copy: "Receiving and final inspection, with rejections recorded against the job that produced them.", chips: ["Receiving & final inspection"] },
-      { title: "Job-work records", copy: "Customer material balances, returns and scrap documents feed the ITC-04 data pack.", chips: ["ITC-04 data pack"] },
+      { title: "Order & material", copy: "The customer's PO and its amendments, and gate entry, GRN and store inward, with customer-supplied material tracked by challan and Material ID.", chips: ["Customer PO & amendments", "Gate entry, GRN & store inward"] },
+      { title: "Compound & mixing", copy: "Ingredients and compound formulas, with versions and approval. Mixing orders come from approved formulas, each ingredient is weighed on the live scale within its tolerance band, and the lab passes or rejects the compound lot.", chips: ["Ingredients & formulas", "Mixing & weighing", "Compound lab release"] },
+      { title: "Mould & route card", copy: "Each customer part is linked to an approved rubber article, with its mould, cure recipe and part spec. The route card follows the job, moulding, extrusion, post-cure and finishing are confirmed on its stages, and a mould cavity can be blocked with a reason.", chips: ["Moulds & cure recipes", "Route card production order", "Rubber process log"] },
+      { title: "Inspection", copy: "Quality plans for compound and incoming material, receiving and final inspection, and rejections recorded against the job that produced them.", chips: ["Quality planning", "Receiving & final inspection"] },
+      { title: "Traceability & job work", copy: "Trace every part to its compound mix lot and ingredient lots. Customer material balances, returns and scrap documents feed the ITC-04 data pack.", chips: ["Rubber traceability", "ITC-04 data pack"] },
       { title: "Dispatch & GST", copy: "Delivery challans, then the GST invoice, IRN and e-way bill from the same record.", chips: ["Delivery challans", "E-invoice (IRN) & e-way bill"] },
     ],
     products: ["precision", "shopfloor", "ai"],
@@ -267,7 +275,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     icon: "hrms",
     tag: "Workforce & HCM",
     title: "HRMS for plant workforces",
-    lead: "Employee records, attendance, leave and work-from-home, payroll with approvals and department KPIs, in the same workspace as operations.",
+    lead: "Employee records, attendance and leave, overtime approval, payroll with approvals and department KPIs, in the same workspace as operations.",
     whoFor: "High-intensity industrial plants, multi-facility manufacturers and shift-based engineering teams.",
     seoTitle: "HRMS for Plant Workforces",
     seoDescription:
@@ -282,7 +290,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flowLead: "One record per person, with attendance and approvals feeding payroll.",
     flow: [
       { title: "Employee record", copy: "One record per person, from recruitment to offboarding." },
-      { title: "Attendance, leave & WFH", copy: "Attendance logs sync from biometric devices into attendance and leave." },
+      { title: "Attendance & leave", copy: "Attendance comes from biometric devices or the daily log, and leave follows your own policies and holiday calendar." },
       { title: "Overtime approval", copy: "Overtime and attendance exceptions are approved in the workflow." },
       { title: "Payroll with approvals", copy: "Payroll is prepared and approved in the same workspace." },
       { title: "Department KPIs", copy: "See how each department is performing." },

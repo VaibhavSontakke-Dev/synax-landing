@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { slug } from "@/i18n/slug";
 import { ArrowRight, BookOpen, Check, FileCheck2, FileText, Layers, PackageCheck, Receipt, Settings2, Truck, Undo2, Trash2, Wrench } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { SOLUTION_PATHS } from "../../_data/solution-paths";
@@ -9,7 +8,7 @@ import { industryHref } from "../../_data/industries";
 import { ERP_SUPPORTS } from "../../_data/products";
 import { Block } from "../site-page";
 import { SectionTag } from "../section-tag";
-import { HeroBand, HeroCopy, ModChips, ProductTail, StartPath, faqItems, relatedProduct } from "./shared";
+import { HeroBand, HeroCopy, ProductTail, StartPath, faqItems, relatedProduct } from "./shared";
 
 /**
  * Manufacturing ERP — a long vertical document chain, the customer-material ledger and the Tally split.
@@ -19,32 +18,10 @@ import { HeroBand, HeroCopy, ModChips, ProductTail, StartPath, faqItems, related
 
 const PASSPORT: { icon: LucideIcon }[] = [{ icon: FileText }, { icon: PackageCheck }, { icon: Layers }, { icon: Wrench }, { icon: FileCheck2 }, { icon: Receipt }];
 
-const CHAIN: { modules: string[] }[] = [
-  {
-    modules: ["RFQ & quotations", "Customer PO & amendments", "Monthly sales plan", "Order fulfilment"],
-  },
-  {
-    modules: ["Purchase requisition", "Vendor PO & receipt tolerance", "Gate entry, GRN & store inward", "Stock ledger & goods issue"],
-  },
-  {
-    modules: ["Part master & BOM suite", "Operation master & routing", "Route card production order"],
-  },
-  {
-    modules: ["Machine monitoring & jobs", "Stage buy-offs"],
-  },
-  {
-    modules: ["Receiving & final inspection", "FAIR register", "Certificate of conformance"],
-  },
-  {
-    modules: ["Packing & customer invoice", "Delivery challans", "E-invoice (IRN) & e-way bill", "Tally bridge"],
-  },
-];
-
 const LEDGER: { icon: LucideIcon }[] = [{ icon: BookOpen }, { icon: Settings2 }, { icon: Check }, { icon: Undo2 }, { icon: Trash2 }];
 
 export function ManufacturingErpPage() {
   const t = useTranslations("ProductPage.precision");
-  const tm = useTranslations("Modules");
   const ti = useTranslations("Industries");
   const tn = useTranslations("Nav");
   const ts = useTranslations("Solutions");
@@ -58,9 +35,9 @@ export function ManufacturingErpPage() {
             eyebrow={t("eyebrow")}
             subtitle={t("subtitle")}
             lead={t("lead")}
-            // Only film 3 ("The Missing Forty") is voiced with the licence-clear Kokoro voices; films 1 and 2 stay in
-            // tours.ts and public/videos but have no button until they are re-voiced.
-            soleTour={3}
+            // One button, "Watch overview", playing film 4 ("The Customer Audit"). Films 1, 2 and 3 stay in tours.ts and
+            // public/videos, without a button.
+            soleTour={4}
           />
           <div className="relative mx-auto w-full max-w-xl pb-6 lg:max-w-none">
             <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl bg-brand-solid" aria-hidden="true" />
@@ -120,28 +97,6 @@ export function ManufacturingErpPage() {
           </div>
         </div>
       </HeroBand>
-
-      {/* The chain */}
-      <Block
-        id="chain"
-        tag={t("chain.tag")}
-        title={t("chain.title")}
-        lead={t("chain.lead")}
-      >
-        <ol className="mx-auto max-w-4xl">
-          {CHAIN.map((s, i) => (
-            <li key={i} className="relative flex gap-4 pb-5 last:pb-0">
-              {i < CHAIN.length - 1 ? <span aria-hidden="true" className="absolute top-10 bottom-0 left-[17px] w-0.5 bg-slate-200" /> : null}
-              <span className="relative z-10 flex size-9 shrink-0 items-center justify-center rounded-full bg-brand-solid font-mono text-sm font-semibold text-white">{i + 1}</span>
-              <div className="min-w-0 flex-1 rounded-2xl border border-slate-200 bg-surface p-5 shadow-sm">
-                <h3 className="text-base font-bold text-slate-900">{t(`chain.s${i + 1}.title`)}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t(`chain.s${i + 1}.copy`)}</p>
-                <ModChips items={s.modules.map((m) => tm(slug(m)))} className="mt-3" />
-              </div>
-            </li>
-          ))}
-        </ol>
-      </Block>
 
       {/* Customer material */}
       <Block
@@ -224,7 +179,7 @@ export function ManufacturingErpPage() {
 
       <ProductTail
         productKey="precision"
-        soleTour={3}
+        soleTour={4}
         related={[
           ...ERP_SUPPORTS.map((s, i) => ({
             label: tn(s.key),

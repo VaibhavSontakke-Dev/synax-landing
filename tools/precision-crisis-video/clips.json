@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "jw": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "cust": { "recipe": "hm_omega:0.75+am_michael:0.25", "accent": "soft", "speed": 1.04, "pitch": 0.95, "phone": true },
+    "store": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 },
+    "setter": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "insp": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "jw", "lines": [{ "text": "Sir, the customer has put our payment on hold!", "pause": 0 }], "speed": 1.12 },
+    { "who": "jw", "lines": [{ "text": "They sent two thousand forgings. Our invoices cover only seventeen hundred.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Account for every piece by six o'clock.", "pause": 0.25 }, { "text": "Our ITC-04 closes today, and the next lot waits for your answer.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Three hundred forgings. Get stores, the cell and quality here. Now!", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "Two thousand came in on challans. I issued them by the bin, not by the piece.", "pause": 0 }] },
+    { "who": "setter", "lines": [{ "text": "My sheet says six hundred on this machine. The counter says six hundred and twelve.", "pause": 0 }] },
+    { "who": "insp", "lines": [{ "text": "Seventy failed inspection. They are in the red bin. Nobody booked them.", "pause": 0 }] },
+    { "who": "jw", "lines": [{ "text": "And fifty went back on a paper challan last week. It is not in my sheet.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Stores, the cell, quality, accounts. Four counts.", "pause": 0.35 }, { "text": "And none of them add up!", "pause": 0 }] },
+    { "who": "jw", "lines": [{ "text": "Sir, it is five o'clock. One hour left!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Every week, forgings were issued by the bin, not by the piece.", "pause": 0.3 }, { "text": "Counts were copied from the machine to a sheet.", "pause": 0.35 }, { "text": "Rejects waited in a red bin.", "pause": 0.35 }, { "text": "And returns went out on paper challans.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The material never left. Its record did.", "pause": 0.7 }, { "text": "Synax ERP keeps every forging, every count and every challan on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Customer material is booked in by challan, with a Material ID for every piece.", "pause": 0.35 }, { "text": "The route card issues it to the cell, and the machine proposes the count for the operator to confirm.", "pause": 0.35 }, { "text": "Inspection results and rejections are recorded against the job.", "pause": 0.3 }, { "text": "Returns go out on delivery challans from the same record.", "pause": 0.3 }, { "text": "The customer material balance and the ITC-04 data pack are built from those records.", "pause": 0.35 }, { "text": "And the GST invoice, IRN and e-way bill go out, with vouchers to Tally.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Two thousand received, every piece accounted for. Your payment is released.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. Tell them to send the next lot!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same evening, with Synax.", "pause": 0.3 }, { "text": "Every piece accounted for, before six.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop counting twice. Start counting once.", "pause": 0.5 }, { "text": "Synax ERP. From the customer's forging to the GST invoice, on one record.", "pause": 0 }] }
+  ]
+}

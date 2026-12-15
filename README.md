@@ -23,6 +23,151 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Oil, Gas & Energy: Watch overview film, "The Heat Number"
+Commit subject: `Oil, Gas & Energy: The Heat Number, a valve-supplier film for Watch overview`
+- **What**: the Oil, Gas & Energy page (`/solutions/oil-gas-energy`) now plays a 2 min 45 s cinematic 2.5D dialogue film instead of its animated tour. Sets of its own: the customer refinery at dusk in shutdown (columns, flare, pipe rack, our crate on HOLD), our valve test bay (CNC lathe, hydrostatic test bench with its gauge, rack of finished valves) and stores and dispatch (heat-tagged bar stock, GRN register, packing crates with the certificate). Roles: quality manager, plant head, test bay operator, stores, dispatch, the refinery inspector.
+- **Story**: the refinery stops the install because the heat stamped on the valve (H-4471) does not match our certificate (H-4417); the unit restarts at six. Heats copied by hand, a failed pressure test settled by email, inspection in spreadsheets, a certificate typed after packing. Synax then shows material receipt with GRN and Material ID, the route card with machine counts, inspection with a hold, NCR and CAPA, and the certificate of conformance issued from the record before the GST invoice and the e-way bill.
+- **Claims**: the Oil, Gas & Energy page; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`oilGasVideoTour`, applied after the industry tours).
+- **Files**: `tools/oilgas-crisis-video/` (new: `art-o.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/oilgas-heat-number.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Rubber Manufacturing: Watch overview film, "The Wrong Batch"
+Commit subject: `Rubber: The Wrong Batch, a rubber-plant film for Watch overview`
+- **What**: the Rubber Manufacturing page (`/products/manufacturing-erp/rubber-manufacturing`) now plays a 2 min 26 s cinematic 2.5D dialogue film instead of its animated tour. Sets of its own, rubber only: the compound mixing room (internal mixer, two-roll mill, weighing bench, ingredient drums, compound bin), the press shop (four compression presses with cure timers and steam, oil seal trays) and the rubber lab (rheometer, Shore A tester, cracked seal). Roles: QA chemist, plant head, mixing operator, press operator, compound store keeper, the customer.
+- **Story**: the customer rejects our oil seals, cracking at fitment (78 Shore A against 70 ± 5), 8,000 seals and an answer due at 20:00; mixing weighed by hand, press 4 cured from a sticky note, the lab result on paper, three mix lots in one bin. Synax then shows compound formulas, mixing on the live scale, lab pass or reject per compound lot, moulds and cure recipes, the route card and rubber traceability: one lot of 600 seals.
+- **Claims**: the portal rubber suite as written on the Rubber page; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`rubberVideoTour`, applied after the industry tours; the re-voiced animated tour stays defined).
+- **Files**: `tools/rubber-crisis-video/` (new: `art-r.js`, `director.js`, `clips.json`, `check.js`, `sound.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/rubber-wrong-batch.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Manufacturing ERP: one Watch overview button (film 4)
+Commit subject: `Manufacturing ERP: Watch overview plays The Customer Audit`
+- **What**: the Manufacturing ERP hero has one button again, **Watch overview**, now playing film 4 ("The Customer Audit"); the old Watch overview (film 3, "The Missing Forty") and the Watch overview 2 label are gone from the page. The closing band's Watch overview plays film 4 too. Films 1, 2 and 3 keep their files and `TOURS` entries, without a button.
+- **Files**: `app/erp/_components/product-pages/manufacturing-erp.tsx` (`soleTour={4}` on `HeroCopy` and `ProductTail`; `nextTour` and `secondTourLabel` removed).
+- **Rollback**: revert the commit, or set `soleTour={3}` with `nextTour={4}` and `secondTourLabel={t("second")}` again.
+
+### Pending (next commit) — IT Services & Consulting: Watch overview film, "The Billing Day"
+Commit subject: `IT Services: The Billing Day, a delivery-and-billing film with richer motion`
+- **What**: the IT Services & Consulting page (`/solutions/it-services-staffing`) now plays a 2 min 16 s cinematic 2.5D dialogue film instead of its animated tour. Sets of its own (a bright delivery floor with a kanban wall, a burn-down TV and four desks; a glass war room with a video-call screen) and richer motion for this film only: walking strides, typing, scrolling code, moving kanban cards, a redrawn burn-down, the client CFO talking on screen, a tracking shot and wipes between scenes.
+- **Story**: month end, the client rejects the invoice (1,240 hours billed, 1,080 approved) before a review at four; the tracker, the chat work logs, timesheets from memory, the bench and the estimate-based invoice disagree. Synax Work & Delivery then shows the Work Tracker, timesheets and work logs with development costs, the project billing tracker and budget planner, resource allocation and the bench, and PM dashboards. The hours match and the payment is released.
+- **Claims**: the Work & Delivery product and the IT Services page; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`itServicesVideoTour`, applied after the industry tours).
+- **Files**: `tools/itservices-crisis-video/` (new: `art-i.js`, `director.js`, `clips.json`, `check.js`, `README.md`, the template with the `#wipe` band, copies of the earlier rig and scripts), `public/videos/itservices-billing-day.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Plant Workforce & HR: Watch overview film, "The Empty Station"
+Commit subject: `Plant Workforce: The Empty Station, a night-shift film with its own sets`
+- **What**: the Plant Workforce & HR page (`/solutions/plant-workforce-hcm`) now plays a 2 min 8 s cinematic 2.5D dialogue film instead of its animated tour. Sets of its own: assembly line 3 at night (conveyor, six workstations, a press with a beacon, a target-versus-actual board), the night canteen (tea counter, the break notebook) and the shift office (roster, leave approvals tray). It is about who is on the line; the HRMS film covers overtime and payroll.
+- **Story**: line 3 stops at 22:30: two stations empty, a press unattended, four operators on tea at once, two on unplanned leave, 48 on the gate register but 41 on the biometric; the trucks load at six. Synax HRMS then shows biometric attendance with missing punches and late arrivals, the break pass with a limit, leave approved before the shift, overtime approved for cover and department KPIs. Every station is covered and the line is back on plan.
+- **Claims**: the portal's HRMS module; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`workforceVideoTour`, applied after the industry tours).
+- **Files**: `tools/workforce-crisis-video/` (new: `art-w.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/workforce-empty-station.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Shop Floor & Machine Monitoring: Watch overview film, "The Hidden Hours"
+Commit subject: `Shop Floor: The Hidden Hours, a machine-monitoring film with its own sets`
+- **What**: the Shop Floor & Machine Monitoring page (`/products/shop-floor-machine-monitoring`) now plays a 2 min 9 s cinematic 2.5D dialogue film instead of its animated tour, about Shop Floor & Machine Monitoring only. Sets of its own: a production bay with five CNC machines (andon lights, status screens, a material pallet with a waiting sign, a wall board that turns from the hand-written shift report into the live machine board) and the planning room with a magnetic load chart.
+- **Story**: the customer wants 2,000 flanges by Friday, confirm by five; the load chart is full and the shift report says all running. The hours were lost to waiting for material, an unlogged coolant alarm and a long setup. Synax then shows live monitoring, downtime and alarms, the shift OEE report, operator login and job cards with the machine's own count, the load chart and schedules, and maintenance and NC programs. Free hours appear on the load chart and the order is confirmed.
+- **Claims**: the page's and the portal's Machines and Shop Floor menus; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`shopFloorVideoTour`).
+- **Files**: `tools/shopfloor-crisis-video/` (new: `art-m.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/shopfloor-hidden-hours.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Precision Components: Watch overview film, "Every Piece Counts"
+Commit subject: `Precision Components: Every Piece Counts, a job-work film with its own sets`
+- **What**: the Precision Components page (`/products/manufacturing-erp/precision-components`) now plays a 2 min 21 s cinematic 2.5D dialogue film instead of its animated tour. It has sets, machines and roles of its own so it does not repeat the factory of the other films: a VMC cell (vertical machining centres with spindle, fixture and forging, pendant, andon, chip conveyor, tool trolley), a metrology lab with a bridge CMM and the red reject bin, the job-work inward bay (forging bins, roller shutter, platform scale) and the job-work desk; new roles: job-work coordinator, VMC setter-operator, CMM inspector, inward store keeper.
+- **Story**: month end, the customer holds the payment: 2,000 forgings sent on challan, 1,700 invoiced, ITC-04 closing at six, a countdown. The 300 are on the VMC cell, in the red bin and back with the customer on a paper challan, but no two counts agree. Synax then shows Material IDs per piece, machine counts confirmed by the operator, rejections against the job, returns on delivery challans, the customer material balance and ITC-04 pack, and the GST invoice, IRN, e-way bill and Tally. The payment is released.
+- **Claims**: the page's and the portal's own; no CMM connection is claimed; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`precisionVideoTour`, applied after the industry tours).
+- **Files**: `tools/precision-crisis-video/` (new: `art-p.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/precision-every-piece.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Aerospace & Defence page: the missing AS9100D modules
+Commit subject: `Aerospace & Defence page: contract review, revisions, supplier quality and more`
+- **What**: the Aerospace & Defence page (`/solutions/aerospace-defence`) now names the portal's Manufacturing modules that matter for AS9100D work (menu read 2 December 2026), in English, German and French. Same layout.
+  - **Own six-step flow** "Contract to release" (it used the shared four-step Plan / Execute / Inspect / Release flow): contract and requirements (contract review), revisions and approvals (part revisions and supersessions, item and part approvals), material and suppliers (gate entry, receipt tolerance, supplier quality), route card and machining (stage buy-offs, NC programs), inspection and FAIR (quality planning and inspection lots, FAIR, calibration, NCR, reject disposition, CAPA), release and trace (COC, dispatch release, quality genealogy and the traveler timeline).
+  - **Lead, menu line and SEO description** mention contract review, revisions, calibration and the COC; one challenge is now "The wrong revision on the floor".
+  - **Module groups**: NC programs, live monitoring and shift OEE, contract review, part revisions and supersessions, supplier quality, quality planning and inspection lots, reject disposition, the traveler timeline and the AS9100D reference added.
+  - **Solution card** (home page, /solutions, menus): the description and two capability labels.
+  - **Hero**: the glass gate bar shows six steps (3 columns on tablets, 6 on desktop) and highlights "Inspection & FAIR".
+- **Files**: `app/erp/_data/industries.ts`, `products.ts`, `solutions.ts`, `app/erp/_components/industry-heroes.tsx`, `messages/en.json`, `de.json`, `fr.json` (`Industries.aerospace-defence` incl. `flow`, `Solutions.aerospace`, `ProductModules.aerospace`, 4 new `Modules` labels). The shared `WORKFLOW_STAGES` flow on the home page is unchanged.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Aerospace & Defence: Watch overview film, "The First Article"
+Commit subject: `Aerospace & Defence: The First Article, a dialogue film with Indian voices`
+- **What**: the Aerospace & Defence page (`/solutions/aerospace-defence`) now plays a 2 min 23 s cinematic 2.5D dialogue film (1920×1080, 30 fps, no subtitles) instead of its animated tour, in the style of the other films: an emergency first, then the solution in Synax.
+- **Story**: the customer's quality representative rejects the first article (machined to revision C, the drawing is revision D) and the 16:00 shipment needs the sign-off; a countdown runs while engineering, production, stores and quality show different records. Flashback: a revision by email, an old traveler printed, a program not updated, a certificate in a box file. Synax then shows contract review, part revisions and supersessions, the route card with buy-offs and NC programs, the FAIR register, genealogy with calibration and supplier quality, and NCR, CAPA and the release with the COC. The part is signed off and the truck leaves on time.
+- **Claims**: only modules in the portal's Manufacturing menu; panels are illustrations with demo data; no names, no money amounts.
+- **Voices**: Kokoro via `tools/voice-kit`; narrator lewis-indian, eight Indian voices. `make-voice.mjs` now says COC as letters.
+- **Code**: `app/erp/_data/tours.ts` (`aerospaceVideoTour`, applied after the industry tours so it replaces the Aerospace & Defence entry).
+- **Files**: `tools/aerospace-crisis-video/` (new: `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/aerospace-first-article.mp4` and its poster, `tools/voice-kit/make-voice.mjs`, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Manufacturing ERP: film 4, "The Customer Audit" (Watch overview 2)
+Commit subject: `Manufacturing ERP: The Customer Audit, a dialogue film for the new modules`
+- **What**: a new 2 min 17 s cinematic 2.5D dialogue film (1920×1080, 30 fps, no subtitles) for the modules film 3 does not show. The Manufacturing ERP hero now has two buttons: **Watch overview** (film 3, "The Missing Forty") and **Watch overview 2** (this film). Films 1 and 2 keep their files and stay without a button.
+- **Story**: a customer rejects a batch (forty pieces oversize) and their auditor arrives at eleven; maintenance, quality and the shop floor each hold part of the answer on paper. Flashback: a spindle alarm written in a notebook, a gauge past its calibration date, the batch shipped. Synax then shows quality genealogy, live monitoring with alarms and shift OEE, maintenance, calibration, NCR, CAPA and customer complaints with PPAP and FAIR, and the dispatch release and gate exit. The auditor accepts the corrective action.
+- **Claims**: only items in the portal's Manufacturing menu; panels are illustrations with demo data; no names, no money amounts.
+- **Voices**: Kokoro via `tools/voice-kit`; narrator lewis-indian, six Indian voices. `make-voice.mjs` now says OEE, NCR, CAPA, PPAP and FAIR the usual way.
+- **Code**: `product-pages/shared.tsx` (`HeroCopy` gets an optional `nextTour` next to `soleTour`), `product-pages/manufacturing-erp.tsx` (`nextTour={4}`, label `second`), `_data/tours.ts` (`manufacturingVideoTour4`, "Tour 4").
+- **Files**: `tools/mfg-crisis4-video/` (new: `art4.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/manufacturing-crisis-4.mp4` and its poster, `tools/voice-kit/make-voice.mjs`, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Rubber & Polymer Moulding: the portal's rubber suite
+Commit subject: `Rubber page: compound, mixing, moulds and traceability from the rubber suite`
+- **Why**: the site said Synax does not manage compound recipes or cure parameters, but the portal has a rubber suite (switched on for rubber-industry companies; the Senwell Group's own rubber company runs on it). Feature list read from the portal on 2 December 2026.
+- **What** (same layout, six flow steps, English, German and French): the Rubber page (`/products/manufacturing-erp/rubber-manufacturing`) now shows ingredients and versioned compound formulas with approval, mixing orders weighed on the live scale within tolerance bands, lab release of the compound lot, rubber articles linked to customer parts with moulds, cure recipes and part specs, the moulding, extrusion, post-cure and finishing log on route card stages, mould cavity blocking, compound and incoming quality plans, and traceability from part to mix lot to ingredient lots, alongside the existing PO, challan, ITC-04 and GST flow. New lead, menu line, SEO description, one challenge (mix weights written by hand) and flow title "Compound to dispatch". The Rubber solution card (home page, /solutions, menus) matches.
+- **Tour**: the page's Watch overview narration is re-voiced in the house voice (lewis-indian) to match the new steps; captions and scene lengths updated; new audio folder `public/audio/tours/rubber-polymer-moulding-v2/` (the old folder stays, unused).
+- **Files**: `app/erp/_data/industries.ts`, `app/erp/_data/solutions.ts` (and its header note), `messages/en.json`, `de.json`, `fr.json` (`Industries.rubber-polymer-moulding`, `Solutions.rubber`, 7 new `Modules` labels), `app/erp/_data/tour-lines.json`, `tour-durations.json`, `tours.ts` (`AUDIO_DIR`), `public/audio/tours/rubber-polymer-moulding-v2/`.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP page: missing modules from the portal added
+Commit subject: `Manufacturing ERP page: add the portal modules it did not mention`
+- **What**: the `/products/manufacturing-erp` page was checked against the portal's Manufacturing menu (115 items, read 2 December 2026). Every existing claim is in the portal (route cards by barcode scan, cycle counts with a variance reason, stage buy-offs, RI reservation, receipt tolerance, Material IDs, COC, OEE, IRN and e-way bill through ClearTax or Masters India, the Tally bridge, ITC-04 and read-only customer portal links), so nothing is removed. Same layout; the six chain steps gain one sentence and their missing modules as chips, in English, German and French:
+  1. Leads, contract review, daily and monthly sales planning and the MRP run.
+  2. Weighing station, customer returns and credit notes, challan corrections.
+  3. Master price card, machine and scrap rates, tool inventory.
+  4. Live monitoring with downtime and alarms, shift OEE report, load chart and schedules, NC programs and maintenance.
+  5. NCR and CAPA, reject disposition, PPAP, calibration, supplier quality, quality genealogy and the traveler timeline.
+  6. Quality dispatch release and dispatch gate exit; vendor payables and debit notes (also in the "In Synax" accounts card).
+- **Files**: `app/erp/_components/product-pages/manufacturing-erp.tsx` (chain chips), `messages/en.json`, `de.json`, `fr.json` (`ProductPage.precision.chain.s1–s6.copy`, `accounts.inSynax.copy`, 14 new `Modules` labels).
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Staffing page: copy matched to the portal's Staffing menu
+Commit subject: `Staffing page: describe what the Staffing module has`
+- **What**: the `/products/staffing-resource-management` page now names what the portal's Staffing menu has (seen 2 December 2026), in English, German and French. The Staffing pages did not open for the login used, so the copy names the menu items and no longer describes how a screen works inside.
+  - **Softened** (not verified): interview rounds with feedback, offers approved before they go out, every candidate linked to its requirement, replacements that keep the requirement's history, offers, onboarding and deployments passing through approvals.
+  - **Renamed** to the menu's own names: resource performance → performance & risk; timesheets & project billing → work logs & timesheets, invoices & payments.
+  - **Added** (in the menu, missing from the page): customers and SOW, work logs, invoices, payments, the staffing dashboard, reports and the audit trail (a fourth "after day one" card).
+- **Also**: the Staffing product data and module groups (`products.ts`, `ProductData`, `ProductModules`: SOW, Audit trail, Invoices & payments added) and the Staffing solution card's capability label.
+- **Files**: `messages/en.json`, `de.json`, `fr.json`, `app/erp/_components/product-pages/staffing.tsx`, `app/erp/_data/products.ts`, `app/erp/_data/solutions.ts`.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Plant Workforce tour re-voiced without "work from home"
+Commit subject: `Plant Workforce tour: new narration in the house voice`
+- **What**: the Watch overview tour on the Plant Workforce industry page has new narration in the house voice (lewis-indian, Kokoro via `tools/voice-kit`), replacing the old Edge voice. Scenes 1 and 3 no longer say "work from home" (now "attendance and leave, overtime approval"); the other four scenes keep their words. The captions and the measured scene lengths are updated to match. Loudness is matched to the other tours (about -21.5 LUFS).
+- **Cache**: the new MP3s live in a new folder, `public/audio/tours/plant-workforce-hcm-v2/` (the old folder is renamed), because `/audio` is cached for a long time; `tours.ts` points the tour there through a small `AUDIO_DIR` override.
+- **Also**: `make-voice.mjs` now says KPI and KPIs as letters.
+- **Files**: `public/audio/tours/plant-workforce-hcm-v2/scene-1.mp3` … `scene-6.mp3`, `app/erp/_data/tour-lines.json`, `app/erp/_data/tour-durations.json`, `app/erp/_data/tours.ts`, `tools/voice-kit/make-voice.mjs`.
+- **Rollback**: revert the commit (the old folder and voice return).
+
+### Pending (next commit) — HRMS claims matched to the portal across the site
+Commit subject: `Site: HRMS claims match the HRMS module everywhere`
+- **What**: the same corrections as the HRMS page, everywhere else HRMS is described: no work-from-home, no employee self-service, no "overtime approvals sync from biometric devices" (attendance comes from the devices; overtime is approved in Synax), and the budget planner no longer listed as an HRMS item (it stays under Work & Delivery, where it belongs). Leave policies and the holiday calendar, interviews and referrals, performance reviews, break pass limits and HRMS compliance are named instead. English, German and French.
+- **Where**: the Plant Workforce industry page (lead, flow step 2), the Plant Workforce & HR solution card, the HRMS product data and module groups (`products.ts`, `ProductData`, `ProductModules`), the People row in `live.ts`, the benchmark and integration cards (`benchmark.ts`, `content.ts`), the chat assistant's HRMS answer, and the labels of the old animated HRMS tour scenes (`tours.ts`, unused since the HRMS film).
+- **Not changed**: `tour-lines.json` still says "work from home" in the old HRMS tour (unused since the HRMS film), because its captions must match its recorded narration; the Plant Workforce tour is re-voiced in its own entry above. The platform-wide "audit trail on every posting" and the IT budget planner are not HRMS claims and are left as they are.
+- **Files**: `messages/en.json`, `de.json`, `fr.json` (new `Modules` keys `interviews-referrals`, `break-pass-limits`), `app/erp/_data/products.ts`, `live.ts`, `industries.ts`, `solutions.ts`, `tours.ts`, `benchmark.ts`, `content.ts`.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — HRMS page: copy matched to the portal's HRMS module
+Commit subject: `HRMS page: describe only what the HRMS module has`
+- **What**: the `/products/hrms` page now describes only what the portal's HRMS menu has (checked 2 December 2026), in English, German and French.
+  - **Removed** (not in the portal): employee self-service, work-from-home (the sample month's WFH days are now holidays), "overtime approvals sync from biometric devices", the payroll "audit trail on every posting", and the budget planner (not an HRMS item).
+  - **Added** (in the portal, missing from the page): talent pool and employee referrals; the employee list with bench counts and Excel export; missing punch, late in and early out flags; leave policies and the holiday calendar; break passes with a limit; OT approval with who and when; CTC templates and the payroll verification-code lock (15 minutes); performance review cycles with score and variable pay; offboarding clearance (HR, IT, Admin, Finance), full and final settlement and the exit interview; the HRMS compliance dashboard.
+- **Files**: `messages/en.json`, `de.json`, `fr.json` (`ProductPage.hrms`; new `Modules` keys `interviews-talent-pool`, `employee-referrals`, `attendance-leave`, `ctc-templates`, `performance-reviews`, `hrms-compliance`), `app/erp/_components/product-pages/hrms.tsx` (lifecycle modules), `app/erp/_data/solution-paths.ts` (workforce start path).
+- **Rollback**: revert the commit.
+
 ### Pending (next commit) — Staffing: new Watch overview film, "The Monday Go-Live"
 Commit subject: `Staffing: The Monday Go-Live, a dialogue film with Indian voices`
 - **What**: the Staffing & Resource Management page's Watch overview now plays a new 2 min 11 s cinematic 2.5D film (1920×1080, 30 fps, no subtitles) set at an IT services firm, in the style of the manufacturing and HRMS films. The old animated staffing tour stays in `tours.ts`, unused.
@@ -76,6 +221,46 @@ Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with I
   - `tools/mfg-overview-film/get-clips.mjs` downloads stock clips for a separate film idea; this film does not use them.
 - **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
 - **Rollback**: revert the commit (the button, the labels and the video go away).
+
+### Pending (next commit) — Manufacturing ERP page: duplicate "Machine to invoice" section removed
+Commit subject: `manufacturing-erp page: remove the Machine to invoice chain that repeats the Part passport`
+- **What**: on /products/manufacturing-erp the section "Machine to invoice: Each document carries the one before it" (six numbered steps with module chips) repeated the "Part passport: one part, one record" strip in the hero (the same six steps: customer PO, material lot, route card, machine and operator, COC, invoice). It is removed; the page now goes from the hero straight to "Job-work native" (customer material).
+- **Lost with it**: the module chips under each step (the Sales & Procurement, Stores & Logistics, Masters and Tools, Production, Shop Floor and Machines, Quality and Finance lists read from the portal menu on 2 December 2026) are no longer shown on this page. They are still in `ProductModules` and the Modules directory on /solutions. If you want them kept, they could be added to the Part passport strip as a short list or as a collapsible "Modules behind each step".
+- **Changed**: `app/erp/_components/product-pages/manufacturing-erp.tsx` (section, `CHAIN` data and the imports only it used), `messages/en.json`, `fr.json`, `de.json` (the `ProductPage.precision.chain` group removed).
+- **Checks**: see the message check run after this change; the served page no longer has the section. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Footer: "See Synax on your own operation" band removed
+Commit subject: `footer: remove the See Synax on your own operation demo band`
+- **What**: the band at the top of the footer ("See Synax on your own operation", "A 30-minute walkthrough with your products, people and plants.", the "Schedule a Demo" and "Contact Sales" buttons) is gone. The footer now starts with its link columns. The "Contact Sales" link in the Company column and the other demo entry points (header button, page bands, chat) are unchanged.
+- **Changed**: `app/erp/_components/home-footer.tsx` (the band and the unused `ArrowRight` import), `messages/en.json`, `fr.json`, `de.json` (the two messages only the band used, `Footer.ctaTitle` and `Footer.ctaBody`; 2,012 keys in all).
+- **Checks**: message check should pass (see below); the served footer no longer contains the band. Not seen in a browser; the footer is laid out to fill the screen height, so look at how the remaining content is centred. No type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Language menu: French and German switched off for now
+Commit subject: `i18n: offer only English in the language menu until production`
+- **Why**: the content is being written and changed in English first (Services, Google Gemini, new headlines...), so the French and German texts are out of date.
+- **What**: the header's language menu now offers only English; with one choice it is hidden altogether (desktop and mobile). A visitor who opens /fr or /de by address still sees the menu with their current language and English, so nobody is stranded. The routes, the message files and the sitemap are unchanged, so /fr and /de still work and are still listed for search engines.
+- **Switch back on**: set `SWITCHER_LOCALES` in `i18n/routing.ts` to `["en", "fr", "de"]` (steps for bringing the translations up to date are in `internationalisation.md`, "Turning French and German back on").
+- **Changed**: `i18n/routing.ts` (new `SWITCHER_LOCALES`), `app/erp/_components/language-switcher.tsx`, `internationalisation.md`.
+- **Checks**: the served English home page no longer has the language button; /fr and /de still show it. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — "Solutions" renamed to "Services" across the site (texts)
+Commit subject: `copy: rename Solutions to Services (Leistungen in German) everywhere`
+- **What**: the header tab, the mobile menu, the footer column and "All services" link, the /solutions page (browser title and description, social title, label, intro, "How far each service reaches", the table caption and legend, "Service pages", "One workflow behind every service", the closing banner "Tell us the problem. We will show you the service."), the animated overview description, the home "View services by / Explore this service / See every service in detail" controls, the breadcrumbs on the solution pages and the 404 page, "The products behind this service" and the HRMS related card now say Service(s) in English, Services in French and **Leistung(en)** in German (instead of Lösung(en)). French wording was re-phrased where gender changes (ce service, il s'étend).
+- **Not changed, on purpose**: the web addresses (`/solutions`, `/solutions/<slug>`), the sitemap paths and file/folder names. Renaming them would need new URLs plus permanent redirects from the old ones (and would drop the existing search ranking until redirects are picked up). The message group names (`Solutions`, `SolutionsPage`) and the words "solution" in some marketing sentences that are not about this section (for example "Product Solution" tags on the home carousel, "Industry-Focused Solutions", the sentence under the comparison heading) were left as they are.
+- **Changed**: `messages/en.json`, `fr.json`, `de.json` (27 messages each), plus the two English labels in `app/erp/_components/industry-page.tsx` (legacy template) and `app/erp/_data/content.ts` (a data label).
+- **Checks**: message check passes (2,014 keys); the served /solutions page titles are Services / Services / Leistungen in English, French and German. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
+### Pending (next commit) — Fix: "our own LLM" replaced by "Google Gemini" everywhere
+Commit subject: `copy: Synax AI is powered by Google Gemini, not our own LLM`
+- **Why**: the products menu hover text said "Powered by our own LLM, across Manufacturing ERP, HRMS and Staffing", and the same claim appeared in eight more places, but Synax AI is built on Google Gemini. A false technology claim on a public site is a trust and legal risk.
+- **What changed (English, French and German, 9 messages each)**: "Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing" (products menu, `Nav.aiFeatureText`); the products page lead and meta description; the home AI feature text; the /why-synax reason "AI powered by Google Gemini, with an approver" and its comparison row ("Built in, powered by Google Gemini, approval-first"); the product-page AI band ("AI powered by Google Gemini, inside {name}" and its lead); and the chat assistant's product answer. French uses "propulsée par Google Gemini", German "auf Basis von Google Gemini" / "Angetrieben von Google Gemini". The word "LLM" no longer appears in any message file. Three code comments (`site-nav.tsx`, `product-pages/shared.tsx`, `_data/products.ts`) were updated too.
+- **Not changed**: the privacy policy text in `app/erp/_data/legal.ts`, which already names Google Gemini and OpenRouter as AI providers the administrator can switch on. If Gemini is the only provider that is actually used, that wording may need a lawyer's review.
+- **Checks**: message check passes (1,980 keys); the served home page shows the new text in English and French. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
 
 ### Pending (next commit) — /why-synax hero: pillar cards no longer overlap, "Synax at a glance" fits the first screen
 Commit subject: `why-synax hero: stack the pillar cards without overlap and tighten the hero so the glance row is in view`

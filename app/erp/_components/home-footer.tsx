@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, ArrowUp, Award, CheckCircle2, Globe, Lock, MapPin, ShieldCheck } from "lucide-react";
+import { ArrowUp, Award, CheckCircle2, Globe, Lock, MapPin, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -84,31 +84,6 @@ export function Footer() {
       </div>
 
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:flex lg:flex-1 lg:flex-col lg:px-8">
-        {/* Demo band */}
-        <div className="flex flex-col gap-5 border-b border-white/10 py-8 sm:flex-row lg:py-5 sm:items-center sm:justify-between">
-          <div>
-            <p className="text-lg font-bold text-white sm:text-xl">{t("ctaTitle")}</p>
-            <p className="mt-1 text-sm text-slate-400">{t("ctaBody")}</p>
-          </div>
-          <div className="flex shrink-0 flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={onScheduleDemo}
-              className={`flex cursor-pointer items-center gap-2 rounded-md bg-orange-400 px-5 py-2.5 text-sm font-semibold text-slate-950 transition-colors hover:bg-orange-300 ${FOCUS}`}
-            >
-              {nav("scheduleDemo")}
-              <ArrowRight className="size-4" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={onScheduleDemo}
-              className={`cursor-pointer rounded-md border border-white/25 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:border-orange-300 hover:text-orange-300 ${FOCUS}`}
-            >
-              {t("contactSales")}
-            </button>
-          </div>
-        </div>
-
         {/* Main block: brand column and four link columns */}
         <div className="grid gap-10 py-10 lg:flex-1 lg:content-center lg:py-7 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1.15fr)_repeat(3,minmax(0,1fr))] lg:gap-x-8">
           <div className="sm:col-span-2 lg:col-span-1">

@@ -54,6 +54,7 @@ export function HeroCopy({
   secondTourLabel,
   thirdTourLabel,
   soleTour,
+  nextTour,
 }: {
   productKey: ProductKey;
   eyebrow: string;
@@ -75,6 +76,11 @@ export function HeroCopy({
    * (the second and third labels are then ignored).
    */
   soleTour?: number;
+  /**
+   * With `soleTour`: a second button, labelled `secondTourLabel`, opening "<product> Tour <n>" (for example the
+   * Manufacturing ERP page: Watch overview = film 3, Watch overview 2 = film 4).
+   */
+  nextTour?: number;
 }) {
   // The tour is looked up by its English title (`_data/tours.ts`); only the visible name is translated.
   const route = routeFor(productKey);
@@ -92,7 +98,10 @@ export function HeroCopy({
       <p className="mt-4 text-sm leading-relaxed text-slate-700 sm:text-base">{lead}</p>
       <div className={`mt-7 flex flex-wrap gap-3 ${center ? "justify-center" : centerBelowLg ? "justify-center lg:justify-start" : ""}`}>
         {soleTour ? (
-          <TourButton title={`${route.name} Tour ${soleTour}`} />
+          <>
+            <TourButton title={`${route.name} Tour ${soleTour}`} />
+            {nextTour && secondTourLabel ? <TourButton title={`${route.name} Tour ${nextTour}`}>{secondTourLabel}</TourButton> : null}
+          </>
         ) : (
           <>
             <TourButton title={`${route.name} Tour`} />
@@ -230,7 +239,7 @@ export function ProductTail({
         </ol>
       </Block>
 
-      {/* AI is a feature of every product (our own LLM), not a product of its own. */}
+      {/* AI is a feature of every product (powered by Google Gemini), not a product of its own. */}
       <Block id="ai" tag={t("ai.tag")} title={t("ai.title", { name })} lead={t("ai.lead")}>
         <div className="mx-auto max-w-4xl">
           <ul className="grid gap-3 sm:grid-cols-3">

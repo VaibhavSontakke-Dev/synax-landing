@@ -183,6 +183,8 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
             "Job Scheduling Calendar",
             "Job Schedule List",
             "Execution Reports",
+            "NC Programs",
+            "Live Monitoring & Shift OEE",
           ],
         },
         {
@@ -195,6 +197,9 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
             "Stock Out Management",
             "Vendor PO & Internal PO",
             "Bill of Materials",
+            "Contract Review",
+            "Part Revisions & Supersessions",
+            "Supplier Quality",
           ],
         },
         {
@@ -207,6 +212,10 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
             "Calibration Dashboard",
             "Genealogy Trace",
             "Dispatch Release Controls",
+            "Quality Planning & Inspection Lots",
+            "Reject Disposition",
+            "Traveler Timeline",
+            "AS9100D Reference",
           ],
         },
       ],
@@ -224,13 +233,13 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
     accentBorder: "border-slate-300",
     icon: Building2,
     description:
-      "Run employee records, attendance, leave and work-from-home, and payroll with approvals in the same workspace as operations. Department KPIs show how teams are doing, and attendance logs and overtime approvals sync from biometric devices.",
+      "Run employee records, attendance, leave, overtime approval and payroll with approvals in the same workspace as operations. Attendance can come straight from biometric devices, and performance reviews and department KPIs show how teams are doing.",
     heroStat: { label: "Product Focus", value: "Employee lifecycle & payroll" },
     highlights: [
       "Employee lifecycle, recruitment, and offboarding",
-      "Attendance, leave and WFH, with overtime approvals",
+      "Attendance and leave, with overtime approvals",
       "Payroll with approvals",
-      "Department KPIs and performance management",
+      "Performance reviews and department KPIs",
     ],
     moduleSection: {
       kicker: "HRMS",
@@ -240,14 +249,14 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
           id: "employee-lifecycle",
           title: "Employee Lifecycle",
           description: "From hiring to offboarding, one record per person.",
-          items: ["Employee records", "Recruitment and interviews", "Offboarding", "Employee self-service"],
+          items: ["Employee records", "Interviews & referrals", "Offboarding", "HRMS compliance"],
         },
         {
           id: "attendance-payroll",
           title: "Attendance & Payroll",
           description: "Attendance, leave and payroll in one flow, with approvals.",
           items: [
-            "Attendance, leave & WFH",
+            "Attendance & leave",
             "Attendance & OT approval",
             "Biometric device sync",
             "Payroll with approvals",
@@ -258,7 +267,7 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
           id: "work-performance",
           title: "Work & Performance",
           description: "Plan the day's work and see how teams are doing.",
-          items: ["Daily Work Management (DWM)", "Department KPIs", "Performance management", "Budget planner"],
+          items: ["Daily Work Management (DWM)", "Department KPIs", "Performance reviews", "Break pass limits"],
         },
       ],
     },
@@ -275,13 +284,13 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
     accentBorder: "border-orange-300",
     icon: Users,
     description:
-      "Manage customer requirements and candidates, run interviews, offers and onboarding, and track deployments, replacements and resource performance, with approvals along the way.",
+      "Manage customers, their requirements and SOWs, take candidates through interviews, offers and onboarding, and track deployments, work logs, timesheets, invoices and payments, with performance and risk, replacements and approvals in the same module.",
     heroStat: { label: "Product Focus", value: "Talent Deployment" },
     highlights: [
-      "Customer requirements and candidate management",
+      "Customers, requirements and SOWs",
       "Interviews, offers, and onboarding",
-      "Deployments and resource performance",
-      "Replacements and approvals",
+      "Deployments, performance and risk",
+      "Timesheets, invoices and payments",
     ],
     moduleSection: {
       kicker: "Staffing",
@@ -291,19 +300,19 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
           id: "requirements-candidates",
           title: "Requirements & Candidates",
           description: "Capture what the customer needs and who can fill it.",
-          items: ["Customer requirements", "Candidate management", "Interviews"],
+          items: ["Customer requirements", "Candidate management", "Interviews", "SOW"],
         },
         {
           id: "offers-onboarding",
           title: "Offers & Onboarding",
           description: "Move a chosen candidate to day one.",
-          items: ["Offers", "Onboarding", "Approvals"],
+          items: ["Offers", "Onboarding", "Approvals", "Audit trail"],
         },
         {
           id: "deployments-performance",
           title: "Deployments & Performance",
           description: "Keep track of who is where, and how they are doing.",
-          items: ["Deployments", "Resource performance", "Replacements", "Timesheets & project billing"],
+          items: ["Deployments", "Performance & risk", "Replacements", "Work logs & timesheets", "Invoices & payments"],
         },
       ],
     },
@@ -586,8 +595,8 @@ export const PRODUCT_ROUTES: ProductRoute[] = [
 
 /**
  * The products Synax sells, as listed in the header, footer, home carousel and /products: Manufacturing ERP
- * (for precision components and rubber manufacturing), HRMS, and Staffing & Resource Management. AI (Synax's
- * own LLM) is a feature of all three, not a product. The other entries of PRODUCT_ROUTES keep their pages so
+ * (for precision components and rubber manufacturing), HRMS, and Staffing & Resource Management. AI (powered by Google
+ * Gemini) is a feature of all three, not a product. The other entries of PRODUCT_ROUTES keep their pages so
  * existing links still work, but are not listed as products.
  */
 export const MAIN_PRODUCTS: ProductKey[] = ["precision", "hrms", "staffing"];

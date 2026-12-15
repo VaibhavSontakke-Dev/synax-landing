@@ -154,7 +154,7 @@ export const LIVE_MODULES = [
   },
   {
     area: "People",
-    items: ["Employee records", "Attendance, leave & WFH", "Payroll with approvals", "Department KPIs"],
+    items: ["Employee records", "Attendance & leave", "Payroll with approvals", "Department KPIs"],
   },
   {
     area: "Collaboration",

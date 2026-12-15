@@ -238,12 +238,12 @@ const hrms = tour("hrms", "/audio/tours/hrms", [
     head: "The employee ",
     accent: "lifecycle",
     items: [
-      { t: "Hire", n: "Straight into an employee record" },
-      { t: "Onboard", n: "One record from day one" },
-      { t: "Attend", n: "Biometric sync, leave, WFH" },
+      { t: "Hire", n: "Interviews, talent pool, referrals" },
+      { t: "Record", n: "One employee list" },
+      { t: "Attend", n: "Biometric attendance, leave" },
       { t: "Approve", n: "Attendance and overtime" },
       { t: "Pay", n: "Payroll with approvals" },
-      { t: "Grow and exit", n: "KPIs and offboarding" },
+      { t: "Grow and exit", n: "Reviews, KPIs, offboarding" },
     ],
   },
   {
@@ -252,9 +252,9 @@ const hrms = tour("hrms", "/audio/tours/hrms", [
     accent: "can trust",
     cols: 4,
     items: [
-      { Icon: Fingerprint, label: "Biometric sync", note: "Logs flow into attendance" },
-      { Icon: CalendarCheck, label: "Attendance, leave, WFH", note: "One flow" },
-      { Icon: Coffee, label: "Break passes", note: "Managed alongside" },
+      { Icon: Fingerprint, label: "Biometric attendance", note: "Missing punch, late in" },
+      { Icon: CalendarCheck, label: "Attendance & leave", note: "Your own policies" },
+      { Icon: Coffee, label: "Break passes", note: "A limit for the floor" },
       { Icon: CircleCheck, label: "Overtime approval", note: "Before payroll" },
     ],
   },
@@ -381,10 +381,21 @@ function shortNote(copy: string, chip?: string) {
   return first.length > 56 ? first.slice(0, first.lastIndexOf(" ", 56)) + "…" : first;
 }
 
+/**
+ * Industry tours whose narration was recorded again: a new folder name, because /audio is cached for a long time and the
+ * old files would otherwise keep playing under the new captions. Plant Workforce: re-voiced on 2 December 2026 in the house
+ * voice (lewis-indian, tools/voice-kit), without "work from home".
+ */
+const AUDIO_DIR: Record<string, string> = {
+  "plant-workforce-hcm": "/audio/tours/plant-workforce-hcm-v2",
+  // re-voiced on 2 December 2026 for the rubber suite (compound, mixing, moulds and cure recipes, traceability)
+  "rubber-polymer-moulding": "/audio/tours/rubber-polymer-moulding-v2",
+};
+
 function industryTour(page: IndustryPage): Tour {
   const groups = PRODUCT_DATA[page.modulesFrom].moduleSection?.groups ?? [];
   const flowCols = page.flow.length === 4 ? 4 : 3;
-  return tour(page.slug, `/audio/tours/${page.slug}`, [
+  return tour(page.slug, AUDIO_DIR[page.slug] ?? `/audio/tours/${page.slug}`, [
     { kind: "intro", head: "", accent: page.name, sub: page.title },
     { kind: "tiles", head: "What gets in the way ", accent: "today", cols: 4, items: page.challenges.map((c) => ({ Icon: AlertCircle, label: c.title })) },
     {
@@ -537,6 +548,119 @@ const manufacturingVideoTour3: Tour = {
   video: { src: "/videos/manufacturing-crisis-3.mp4", poster: "/videos/manufacturing-crisis-3-poster.webp" },
 };
 
+/**
+ * The Manufacturing ERP page's Watch overview 2: film 4, "The Customer Audit". A customer rejects a batch and their auditor
+ * arrives at eleven; a spindle alarm was written in a notebook, the gauge was past its calibration date, and the batch
+ * shipped. Synax then shows quality genealogy, live monitoring with alarms and shift OEE, maintenance, calibration, NCR,
+ * CAPA and complaints with PPAP and FAIR, and the dispatch release and gate exit (all in the portal's Manufacturing menu).
+ * Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/mfg-crisis4-video/.
+ */
+/**
+ * The Aerospace & Defence page's Watch overview: "The First Article", a cinematic 2.5D dialogue film. The customer's quality
+ * representative is at the FAI bench and the first article fails (machined to revision C, the drawing is revision D); the
+ * 16:00 shipment cannot go without the sign-off. Engineering, production, stores and quality hold different records (a
+ * revision by email, an old traveler, an unchanged program, a certificate in a box file). Synax then shows contract review,
+ * part revisions and supersessions, the route card with buy-offs and NC programs, the FAIR register, genealogy with
+ * calibration and supplier quality, and NCR, CAPA and the dispatch release with the COC (all in the portal's Manufacturing
+ * menu). Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/aerospace-crisis-video/.
+ * The animated industry tour and its audio stay defined, unused for this page.
+ */
+const aerospaceVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/aerospace-first-article.mp4", poster: "/videos/aerospace-first-article-poster.webp" },
+});
+
+/**
+ * The Precision Components page's Watch overview (/products/manufacturing-erp/precision-components): "Every Piece Counts",
+ * a 2.5D dialogue film with sets of its own (a VMC cell, a metrology lab with a CMM, the job-work inward bay, the job-work
+ * desk). The customer holds the payment: 2,000 forgings sent on challan, 1,700 invoiced, ITC-04 closing at six. Synax then
+ * shows Material IDs per piece, machine-proposed counts confirmed by the operator, inspection and rejections against the job,
+ * returns on delivery challans, the customer material balance and ITC-04 pack, and the GST invoice, IRN, e-way bill and
+ * Tally. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/precision-crisis-video/.
+ */
+const precisionVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/precision-every-piece.mp4", poster: "/videos/precision-every-piece-poster.webp" },
+});
+
+/**
+ * The Shop Floor & Machine Monitoring page's Watch overview: "The Hidden Hours", a 2.5D dialogue film with sets of its own
+ * (a production bay with five CNC machines, andon lights and a wall board; the planning room with a magnetic load chart).
+ * The customer wants 2,000 flanges by Friday, the load chart is full and the shift report says every machine ran; the
+ * hours were lost to waiting for material, a coolant alarm and a long setup. Synax then shows live monitoring, downtime and
+ * alarms, the shift OEE report, operator login and job cards with the machine's own count, the load chart and schedules,
+ * and maintenance and NC programs. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source:
+ * tools/shopfloor-crisis-video/. The animated `shopFloor` scenes and their audio stay defined above, unused.
+ */
+const shopFloorVideoTour: Tour = {
+  ...shopFloor,
+  video: { src: "/videos/shopfloor-hidden-hours.mp4", poster: "/videos/shopfloor-hidden-hours-poster.webp" },
+};
+
+/**
+ * The Plant Workforce & HR page's Watch overview (/solutions/plant-workforce-hcm): "The Empty Station", a 2.5D dialogue film
+ * with sets of its own (assembly line 3 at night, the night canteen, the shift office). Line 3 stops: two stations empty, a
+ * press unattended, four operators on tea break at once, two on unplanned leave, 48 on the gate register but 41 on the
+ * biometric. Synax HRMS then shows biometric attendance with missing punches and late arrivals, the break pass with a limit,
+ * leave approved before the shift, overtime approved for cover and department KPIs. Kokoro voices (tools/voice-kit),
+ * narrator lewis-indian, no subtitles. Source: tools/workforce-crisis-video/. The re-voiced animated industry tour
+ * (audio in plant-workforce-hcm-v2) stays defined, unused for this page.
+ */
+const workforceVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/workforce-empty-station.mp4", poster: "/videos/workforce-empty-station-poster.webp" },
+});
+
+/**
+ * The IT Services & Consulting page's Watch overview (/solutions/it-services-staffing): "The Billing Day", a 2.5D dialogue
+ * film with richer motion than the others (walking strides, typing, scrolling code, moving kanban cards, the client
+ * talking on the war-room screen, a tracking shot, wipes between scenes). The client rejects the invoice (1,240 hours
+ * billed, 1,080 approved) before a review at four; Synax Work & Delivery then shows the Work Tracker, timesheets and work
+ * logs with development costs, the project billing tracker and budget planner, resource allocation and the bench, and PM
+ * dashboards with profitability. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source:
+ * tools/itservices-crisis-video/.
+ */
+const itServicesVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/itservices-billing-day.mp4", poster: "/videos/itservices-billing-day-poster.webp" },
+});
+
+/**
+ * The Rubber Manufacturing page's Watch overview (/products/manufacturing-erp/rubber-manufacturing): "The Wrong Batch", a
+ * 2.5D dialogue film with sets of its own (the compound mixing room with an internal mixer, two-roll mill and weighing
+ * bench; the press shop with four compression presses and cure timers; the rubber lab with a rheometer and Shore A tester).
+ * The customer's line rejects our oil seals, cracking at fitment (78 Shore A against 70 ± 5): 8,000 seals, an answer due at
+ * 20:00. Mixing weighed by hand, press 4's cure time changed on a sticky note, the lab result on a paper slip, three mix
+ * lots in one bin. Synax then shows approved compound formulas, mixing on the live scale, lab pass or reject per compound
+ * lot, versioned moulds and cure recipes, the route card, and rubber traceability: one lot of 600 seals, not 8,000. Kokoro
+ * voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/rubber-crisis-video/. The re-voiced animated
+ * industry tour (audio in rubber-polymer-moulding-v2) stays defined, unused for this page.
+ */
+const rubberVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/rubber-wrong-batch.mp4", poster: "/videos/rubber-wrong-batch-poster.webp" },
+});
+
+/**
+ * The Oil, Gas & Energy page's Watch overview (/solutions/oil-gas-energy): "The Heat Number", a 2.5D dialogue film with
+ * sets of its own (the customer's refinery at dusk in shutdown; our valve test bay with a CNC lathe, the hydrostatic test
+ * bench and its gauge, and the rack of finished valves; stores and dispatch with heat-tagged bar stock and packing crates).
+ * The refinery's inspector stops the install of our twelve valves: the heat stamped on the body (H-4471) does not match
+ * the certificate (H-4417), and the unit restarts at six. Synax then shows material receipt with gate entry, GRN and
+ * Material ID, the route card with machine-proposed counts, receiving, stage and final inspection with a hold, NCR and
+ * CAPA, and the certificate of conformance issued from the record before the GST invoice and the e-way bill. Kokoro voices
+ * (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/oilgas-crisis-video/.
+ */
+const oilGasVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/oilgas-heat-number.mp4", poster: "/videos/oilgas-heat-number-poster.webp" },
+});
+
+const manufacturingVideoTour4: Tour = {
+  ...manufacturing,
+  video: { src: "/videos/manufacturing-crisis-4.mp4", poster: "/videos/manufacturing-crisis-4-poster.webp" },
+};
+
 /** Tour title (as passed to the Watch overview button) -> its video. */
 export const TOURS: Record<string, Tour> = {
   "Synax Platform Overview": overviewVideoTour,
@@ -545,10 +669,18 @@ export const TOURS: Record<string, Tour> = {
   [`${routeFor("precision").name} Tour`]: manufacturingVideoTour,
   [`${routeFor("precision").name} Tour 2`]: manufacturingVideoTour2,
   [`${routeFor("precision").name} Tour 3`]: manufacturingVideoTour3,
+  [`${routeFor("precision").name} Tour 4`]: manufacturingVideoTour4,
   [`${routeFor("it").name} Tour`]: workDelivery,
   [`${routeFor("hrms").name} Tour`]: hrmsVideoTour,
   [`${routeFor("staffing").name} Tour`]: staffingVideoTour,
-  [`${routeFor("shopfloor").name} Tour`]: shopFloor,
+  [`${routeFor("shopfloor").name} Tour`]: shopFloorVideoTour,
   [`${routeFor("ai").name} Tour`]: aiBi,
   ...Object.fromEntries(INDUSTRY_PAGES.map((p) => [`${p.name} Tour`, industryTour(p)])),
+  // after the industry tours, so the film replaces the Aerospace & Defence page's animated tour
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "aerospace-defence").map((p) => [`${p.name} Tour`, aerospaceVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "precision-cnc-machining").map((p) => [`${p.name} Tour`, precisionVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "plant-workforce-hcm").map((p) => [`${p.name} Tour`, workforceVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "it-services-staffing").map((p) => [`${p.name} Tour`, itServicesVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "rubber-polymer-moulding").map((p) => [`${p.name} Tour`, rubberVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "oil-gas-energy").map((p) => [`${p.name} Tour`, oilGasVideoTour(p)])),
 };

@@ -17,6 +17,15 @@ export const routing = defineRouting({
 
 export type Locale = (typeof routing.locales)[number];
 
+/**
+ * The languages offered in the header's language menu. THE CONTENT IS BEING WRITTEN IN ENGLISH FIRST, so for now only English is
+ * offered. Add "fr" and "de" back to this list when the translations are brought up to date and the site goes to production
+ * (see internationalisation.md, "Turning French and German back on"). The routes and the message files are untouched:
+ * /fr and /de still work if you type the address, and the menu always shows the visitor's current language so nobody is
+ * stranded. With only one language to choose from, the menu is hidden.
+ */
+export const SWITCHER_LOCALES: readonly Locale[] = ["en"];
+
 /** The language names, each written in its own language (never translated: a German visitor must still find "Deutsch"). */
 export const LOCALE_NAMES: Record<Locale, string> = {
   en: "English",
