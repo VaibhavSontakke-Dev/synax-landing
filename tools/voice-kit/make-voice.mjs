@@ -79,6 +79,7 @@ const SAY = {
   PO: "pˌiːˈəʊ",
   IRN: "ˌaɪɑːɹˈɛn",
   ITC: "ˌaɪtiːsˈiː",
+  BOM: "bˌiːˌəʊˈɛm",
   ERP: "ˌiːɑːɹpˈiː",
   AI: "ˌeɪˈaɪ",
   HRMS: "ˌeɪtʃˌɑːɹɛmˈɛs",
@@ -94,6 +95,7 @@ const SAY = {
   SOW: "ˌɛsˌəʊdˈʌbəljuː",
   Synax: "sˈaɪnaks",
   challan: "tʃəlˈɑːn",
+  challans: "tʃəlˈɑːnz",
   Tally: "tˈalɪ",
   // ordinary words the dictionary reads wrongly here ("lives" the verb), or not the Indian way
   lives: "lˈɪvz",

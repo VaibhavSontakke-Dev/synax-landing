@@ -23,6 +23,42 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Work & Delivery Management: Watch overview film, "Ninety Percent Done"
+Commit subject: `Work & Delivery: Ninety Percent Done, a film for Watch overview`
+- **What**: the Work & Delivery Management page (`/products/work-delivery-management`) now plays a 2 min 13 s 2.5D dialogue film instead of its animated tour. Sets of its own: a hospital lobby and a project room whose wall of forty notes flies into the Work Tracker. Every Watch overview on the site is now a film.
+- **Story**: a hospital's booking system goes live tomorrow and the login does not work, though the report has said ninety percent for three weeks. A blocker is in the chat, a screen was built twice, a ticket sat in an inbox. With the Work Tracker, meetings, tickets, timesheets and dashboard in one place, the count is real and the hospital opens its doors.
+- **Claims**: the Work & Delivery page; demo data, a fictional hospital, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`workVideoTour`).
+- **Files**: `tools/work-crisis-video/` (new: `art-d.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/work-ninety-percent.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Why Synax: Watch overview film, "Five Tools, One Order"
+Commit subject: `Why Synax: Five Tools, One Order, a motion-rich film for Watch overview`
+- **What**: both Watch overview buttons on `/why-synax` now play a 2 min 15 s 2.5D dialogue film instead of the animated tour. It has more motion than the other films: people walk and run in, one tracking shot down a long corridor, five tools that drop, tangle and spiral into Synax, and the same corridor again with the order gliding along one line.
+- **Story**: an auditor, a customer and a banker all ask for order 41. Stores say 500, the machines 480, attendance is syncing, accounts billed 512. Five tools were added one by one; together they made a new problem. With Synax one record answers all three.
+- **Claims**: `live.ts` and the Why Synax page (one workspace, customer material, machine counts, GST and the Tally bridge, AI with an approver, free under 50 employees). No competitor named, demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`whyVideoTour`).
+- **Files**: `tools/why-synax-video/` (new: `art-v.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/why-synax-one-order.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — AI & Business Intelligence: Watch overview film, "The Nine O'Clock Question"
+Commit subject: `AI & BI: The Nine O'Clock Question, an approval-first AI film for Watch overview`
+- **What**: the AI & Business Intelligence page (`/products/ai-business-intelligence`) now plays a 2 min 22 s 2.5D dialogue film instead of its animated tour. Sets of its own: a glass boardroom, the customer's car on the highway, and the records room where the Synax agents move along the racks.
+- **Story**: the customer's director is an hour away and asks which lots ship this week. Six reports disagree; two challans are past their return date, a packed lot has an open quality check and three payments are late, and nobody saw it. Synax AI then answers from live records, the agents draft reminders and follow-ups, the managing director approves, and the decision is recorded.
+- **Claims**: the AI & BI page; the AI only drafts and flags, a person approves. Demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`aiVideoTour`); `tools/voice-kit/make-voice.mjs` (how "challans" is said).
+- **Files**: `tools/ai-crisis-video/` (new: `art-z.js`, `director.js`, `clips.json`, `check.js`, `README.md`, copies of the earlier rig and scripts), `public/videos/ai-nine-oclock.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
+### Pending (next commit) — Industrial Machinery & Equipment: Watch overview film, "Four Versions of One Pump"
+Commit subject: `Industrial Machinery: Four Versions of One Pump, a pump-maker film for Watch overview`
+- **What**: the Industrial Machinery & Equipment page (`/solutions/industrial-machinery-equipment`) now plays a 2 min 30 s 2.5D dialogue film instead of its animated tour. Sets of its own: a town's pumping station, our pump assembly bay (an overhead crane, the impeller and shaft, the dispatch door) and the heavy machine shop (a boring mill, the machine plan whiteboard). Every industry page now has its own film.
+- **Story**: a town's pump has failed and the new one must leave by ten, but the impeller (48) jams on the shaft (50). The size changed in one spreadsheet only, two jobs sit on one machine, the machine is down and the office was not told, and accounts retypes the parts. Synax then shows the part master with its BOM and routing, the route card, the machine schedule, live counts and downtime, inspection, and the GST invoice with the Tally bridge.
+- **Claims**: the Industrial Machinery page and the Manufacturing ERP modules; demo data, no names, no money amounts.
+- **Code**: `app/erp/_data/tours.ts` (`machineryVideoTour`, applied after the industry tours); `tools/voice-kit/make-voice.mjs` (how "BOM" is said).
+- **Files**: `tools/machinery-crisis-video/` (new: `art-y.js`, `director.js`, `clips.json`, `check.js`, `encode.js` that stops on a missing frame, `README.md`, copies of the earlier rig and scripts), `public/videos/machinery-four-versions.mp4` and its poster, `tools/voice-kit/LICENSES.md`.
+- **Rollback**: revert the commit; the page plays its animated tour again.
+
 ### Pending (next commit) — Oil, Gas & Energy: Watch overview film, "The Heat Number"
 Commit subject: `Oil, Gas & Energy: The Heat Number, a valve-supplier film for Watch overview`
 - **What**: the Oil, Gas & Energy page (`/solutions/oil-gas-energy`) now plays a 2 min 45 s cinematic 2.5D dialogue film instead of its animated tour. Sets of its own: the customer refinery at dusk in shutdown (columns, flare, pipe rack, our crate on HOLD), our valve test bay (CNC lathe, hydrostatic test bench with its gauge, rack of finished valves) and stores and dispatch (heat-tagged bar stock, GRN register, packing crates with the certificate). Roles: quality manager, plant head, test bay operator, stores, dispatch, the refinery inspector.

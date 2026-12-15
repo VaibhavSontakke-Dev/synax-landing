@@ -45,7 +45,7 @@ before a public launch:
 - The old HRMS explainer (`hrms-explainer.mp4`, no longer on the site)
 - The Assets explainer (`assets-tour-v5.mp4`)
 
-Watch overview (`manufacturing-crisis-3.mp4`) and Watch overview 2 (`manufacturing-crisis-4.mp4`) on the Manufacturing ERP page, the Aerospace & Defence film (`aerospace-first-article.mp4`), the Precision Components film (`precision-every-piece.mp4`), the Shop Floor film (`shopfloor-hidden-hours.mp4`), the Plant Workforce film (`workforce-empty-station.mp4`), the IT Services film (`itservices-billing-day.mp4`), the Rubber film (`rubber-wrong-batch.mp4`), the Oil, Gas & Energy film (`oilgas-heat-number.mp4`), the HRMS film "The Payday Shift" (`hrms-payday-shift.mp4`) and the Staffing film "The Monday Go-Live" (`staffing-monday-golive.mp4`) already use this kit.
+Watch overview (`manufacturing-crisis-3.mp4`) and Watch overview 2 (`manufacturing-crisis-4.mp4`) on the Manufacturing ERP page, the Aerospace & Defence film (`aerospace-first-article.mp4`), the Precision Components film (`precision-every-piece.mp4`), the Shop Floor film (`shopfloor-hidden-hours.mp4`), the Plant Workforce film (`workforce-empty-station.mp4`), the IT Services film (`itservices-billing-day.mp4`), the Rubber film (`rubber-wrong-batch.mp4`), the Oil, Gas & Energy film (`oilgas-heat-number.mp4`), the Industrial Machinery film (`machinery-four-versions.mp4`), the AI & BI film (`ai-nine-oclock.mp4`), the Why Synax film (`why-synax-one-order.mp4`), the Work & Delivery film (`work-ninety-percent.mp4`), the HRMS film "The Payday Shift" (`hrms-payday-shift.mp4`) and the Staffing film "The Monday Go-Live" (`staffing-monday-golive.mp4`) already use this kit.
 
 ## Sources
 

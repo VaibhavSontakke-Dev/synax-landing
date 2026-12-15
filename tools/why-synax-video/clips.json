@@ -1,0 +1,34 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.98 },
+    "run": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.1 },
+    "own": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "aud": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.97 },
+    "cust": { "recipe": "hf_beta:0.7+bf_emma:0.3", "accent": "standard", "speed": 1.05 },
+    "bank": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.04, "pitch": 0.96 },
+    "store": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.1, "pitch": 1.05 },
+    "mach": { "recipe": "hm_omega:0.6+bm_daniel:0.4", "accent": "standard", "speed": 1.1 },
+    "hr": { "recipe": "hf_beta:0.5+hf_alpha:0.5", "accent": "standard", "speed": 1.1, "pitch": 1.04 },
+    "acct": { "recipe": "hm_psi:0.65+bm_george:0.35", "accent": "standard", "speed": 1.1, "pitch": 0.98 }
+  },
+  "clips": [
+    { "who": "run", "lines": [{ "text": "Sir, the auditor, the customer and the bank are all here. And all three want order forty-one!", "pause": 0 }], "speed": 1.14 },
+    { "who": "aud", "lines": [{ "text": "Show me which material went into this order.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Show me how many parts are finished.", "pause": 0 }] },
+    { "who": "bank", "lines": [{ "text": "And show me the invoice. I can wait ten minutes.", "pause": 0 }] },
+    { "who": "own", "lines": [{ "text": "It is only one order. Go, get me everything!", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "Material? Five hundred pieces. It is in my sheet.", "pause": 0 }] },
+    { "who": "mach", "lines": [{ "text": "The machines say four hundred and eighty. That is another system.", "pause": 0 }] },
+    { "who": "hr", "lines": [{ "text": "The overtime? Wait for the attendance app to sync.", "pause": 0 }] },
+    { "who": "acct", "lines": [{ "text": "I billed five hundred and twelve. I typed it in myself!", "pause": 0 }] },
+    { "who": "own", "lines": [{ "text": "Five hundred. Four hundred and eighty. Five hundred and twelve.", "pause": 0.35 }, { "text": "Which one is my order?", "pause": 0 }] },
+    { "who": "run", "lines": [{ "text": "Sir, they are still waiting!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "It did not start this way.", "pause": 0.35 }, { "text": "First, there was a sheet. Then a system for the machines.", "pause": 0.3 }, { "text": "An app for attendance. A tool for GST. And another for accounts.", "pause": 0.35 }, { "text": "Each one solved a problem. Together, they made a new one.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "You do not need a sixth tool. You need one place for all the work.", "pause": 0.6 }, { "text": "That is why there is Synax.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Your customer's material is accounted for, to the last piece.", "pause": 0.4 }, { "text": "The machine reports the count, and the operator confirms it.", "pause": 0.4 }, { "text": "Inspection and the certificate stay with the same order.", "pause": 0.4 }, { "text": "Attendance and overtime are in the same workspace.", "pause": 0.4 }, { "text": "The GST invoice and the e-way bill follow in one flow, and the Tally bridge takes it to your books.", "pause": 0.4 }, { "text": "And Synax AI finds what is late, and proposes the fix. You approve.", "pause": 0 }] },
+    { "who": "own", "lines": [{ "text": "Order forty-one. The material, the count, the certificate and the invoice. One record.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "That is everything we asked for!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Three questions. One answer.", "pause": 0.4 }, { "text": "And it is free, for companies with fewer than fifty employees.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop joining five tools. Start running one business.", "pause": 0.5 }, { "text": "Synax ERP. Built by manufacturers, for manufacturers.", "pause": 0 }] }
+  ]
+}

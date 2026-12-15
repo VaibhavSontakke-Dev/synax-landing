@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "md": { "recipe": "hf_beta:0.6+bf_emma:0.4", "accent": "standard", "speed": 1.03 },
+    "an": { "recipe": "hm_psi:0.65+bm_george:0.35", "accent": "standard", "speed": 1.08, "pitch": 1.04 },
+    "cust": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.02, "pitch": 0.96 },
+    "store": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.05, "pitch": 0.97 },
+    "disp": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.07 },
+    "acct": { "recipe": "bm_george:0.6+hm_omega:0.4", "accent": "standard", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "an", "lines": [{ "text": "The customer's director is here at nine. And we cannot say which lots are ready!", "pause": 0 }], "speed": 1.12 },
+    { "who": "an", "lines": [{ "text": "I have six reports, printed last night. No two of them agree.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "We are one hour away.", "pause": 0.25 }, { "text": "When I arrive, tell me which lots ship this week. Or the next order goes to someone else.", "pause": 0 }] },
+    { "who": "md", "lines": [{ "text": "Get stores, dispatch and accounts in here. Now!", "pause": 0 }] },
+    { "who": "store", "lines": [{ "text": "Two challans are past their return date. I only found them this morning, at the back of a file.", "pause": 0 }] },
+    { "who": "disp", "lines": [{ "text": "One lot is packed, but it has an open quality check. Nobody told me.", "pause": 0 }] },
+    { "who": "acct", "lines": [{ "text": "Three payments are late. I was going to call them after the month end.", "pause": 0 }] },
+    { "who": "an", "lines": [{ "text": "The answers are all in these files. But I need two days to put them together.", "pause": 0 }] },
+    { "who": "md", "lines": [{ "text": "Late challans, a blocked lot, late payments. We had every fact.", "pause": 0.35 }, { "text": "And nobody saw them in time!", "pause": 0 }] },
+    { "who": "an", "lines": [{ "text": "They are twenty minutes away!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Last week, a return date passed, deep inside a file.", "pause": 0.35 }, { "text": "An open quality check waited in one inbox.", "pause": 0.35 }, { "text": "A payment went late, and nobody called.", "pause": 0.35 }, { "text": "And every report was old by morning.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The facts were there. Nobody was watching them.", "pause": 0.7 }, { "text": "Synax AI watches your records, and shows you what needs a person.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Ask Synax in plain language, and the answer comes from your live records.", "pause": 0.35 }, { "text": "Agents check each challan against what came back, and draft the reminder when one is late.", "pause": 0.35 }, { "text": "They show which lots are ready to dispatch, and what is holding up the rest.", "pause": 0.35 }, { "text": "They line up the late payments, with the follow-up drafted.", "pause": 0.35 }, { "text": "But the AI cannot change your data on its own. An approver says yes, and the decision is recorded.", "pause": 0.35 }, { "text": "And dashboards show the state of the business on one screen.", "pause": 0 }] },
+    { "who": "an", "lines": [{ "text": "Five lots are ready. One waits for a quality check. And two reminders need your approval.", "pause": 0 }] },
+    { "who": "md", "lines": [{ "text": "Approved. Please, show our guests in!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same morning, with Synax.", "pause": 0.3 }, { "text": "The customer asked one question, and the answer was already on the screen.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop searching for answers. Start asking.", "pause": 0.5 }, { "text": "Synax AI. It finds the problem, and proposes the fix. You approve.", "pause": 0 }] }
+  ]
+}

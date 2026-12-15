@@ -656,6 +656,57 @@ const oilGasVideoTour = (page: IndustryPage): Tour => ({
   video: { src: "/videos/oilgas-heat-number.mp4", poster: "/videos/oilgas-heat-number-poster.webp" },
 });
 
+/**
+ * The Industrial Machinery & Equipment page's Watch overview (/solutions/industrial-machinery-equipment): "Four Versions of
+ * One Pump", a 2.5D dialogue film with sets of its own (a town's pumping station, our pump assembly bay with its crane, the
+ * heavy machine shop with a boring mill). The town's pump has failed and the new one must leave by ten, but the impeller
+ * jams on the shaft: the size changed in one spreadsheet only, two jobs sit on one machine, the machine is down and the
+ * office was not told, and accounts retypes the parts. Synax then shows the part master with its BOM and routing, the route
+ * card, machine scheduling, live counts and downtime, inspection, and the GST invoice with the Tally bridge. Kokoro voices
+ * (tools/voice-kit), narrator lewis-indian, no subtitles. Source: tools/machinery-crisis-video/.
+ */
+const machineryVideoTour = (page: IndustryPage): Tour => ({
+  ...industryTour(page),
+  video: { src: "/videos/machinery-four-versions.mp4", poster: "/videos/machinery-four-versions-poster.webp" },
+});
+
+/**
+ * The AI & Business Intelligence page's Watch overview (/products/ai-business-intelligence): "The Nine O'Clock Question", a
+ * 2.5D dialogue film with sets of its own (a glass boardroom, the customer's car, the records room). The customer's director
+ * is an hour away and asks which lots ship this week; six reports disagree, and late challans, an open quality check and
+ * late payments went unseen. Synax AI then answers from live records, its agents draft the fixes, and nothing changes until
+ * the managing director approves. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source:
+ * tools/ai-crisis-video/. The animated tour (aiBi) stays defined as its fallback.
+ */
+const aiVideoTour: Tour = {
+  ...aiBi,
+  video: { src: "/videos/ai-nine-oclock.mp4", poster: "/videos/ai-nine-oclock-poster.webp" },
+};
+
+/**
+ * The Why Synax page's Watch overview (/why-synax): "Five Tools, One Order", a 2.5D dialogue film about the whole product, with
+ * more motion than the others (a tracking shot down a long corridor, five tools that drop in, tangle and merge into Synax).
+ * An auditor, a customer and a banker all ask for order 41, and every desk gives a different number. With Synax the same
+ * order glides through every desk on one line. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles.
+ * Source: tools/why-synax-video/. The animated tour (whySynax) stays defined as its fallback.
+ */
+const whyVideoTour: Tour = {
+  ...whySynax,
+  video: { src: "/videos/why-synax-one-order.mp4", poster: "/videos/why-synax-one-order-poster.webp" },
+};
+
+/**
+ * The Work & Delivery Management page's Watch overview (/products/work-delivery-management): "Ninety Percent Done", a 2.5D
+ * dialogue film with sets of its own (a hospital lobby, the project room with its wall of notes). A booking system goes live
+ * tomorrow and the login does not work, though the report has said ninety percent for three weeks. The notes fly into the
+ * Work Tracker, the count becomes real, and the hospital opens its doors. Kokoro voices (tools/voice-kit), narrator
+ * lewis-indian, no subtitles. Source: tools/work-crisis-video/. The animated tour (workDelivery) stays as its fallback.
+ */
+const workVideoTour: Tour = {
+  ...workDelivery,
+  video: { src: "/videos/work-ninety-percent.mp4", poster: "/videos/work-ninety-percent-poster.webp" },
+};
+
 const manufacturingVideoTour4: Tour = {
   ...manufacturing,
   video: { src: "/videos/manufacturing-crisis-4.mp4", poster: "/videos/manufacturing-crisis-4-poster.webp" },
@@ -664,17 +715,17 @@ const manufacturingVideoTour4: Tour = {
 /** Tour title (as passed to the Watch overview button) -> its video. */
 export const TOURS: Record<string, Tour> = {
   "Synax Platform Overview": overviewVideoTour,
-  "Why Synax": whySynax,
+  "Why Synax": whyVideoTour,
   "Assets Module Tour": assetsTour,
   [`${routeFor("precision").name} Tour`]: manufacturingVideoTour,
   [`${routeFor("precision").name} Tour 2`]: manufacturingVideoTour2,
   [`${routeFor("precision").name} Tour 3`]: manufacturingVideoTour3,
   [`${routeFor("precision").name} Tour 4`]: manufacturingVideoTour4,
-  [`${routeFor("it").name} Tour`]: workDelivery,
+  [`${routeFor("it").name} Tour`]: workVideoTour,
   [`${routeFor("hrms").name} Tour`]: hrmsVideoTour,
   [`${routeFor("staffing").name} Tour`]: staffingVideoTour,
   [`${routeFor("shopfloor").name} Tour`]: shopFloorVideoTour,
-  [`${routeFor("ai").name} Tour`]: aiBi,
+  [`${routeFor("ai").name} Tour`]: aiVideoTour,
   ...Object.fromEntries(INDUSTRY_PAGES.map((p) => [`${p.name} Tour`, industryTour(p)])),
   // after the industry tours, so the film replaces the Aerospace & Defence page's animated tour
   ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "aerospace-defence").map((p) => [`${p.name} Tour`, aerospaceVideoTour(p)])),
@@ -683,4 +734,5 @@ export const TOURS: Record<string, Tour> = {
   ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "it-services-staffing").map((p) => [`${p.name} Tour`, itServicesVideoTour(p)])),
   ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "rubber-polymer-moulding").map((p) => [`${p.name} Tour`, rubberVideoTour(p)])),
   ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "oil-gas-energy").map((p) => [`${p.name} Tour`, oilGasVideoTour(p)])),
+  ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "industrial-machinery-equipment").map((p) => [`${p.name} Tour`, machineryVideoTour(p)])),
 };

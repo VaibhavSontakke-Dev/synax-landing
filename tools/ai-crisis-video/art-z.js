@@ -1,0 +1,72 @@
+/* AI & Business Intelligence film ("The Nine O'Clock Question"): sets of its own.
+   boardroom: a glass boardroom in the morning (the skyline, a wall screen with six reports that disagree, a clock, paper
+   everywhere; with Synax, the question typed on the screen, the answer and the Approve button, the guests at the door).
+   car: the customer's car on the highway (hills, trees and signs passing the window).
+   records: the records room (three tall racks of files under swinging lamps, three things nobody saw; with Synax, the agents
+   move along the racks and mark them).
+   People come from the earlier rigs, plus a managing director, an analyst, the customer's director and three colleagues. */
+(() => {
+  const F = 'font-family="Inter,sans-serif"';
+  const A = ART;
+  Object.assign(A.CAST, {
+    mdr: { skin: "#c98f61", skinD: "#b37a4d", hair: "#1c1412", style: "bun", brow: "#1c1412", shirt: "#f8fafc", sleeve: "#6d28d9", collar: "#ffffff", pants: "#1e1b4b", coat: "#6d28d9" },
+    ana: { skin: "#b97f52", skinD: "#a16b41", hair: "#16110f", style: "short", brow: "#16110f", shirt: "#fde68a", sleeve: "#fde68a", collar: "#fef3c7", pants: "#334155", glasses: 1, badge: 1 },
+    cdr: { skin: "#d9a073", skinD: "#c48a5c", hair: "#64748b", style: "short", brow: "#475569", shirt: "#f8fafc", sleeve: "#1e293b", collar: "#ffffff", pants: "#1e293b", coat: "#1e293b" },
+    stm: { skin: "#a86f46", skinD: "#925d38", hair: "#111111", style: "short", brow: "#111111", shirt: "#0f766e", sleeve: "#0f766e", collar: "#115e59", pants: "#1e293b", badge: 1 },
+    dsp: { skin: "#d39a6a", skinD: "#bd8455", hair: "#1c1412", style: "pony", brow: "#1c1412", shirt: "#1e3a5f", sleeve: "#1e3a5f", collar: "#334155", pants: "#1e293b", vest: "#ea580c", badge: 1 },
+    acm: { skin: "#b9764a", skinD: "#a3643c", hair: "#111111", style: "short", brow: "#111111", shirt: "#bae6fd", sleeve: "#bae6fd", collar: "#e0f2fe", pants: "#1e293b", tie: "#be123c", badge: 1 },
+  });
+  // a Synax agent: a small glowing orb with a spark
+  const orb = (id, r = 26) => `<g id="${id}"><circle r="${r * 2.1}" fill="url(#zGlow)"/><circle r="${r}" fill="url(#zOrb)"/><path d="M0,${-r * 0.6} Q${r * 0.1},${-r * 0.1} ${r * 0.6},0 Q${r * 0.1},${r * 0.1} 0,${r * 0.6} Q${-r * 0.1},${r * 0.1} ${-r * 0.6},0 Q${-r * 0.1},${-r * 0.1} 0,${-r * 0.6}Z" fill="#ffffff"/></g>`;
+  const orbDefs = `<radialGradient id="zGlow"><stop offset="0" stop-color="#60a5fa" stop-opacity=".75"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient><linearGradient id="zOrb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>`;
+
+  /* ---------- the boardroom ---------- */
+  const tower = (x, w, h, c) => `<rect x="${x}" y="${640 - h}" width="${w}" height="${h + 60}" fill="${c}"/>${Array.from({ length: Math.floor(h / 46) }, (_, r) => Array.from({ length: Math.floor(w / 34) }, (_, k) => `<rect x="${x + 9 + k * 34}" y="${652 - h + r * 46}" width="16" height="22" fill="#fef3c7" opacity="${(r * 3 + k * 5 + x) % 4 ? 0.28 : 0.8}"/>`).join("")).join("")}`;
+  const READY = ["3", "5", "8", "4", "6", "2"];
+  A.sets.boardroom = {
+    bg: () => `<defs><linearGradient id="bSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#fde7c7"/></linearGradient>${orbDefs}</defs>
+      <rect x="-400" y="-200" width="2720" height="1020" fill="url(#bSky)"/><circle cx="330" cy="330" r="80" fill="#fff7d6" opacity=".9"/>
+      ${tower(-340, 170, 380, "#8ba7c4")}${tower(-120, 140, 300, "#9db5cf")}${tower(60, 180, 440, "#7f9cbb")}${tower(290, 130, 260, "#9db5cf")}${tower(440, 160, 360, "#8ba7c4")}${tower(1250, 170, 330, "#9db5cf")}${tower(1450, 190, 460, "#7f9cbb")}${tower(1680, 140, 290, "#9db5cf")}${tower(1860, 200, 400, "#8ba7c4")}
+      <rect x="-400" y="690" width="2720" height="130" fill="#64748b"/><rect x="-400" y="-200" width="2720" height="290" fill="#e2e8f0"/>${[-300, 60, 480, 1330, 1960].map((x) => `<rect x="${x}" y="90" width="14" height="730" fill="#475569"/>`).join("")}<rect x="-400" y="84" width="2720" height="14" fill="#475569"/>
+      <rect x="-400" y="820" width="2720" height="540" fill="#94a3b8"/>
+      <g transform="translate(1410,210)"><circle r="62" fill="#f8fafc" stroke="#334155" stroke-width="8"/>${Array.from({ length: 12 }, (_, i) => `<rect x="-2" y="-52" width="4" height="10" fill="#334155" transform="rotate(${i * 30})"/>`).join("")}<rect id="bHr" x="-4" y="-32" width="8" height="36" rx="3" fill="#1e293b"/><rect id="bMn" x="-3" y="-48" width="6" height="52" rx="3" fill="#dc2626"/><circle r="6" fill="#1e293b"/></g>
+      <g transform="translate(1590,240)"><rect width="300" height="580" fill="#cbd5e1"/><rect x="14" y="14" width="272" height="566" fill="#f1f5f9" opacity=".8"/><g id="bGuests" opacity="0">${[[95, 0.95], [195, 1.05]].map(([x, s]) => `<g transform="translate(${x},580) scale(${s})"><circle cy="-330" r="42" fill="#475569"/><path d="M-64,0 L-64,-220 Q-60,-280 0,-280 Q60,-280 64,-220 L64,0Z" fill="#475569"/></g>`).join("")}</g><rect x="254" y="300" width="10" height="70" rx="5" fill="#475569"/><text x="150" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#334155" ${F}>VISITORS</text></g>`,
+    mid: () => `<rect x="530" y="112" width="760" height="410" rx="16" fill="#0b1220" stroke="#334155" stroke-width="10"/>
+      <g id="bBad"><text x="910" y="164" text-anchor="middle" font-size="27" font-weight="800" fill="#fecaca" ${F}>LOTS READY? · 6 REPORTS, 6 ANSWERS</text>${READY.map((v, k) => `<g transform="translate(${562 + (k % 3) * 238},${188 + Math.floor(k / 3) * 160})"><rect width="218" height="146" rx="10" fill="#1e293b"/><text x="16" y="32" font-size="18" font-weight="700" fill="#94a3b8" ${F}>Report ${k + 1}</text><text id="bN${k}" x="16" y="108" font-size="66" font-weight="800" fill="#f87171" ${F}>${v}</text>${[0, 1, 2, 3].map((b) => `<rect id="bB${k}${b}" x="${102 + b * 26}" y="70" width="18" height="60" rx="3" fill="#475569"/>`).join("")}</g>`).join("")}</g>
+      <g id="bGood"><g transform="translate(590,172)">${orb("bOrb", 24)}</g><text x="632" y="182" font-size="28" font-weight="800" fill="#e0e7ff" ${F}>Synax AI</text>
+        <rect x="560" y="210" width="700" height="62" rx="14" fill="#1e3a8a"/><text id="bQ" x="586" y="250" font-size="28" font-weight="700" fill="#ffffff" ${F}></text>
+        <g id="bAns">${[0, 1, 2, 3, 4].map((k) => `<g id="bL${k}" transform="translate(${560 + k * 104},290)"><rect width="94" height="80" rx="12" fill="#14532d"/><text x="47" y="36" text-anchor="middle" font-size="20" font-weight="800" fill="#bbf7d0" ${F}>Lot ${k + 1}</text><text x="47" y="64" text-anchor="middle" font-size="18" font-weight="800" fill="#4ade80" ${F}>Ready</text></g>`).join("")}<g id="bL5" transform="translate(1080,290)"><rect width="180" height="80" rx="12" fill="#78350f"/><text x="90" y="36" text-anchor="middle" font-size="20" font-weight="800" fill="#fde68a" ${F}>Lot 6</text><text x="90" y="64" text-anchor="middle" font-size="18" font-weight="800" fill="#fbbf24" ${F}>Quality check</text></g></g>
+        <g id="bProp"><rect x="560" y="390" width="700" height="104" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="3"/><text x="588" y="434" font-size="24" font-weight="800" fill="#e2e8f0" ${F}>2 challan reminders drafted</text><text id="bSt" x="588" y="468" font-size="20" font-weight="700" fill="#93c5fd" ${F}>Waiting for your approval</text><rect id="bBtn" x="1050" y="410" width="190" height="64" rx="14" fill="#2563eb"/><text id="bBtnT" x="1145" y="451" text-anchor="middle" font-size="25" font-weight="800" fill="#fff" ${F}>Approve</text></g></g>
+      <g id="bFly">${[0, 1, 2, 3, 4].map((i) => `<g id="bF${i}"><rect x="-38" y="-50" width="76" height="100" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/><path d="M-26,-30 L26,-30 M-26,-12 L20,-12 M-26,6 L26,6" stroke="#94a3b8" stroke-width="5"/></g>`).join("")}</g>`,
+    fg: () => `<path d="M60,800 L1860,800 L2060,900 L-140,900Z" fill="#7c4a2d"/><rect x="-140" y="900" width="2200" height="46" fill="#5b3520"/><rect x="120" y="946" width="1680" height="300" fill="#3f2415"/>
+      <g id="bPaper">${[[250, 5], [640, 8], [960, 4], [1260, 7], [1520, 5], [1740, 3]].map(([x, n], k) => Array.from({ length: n }, (_, i) => `<rect x="${x - 70 + ((i * 17 + k * 7) % 13)}" y="${836 - i * 9}" width="140" height="12" rx="2" fill="${i % 2 ? "#f8fafc" : "#e2e8f0"}" stroke="#94a3b8" stroke-width="1.5"/>`).join("")).join("")}</g>
+      <g id="bTab">${[330, 1000, 1600].map((x) => `<g transform="translate(${x},842)"><path d="M-70,0 L70,0 L84,34 L-84,34Z" fill="#1e293b"/><path d="M-60,5 L60,5 L72,29 L-72,29Z" fill="#60a5fa"/></g>`).join("")}</g>`,
+  };
+
+  /* ---------- the customer's car ---------- */
+  A.sets.car = {
+    bg: () => `<defs><linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#fed7aa"/></linearGradient></defs><rect x="-400" y="-200" width="2720" height="1300" fill="url(#cSky)"/><circle cx="1500" cy="330" r="70" fill="#fffbeb"/>
+      <g id="cHill">${Array.from({ length: 9 }, (_, i) => `<ellipse cx="${i * 480}" cy="700" rx="360" ry="${180 + (i % 3) * 50}" fill="#7c9a7e"/>`).join("")}</g><rect x="-400" y="640" width="2720" height="500" fill="#5f8b57"/>
+      <g id="cTree">${Array.from({ length: 12 }, (_, i) => `<g transform="translate(${i * 360},${650 + (i % 2) * 14})"><rect x="-8" y="-60" width="16" height="70" fill="#5b3a21"/><ellipse cy="-110" rx="56" ry="74" fill="${i % 2 ? "#2f6b3a" : "#3f8046"}"/></g>`).join("")}</g>
+      <g id="cSign"><rect x="-6" y="0" width="12" height="260" fill="#64748b"/><rect x="-130" y="-70" width="260" height="110" rx="10" fill="#15803d" stroke="#f0fdf4" stroke-width="6"/><text y="0" text-anchor="middle" font-size="36" font-weight="800" fill="#fff" ${F}>CITY 40 km</text></g>
+      <g id="cRail"><rect x="-400" y="690" width="4800" height="20" fill="#cbd5e1"/>${Array.from({ length: 30 }, (_, i) => `<rect x="${-400 + i * 160}" y="690" width="14" height="60" fill="#94a3b8"/>`).join("")}</g>`,
+    mid: () => `<path fill-rule="evenodd" d="M-400,-200 L2320,-200 L2320,1360 L-400,1360Z M330,230 Q340,200 380,200 L1560,200 Q1620,200 1660,260 L1760,600 Q1770,660 1720,660 L330,660 Q300,660 300,620Z" fill="#1c1917"/><path d="M330,230 Q340,200 380,200 L1560,200 Q1620,200 1660,260 L1760,600 Q1770,660 1720,660 L330,660 Q300,660 300,620Z" fill="none" stroke="#44403c" stroke-width="14"/><rect x="800" y="200" width="26" height="460" fill="#292524"/>
+      <path d="M940,1200 L960,560 Q970,470 1050,470 L1250,470 Q1330,470 1340,560 L1360,1200Z" fill="#78350f"/><path d="M1030,470 L1050,380 Q1055,350 1090,350 L1210,350 Q1245,350 1250,380 L1270,470Z" fill="#92400e"/>
+      <path d="M250,1200 L290,640 Q300,560 380,560 L560,560 Q640,560 650,640 L690,1200Z" fill="#57534e"/><path d="M370,560 L385,470 Q390,440 420,440 L520,440 Q550,440 555,470 L570,560Z" fill="#78716c"/>`,
+    fg: () => `<path d="M-400,770 Q960,730 2320,770 L2320,1400 L-400,1400Z" fill="#292524"/><rect x="1480" y="800" width="220" height="30" rx="15" fill="#78716c"/><g transform="translate(720,800)"><rect width="280" height="130" rx="12" fill="#0b1220" stroke="#78716c" stroke-width="5"/><text x="140" y="44" text-anchor="middle" font-size="23" font-weight="700" fill="#93c5fd" ${F}>ARRIVING</text><text x="140" y="102" text-anchor="middle" font-size="54" font-weight="800" fill="#fff" ${F}>09:00</text></g>`,
+  };
+
+  /* ---------- the records room ---------- */
+  const COL = ["#b45309", "#0f766e", "#7f1d1d", "#1e3a8a", "#a16207", "#4c1d95", "#475569"];
+  const rack = (x, w, seed) => `<rect x="${x}" y="150" width="${w}" height="680" fill="#292018"/>${[0, 1, 2, 3].map((s) => { let px = x + 14, out = ""; for (let i = 0; px < x + w - 44; i++) { const bw = 24 + ((i * 13 + s * 7 + seed * 5) % 20), bh = 112 + ((i * 11 + s * 5 + seed) % 28); out += `<rect x="${px}" y="${306 + s * 168 - bh}" width="${bw}" height="${bh}" rx="3" fill="${COL[(i * 3 + s + seed) % 7]}"/><rect x="${px + 5}" y="${306 + s * 168 - bh + 18}" width="${bw - 10}" height="26" fill="#fef3c7" opacity=".8"/>`; px += bw + 3; } return out + `<rect x="${x}" y="${306 + s * 168}" width="${w}" height="14" fill="#6b4a2f"/>`; }).join("")}<rect x="${x - 12}" y="140" width="16" height="690" fill="#6b4a2f"/><rect x="${x + w - 4}" y="140" width="16" height="690" fill="#6b4a2f"/>`;
+  const found = (k, x, y, head, sub) => `<g transform="translate(${x},${y})"><rect x="-8" y="-12" width="346" height="136" rx="10" fill="rgba(0,0,0,.35)"/><rect id="rBx${k}" width="330" height="112" rx="8" fill="#fef3c7" stroke="#dc2626" stroke-width="6"/><text x="20" y="42" font-size="25" font-weight="800" fill="#7f1d1d" ${F}>${head}</text><text id="rTx${k}" x="20" y="86" font-size="29" font-weight="800" fill="#dc2626" ${F}>${sub}</text></g>`;
+  A.sets.records = {
+    bg: () => `<defs>${orbDefs.replace("zGlow", "zGlow2").replace("zOrb", "zOrb2")}<linearGradient id="rW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2420"/><stop offset="1" stop-color="#4a3c31"/></linearGradient><radialGradient id="rL"><stop offset="0" stop-color="#fde68a" stop-opacity=".5"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient></defs><rect x="-400" y="-200" width="2720" height="1030" fill="url(#rW)"/><rect x="-400" y="820" width="2720" height="540" fill="#3b3028"/>
+      ${rack(-420, 420, 4)}${rack(70, 540, 0)}${rack(680, 540, 1)}${rack(1290, 540, 2)}${rack(1900, 420, 3)}`,
+    mid: () => `${found(0, 150, 600, "Customer challan", "5 days late")}${found(1, 780, 640, "Quality check", "Still open")}${found(2, 1400, 600, "Customer payment", "Late")}
+      ${[380, 960, 1560].map((x, i) => `<g id="rLm${i}" transform="translate(${x},-40)"><rect x="-3" y="0" width="6" height="120" fill="#1c1917"/><path d="M-60,160 Q-50,110 0,110 Q50,110 60,160Z" fill="#334155"/><circle cy="162" r="18" fill="#fef9c3"/><circle cy="230" r="260" fill="url(#rL)"/></g>`).join("")}
+      <g id="rDust">${Array.from({ length: 14 }, (_, i) => `<circle id="rD${i}" cx="${100 + i * 130}" cy="300" r="${2 + (i % 3)}" fill="#fef3c7"/>`).join("")}</g>
+      <g id="rAg">${[0, 1, 2, 3, 4, 5].map((i) => `<g id="rA${i}"><path d="M0,0 L-46,150 L46,150Z" fill="#60a5fa" opacity=".22"/>${orb("rO" + i, 24).replace(/zGlow/g, "zGlow2").replace(/zOrb/g, "zOrb2")}</g>`).join("")}</g>`,
+    fg: () => "",
+  };
+})();

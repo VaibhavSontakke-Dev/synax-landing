@@ -1,0 +1,31 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.98 },
+    "pc": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.1 },
+    "dh": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "cust": { "recipe": "hf_beta:0.65+bf_emma:0.35", "accent": "standard", "speed": 1.03 },
+    "dev": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.09, "pitch": 1.05 },
+    "dev2": { "recipe": "hf_beta:0.5+hf_alpha:0.5", "accent": "standard", "speed": 1.09, "pitch": 1.04 },
+    "sup": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.07, "pitch": 0.97 },
+    "pm": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.06 }
+  },
+  "clips": [
+    { "who": "pc", "lines": [{ "text": "Sir, the hospital goes live at eight tomorrow. And the login page does not work!", "pause": 0 }], "speed": 1.14 },
+    { "who": "dh", "lines": [{ "text": "Does not work? The report says ninety percent done!", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Four hundred patients are booked for tomorrow morning.", "pause": 0.25 }, { "text": "Tell me by six this evening. Are we going live, or not?", "pause": 0 }] },
+    { "who": "dh", "lines": [{ "text": "Show me what is left. All of it!", "pause": 0 }] },
+    { "who": "dev", "lines": [{ "text": "The login is stuck, sir. I need one approval from the hospital. I wrote it in the team chat.", "pause": 0 }] },
+    { "who": "dev2", "lines": [{ "text": "I built the reminder screen. Then I heard the other team had built it too.", "pause": 0 }] },
+    { "who": "sup", "lines": [{ "text": "The hospital raised a ticket nine days ago. It is still in my inbox.", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "Everyone told me ninety percent, sir. So I wrote ninety percent.", "pause": 0 }] },
+    { "who": "dh", "lines": [{ "text": "A blocker in a chat. One screen built twice. A ticket in an inbox.", "pause": 0.35 }, { "text": "Ninety percent of what?", "pause": 0 }] },
+    { "who": "pc", "lines": [{ "text": "Sir, one hour left. They need an answer!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "For three weeks, the work lived on notes.", "pause": 0.35 }, { "text": "A blocker scrolled away in the chat.", "pause": 0.35 }, { "text": "Two people built the same screen.", "pause": 0.35 }, { "text": "And ninety percent was only a feeling.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The team was never slow. Nobody could see all of the work.", "pause": 0.6 }, { "text": "Synax Work and Delivery puts it in one place.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Every project starts from what the customer asked for, next to its SOW.", "pause": 0.4 }, { "text": "The Work Tracker shows each task, its owner, its progress and its blockers.", "pause": 0.4 }, { "text": "The daily meeting is kept with the work.", "pause": 0.4 }, { "text": "Support tickets have a time limit, and sit in the same workspace.", "pause": 0.4 }, { "text": "Timesheets and costs are recorded against the project.", "pause": 0.4 }, { "text": "And the dashboard shows what is really done, and what is due to be billed.", "pause": 0 }] },
+    { "who": "pc", "lines": [{ "text": "Forty of forty tasks are done. The login works, and the ticket is closed.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Then open the doors. We are going live!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same project, with Synax.", "pause": 0.3 }, { "text": "At eight the next morning, the first patient walked in.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop guessing how much is done. Start seeing it.", "pause": 0.5 }, { "text": "Synax Work and Delivery. From the first task to the final bill.", "pause": 0 }] }
+  ]
+}

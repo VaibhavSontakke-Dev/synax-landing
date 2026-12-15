@@ -1,0 +1,31 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.97 },
+    "ph": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "asm": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.08, "pitch": 0.97 },
+    "cust": { "recipe": "hf_beta:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.04 },
+    "des": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.08 },
+    "plan": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.06 },
+    "mach": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.08, "pitch": 1.06 },
+    "acct": { "recipe": "hf_beta:0.5+hf_alpha:0.5", "accent": "standard", "speed": 1.08, "pitch": 1.04 }
+  },
+  "clips": [
+    { "who": "asm", "lines": [{ "text": "Sir, the impeller will not go on the shaft. The pump cannot leave tonight!", "pause": 0 }], "speed": 1.12 },
+    { "who": "asm", "lines": [{ "text": "The shaft is fifty millimetres. The impeller is bored to forty-eight.", "pause": 0 }] },
+    { "who": "cust", "lines": [{ "text": "Our second pump has failed, and the reservoir is falling.", "pause": 0.25 }, { "text": "If the new pump is not on the truck by ten tonight, the town has no water in the morning.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Get design, planning and the machine shop here. Now!", "pause": 0 }] },
+    { "who": "des", "lines": [{ "text": "We changed the shaft to fifty last month, sir. I updated my spreadsheet. The shop had the old one.", "pause": 0 }] },
+    { "who": "plan", "lines": [{ "text": "We can bore it again. But my whiteboard has two jobs on the boring mill tonight.", "pause": 0 }] },
+    { "who": "mach", "lines": [{ "text": "And the boring mill has been down since four o'clock. Nobody told the office.", "pause": 0 }] },
+    { "who": "acct", "lines": [{ "text": "The truck is at the gate, and the invoice is not ready. I am still typing the parts into accounts.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Design, planning, the machine shop, accounts. Four versions of one pump.", "pause": 0.35 }, { "text": "And not one of them is right!", "pause": 0 }] },
+    { "who": "asm", "lines": [{ "text": "Sir, it is seven o'clock. Three hours left!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "Last month, the shaft changed in one spreadsheet. The shop kept another.", "pause": 0.35 }, { "text": "Two jobs were written on one machine.", "pause": 0.35 }, { "text": "The machine stopped, and the office heard hours later.", "pause": 0.35 }, { "text": "And accounts typed every part again.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Everyone knew their work. They were just not looking at the same pump.", "pause": 0.7 }, { "text": "Synax ERP keeps the part, the machine and the invoice on one connected record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Every part has one master, with its BOM and its operation routing.", "pause": 0.35 }, { "text": "The route card is released against that BOM, so design and the shop work from the same part.", "pause": 0.35 }, { "text": "Jobs are scheduled machine by machine, so the planner sees the load first.", "pause": 0.35 }, { "text": "Machines report their counts, alarms and downtime, and the operator confirms the count.", "pause": 0.35 }, { "text": "Inspection is recorded before the pump is packed.", "pause": 0.35 }, { "text": "And the GST invoice follows from the route card, with the Tally bridge to accounts.", "pause": 0 }] },
+    { "who": "asm", "lines": [{ "text": "The impeller is seated, sir. Fifty on fifty. The pump is checked, and ready to go.", "pause": 0 }] },
+    { "who": "ph", "lines": [{ "text": "Good. The invoice is ready. Let the truck go!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same evening, with Synax.", "pause": 0.3 }, { "text": "The pump reached the station, and the town had its water.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop building from four versions. Start building from one.", "pause": 0.5 }, { "text": "Synax ERP for industrial machinery. From the part to the invoice, on one record.", "pause": 0 }] }
+  ]
+}
