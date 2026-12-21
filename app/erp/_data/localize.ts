@@ -42,7 +42,7 @@ export function localizeIndustry(
     flow = WORKFLOW_STAGES.map((st) => ({ title: tw(`${st.id}.title`), copy: tw(`${st.id}.copy`), chips: st.modules.map(mod) }));
   } else {
     // precision and machinery: the portal's six-step flow.
-    flow = LIVE_FLOW.map((_, i) => ({ title: tl(`flow.f${i + 1}.title`), copy: tl(`flow.f${i + 1}.copy`) }));
+    flow = LIVE_FLOW.map((st, i) => ({ title: tl(`flow.f${i + 1}.title`), copy: tl(`flow.f${i + 1}.copy`), chips: st.chips.map(mod) }));
   }
 
   const titleHead = t(`${s}.titleHead`);
@@ -69,7 +69,7 @@ export function localizeIndustry(
 }
 
 /** The module groups of a product in the visitor's language (`tp` = translator for "ProductModules"). */
-export function localizeModules(section: ModuleSection, key: ProductKey, tp: Translator): ModuleSection {
+export function localizeModules(section: ModuleSection, key: ProductKey | string, tp: Translator): ModuleSection {
   return {
     kicker: tp(`${key}.kicker`),
     subtitle: tp(`${key}.subtitle`),

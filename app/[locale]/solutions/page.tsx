@@ -60,7 +60,7 @@ const START_FAQ = LIVE_FAQ.filter((f) =>
     "Is Synax free for small manufacturers?",
   ].includes(f.q),
 );
-const WHO_Q = "Who is Synax built for?";
+const WHO_Q = "What does Synax cover?";
 
 /**
  * /solutions — where to start for each solution, how far each reaches, the module directory, then the shared workflow.
@@ -93,10 +93,10 @@ export default function SolutionsPage() {
       <PageHero
         fit
         foot={
-          // Jump links to the "starting points" section below; left out on short desktop screens so the hero fits.
-          <div className="synax-hide-short hidden md:block">
-            <p className="mb-3 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("pickStart")}</p>
-            <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+          // Jump links to the "starting points" section below, as one row of small pills at the bottom of the hero.
+          <div className="hidden md:block">
+            <p className="mb-2 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("pickStart")}</p>
+            <ul className="flex flex-wrap gap-2">
               {SOLUTIONS.map((s) => {
                 const tone = TONE[s.tone];
                 const Icon = SOLUTION_ICON[s.key];
@@ -104,16 +104,13 @@ export default function SolutionsPage() {
                   <li key={s.key}>
                     <a
                       href={`#start-${s.key}`}
-                      className="group flex h-full items-start gap-3 rounded-xl border border-slate-300 bg-surface p-3.5 shadow-sm transition-all hover:-translate-y-0.5 hover:border-orange-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                      className="group inline-flex items-center gap-2 rounded-full border border-slate-300 bg-surface py-1.5 pr-3.5 pl-1.5 text-sm font-semibold text-slate-900 shadow-sm transition-all hover:-translate-y-0.5 hover:border-orange-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                     >
-                      <span className={`flex size-9 shrink-0 items-center justify-center rounded-lg border ${tone.tile}`}>
-                        <Icon className="size-[18px]" aria-hidden="true" />
+                      <span className={`flex size-7 shrink-0 items-center justify-center rounded-full border ${tone.tile}`}>
+                        <Icon className="size-4" aria-hidden="true" />
                       </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block text-sm leading-tight font-bold text-slate-900">{ts(`${s.key}.title`)}</span>
-                        <span className="mt-0.5 block text-xs leading-snug text-slate-600">{tpath(`${s.key}.pain`)}</span>
-                      </span>
-                      <ArrowRight className="mt-1 size-4 shrink-0 text-slate-400 transition-colors group-hover:text-accent" aria-hidden="true" />
+                      {ts(`${s.key}.title`)}
+                      <ArrowRight className="size-3.5 text-slate-400 transition-colors group-hover:text-accent" aria-hidden="true" />
                     </a>
                   </li>
                 );
@@ -191,7 +188,7 @@ export default function SolutionsPage() {
             </span>
           </p>
 
-          <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {SOLUTIONS.map((s, i) => {
               const tone = TONE[s.tone];
               const Icon = SOLUTION_ICON[s.key];
@@ -201,11 +198,11 @@ export default function SolutionsPage() {
                   <article
                     id={`start-${s.key}`}
                     aria-labelledby={`start-${s.key}-title`}
-                    className={`flex w-full scroll-mt-28 flex-col rounded-2xl border border-t-4 border-slate-200 bg-surface p-5 shadow-sm transition-shadow hover:shadow-md ${tone.bar}`}
+                    className={`flex w-full scroll-mt-28 flex-col rounded-xl border border-t-4 border-slate-200 bg-surface p-4 shadow-sm transition-shadow hover:shadow-md ${tone.bar}`}
                   >
                     <div className="flex items-center gap-3">
-                      <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
-                        <Icon className="size-5" aria-hidden="true" />
+                      <span className={`flex size-9 shrink-0 items-center justify-center rounded-lg border ${tone.tile}`}>
+                        <Icon className="size-[18px]" aria-hidden="true" />
                       </span>
                       <div className="min-w-0">
                         <h3 id={`start-${s.key}-title`} className="text-[15px] leading-snug font-bold text-slate-900">
@@ -215,16 +212,16 @@ export default function SolutionsPage() {
                       </div>
                     </div>
 
-                    <p className="mt-4 rounded-xl border border-orange-200 bg-orange-50/70 px-3 py-2.5 text-[13px] leading-snug text-slate-700">
+                    <p className="mt-3 rounded-lg border border-orange-200 bg-orange-50/70 px-2.5 py-2 text-[12.5px] leading-snug text-slate-700">
                       <span className="block text-[11px] font-bold tracking-wider text-accent-strong uppercase">{t("start.whatHurts")}</span>
                       {tpath(`${s.key}.pain`)}
                     </p>
 
-                    <p className="mt-4 text-[11px] font-bold tracking-wider text-brand uppercase">{t("start.startWith")}</p>
-                    <ol className="mt-2 space-y-1.5">
+                    <p className="mt-3 text-[11px] font-bold tracking-wider text-brand uppercase">{t("start.startWith")}</p>
+                    <ol className="mt-1.5 space-y-1">
                       {path.start.map((m, n) => (
-                        <li key={m} className="flex items-center gap-2.5 text-[13px] font-medium text-slate-800">
-                          <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-brand-solid text-[11px] font-semibold text-white">
+                        <li key={m} className="flex items-center gap-2 text-[12.5px] font-medium text-slate-800">
+                          <span className="flex size-[18px] shrink-0 items-center justify-center rounded-full bg-brand-solid text-[11px] font-semibold text-white">
                             {n + 1}
                           </span>
                           {mod(m)}
@@ -232,12 +229,12 @@ export default function SolutionsPage() {
                       ))}
                     </ol>
 
-                    <p className="mt-4 text-[11px] font-bold tracking-wider text-slate-500 uppercase">{t("start.thenAdd")}</p>
-                    <ul className="mt-2 flex flex-wrap gap-1.5">
+                    <p className="mt-3 text-[11px] font-bold tracking-wider text-slate-500 uppercase">{t("start.thenAdd")}</p>
+                    <ul className="mt-1.5 flex flex-wrap gap-1">
                       {path.then.map((m) => (
                         <li
                           key={m}
-                          className="flex items-center gap-1 rounded-md border border-dashed border-sky-300 bg-sky-50 px-2 py-1 text-[11.5px] font-medium text-slate-700"
+                          className="flex items-center gap-1 rounded-md border border-dashed border-sky-300 bg-sky-50 px-1.5 py-0.5 text-[11px] font-medium text-slate-700"
                         >
                           <Plus className="size-3 text-sky-700" aria-hidden="true" />
                           {mod(m)}
@@ -247,7 +244,7 @@ export default function SolutionsPage() {
 
                     <Link
                       href={exploreHref(s)}
-                      className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand hover:underline"
+                      className="mt-auto inline-flex items-center gap-1.5 pt-3 text-[13px] font-semibold text-brand hover:underline"
                     >
                       {exploreLabel(s)}
                       <ArrowRight className="size-4" aria-hidden="true" />

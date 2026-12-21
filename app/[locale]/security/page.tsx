@@ -114,7 +114,7 @@ export default function SecurityPage() {
                     </p>
                     <p className="mt-4 text-[11px] font-bold tracking-wider text-brand uppercase">{t("controls.inPractice")}</p>
                     <ul className="mt-2 space-y-1.5">
-                      {(["a", "b"] as const).map((pt) => (
+                      {(["a", "b", "c", "d"] as const).filter((pt) => t.has(`pillars.${p.id}.${pt}`)).map((pt) => (
                         <li key={pt} className="flex items-start gap-2.5 text-[13px] leading-snug font-medium text-slate-800">
                           <Check className="mt-0.5 size-3.5 shrink-0 text-orange-500" aria-hidden="true" />
                           <span>{t(`pillars.${p.id}.${pt}`)}</span>

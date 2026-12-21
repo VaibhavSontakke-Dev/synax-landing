@@ -232,7 +232,7 @@ function SceneView({ scene, dur, onBook }: { scene: TourScene; dur: number; onBo
             className="synax-ov-in mt-9 inline-flex cursor-pointer items-center gap-2 rounded-xl bg-orange-300 px-7 py-3 text-base font-semibold text-blue-950 transition-colors hover:bg-orange-200"
             style={d(2200)}
           >
-            Schedule a Demo <ArrowRight className="size-5" aria-hidden="true" />
+            Schedule a Free Demo <ArrowRight className="size-5" aria-hidden="true" />
           </button>
           <p className="synax-ov-in mt-5 text-sm text-slate-400" style={d(2800)}>
             synax.senwellgroup.com

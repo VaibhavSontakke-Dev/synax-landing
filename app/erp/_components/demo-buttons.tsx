@@ -32,7 +32,7 @@ export function DemoButton({
     <button
       type="button"
       onClick={() => openDemo(product)}
-      className={`inline-flex cursor-pointer items-center justify-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-colors ${colours} ${FOCUS} ${className}`}
+      className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-md px-4 py-3 text-[13px] font-semibold whitespace-nowrap transition-colors sm:gap-2 sm:px-6 sm:text-sm ${colours} ${FOCUS} ${className}`}
     >
       <span>{children ?? t("scheduleDemo")}</span>
       <ArrowRight className="size-4" aria-hidden="true" />
@@ -57,7 +57,7 @@ export function TourButton({
     <button
       type="button"
       onClick={() => openTour(title)}
-      className={`inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-md border-2 border-orange-500 px-5 py-2.5 text-sm font-semibold transition-colors ${
+      className={`inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border-2 border-orange-500 px-3 py-2.5 text-[13px] font-semibold whitespace-nowrap transition-colors sm:gap-2.5 sm:px-5 sm:text-sm ${
         onDark ? "text-white hover:bg-orange-500/10" : "bg-surface text-slate-800 hover:bg-orange-50"
       } ${FOCUS} ${className}`}
     >

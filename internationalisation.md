@@ -605,7 +605,41 @@ While the English content is still being written, the header's language menu off
 The English content is being changed first. These message groups were changed or added in English and the same English text was copied into `fr.json` and `de.json`
 as a placeholder, so they must be translated before French and German are switched on:
 
+- **`SolutionPage.products.titleOne` / `leadOne`** (service pages with one product), 2 keys.
+- **`ProductModules.services`** (IT Services page modules) and two **`Faq`** entries (`can-we-manage-candidates-...`, `can-timesheets-feed-project-billing`), about 33 keys.
+- **`Industries.industrial-machinery-equipment.heroAlt`** (description of the new Machinery hero scene; the earlier French and German were replaced by the English), 1 key.
+- **`ProductsPage.shortNames`** (short product names on the Explore buttons), 3 keys.
+- **`ProductsPage.hero` and `ProductsPage.visual`** (Products page hero copy and picture), about 28 keys.
+- **`Modules.sows`, `.offers-approvals`, `.onboarding`, `.deployments`, `.replacements`, `.development-costs`, `.invoices-payments`** (IT Services flow chips), 7 keys.
+- **`Industries.aerospace-defence.lead`** (shorter Aerospace hero lead; the earlier French and German were replaced by the English), 1 key.
+- **`Faq.does-synax-make-us-as9100d-certified`** (Aerospace FAQ), 2 keys.
+- **`SolutionPage.industries.fixes` and `.cta`** (Other industries card lines), 2 keys.
+- **`Industries.industrial-machinery-equipment.flow` (`f1` to `f6`), `.flowTitle`, `.flowLead`** (Industrial Machinery flow; the earlier French and German were replaced by the English), 14 keys.
+- **`ProductPage.precision.related.staffing`** (related card note on the Manufacturing ERP page), 1 key.
+- **`Home.ai.note`** (AI footnote on the home page), 1 key.
+- **`Home.cta`, `Comparison.lead` / `.ctaTitle` / `.ctaCopy`, `Live.positioning.headline`, `Why.compare.lead`** (the "100+ IT professionals" and shop-floor wording replaced; the earlier French and German were overwritten by the English), 7 keys.
+- **`ProductPage.precision.modules.count` and `.g1d` to `.g6d`, and `ProductPage.precision.industries.fixes`** (module card counts and plain-language lines, industry card line), 8 keys.
+- **`ProductPage.precision.modules.g3`, `.g4`, `.g5`** (renamed card titles on the Manufacturing ERP page; the earlier French and German were replaced by the English), 3 keys.
+- **`Industries.precision-cnc-machining.hero` and `Industries.rubber-polymer-moulding.hero`** (hero promise and three points), 8 keys.
+- **`ProductPage.hrms.hero`** (title, lead and three points; the picture messages in the same group are older), 6 keys.
+- **`ProductPage.staffing.hero`** (Staffing hero copy), 7 keys.
+- **`Industries.aerospace-defence.visual`** (Aerospace & Defence hero picture), about 20 keys.
+- **`Industries.rubber-polymer-moulding.visual`** (Rubber Manufacturing hero picture), about 20 keys.
+- **`Industries.precision-cnc-machining.visual`** (Precision Components hero picture), 22 keys.
+- **`Contact` and `Meta.contact`** (new Contact page), about 30 keys.
+- **`Security.pillars.ai.c` / `.d`**, 2 keys.
+- **`SolutionsPage.title` and `.lead`** (Services page hero text; the earlier French and German were replaced by the English), 2 keys.
+- **`Faq.what-does-synax-cover`**, 2 keys.
+- **`Faq.can-we-connect-our-biometric-devices-for-attendance`**, 2 keys.
+- **`ProductModules.machinery`** (Industrial Machinery page modules) and **`Faq.can-synax-plan-machine-load-and-show-live-production-status`**, about 28 keys.
+- **`ProductModules.oilgas`** (Oil, Gas & Energy page modules) and **`Faq.can-we-trace-a-delivered-part-back-to-its-material-lot-and-inspection`**, about 28 keys.
+- **`ProductModules.rubber`** (Rubber Manufacturing page modules) and **`Faq.can-we-mix-our-own-compound-and-trace-each-part-to-its-mix-lot`**, about 28 keys.
 - **`Usp` (home "What sets Synax apart")**, 76 keys: `title`, `lead`, `highlights.products`, and the new groups `erp`, `hrms`, `staffing` and `aiBand`.
+- **`ProductPage.precision.faq`** (Manufacturing ERP page FAQ), 12 keys: six new questions and answers, English copied into `fr.json` and `de.json`.
+- **`ProductPage.precision.shop`, `.modules`, `.industries`** (Manufacturing ERP page sections), 17 keys, English copied into `fr.json` and `de.json`.
+- **`ProductPage.precision.hero`** (Manufacturing ERP hero picture), 17 keys, English copied into `fr.json` and `de.json`.
+- **`ProductShared.modules`, `ProductShared.builtFor`** (Staffing and HRMS sections), 6 keys, English copied into `fr.json` and `de.json`.
+- **`ProductPage.hrms.hero`, `ProductPage.staffing.hero`** (HRMS and Staffing hero pictures), about 45 keys, English copied into `fr.json` and `de.json`.
 - Earlier English-only changes whose French and German were rewritten or left as they were: see the README entries for "Solutions" to "Services", the Google Gemini wording, the /why-synax headline, the footer demo band and the removed Manufacturing ERP chain section.
 
 ## 14. How to add a new language

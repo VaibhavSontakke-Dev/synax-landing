@@ -2,26 +2,30 @@ import { Fragment } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { ChevronRight, Users } from "lucide-react";
+import { Check, ChevronRight, Users } from "lucide-react";
 import { PRODUCT_DATA, hrefFor } from "../_data/products";
-import { industryBySlug, isProductHosted, tourTitleOf, type IndustryPage } from "../_data/industries";
+import { isProductHosted, tourTitleOf, type IndustryPage } from "../_data/industries";
 import { Breadcrumb } from "./site-page";
 import { SectionTag } from "./section-tag";
-import { TourButton } from "./demo-buttons";
+import { DemoButton, TourButton } from "./demo-buttons";
 import { Reveal } from "./reveal";
 import { HeroFit } from "./hero-fit";
+import { CountUp } from "./count-up";
+import { HrmsHeroVisual } from "./product-pages/people-hero-visuals";
 import { OilGasMotion } from "./oil-gas-motion";
-import { JetTrails } from "./jet-trails";
+import { AeroSky } from "./aero-sky";
 import { MachineMotion } from "./machine-motion";
 import { RubberMotion } from "./rubber-motion";
-import { CncCutting } from "./cnc-cutting";
+import { PrecisionHeroVisual } from "./product-pages/precision-hero-visual";
+import { RubberHeroVisual } from "./product-pages/rubber-hero-visual";
+import { MachineScene } from "./machine-scene";
 import { ItStaffingScene } from "./it-staffing-scene";
 
 /**
  * One hero per industry page, each with its own composition (they are meant to look different from each
  * other and from the product pages):
  *   aerospace-defence            "Flight deck"  full-bleed sky photo, corner brackets, a glass gate bar
- *   precision-cnc-machining      "Drawing"      split screen, diagonal-cut spindle photo with callouts
+ *   precision-cnc-machining      "Drawing"      copy beside our own drawn picture of a turned shaft and its part record
  *   it-services-staffing         "Pipeline"     centred headline over a requirement-to-billing board
  *   (any other page)             "Poster"       oversized type on the page's heroImage, a six-step line
  *                                              (industrial-machinery-equipment, oil-gas-energy)
@@ -86,9 +90,9 @@ function LightCrumbs({ page }: { page: IndustryPage }) {
 /* 1 · Aerospace & Defence — "Flight deck"                                    */
 /* -------------------------------------------------------------------------- */
 
-function FlightDeckHero({ page }: { page: IndustryPage }) {
+function FlightDeckHero({ page, scene = "aero" }: { page: IndustryPage; scene?: "aero" | "machinery" }) {
   const t = useTranslations("SolutionPage.hero");
-  const ta = useTranslations("Industries.aerospace-defence");
+  const ta = useTranslations(`Industries.${page.slug}`);
   const { head, tail } = splitTitle(page);
   // The quality gate is the "Inspection & FAIR" step of the page's own six-step flow (industries.ts), the fifth one.
   const gate = Math.min(4, page.flow.length - 1);
@@ -96,8 +100,8 @@ function FlightDeckHero({ page }: { page: IndustryPage }) {
   return (
     <section aria-labelledby="page-heading" className="synax-screen-hero keep-light-palette relative isolate overflow-hidden bg-blue-950 text-white">
       <HeroFit />
-      {/* The photo, drifting gently with exhaust trails from the jets' engines (jet-trails.tsx). */}
-      <JetTrails alt={ta("heroAlt")} />
+      {/* A drawn full-background scene: for Aerospace a dusk sky with three jets, afterburners lit (aero-sky.tsx); for Machinery a gear train over a factory skyline (machine-scene.tsx). */}
+      {scene === "machinery" ? <MachineScene label={ta("heroAlt")} /> : <AeroSky label={ta("heroAlt")} />}
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 bg-blue-950/80 lg:hidden" />
         <div className="absolute inset-0 hidden bg-gradient-to-r from-blue-950/95 via-blue-950/60 to-blue-950/5 lg:block" />
@@ -150,85 +154,49 @@ function FlightDeckHero({ page }: { page: IndustryPage }) {
 /* 2 · Precision CNC — "Drawing"                                              */
 /* -------------------------------------------------------------------------- */
 
-/** `id` is the message key under "Industries.precision-cnc-machining.callouts". */
-const DRAWING_CALLOUTS = [
-  { id: "c1", x: 70, y: 14, tone: "white" },
-  { id: "c2", x: 66, y: 86, tone: "white" },
-  { id: "c3", x: 24, y: 80, tone: "white" },
-  { id: "c4", x: 30, y: 8, tone: "orange" },
-] as const;
-
-function DrawingHero({ page }: { page: IndustryPage }) {
-  const tc = useTranslations("Industries.precision-cnc-machining.callouts");
-  const ta = useTranslations("Industries.precision-cnc-machining");
+/** Copy on the left, one of our own drawn pictures (product-pages/*-hero-visual.tsx) on the right. */
+function DrawnHero({ page, visual }: { page: IndustryPage; visual: React.ReactNode }) {
+  const t = useTranslations(`Industries.${page.slug}.hero`);
   const { head, tail } = splitTitle(page);
   return (
-    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-slate-200 bg-slate-50">
-      <HeroFit />
-      <div className="pointer-events-none absolute inset-0 -z-10 [background-image:linear-gradient(var(--grid-line)_1px,transparent_1px),linear-gradient(90deg,var(--grid-line)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:linear-gradient(to_right,#000,transparent_60%)]" aria-hidden="true" />
-
-      {/* Photo panel, cut on a diagonal (large screens) */}
-      <div
-        className="absolute inset-y-0 right-0 hidden w-[58%] bg-brand-solid lg:block"
-        style={{ clipPath: "polygon(18% 0, 100% 0, 100% 100%, 0 100%)" }}
-        aria-hidden="true"
-      >
-        <Image
-          src="/images/precision.webp"
-          alt=""
-          fill
-          sizes="60vw"
-          quality={75}
-          className="object-cover object-[55%_50%]"
-        />
-        <div className="absolute inset-0 bg-blue-950/35" />
-        {/* The cutter at work: heat, flying chips and a spinning highlight (cnc-cutting.tsx). */}
-        <CncCutting />
-        <svg className="absolute inset-0 size-full" aria-hidden="true">
-          {DRAWING_CALLOUTS.map((c) => (
-            <line key={c.id} x1={`${c.x}%`} y1={`${c.y}%`} x2="52%" y2="56%" stroke="rgba(255,255,255,0.7)" strokeWidth="1" />
-          ))}
-          <circle cx="52%" cy="56%" r="6" fill="#fdba74" stroke="#fff" strokeWidth="2" />
-        </svg>
-        {DRAWING_CALLOUTS.map((c) => (
-          <span
-            key={c.id}
-            className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-md px-2.5 py-1 text-xs font-semibold whitespace-nowrap shadow-md ${
-              c.tone === "orange" ? "bg-orange-300 text-blue-950" : "bg-surface text-brand"
-            }`}
-            style={{ left: `${c.x}%`, top: `${c.y}%` }}
-          >
-            {tc(c.id)}
-          </span>
-        ))}
+    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-slate-200 bg-slate-50 lg:flex lg:min-h-[calc(100svh-4.1rem)]">
+      <HeroFit grow={1.2} />
+      <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div className="absolute inset-0 [background-image:linear-gradient(var(--grid-line)_1px,transparent_1px),linear-gradient(90deg,var(--grid-line)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:linear-gradient(to_right,#000,transparent_60%)]" />
+        <div className="absolute -right-24 -bottom-24 size-96 rounded-full bg-orange-200/30 blur-3xl" />
       </div>
-
-      <div className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:pt-10 lg:pb-14">
+      <div className="mx-auto flex w-full max-w-7xl flex-col px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:py-5">
         <LightCrumbs page={page} />
-        <div className="max-w-xl py-2 lg:min-h-[26rem] lg:max-w-[34rem] lg:py-8">
-          <SectionTag lines="start">{page.tag}</SectionTag>
-          <h1 id="page-heading" className="mt-3 text-3xl leading-[1.12] font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-            {head}
-            {tail ? <span className="text-brand">{tail}</span> : null}
-          </h1>
-          <p className="mt-5 text-sm leading-relaxed text-slate-700 sm:text-base">{page.lead}</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <TourButton title={tourTitleOf(page.slug)} />
+        <div className="grid items-center gap-10 lg:my-auto lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-4">
+          {/* Copy: eyebrow, headline in two lines, the menu line, a one-line promise, three points and both buttons (same design as the HRMS and Staffing pages) */}
+          <div className="max-w-xl">
+            <SectionTag lines="start">{page.tag}</SectionTag>
+            <h1 id="page-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-3xl lg:text-[2.1rem]">
+              {head}
+              {tail ? <span className="block text-accent-strong">{tail}</span> : null}
+            </h1>
+            <p className="mt-2 text-[15px] font-semibold text-slate-700">{page.menu}</p>
+            <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700">{t("lead")}</p>
+            <ul className="mt-4 space-y-2">
+              {(["p1", "p2", "p3"] as const).map((k) => (
+                <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800">
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-orange-100 text-accent-strong">
+                    <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  {t(k)}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-5 flex flex-wrap items-center gap-2 sm:flex-nowrap sm:gap-3">
+              <DemoButton product={page.demoName} />
+              <TourButton title={tourTitleOf(page.slug)} />
+            </div>
           </div>
-        </div>
 
-        {/* Small screens: the photo sits below the copy with the callouts as chips */}
-        <div className="mt-6 lg:hidden">
-          <div className="relative h-48 overflow-hidden rounded-2xl border border-slate-200 bg-brand-solid">
-            <Image src="/images/precision.webp" alt={ta("heroAlt")} fill sizes="100vw" quality={70} className="object-cover" />
+          {/* Same style as the Manufacturing ERP, HRMS and Staffing pictures */}
+          <div className="mx-auto aspect-[680/470] w-full max-w-xl lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
+            {visual}
           </div>
-          <ul className="mt-3 flex flex-wrap gap-2">
-            {DRAWING_CALLOUTS.map((c) => (
-              <li key={c.id} className="rounded-md border border-slate-200 bg-surface px-2.5 py-1 text-xs font-semibold text-brand">
-                {tc(c.id)}
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>
@@ -419,34 +387,18 @@ function PosterHero({ page }: { page: IndustryPage }) {
 /* 5 · Plant Workforce & HCM — "Roster"                                       */
 /* -------------------------------------------------------------------------- */
 
-/** 0 = absent, 1 = present, 2 = on approved leave or half day (a lighter navy). */
-const ROSTER = [
-  { n: 1, days: [1, 1, 1, 2, 0] },
-  { n: 2, days: [1, 2, 1, 1, 0] },
-  { n: 3, days: [1, 1, 2, 1, 1] },
-];
-const DAY_STYLE = ["bg-slate-200", "bg-brand-solid", "bg-blue-900/35"];
-/** Message keys under "Industries.plant-workforce-hcm.roster". */
-const DAY_LABEL = ["absent", "present", "leave"] as const;
-
 function RosterHero({ page }: { page: IndustryPage }) {
-  const t = useTranslations("SolutionPage.hero");
-  const tr = useTranslations("Industries.plant-workforce-hcm.roster");
   const { head, tail } = splitTitle(page);
-  // Found in the English flow (by its words), then taken from the translated one at the same position.
-  const english = industryBySlug(page.slug)?.flow ?? [];
-  const overtime = page.flow[english.findIndex((s) => /overtime/i.test(s.title))];
-  const payroll = page.flow[english.findIndex((s) => /payroll/i.test(s.title))];
   return (
-    <section aria-labelledby="page-heading" className="synax-screen-hero relative isolate overflow-hidden border-b border-slate-200 bg-slate-100">
-      <HeroFit />
+    <section aria-labelledby="page-heading" className="relative isolate overflow-hidden border-b border-slate-200 bg-slate-100 lg:flex lg:min-h-[calc(100svh-4.1rem)]">
+      <HeroFit grow={1.2} />
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 [background-image:radial-gradient(var(--grid-line)_1px,transparent_1px)] [background-size:22px_22px]" />
         <div className="absolute -right-24 -bottom-24 size-96 rounded-full bg-orange-200/30 blur-3xl" />
       </div>
-      <div className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:pt-10 lg:pb-14">
+      <div className="mx-auto flex w-full max-w-7xl flex-col px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:py-5">
         <LightCrumbs page={page} />
-        <div className="grid items-center gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-14">
+        <div className="grid items-center gap-10 lg:my-auto lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-4">
           <div>
             <SectionTag lines="start">{page.tag}</SectionTag>
             <h1 id="page-heading" className="mt-3 text-3xl leading-[1.12] font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
@@ -459,52 +411,9 @@ function RosterHero({ page }: { page: IndustryPage }) {
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-3xl border border-slate-300 bg-surface shadow-lg">
-            <div className="relative h-36 bg-brand-solid sm:h-40">
-              <Image
-                src="/images/robot-floor.webp"
-                alt={tr("alt")}
-                fill
-                priority
-                sizes="(min-width: 1024px) 45vw, 100vw"
-                quality={75}
-                className="object-cover object-[65%_50%]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-blue-950/30 to-transparent" />
-              <p className="absolute bottom-3 left-4 text-sm font-bold text-white">{page.flowTitle}</p>
-              <span className="absolute right-4 bottom-3 rounded-full bg-orange-300 px-2.5 py-0.5 text-[11px] font-bold text-blue-950">{tr("breakPass")}</span>
-            </div>
-            <div className="p-4 sm:p-5">
-              <ul className="space-y-2" aria-label={tr("aria")}>
-                {ROSTER.map((r) => (
-                  <li key={r.n} className="flex items-center gap-3 text-sm">
-                    <span className="w-24 shrink-0 text-slate-700">{tr("operator", { n: r.n })}</span>
-                    <span className="grid flex-1 grid-cols-5 gap-1.5">
-                      {r.days.map((d, i) => (
-                        <span key={i} className={`h-5 rounded ${DAY_STYLE[d]}`} title={tr(DAY_LABEL[d])}>
-                          <span className="sr-only">{tr(DAY_LABEL[d])}</span>
-                        </span>
-                      ))}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-4 space-y-2 border-t border-slate-200 pt-3 text-sm">
-                {overtime ? (
-                  <p className="flex items-center justify-between gap-3 text-slate-700">
-                    <span>{overtime.title}</span>
-                    <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-brand">{tr("pending", { n: 2 })}</span>
-                  </p>
-                ) : null}
-                {payroll ? (
-                  <p className="flex items-center justify-between gap-3 text-slate-700">
-                    <span>{payroll.title}</span>
-                    <span className="rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-semibold text-brand">{tr("ready")}</span>
-                  </p>
-                ) : null}
-              </div>
-              <p className="mt-3 text-[11px] text-slate-500">{t("sample")}</p>
-            </div>
+          {/* The same drawn picture as the HRMS product page (product-pages/people-hero-visuals.tsx) */}
+          <div className="mx-auto aspect-[680/470] w-full max-w-xl lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
+            <HrmsHeroVisual />
           </div>
         </div>
       </div>
@@ -519,7 +428,11 @@ export function IndustryHero({ page }: { page: IndustryPage }) {
     case "aerospace-defence":
       return <FlightDeckHero page={page} />;
     case "precision-cnc-machining":
-      return <DrawingHero page={page} />;
+      return <DrawnHero page={page} visual={<PrecisionHeroVisual />} />;
+    case "rubber-polymer-moulding":
+      return <DrawnHero page={page} visual={<RubberHeroVisual />} />;
+    case "industrial-machinery-equipment":
+      return <FlightDeckHero page={page} scene="machinery" />;
     case "it-services-staffing":
       return <PipelineHero page={page} />;
     case "plant-workforce-hcm":
@@ -578,7 +491,7 @@ export function HeroFoot({ page, stats }: { page: IndustryPage; stats: { value: 
             {stats.map((s, i) => (
               <Reveal key={s.label} as="li" delay={i * 60}>
                 <div className="px-1 text-center lg:min-w-24 lg:border-l lg:border-slate-200 lg:first:border-l-0">
-                  <p className="text-3xl leading-none font-extrabold tracking-tight text-brand sm:text-4xl">{s.value}</p>
+                  <p className="text-3xl leading-none font-extrabold tracking-tight text-brand sm:text-4xl"><CountUp value={s.value} delay={i * 150} /></p>
                   <p className="mt-1.5 text-[11px] leading-tight font-semibold tracking-wide text-slate-500 uppercase">{s.label}</p>
                 </div>
               </Reveal>

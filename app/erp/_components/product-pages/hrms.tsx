@@ -1,31 +1,22 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { slug } from "@/i18n/slug";
-import { BarChart3, CalendarCheck, CircleCheck, Factory, Fingerprint, LogOut, UserPlus, UserRoundCheck, Wallet, Building2 } from "lucide-react";
+import { BarChart3, CalendarCheck, Check, CircleCheck, Factory, Fingerprint, LogOut, UserPlus, UserRoundCheck, Wallet, Building2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { SOLUTION_PATHS } from "../../_data/solution-paths";
 import { industryHref } from "../../_data/industries";
+import { routeFor } from "../../_data/products";
 import { Block } from "../site-page";
+import { DemoButton, TourButton } from "../demo-buttons";
+import { SectionTag } from "../section-tag";
 import { Reveal } from "../reveal";
-import { HeroBand, HeroCopy, ModChips, ProductTail, StartPath, faqItems, relatedProduct } from "./shared";
+import { HrmsHeroVisual } from "./people-hero-visuals";
+import { BuiltFor, HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
- * HRMS — a month of attendance in the hero, a six-stage lifecycle, a monthly cycle and a plant/office split.
+ * HRMS — our own hero picture (an employee badge), a six-stage lifecycle, a monthly cycle and a plant/office split.
  * The words come from messages/*.json ("ProductPage.hrms"); the arrays keep icons, keys and module names.
  */
 
-type Day = "p" | "l" | "w" | "o" | "-";
-/** A sample month (Monday first). p present, l leave, w holiday (the letter is kept from the earlier legend), o overtime, - weekend. */
-const MONTH: Day[] = "ppppp--ppwpp--pppop--ppplp--pwppp--".split("") as Day[];
-const DAY_STYLE: Record<Day, string> = {
-  p: "bg-brand-solid",
-  l: "bg-amber-300",
-  w: "bg-blue-900/40",
-  o: "bg-orange-300",
-  "-": "bg-slate-200",
-};
-const LEGEND: Day[] = ["p", "l", "w", "o"];
 
 // The modules are the portal's HRMS menu (checked 2 December 2026). Employee self-service, work-from-home and the budget
 // planner are not part of it, so they are not listed here.
@@ -66,62 +57,35 @@ export function HrmsPage() {
   return (
     <main>
       {/* Hero: centred copy, a panoramic team photo, and a month of attendance overlapping its bottom edge */}
-      <HeroBand productKey="hrms">
+      <HeroBand productKey="hrms" compact>
         <div className="lg:grid lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:gap-12">
-        <HeroCopy
-          productKey="hrms"
-          centerBelowLg
-          eyebrow={t("eyebrow")}
-          subtitle={t("subtitle")}
-          lead={t("lead")}
-        />
-        <div>
-        <div className="relative mx-auto mt-8 h-56 max-w-5xl overflow-hidden rounded-3xl border border-slate-200 bg-slate-200 shadow-md sm:h-72 lg:mt-0 lg:h-[clamp(13rem,34vh,22rem)]">
-          <Image
-            src="/images/products/hrms.webp"
-            alt={t("imgAlt")}
-            fill
-            priority
-            sizes="(min-width: 1024px) 1024px, 100vw"
-            quality={75}
-            className="object-cover object-[50%_60%]"
-          />
-        </div>
-        <div className="relative mx-auto -mt-16 max-w-xl rounded-3xl border border-slate-200 bg-surface p-5 shadow-xl sm:-mt-20 lg:-mt-24 lg:max-w-sm">
-          <div className="mb-3 flex items-center justify-between text-xs text-slate-500">
-            <p className="font-bold text-slate-900">{t("monthTitle")}</p>
-            <p>{t("sample")}</p>
-          </div>
-          <div className="grid grid-cols-7 gap-1.5 text-center text-[11px] font-semibold text-slate-500" aria-hidden="true">
-            {(["d1", "d2", "d3", "d4", "d5", "d6", "d7"] as const).map((d) => (
-              <span key={d}>{t(`days.${d}`)}</span>
-            ))}
-          </div>
-          <div className="mt-1.5 grid grid-cols-7 gap-1.5" role="img" aria-label={t("monthAria")}>
-            {MONTH.map((d, i) => (
-              <span key={i} className={`aspect-square rounded-md lg:aspect-auto lg:h-6 ${DAY_STYLE[d]}`} />
-            ))}
-          </div>
-          <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-slate-600" aria-label={t("legendAria")}>
-            {LEGEND.map((l) => (
-              <li key={l} className="flex items-center gap-1.5">
-                <span className={`size-2.5 rounded-sm ${DAY_STYLE[l]}`} aria-hidden="true" />
-                {t(`legend.${l}`)}
+        {/* Copy: eyebrow, headline in two lines, a one-line promise, three points and both buttons (same design as the Staffing page) */}
+        <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
+          <SectionTag lines="start">{t("eyebrow")}</SectionTag>
+          <h1 id="product-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-3xl lg:text-[2.1rem]">
+            {t("hero.titleHead")}
+            <span className="block text-accent-strong">{t("hero.titleTail")}</span>
+          </h1>
+          <p className="mt-2 text-[15px] font-semibold text-slate-700">{t("subtitle")}</p>
+          <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700">{t("hero.lead")}</p>
+          <ul className="mt-4 space-y-2 text-left">
+            {(["p1", "p2", "p3"] as const).map((k) => (
+              <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-orange-100 text-accent-strong">
+                  <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
+                </span>
+                {t(`hero.${k}`)}
               </li>
             ))}
           </ul>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {[
-              { key: "a", orange: false },
-              { key: "b", orange: false },
-              { key: "c", orange: true },
-            ].map((p) => (
-              <li key={p.key} className={`rounded-full px-3 py-1 text-xs font-semibold ${p.orange ? "bg-orange-300 text-orange-950" : "bg-brand-solid text-white"}`}>
-                {t(`pill.${p.key}`)}
-              </li>
-            ))}
-          </ul>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-2 sm:flex-nowrap sm:gap-3 lg:justify-start">
+            <DemoButton product="HRMS" />
+            <TourButton title={`${routeFor("hrms").name} Tour`} />
+          </div>
         </div>
+        {/* Our own picture: an employee badge with the people processes around it (people-hero-visuals.tsx) */}
+        <div className="mx-auto mt-8 aspect-[680/470] w-full max-w-xl lg:mt-0 lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
+          <HrmsHeroVisual />
         </div>
         </div>
       </HeroBand>
@@ -214,7 +178,7 @@ export function HrmsPage() {
         </div>
       </Block>
 
-      <StartPath solution="workforce" path={SOLUTION_PATHS.workforce} />
+      <BuiltFor productKey="hrms" slugs={["plant-workforce-hcm", "it-services-staffing"]} />
 
       <ProductTail
         productKey="hrms"

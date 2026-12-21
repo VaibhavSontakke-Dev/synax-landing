@@ -4,7 +4,6 @@ import { ArrowUp, Award, CheckCircle2, Globe, Lock, MapPin, ShieldCheck } from "
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { useDemo } from "./demo-provider";
 // The three products, in the same order as the header's Products menu. The manufacturing types are in the Operations column.
 import { ERP_SUPPORTS, MAIN_PRODUCTS, hrefFor } from "../_data/products";
 import { Fragment } from "react";
@@ -58,8 +57,6 @@ export function Footer() {
   const tp = useTranslations("Products");
   const ts = useTranslations("Solutions");
   const shared = useTranslations("Shared");
-  const { openDemo } = useDemo();
-  const onScheduleDemo = () => openDemo();
 
   /** The solutions of the given groups, with the shorter footer name where one exists. */
   const solutionLinks = (groups: SolutionGroup[]) =>
@@ -174,9 +171,9 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <button type="button" onClick={onScheduleDemo} className={`${linkClass} cursor-pointer text-left`}>
+                <Link href="/contact" className={linkClass}>
                   {t("contactSales")}
-                </button>
+                </Link>
               </li>
             </ul>
           </nav>

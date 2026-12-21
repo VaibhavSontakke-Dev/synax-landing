@@ -2540,3 +2540,440 @@ body {
     will-change: auto;
   }
 }
+
+/* ==========================================================================
+   Manufacturing ERP hero picture (app/erp/_components/product-pages/erp-hero-visual.tsx)
+   Cards drift, the orange ring turns, the LIVE dot pulses. SVG transform-origin is in the picture's own units. Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-erp-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes synax-erp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes synax-erp-pulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.synax-erp-bob {
+  animation: synax-erp-bob 6.5s ease-in-out infinite;
+}
+
+.synax-erp-spin {
+  transform-origin: 340px 236px;
+  animation: synax-erp-spin 60s linear infinite;
+}
+
+.synax-erp-pulse {
+  animation: synax-erp-pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .synax-erp-bob,
+  .synax-erp-spin,
+  .synax-erp-pulse {
+    animation: none;
+  }
+}
+
+/* ============================================================================
+   Machinery scene (_components/machine-scene.tsx)
+   The gears turn (each full turn is its own period, set inline, so the loops have no jump), smoke drifts up from two chimneys,
+   sparks rise from the furnace glow, some windows flicker. Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-spin-cw {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes synax-spin-ccw {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+@keyframes synax-smoke {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.6);
+  }
+  20% {
+    opacity: 0.22;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(60px, -260px) scale(2);
+  }
+}
+@keyframes synax-spark {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), -420px);
+  }
+}
+@keyframes synax-win {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  45% {
+    opacity: 0.25;
+  }
+  60% {
+    opacity: 0.9;
+  }
+}
+.synax-spin-cw,
+.synax-spin-ccw,
+.synax-smoke {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.synax-spin-cw {
+  animation: synax-spin-cw 56s linear infinite;
+}
+.synax-spin-ccw {
+  animation: synax-spin-ccw 56s linear infinite;
+}
+.synax-smoke {
+  opacity: 0;
+  animation: synax-smoke 9.6s ease-out infinite;
+}
+.synax-spark {
+  opacity: 0;
+  animation: synax-spark 6s ease-out infinite;
+}
+.synax-win {
+  animation: synax-win 3.4s ease-in-out infinite;
+}
+@keyframes synax-belt {
+  to {
+    transform: translateX(-160px);
+  }
+}
+@keyframes synax-arm-a {
+  from {
+    transform: rotate(-62deg);
+  }
+  to {
+    transform: rotate(-30deg);
+  }
+}
+@keyframes synax-arm-b {
+  from {
+    transform: rotate(78deg);
+  }
+  to {
+    transform: rotate(36deg);
+  }
+}
+@keyframes synax-spindle {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(8px);
+  }
+}
+.synax-belt {
+  animation: synax-belt 4s linear infinite;
+}
+.synax-arm-a {
+  animation: synax-arm-a 4.4s ease-in-out infinite alternate;
+}
+.synax-arm-b {
+  animation: synax-arm-b 4.4s ease-in-out infinite alternate;
+}
+.synax-spindle {
+  animation: synax-spindle 1.6s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-belt,
+  .synax-arm-a,
+  .synax-arm-b,
+  .synax-spindle {
+    animation: none;
+  }
+  .synax-arm-a {
+    transform: rotate(-46deg);
+  }
+  .synax-arm-b {
+    transform: rotate(57deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-spin-cw,
+  .synax-spin-ccw,
+  .synax-smoke,
+  .synax-spark,
+  .synax-win {
+    animation: none;
+  }
+  .synax-smoke {
+    opacity: 0.12;
+  }
+}
+
+/* ============================================================================
+   Products hero picture (product-pages/products-hero-visual.tsx)
+   A small orange pulse travels from the hub to each product along its line (offset-path is set on the element). Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-hub-pulse {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  15%,
+  85% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+.synax-hub-pulse {
+  offset-distance: 0%;
+  animation: synax-hub-pulse 2.7s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-hub-pulse {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* ============================================================================
+   Aerospace sky (_components/aero-sky.tsx)
+   The drawn hero background: the sky drifts, each jet bobs, the afterburner flames flicker and glow, the contrails breathe.
+   Flames are drawn pointing left from the nozzle, so they scale from their right edge. Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-sky-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-10px, 6px);
+  }
+}
+@keyframes synax-sky-bob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
+}
+@keyframes synax-sky-flame {
+  0%,
+  100% {
+    transform: scaleX(0.82);
+  }
+  35% {
+    transform: scaleX(1.12);
+  }
+  70% {
+    transform: scaleX(0.92);
+  }
+}
+@keyframes synax-sky-glow {
+  0%,
+  100% {
+    opacity: 0.75;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+@keyframes synax-sky-trail {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+.synax-sky-drift {
+  animation: synax-sky-drift 14s ease-in-out infinite alternate;
+}
+.synax-sky-bob {
+  animation: synax-sky-bob 6s ease-in-out infinite;
+}
+.synax-sky-flame {
+  transform-box: fill-box;
+  transform-origin: right center;
+  animation: synax-sky-flame 0.24s linear infinite;
+}
+.synax-sky-glow {
+  animation: synax-sky-glow 0.3s linear infinite;
+}
+.synax-sky-trail {
+  animation: synax-sky-trail 3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-sky-drift,
+  .synax-sky-bob,
+  .synax-sky-flame,
+  .synax-sky-glow,
+  .synax-sky-trail {
+    animation: none;
+  }
+}
+
+/* ============================================================================
+   Aerospace hero picture (product-pages/aerospace-hero-visual.tsx)
+   An inspection beam scans down the part and back. Units are the picture's own. Off for reduced motion (the beam rests mid-part).
+   ========================================================================== */
+@keyframes synax-scan {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(126px);
+  }
+}
+.synax-scan {
+  animation: synax-scan 2.8s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-scan {
+    animation: none;
+    transform: translateY(56px);
+  }
+}
+
+/* ============================================================================
+   Rubber hero picture (product-pages/rubber-hero-visual.tsx)
+   The upper platen and mould half press down and lift again. Units are the picture's own. Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-mould-press {
+  0%,
+  100% {
+    transform: translateY(-9px);
+  }
+  45%,
+  60% {
+    transform: translateY(0);
+  }
+}
+.synax-mould-press {
+  animation: synax-mould-press 3.2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-mould-press {
+    animation: none;
+  }
+}
+
+/* ============================================================================
+   Precision hero picture (product-pages/precision-hero-visual.tsx)
+   The shaft turns (bright bands slide down it), the tool travels along the middle step, the hot spot flickers and chips
+   fly off in falling arcs, as the old spindle photo did. Units are the picture's own (SVG user units). Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-lathe-glint {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  15%,
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(58px);
+  }
+}
+@keyframes synax-lathe-pass {
+  from {
+    transform: translateX(-26px);
+  }
+  to {
+    transform: translateX(26px);
+  }
+}
+@keyframes synax-lathe-hot {
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(0.85);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  60% {
+    opacity: 0.75;
+    transform: scale(0.95);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+@keyframes synax-lathe-chip {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  45% {
+    transform: translate(calc(var(--dx) * 0.6px), calc(var(--dy) * -0.4px)) rotate(160deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--dx) * 1px), calc(var(--dy) * 1px)) rotate(420deg);
+  }
+}
+.synax-lathe-glint {
+  opacity: 0;
+  animation: synax-lathe-glint 1.4s linear infinite;
+}
+.synax-lathe-pass {
+  animation: synax-lathe-pass 3.2s ease-in-out infinite alternate;
+}
+.synax-lathe-hot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-lathe-hot 0.6s linear infinite;
+}
+.synax-lathe-chip {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: synax-lathe-chip 0.9s cubic-bezier(0.2, 0.7, 0.4, 1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-lathe-glint,
+  .synax-lathe-pass,
+  .synax-lathe-hot,
+  .synax-lathe-chip {
+    animation: none;
+  }
+  .synax-lathe-glint,
+  .synax-lathe-chip {
+    opacity: 0;
+  }
+}

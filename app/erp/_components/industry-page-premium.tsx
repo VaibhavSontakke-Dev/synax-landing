@@ -82,25 +82,29 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
 
   const page = localizeIndustry(english, ti, tm, tw, tl);
   const meta = PRODUCT_DATA[page.modulesFrom];
-  const modules = meta.moduleSection ? localizeModules(meta.moduleSection, page.modulesFrom, tp) : undefined;
+  const own = page.ownModules;
+  const section = own?.section ?? meta.moduleSection;
+  const modules = section ? localizeModules(section, own?.key ?? page.modulesFrom, tp) : undefined;
   const faq = LIVE_FAQ.filter((f) => page.faq.includes(f.q)).map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }));
   const others = INDUSTRY_PAGES.filter((i) => i.slug !== page.slug);
   const moduleCount = modules?.groups.reduce((n, g) => n + g.items.length, 0) ?? 0;
+  // When the flow cards already show the modules behind each step (chips), a separate module section would list them a second time.
+  const showModules = Boolean(modules) && !page.flow.some((step) => step.chips && step.chips.length > 0);
 
   const jump = [
     { id: "challenges", label: t("jump.challenge") },
     { id: "flow", label: t("jump.answer") },
-    ...(modules ? [{ id: "modules", label: t("jump.modules") }] : []),
-    { id: "products", label: t("jump.products") },
+    ...(showModules ? [{ id: "modules", label: t("jump.modules") }] : []),
+    ...(page.products.length > 1 ? [{ id: "products", label: t("jump.products") }] : []),
     ...(page.proof ? [{ id: "proof", label: t("jump.proof") }] : []),
     ...(faq.length > 0 ? [{ id: "faq", label: t("jump.faq") }] : []),
-    { id: "industries", label: t("jump.industries") },
+    ...(page.hideOthers ? [] : [{ id: "industries", label: t("jump.industries") }]),
   ];
 
   const stats = [
     { value: page.flow.length, label: t("stats.flowSteps") },
-    ...(modules ? [{ value: modules.groups.length, label: t("stats.moduleGroups") }, { value: moduleCount, label: t("stats.modules") }] : []),
-    { value: page.products.length, label: t("stats.products") },
+    ...(showModules && modules ? [{ value: modules.groups.length, label: t("stats.moduleGroups") }, { value: moduleCount, label: t("stats.modules") }] : []),
+    ...(page.products.length > 1 ? [{ value: page.products.length, label: t("stats.products") }] : []),
   ];
 
   return (
@@ -182,7 +186,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
       </section>
 
       {/* Modules */}
-      {modules ? (
+      {showModules && modules ? (
         <section id="modules" aria-labelledby="modules-heading" className="scroll-mt-32 border-b border-sky-200 bg-sky-50">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
             <SectionHead id="modules-heading" tag={modules.kicker} title={t("modules.title")} lead={modules.subtitle} />
@@ -218,46 +222,48 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
         </section>
       ) : null}
 
-      {/* Products */}
-      <section id="products" aria-labelledby="products-heading" className="scroll-mt-32">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-          <SectionHead
-            id="products-heading"
-            tag={t("products.tag")}
-            title={t("products.title")}
-            lead={t("products.lead")}
-          />
-          <ul className="grid gap-5 md:grid-cols-3">
-            {page.products.map((key, i) => {
-              const PIcon = PRODUCT_DATA[key].icon;
-              const first = i === 0;
-              return (
-                <Reveal key={key} as="li" delay={i * 70} className="flex">
-                  <Link
-                    href={hrefFor(key)}
-                    className={`group relative flex w-full flex-col overflow-hidden rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${FOCUS} ${
-                      first ? "keep-light-palette border-brand-line bg-brand-solid text-white shadow-lg" : "border-slate-200 bg-surface shadow-sm hover:border-brand-line/30"
-                    }`}
-                  >
-                    {first ? <span className="absolute -top-16 -right-16 size-44 rounded-full bg-orange-300/15 blur-2xl" aria-hidden="true" /> : null}
-                    <div className="relative flex items-center justify-between">
-                      <span className={`flex size-11 items-center justify-center rounded-xl border ${first ? "border-white/20 bg-white/10 text-white" : TILE}`}>
-                        <PIcon className="size-5" aria-hidden="true" />
+      {/* Products: only when two or more deliver the page; one product is already named in the strip under the hero */}
+      {page.products.length > 1 ? (
+        <section id="products" aria-labelledby="products-heading" className="scroll-mt-32">
+          <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+            <SectionHead
+              id="products-heading"
+              tag={t("products.tag")}
+              title={t(page.products.length > 1 ? "products.title" : "products.titleOne")}
+              lead={t(page.products.length > 1 ? "products.lead" : "products.leadOne")}
+            />
+            <ul className={`grid gap-5 ${page.products.length === 1 ? "mx-auto max-w-xl" : page.products.length === 2 ? "mx-auto max-w-3xl md:grid-cols-2" : "md:grid-cols-3"}`}>
+              {page.products.map((key, i) => {
+                const PIcon = PRODUCT_DATA[key].icon;
+                const first = i === 0;
+                return (
+                  <Reveal key={key} as="li" delay={i * 70} className="flex">
+                    <Link
+                      href={hrefFor(key)}
+                      className={`group relative flex w-full flex-col overflow-hidden rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${FOCUS} ${
+                        first ? "keep-light-palette border-brand-line bg-brand-solid text-white shadow-lg" : "border-slate-200 bg-surface shadow-sm hover:border-brand-line/30"
+                      }`}
+                    >
+                      {first ? <span className="absolute -top-16 -right-16 size-44 rounded-full bg-orange-300/15 blur-2xl" aria-hidden="true" /> : null}
+                      <div className="relative flex items-center justify-between">
+                        <span className={`flex size-11 items-center justify-center rounded-xl border ${first ? "border-white/20 bg-white/10 text-white" : TILE}`}>
+                          <PIcon className="size-5" aria-hidden="true" />
+                        </span>
+                        {first ? <span className="rounded-full bg-orange-300 px-2.5 py-0.5 text-[11px] font-bold text-blue-950">{t("products.start")}</span> : null}
+                      </div>
+                      <h3 className={`relative mt-5 text-lg font-bold ${first ? "text-white" : "text-slate-900"}`}>{tpr(`${key}.name`)}</h3>
+                      <p className={`relative mt-2 flex-1 text-sm leading-relaxed ${first ? "text-slate-200" : "text-slate-600"}`}>{tpd(`${key}.subtitle`)}</p>
+                      <span className={`relative mt-5 inline-flex items-center gap-1.5 text-sm font-semibold ${first ? "text-orange-300" : "text-brand"}`}>
+                        {t("products.explore")} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                       </span>
-                      {first ? <span className="rounded-full bg-orange-300 px-2.5 py-0.5 text-[11px] font-bold text-blue-950">{t("products.start")}</span> : null}
-                    </div>
-                    <h3 className={`relative mt-5 text-lg font-bold ${first ? "text-white" : "text-slate-900"}`}>{tpr(`${key}.name`)}</h3>
-                    <p className={`relative mt-2 flex-1 text-sm leading-relaxed ${first ? "text-slate-200" : "text-slate-600"}`}>{tpd(`${key}.subtitle`)}</p>
-                    <span className={`relative mt-5 inline-flex items-center gap-1.5 text-sm font-semibold ${first ? "text-orange-300" : "text-brand"}`}>
-                      {t("products.explore")} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                    </span>
-                  </Link>
-                </Reveal>
-              );
-            })}
-          </ul>
-        </div>
-      </section>
+                    </Link>
+                  </Reveal>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       {/* Proof */}
       {page.proof ? (
@@ -291,26 +297,36 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
       ) : null}
 
       {/* Other industries */}
+      {page.hideOthers ? null : (
       <section id="industries" aria-labelledby="industries-heading" className="scroll-mt-32">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
           <SectionHead id="industries-heading" tag={t("industries.tag")} title={t("industries.title")} />
-          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {others.map((o, i) => {
               const OIcon = INDUSTRY_ICON[o.icon];
               return (
                 <Reveal key={o.slug} as="li" delay={i * 60} className="flex">
                   <Link
                     href={industryHref(o.slug)}
-                    className={`group flex h-full w-full items-center gap-3 rounded-2xl border border-slate-200 bg-surface p-4 transition-all duration-300 hover:-translate-y-1 hover:border-brand-line/30 hover:shadow-lg ${FOCUS}`}
+                    className="group relative flex h-full w-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-surface p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-line/30 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
                   >
-                    <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl border ${TILE} transition-colors group-hover:border-brand-line group-hover:bg-brand-solid group-hover:text-white`}>
-                      <OIcon className="size-5" aria-hidden="true" />
+                    <span className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-blue-900 via-blue-900/60 to-sky-200" aria-hidden="true" />
+                    <div className="flex items-center gap-3">
+                      <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl border ${TILE} transition-colors group-hover:border-brand-line group-hover:bg-brand-solid group-hover:text-white`}>
+                        <OIcon className="size-5" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-[15px] font-bold text-slate-900">{ti(`${o.slug}.name`)}</span>
+                        <span className="block text-xs text-slate-500">{ti(`${o.slug}.menu`)}</span>
+                      </span>
+                    </div>
+                    <p className="mt-4 flex-1 rounded-xl border border-orange-200 bg-orange-50/70 px-3 py-2 text-[12.5px] leading-snug text-slate-700">
+                      {t("industries.fixes", { title: ti(`${o.slug}.ch1.title`) })}
+                    </p>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand">
+                      {t("industries.cta")}
+                      <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                     </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block text-sm font-bold text-slate-900">{ti(`${o.slug}.name`)}</span>
-                      <span className="block text-xs text-slate-500">{ti(`${o.slug}.menu`)}</span>
-                    </span>
-                    <ArrowRight className="size-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-1 group-hover:text-brand" aria-hidden="true" />
                   </Link>
                 </Reveal>
               );
@@ -318,6 +334,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
           </ul>
         </div>
       </section>
+      )}
 
       {/* Closing band */}
       <section aria-labelledby="cta-heading" className="mx-auto max-w-7xl px-4 pb-10 sm:px-6 lg:px-8">

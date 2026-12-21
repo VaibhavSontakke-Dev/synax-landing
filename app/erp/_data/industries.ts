@@ -1,4 +1,4 @@
-import type { ProductKey, RouteTone } from "./products";
+import type { ModuleSection, ProductKey, RouteTone } from "./products";
 import type { SolutionGroup } from "./solutions";
 import { LIVE_FLOW } from "./live";
 
@@ -47,6 +47,10 @@ export interface IndustryPage {
   products: ProductKey[];
   /** Product whose module groups are shown. */
   modulesFrom: ProductKey;
+  /** Leave out the "Other industries" cards (the other service pages are not relevant to this page's buyers). */
+  hideOthers?: boolean;
+  /** Module groups of the page's own (rubber): shown in place of the product's; texts are under ProductModules.<modulesKey>. */
+  ownModules?: { key: string; section: ModuleSection };
   /** Group companies shown as proof (names as the portal lists them). */
   proof?: string[];
   faq: string[];
@@ -56,6 +60,13 @@ export interface IndustryPage {
 }
 
 const Q_WHO = "Who is Synax built for?";
+const Q_MIX = "Can we mix our own compound and trace each part to its mix lot?";
+const Q_TRACE = "Can we trace a delivered part back to its material lot and inspection?";
+const Q_LOAD = "Can Synax plan machine load and show live production status?";
+const Q_BIO = "Can we connect our biometric devices for attendance?";
+const Q_PIPE = "Can we manage candidates, interviews and deployments in one place?";
+const Q_BILL = "Can timesheets feed project billing?";
+const Q_CERT = "Does Synax make us AS9100D certified?";
 const Q_TALLY = "Do we have to move our accounts out of Tally?";
 const Q_MACHINES = "Which machines can Synax connect to?";
 const Q_GST = "Does Synax generate e-invoices and e-way bills?";
@@ -73,7 +84,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     icon: "aerospace",
     tag: "Aerospace & Defence",
     title: "ERP for aerospace and defence suppliers",
-    lead: "Built for aerospace, defence and automotive suppliers who machine customer-supplied material: contract review before the PO is accepted, the current drawing revision on one record, a FAIR register, calibration, NCR and CAPA, and a certificate of conformance released against a complete record behind every part.",
+    lead: "Contract review before the PO is accepted, the current drawing revision on one record, a FAIR register, calibration, NCR and CAPA, and a certificate of conformance released against a complete record behind every part.",
     whoFor: "Aerospace, defence and automotive suppliers who machine customer-supplied material.",
     seoTitle: "ERP for Aerospace & Defence",
     seoDescription:
@@ -95,10 +106,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { title: "Inspection & FAIR", copy: "Quality planning and inspection lots, the FAIR register, gauge calibration, and NCR, reject disposition and CAPA when a check fails.", chips: ["FAIR register","Calibration","NCR / CAPA"] },
       { title: "Release & trace", copy: "Final inspection and the COC, the quality dispatch release, and quality genealogy with the traveler timeline for the audit that comes later.", chips: ["Certificate of conformance","Dispatch release & gate exit","Quality genealogy"] },
     ],
-    products: ["precision", "shopfloor", "ai"],
+    products: ["precision"],
     modulesFrom: "aerospace",
-    faq: [Q_WHO, Q_MACHINES, Q_AI, Q_ONBOARD],
-    demoName: "Aerospace & Defence",
+    faq: [Q_CERT, Q_AI, Q_ONBOARD],
+    demoName: "Manufacturing ERP",
   },
   {
     slug: "oil-gas-energy",
@@ -130,9 +141,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { title: "NCR & CAPA", copy: "A failed check raises a non-conformance, with its corrective and preventive action recorded against it.", chips: ["NCR / CAPA"] },
       { title: "Certificate & dispatch", copy: "The certificate of conformance is issued from the record, then packing, the GST invoice and the e-way bill.", chips: ["Certificate of conformance", "E-invoice (IRN) & e-way bill"] },
     ],
-    products: ["precision", "shopfloor", "ai"],
+    products: ["precision"],
     modulesFrom: "precision",
-    faq: [Q_WHO, Q_MACHINES, Q_GST, Q_ONBOARD],
+    ownModules: {
+      key: "oilgas",
+      section: {
+        kicker: "Oil, Gas & Energy",
+        subtitle: "From material receipt to the certificate, with every failed check followed through",
+        groups: [
+          { id: "material-traceability", title: "Material & Traceability", description: "", items: ["", "", "", "", ""] },
+          { id: "production-machines", title: "Production & Machines", description: "", items: ["", "", "", "", ""] },
+          { id: "inspection-dispatch", title: "Inspection, NCR/CAPA & Dispatch", description: "", items: ["", "", "", "", ""] },
+        ],
+      },
+    },
+    faq: [Q_TRACE, Q_AI, Q_ONBOARD],
     demoName: "Manufacturing ERP",
     heroImage: { src: "/images/industry-oil-gas-calm.webp", alt: "Illustration of a refinery at dusk, with wind turbines on the horizon and a pipeline valve in front" },
   },
@@ -159,9 +182,9 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flowTitle: "Machine to invoice",
     flowLead: "Each document carries the one before it, so any part can be traced back to its PO, material lot, machine and operator.",
     flow: LIVE_FLOW,
-    products: ["precision", "shopfloor", "ai"],
+    products: ["precision"],
     modulesFrom: "precision",
-    faq: [Q_MACHINES, Q_TALLY, Q_GST, Q_ONBOARD, Q_FREE],
+    faq: [Q_MACHINES, Q_ONBOARD, Q_FREE],
     demoName: "Manufacturing ERP",
   },
   {
@@ -195,9 +218,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { title: "Traceability & job work", copy: "Trace every part to its compound mix lot and ingredient lots. Customer material balances, returns and scrap documents feed the ITC-04 data pack.", chips: ["Rubber traceability", "ITC-04 data pack"] },
       { title: "Dispatch & GST", copy: "Delivery challans, then the GST invoice, IRN and e-way bill from the same record.", chips: ["Delivery challans", "E-invoice (IRN) & e-way bill"] },
     ],
-    products: ["precision", "shopfloor", "ai"],
+    products: ["precision"],
     modulesFrom: "precision",
-    faq: [Q_WHO, Q_GST, Q_TALLY, Q_ONBOARD],
+    ownModules: {
+      key: "rubber",
+      section: {
+        kicker: "Rubber & Polymer Moulding",
+        subtitle: "From compound formula to GST dispatch, with every part traced to its mix lot",
+        groups: [
+          { id: "compound-mixing", title: "Compound & Mixing", description: "", items: ["", "", "", "", ""] },
+          { id: "moulds-production", title: "Moulds & Production", description: "", items: ["", "", "", "", ""] },
+          { id: "quality-traceability", title: "Quality, Traceability & Dispatch", description: "", items: ["", "", "", "", ""] },
+        ],
+      },
+    },
+    faq: [Q_MIX, Q_ONBOARD],
     demoName: "Manufacturing ERP",
     heroImage: { src: "/images/industry-rubber-open.webp", alt: "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould" },
   },
@@ -224,17 +259,30 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flowTitle: "From the client's requirement to the invoice",
     flowLead: "One flow from the requirement to project billing, with approvals along the way.",
     flow: [
-      { title: "Client requirement", copy: "Capture what the client needs, with SOWs and requirements tracked against the project." },
-      { title: "Candidates & interviews", copy: "Manage candidates and run interviews against each requirement." },
-      { title: "Offer & onboarding", copy: "Offers, approvals and onboarding in one flow." },
-      { title: "Deployment", copy: "Deploy people to projects, with resource allocation and replacements." },
-      { title: "Timesheets & work logs", copy: "Timesheets, work logs and development costs recorded against the project." },
-      { title: "Billing & profitability", copy: "Project billing and a view of profitability." },
+      { title: "Client requirement", copy: "Capture what the client needs, with SOWs and requirements tracked against the project.", chips: ["Customer requirements", "SOWs"] },
+      { title: "Candidates & interviews", copy: "Manage candidates and run interviews against each requirement.", chips: ["Candidate management", "Interviews"] },
+      { title: "Offer & onboarding", copy: "Offers, approvals and onboarding in one flow.", chips: ["Offers & approvals", "Onboarding"] },
+      { title: "Deployment", copy: "Deploy people to projects, with resource allocation and replacements.", chips: ["Deployments", "Replacements"] },
+      { title: "Timesheets & work logs", copy: "Timesheets, work logs and development costs recorded against the project.", chips: ["Timesheets & work logs", "Development costs"] },
+      { title: "Billing & profitability", copy: "Project billing and a view of profitability.", chips: ["Project billing tracker", "Budget planner", "Invoices & payments"] },
     ],
-    products: ["it", "staffing", "hrms"],
+    products: ["staffing", "hrms"],
+    hideOthers: true,
     modulesFrom: "it",
-    faq: [Q_ONBOARD, Q_AI],
-    demoName: "Work & Delivery Management",
+    ownModules: {
+      key: "services",
+      section: {
+        kicker: "IT Services & Consulting",
+        subtitle: "From the client's requirement and the candidate to the deployed person and the invoice",
+        groups: [
+          { id: "requirements-candidates", title: "Requirements & Candidates", description: "", items: ["", "", "", "", ""] },
+          { id: "onboarding-deployment", title: "Onboarding & Deployment", description: "", items: ["", "", "", "", ""] },
+          { id: "time-billing", title: "Time & Billing", description: "", items: ["", "", "", "", ""] },
+        ],
+      },
+    },
+    faq: [Q_PIPE, Q_BILL, Q_AI],
+    demoName: "Staffing & Resource Management",
   },
   {
     slug: "industrial-machinery-equipment",
@@ -256,13 +304,33 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { title: "Production status that lags the floor", text: "Counts, alarms and downtime reach the office late, or not at all." },
       { title: "Accounts in one tool, operations in another", text: "Purchase, stores, production and dispatch are re-keyed into the books." },
     ],
-    flowTitle: "Machine to invoice",
-    flowLead: "Each document carries the one before it, so any part can be traced back to its PO, material lot, machine and operator.",
-    flow: LIVE_FLOW,
-    products: ["precision", "shopfloor", "hrms"],
+    flowTitle: "Part master to invoice",
+    flowLead: "Part masters, machine load and stock sit on the same record as the jobs, so nothing is re-keyed into the books.",
+    // Its own flow, from the Manufacturing ERP modules a machinery maker starts with.
+    flow: [
+      { title: "Part master & BOM", copy: "Parts, bills of material and operation routings live on one record, with revisions and approvals.", chips: ["Part master & BOM suite", "Operation master & routing", "Part revisions & supersessions"] },
+      { title: "Orders & purchasing", copy: "Customer POs and their amendments, and an MRP run that turns demand into vendor purchase orders with a receipt tolerance.", chips: ["Customer PO & amendments", "MRP run", "Vendor PO & receipt tolerance"] },
+      { title: "Machine load", copy: "A load chart shows which job runs on which machine and when, and the schedules follow it.", chips: ["Load chart & schedules"] },
+      { title: "Route card & machines", copy: "The route card releases the job, and counts, alarms and downtime reach it from the machine as they happen.", chips: ["Route card production order", "Machine monitoring & jobs", "Downtime, alarms & shift OEE"] },
+      { title: "Stores & inspection", copy: "Stock is issued to production against the ledger, with receiving and final inspection and a buy-off at each stage.", chips: ["Stock ledger & goods issue", "Receiving & final inspection", "Stage buy-offs"] },
+      { title: "Dispatch & invoice", copy: "Packing, delivery challans, then the GST invoice, IRN and e-way bill, with the vouchers sent across to Tally.", chips: ["Packing & customer invoice", "E-invoice (IRN) & e-way bill", "Tally bridge"] },
+    ],
+    products: ["precision", "hrms"],
     modulesFrom: "precision",
+    ownModules: {
+      key: "machinery",
+      section: {
+        kicker: "Industrial Machinery & Equipment",
+        subtitle: "From the part master and routing to machine load, shop-floor status and GST dispatch",
+        groups: [
+          { id: "parts-boms", title: "Parts, BOMs & Routings", description: "", items: ["", "", "", "", ""] },
+          { id: "planning-shop-floor", title: "Planning & Shop Floor", description: "", items: ["", "", "", "", ""] },
+          { id: "purchase-stores-dispatch", title: "Purchase, Stores & Dispatch", description: "", items: ["", "", "", "", ""] },
+        ],
+      },
+    },
     proof: ["Senwell Exports", "Stacwell Rubber", "Stacem France", "Stacem Morocco"],
-    faq: [Q_WHO, Q_MACHINES, Q_TALLY, Q_GST],
+    faq: [Q_LOAD, Q_MACHINES],
     demoName: "Manufacturing ERP",
     heroImage: { src: "/images/industry-machinery.webp", alt: "Blueprint illustration of a centrifugal pump driving a pair of gears" },
   },
@@ -295,9 +363,9 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { title: "Payroll with approvals", copy: "Payroll is prepared and approved in the same workspace." },
       { title: "Department KPIs", copy: "See how each department is performing." },
     ],
-    products: ["hrms", "shopfloor", "it"],
+    products: ["hrms", "staffing"],
     modulesFrom: "hrms",
-    faq: [Q_ONBOARD, Q_AI, Q_FREE],
+    faq: [Q_BIO, Q_AI, Q_FREE],
     demoName: "HRMS",
   },
 ];

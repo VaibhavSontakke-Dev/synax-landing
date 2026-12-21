@@ -9,10 +9,13 @@ import { useEffect, useRef } from "react";
  * On desktop (≥1024 px wide), if the hero's content is taller than the space under the header, its in-flow content is
  * scaled down with CSS `zoom` just enough to fit (never below MIN_ZOOM). On taller screens, and on phones and tablets,
  * nothing changes. It re-measures on resize and once images and fonts have loaded.
+ *
+ * `grow` (for example 1.2): the content may also be scaled UP, by at most that factor, when it is shorter than the screen, so a
+ * short hero (copy and one picture) fills the first screen instead of leaving a wide empty band.
  */
 const MIN_ZOOM = 0.64;
 
-export function HeroFit() {
+export function HeroFit({ grow = 1 }: { grow?: number } = {}) {
   const ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
@@ -49,7 +52,7 @@ export function HeroFit() {
         .filter((b) => b.w > 0);
 
       const apply = (zoom: number) => {
-        if (zoom >= 1) return reset(els);
+        if (zoom === 1) return reset(els);
         for (const b of base) {
           b.el.style.zoom = String(zoom);
           b.el.style.width = `${b.w / zoom}px`;
@@ -72,8 +75,8 @@ export function HeroFit() {
       let zoom = 1;
       for (let i = 0; i < 4; i++) {
         const h = contentHeight();
-        if (Math.abs(h - avail) <= 1 || (zoom === 1 && h <= avail)) break;
-        zoom = Math.min(1, Math.max(MIN_ZOOM, zoom * (avail / h)));
+        if (Math.abs(h - avail) <= 1 || (zoom === 1 && h <= avail && grow <= 1)) break;
+        zoom = Math.min(grow, Math.max(MIN_ZOOM, zoom * (avail / h)));
         apply(zoom);
       }
     };

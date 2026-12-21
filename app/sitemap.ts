@@ -13,7 +13,7 @@ import { PRODUCT_ROUTES } from "./erp/_data/products";
  * appears here by itself. The legacy /cloud-erp-software/... address is left out on purpose (the real page is
  * /products/manufacturing-erp). No `lastModified`: a build-time date would claim a change that did not happen.
  */
-const STATIC_PATHS = ["/", "/products", "/solutions", "/why-synax", "/security", "/privacy", "/terms"];
+const STATIC_PATHS = ["/", "/products", "/solutions", "/why-synax", "/security", "/contact", "/privacy", "/terms"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [

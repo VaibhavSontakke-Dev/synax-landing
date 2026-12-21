@@ -12,10 +12,8 @@ import {
   Bot,
   Send,
 } from "lucide-react";
-import { Rollout } from "./rollout";
 import { HomeMotion } from "./home-motion";
 import { Hero } from "./home-hero";
-import { Purpose } from "./home-purpose";
 import { Products } from "./home-products";
 import { Sectors } from "./home-sectors";
 import { Comparison } from "./home-comparison";
@@ -112,13 +110,6 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
          Solutions by Industry / Business Need
          ========================================================================= */}
       <Sectors />
-
-      <Rollout />
-
-      {/* =========================================================================
-         THE LARGER PURPOSE BEHIND THE SYNAX ECOSYSTEM
-         ========================================================================= */}
-      <Purpose />
 
       {/* =========================================================================
          SYNAX AI — INTELLIGENT ENTERPRISE ASSISTANT
@@ -307,8 +298,8 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
             <p className="text-sm text-slate-600">{t("clients.lead")}</p>
           </div>
 
-          {/* The four logos are made for light backgrounds (dark lettering), so in dark mode each sits on a white plate. */}
-          <div data-anim-stagger="scale" className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
+          {/* The three logos are made for light backgrounds (dark lettering), so in dark mode each sits on a white plate. */}
+          <div data-anim-stagger="scale" className="grid grid-cols-1 sm:grid-cols-3 gap-6 items-center">
             {/* Client 1: Senwell Exports */}
             <a
               href="https://senwellexports.com/"
@@ -329,30 +320,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
               </span>
             </a>
 
-            {/* Client 2: Exxon Info */}
-            <a
-              href="https://exxoninfo.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group p-6 rounded-2xl border border-slate-200/90 hover:border-slate-300 bg-surface hover:bg-slate-50/60 shadow-xs hover:shadow-md transition-all flex flex-col items-center justify-center text-center gap-3 min-h-[140px]"
-            >
-              <div className="flex items-center gap-2 transition-transform duration-300 group-hover:scale-105 rounded-xl dark:bg-white dark:px-4 dark:py-2.5 dark:shadow-[0_8px_20px_-10px_rgba(0,0,0,0.7)]">
-                <img
-                  src="https://exxoninfo.com/favicon.ico" referrerPolicy="no-referrer"
-                  alt="Exxon Info"
-                  className="w-7 h-7 object-contain"
-                  loading="lazy"
-                />
-                <span className="font-extrabold text-[#0a1128] tracking-tight text-lg sm:text-xl">
-                  EXXON <span className="text-[#0b6cff]">INFO</span>
-                </span>
-              </div>
-              <span className="text-[11px] font-semibold text-slate-500 group-hover:text-brand transition-colors">
-                exxoninfo.com
-              </span>
-            </a>
-
-            {/* Client 3: Stacwell */}
+            {/* Client 2: Stacwell */}
             <a
               href="https://stacwell.com/"
               target="_blank"
@@ -372,7 +340,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
               </span>
             </a>
 
-            {/* Client 4: Stacem */}
+            {/* Client 3: Stacem */}
             <a
               href="https://www.stacem.com/"
               target="_blank"

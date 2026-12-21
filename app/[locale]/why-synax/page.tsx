@@ -18,6 +18,18 @@ import { localizedAlternates } from "@/i18n/seo";
 import { slug } from "@/i18n/slug";
 import type { Locale } from "@/i18n/routing";
 
+/** Questions about the platform as a whole, in this order. The questions that belong to one service page stay on that page. */
+const WHY_FAQ_ORDER = [
+  "What does Synax cover?",
+  "Can the AI change our data on its own?",
+  "Do we have to move our accounts out of Tally?",
+  "Does Synax generate e-invoices and e-way bills?",
+  "Which machines can Synax connect to?",
+  "Is Synax free for small manufacturers?",
+  "How long does onboarding take?",
+];
+const WHY_FAQ = WHY_FAQ_ORDER.map((q) => LIVE_FAQ.find((f) => f.q === q)).filter((f): f is (typeof LIVE_FAQ)[number] => Boolean(f));
+
 export async function generateMetadata(): Promise<Metadata> {
   const locale = (await getLocale()) as Locale;
   const t = await getTranslations("Meta.why");
@@ -320,7 +332,7 @@ export default function WhySynaxPage() {
 
       {/* FAQ */}
       <Block id="faq" tag={t("faq.tag")} title={t("faq.title")} lead={t("faq.lead")}>
-        <Faq items={LIVE_FAQ.map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }))} />
+        <Faq items={WHY_FAQ.map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }))} />
       </Block>
 
       {/* Heritage */}

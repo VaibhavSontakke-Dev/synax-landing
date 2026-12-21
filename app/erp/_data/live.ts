@@ -64,12 +64,12 @@ export const LIVE_PILLARS = [
 
 /** "Spindle to invoice": each document carries the one before it. */
 export const LIVE_FLOW = [
-  { title: "RFQ & customer PO", copy: "Quotations per line, revisions and PO open-quantity control." },
-  { title: "Gate entry & GRN", copy: "Inward against PO or challan, with receipt tolerance and inspection." },
-  { title: "Route card", copy: "Released against the BOM, with material reserved by RI unit." },
-  { title: "Machine-confirmed operations", copy: "Operations confirmed from the machine, with buy-offs per stage." },
-  { title: "Inspection & COC", copy: "Final inspection, FAIR and certificate of conformance." },
-  { title: "Invoice & dispatch", copy: "Packing, GST invoice, IRN and e-way bill in one flow." },
+  { title: "RFQ & customer PO", copy: "Quotations per line, revisions and PO open-quantity control.", chips: ["RFQ & quotations", "Customer PO & amendments"] },
+  { title: "Gate entry & GRN", copy: "Inward against PO or challan, with receipt tolerance and inspection.", chips: ["Gate entry, GRN & store inward"] },
+  { title: "Route card", copy: "Released against the BOM, with material reserved by RI unit.", chips: ["Part master & BOM suite", "Route card production order"] },
+  { title: "Machine-confirmed operations", copy: "Operations confirmed from the machine, with buy-offs per stage.", chips: ["Machine monitoring & jobs", "Stage buy-offs"] },
+  { title: "Inspection & COC", copy: "Final inspection, FAIR and certificate of conformance.", chips: ["Receiving & final inspection", "FAIR register", "Certificate of conformance"] },
+  { title: "Invoice & dispatch", copy: "Packing, GST invoice, IRN and e-way bill in one flow.", chips: ["Packing & customer invoice", "E-invoice (IRN) & e-way bill", "Tally bridge"] },
 ];
 export const LIVE_FLOW_LEAD =
   "Each document carries the one before it, so any part can be traced back to its PO, material lot, machine and operator.";
@@ -106,6 +106,38 @@ export const LIVE_PRICING = {
 
 /** "Questions we hear most." */
 export const LIVE_FAQ = [
+  {
+    q: "Does Synax make us AS9100D certified?",
+    a: "No. Synax gives you the controls and the records that AS9100D asks for, such as quality gates attached at critical workflow checkpoints, so the evidence is created by the work itself. Certification belongs to your organisation and its auditor, not to the software.",
+  },
+  {
+    q: "What does Synax cover?",
+    a: "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver.",
+  },
+  {
+    q: "Can we manage candidates, interviews and deployments in one place?",
+    a: "Yes. Requirements, candidates, interviews, offers, onboarding and deployments are tracked against each client requirement, with approvals along the way.",
+  },
+  {
+    q: "Can timesheets feed project billing?",
+    a: "Yes. Timesheets, work logs and development costs are recorded against the project, and project billing and a view of profitability follow from them.",
+  },
+  {
+    q: "Can we connect our biometric devices for attendance?",
+    a: "Yes. Attendance can come from biometric devices, synced into Synax, or from the daily log where there is no device. Leave, overtime approval and payroll then work from the same attendance record.",
+  },
+  {
+    q: "Can Synax plan machine load and show live production status?",
+    a: "Yes. The load chart and schedules show which job runs on which machine and when, and machine counts, alarms and downtime reach the route card as they happen, with shift OEE for each machine.",
+  },
+  {
+    q: "Can we trace a delivered part back to its material lot and inspection?",
+    a: "Yes. Material is tracked by challan and Material ID from gate entry, each operation and inspection is recorded against the route card, and quality genealogy traces a delivered part back to them. The certificate of conformance is issued from that same record.",
+  },
+  {
+    q: "Can we mix our own compound and trace each part to its mix lot?",
+    a: "Yes. Mixing orders come from approved formulas, each ingredient is weighed on the live scale within its tolerance band, and the lab passes or rejects the compound lot. Every moulded part then traces back to its mix lot and the ingredient lots in it.",
+  },
   {
     q: "Who is Synax built for?",
     a: "Precision and job-work manufacturers, especially aerospace, defence and automotive suppliers who machine customer-supplied material. The same workspace also runs HR, attendance, payroll and projects.",

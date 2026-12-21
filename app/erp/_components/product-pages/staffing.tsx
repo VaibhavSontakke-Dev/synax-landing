@@ -1,14 +1,17 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { ClipboardCheck, LayoutDashboard, RefreshCw, ShieldCheck, Timer, UserRound, Users } from "lucide-react";
+import { ClipboardCheck, LayoutDashboard, RefreshCw, ShieldCheck, Timer, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { SOLUTION_PATHS } from "../../_data/solution-paths";
 import { industryHref } from "../../_data/industries";
+import { Check } from "lucide-react";
+import { routeFor } from "../../_data/products";
 import { Block } from "../site-page";
-import { HeroBand, HeroCopy, ProductTail, StartPath, faqItems, relatedProduct } from "./shared";
+import { DemoButton, TourButton } from "../demo-buttons";
+import { SectionTag } from "../section-tag";
+import { StaffingHeroVisual } from "./people-hero-visuals";
+import { BuiltFor, HeroBand, ModuleDirectory, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
- * Staffing & Resource Management — a match board in the hero (mirrored), a narrowing hiring funnel and two sides.
+ * Staffing & Resource Management — copy left, our own hero picture right, a narrowing hiring funnel and two sides.
  * The words come from messages/*.json ("ProductPage.staffing"); the arrays keep icons, widths and keys.
  */
 
@@ -18,87 +21,42 @@ const STAGE_WIDTHS = ["100%", "88%", "76%", "64%", "52%", "40%"];
 // Payments, and the Dashboard, Reports and Audit Trail (seen 2 December 2026).
 const AFTER: { icon: LucideIcon }[] = [{ icon: Users }, { icon: RefreshCw }, { icon: Timer }, { icon: LayoutDashboard }];
 
-/**
- * The hiring stages round the hero photo, in flow order and clockwise. "Deployment" sits level with "Offer", above the
- * candidates card (lower down the card would cover it). `current` is the stage shown as active when motion is off.
- */
-const ORBIT: { key: "requirement" | "interviews" | "offer" | "deployment"; pos: string; current?: boolean }[] = [
-  { key: "requirement", pos: "top-6 left-0" },
-  { key: "interviews", pos: "top-0 right-6" },
-  { key: "offer", pos: "right-0 bottom-14", current: true },
-  { key: "deployment", pos: "bottom-14 left-0" },
-];
-
-const CANDIDATES = [
-  { letter: "A", stage: "interview", pct: 40, done: false },
-  { letter: "B", stage: "offer", pct: 70, done: false },
-  { letter: "C", stage: "deployed", pct: 100, done: true },
-] as const;
-
 export function StaffingPage() {
   const t = useTranslations("ProductPage.staffing");
   const tf = useTranslations("ProductPage.staffing.faq");
   const ts = useTranslations("Solutions");
   return (
     <main>
-      {/* Hero (mirrored): an interview photo cropped to a circle with the stages orbiting it, copy right */}
-      <HeroBand productKey="staffing">
+      {/* Hero: copy on the left, our own picture on the right */}
+      <HeroBand productKey="staffing" compact>
         <div className="grid items-center gap-12 lg:items-start lg:grid-cols-2 lg:gap-14">
-          <div className="order-2 lg:order-1" aria-label={t("matchAria")}>
-            <div className="relative mx-auto size-72 sm:size-80">
-              {/* Motion (globals.css, "Staffing hero orbit"): the ring turns, the stages float, the bars fill in. */}
-              <span className="synax-orbit-ring absolute inset-0 rounded-full border-2 border-dashed border-brand-line/30" aria-hidden="true" />
-              <div className="absolute inset-5 overflow-hidden rounded-full border-4 border-surface bg-slate-200 shadow-lg">
-                <Image
-                  src="/images/products/staffing.webp"
-                  alt={t("imgAlt")}
-                  fill
-                  priority
-                  sizes="320px"
-                  quality={75}
-                  className="object-cover object-[32%_30%]"
-                />
-              </div>
-              {/* The stages in flow order, placed clockwise round the circle. The active stage (navy, with a pulse) moves
-                  from one to the next every 2 s; the 8 s loop is offset by a quarter-turn per stage. */}
-              {ORBIT.map((o, i) => (
-                <span
-                  key={o.key}
-                  className={`synax-orbit-chip absolute z-10 rounded-full border border-slate-300 bg-surface px-3 py-1 text-xs font-semibold text-brand shadow-md ${o.pos} ${o.current ? "synax-orbit-current" : ""}`}
-                  style={{ animationDelay: `${-1.1 * i}s, ${i === 0 ? 0 : -(8 - 2 * i)}s` }}
-                >
-                  {t(`orbit.${o.key}`)}
-                </span>
+          {/* Copy: eyebrow, headline in two lines, a one-line promise, three points, both buttons and a note on the AI */}
+          <div className="max-w-xl">
+            <SectionTag lines="start">{t("eyebrow")}</SectionTag>
+            <h1 id="product-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-3xl lg:text-[2.1rem]">
+              {t("hero.titleHead")}
+              <span className="block text-accent-strong">{t("hero.titleTail")}</span>
+            </h1>
+            <p className="mt-2 text-[15px] font-semibold text-slate-700">{t("subtitle")}</p>
+            <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700">{t("hero.lead")}</p>
+            <ul className="mt-4 space-y-2">
+              {(["p1", "p2", "p3"] as const).map((k) => (
+                <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800">
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-orange-100 text-accent-strong">
+                    <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
+                  </span>
+                  {t(`hero.${k}`)}
+                </li>
               ))}
-              <ul className="absolute -bottom-16 left-1/2 w-64 -translate-x-1/2 space-y-1.5 rounded-xl border border-slate-200 bg-surface p-2.5 shadow-lg">
-                {CANDIDATES.map((c, i) => (
-                  <li key={c.letter}>
-                    <div className="flex items-center justify-between gap-2 text-xs">
-                      <p className="flex items-center gap-1.5 font-bold text-slate-900">
-                        <UserRound className="size-3.5 text-slate-400" aria-hidden="true" />
-                        {t("candidate", { letter: c.letter })}
-                      </p>
-                      <p className={`font-semibold ${c.done ? "text-slate-600" : "text-brand"}`}>{t(`stageName.${c.stage}`)}</p>
-                    </div>
-                    <div className="mt-1 h-1 rounded-full bg-slate-200">
-                      <div
-                        className={`synax-orbit-fill h-1 rounded-full ${c.done ? "bg-blue-900/40" : "bg-slate-400"}`}
-                        style={{ width: `${c.pct}%`, animationDelay: `${0.4 + i * 0.25}s` }}
-                      />
-                    </div>
-                  </li>
-                ))}
-              </ul>
+            </ul>
+            <div className="mt-5 flex flex-wrap items-center gap-2 sm:flex-nowrap sm:gap-3">
+              <DemoButton product="Staffing & Resource Management" />
+              <TourButton title={`${routeFor("staffing").name} Tour`} />
             </div>
-            <p className="mt-20 text-center text-xs text-slate-500">{t("illustration")}</p>
           </div>
-          <div className="order-1 lg:order-2">
-            <HeroCopy
-              productKey="staffing"
-              eyebrow={t("eyebrow")}
-              subtitle={t("subtitle")}
-              lead={t("lead")}
-            />
+          {/* Our own picture: a candidate in the ring of hiring stages, with the process around it (people-hero-visuals.tsx) */}
+          <div className="mx-auto aspect-[680/470] w-full max-w-xl lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
+            <StaffingHeroVisual />
           </div>
         </div>
       </HeroBand>
@@ -169,7 +127,8 @@ export function StaffingPage() {
         </div>
       </Block>
 
-      <StartPath solution="staffing" path={SOLUTION_PATHS.staffing} />
+      <ModuleDirectory productKey="staffing" />
+      <BuiltFor productKey="staffing" slugs={["it-services-staffing"]} />
 
       <ProductTail
         productKey="staffing"

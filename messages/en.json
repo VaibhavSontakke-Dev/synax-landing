@@ -13,7 +13,7 @@
     "solutions": "Services",
     "whySynax": "Why Synax",
     "security": "Security & Trust",
-    "scheduleDemo": "Schedule a Demo",
+    "scheduleDemo": "Schedule a Free Demo",
     "toggleMenu": "Toggle mobile menu",
     "coreProducts": "Core Business Products",
     "addOnProducts": "Standalone & Add-On Products",
@@ -28,7 +28,7 @@
     "aiFeatureText": "Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing"
   },
   "Buttons": {
-    "scheduleDemo": "Schedule a Demo",
+    "scheduleDemo": "Schedule a Free Demo",
     "watchOverview": "Watch overview"
   },
   "Theme": {
@@ -206,7 +206,7 @@
       "reply2": "<g>Shift A — 428 punched in</g>, 12 on active break pass, 3 on approved leave. Payroll sync is up to date. No overstay alerts.",
       "inputPlaceholder": "Ask anything about your enterprise data...",
       "send": "Send message",
-      "note": "Synax AI is included in every enterprise plan — no extra setup, no third-party integrations.",
+      "note": "Synax AI is powered by Google Gemini. It is off until your administrator turns it on, it only proposes, and a person approves every action.",
       "explore": "See how Synax AI works"
     },
     "clients": {
@@ -227,8 +227,8 @@
     },
     "cta": {
       "tag": "Senwell Group Enterprise Software",
-      "title": "See your own shop floor in Synax.",
-      "lead": "A 30-minute walkthrough with your parts, your challans and your machines."
+      "title": "See Synax on your own process.",
+      "lead": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
     }
   },
   "Carousel": {
@@ -548,7 +548,7 @@
   "Comparison": {
     "tag": "Market Benchmark",
     "title": "Why Industry Leaders Migrate to Synax",
-    "lead": "Modern, purpose-built manufacturing software, backed by a technology team of 100+ IT professionals. See how it compares with legacy monoliths and disjointed point solutions.",
+    "lead": "Modern, purpose-built manufacturing software from Senwell Group. See how it compares with legacy monoliths and disjointed point solutions.",
     "timelineTitle": "Implementation Timeline",
     "timelineNote": "Illustrative scale, based on typical deployments",
     "timeline": {
@@ -566,8 +566,8 @@
       }
     },
     "synaxSr": "Synax: ",
-    "ctaTitle": "Technology backed by 100+ IT professionals",
-    "ctaCopy": "More than a software vendor: an experienced in-house team that understands technology and business, helps with your technical needs, and supports you as you grow, well beyond go-live.",
+    "ctaTitle": "Built and supported by Senwell Group",
+    "ctaCopy": "More than a software vendor: Synax comes from Senwell Group, which runs industrial operations itself. Its team helps with your technical needs and supports you as you grow, well beyond go-live.",
     "explore": "Explore the products",
     "footnote": "Comparison reflects typical deployments and Synax's own assessment; results vary with scope and data readiness."
   },
@@ -789,6 +789,12 @@
       "description": "Isolated workspaces per company, server-checked postings, an audit history of every material change, role-based access with two-step sign-in, and AI agents that only propose until an approver says yes.",
       "ogTitle": "Security & Trust | Synax",
       "ogDescription": "Audit-ready by design, not by report."
+    },
+    "contact": {
+      "title": "Contact | Synax by Senwell",
+      "description": "Book a free Synax demo, ask about Manufacturing ERP, HRMS or Staffing & Resource Management, get support, or send a privacy request to Senwell Group in Pune.",
+      "ogTitle": "Contact | Synax",
+      "ogDescription": "Book a free demo or write to the Synax team at Senwell Group."
     }
   },
   "Areas": {
@@ -899,7 +905,14 @@
     "part-revisions-supersessions": "Part revisions & supersessions",
     "item-part-approvals": "Item & part approvals",
     "supplier-quality": "Supplier quality",
-    "nc-programs": "NC programs"
+    "nc-programs": "NC programs",
+    "sows": "SOWs",
+    "offers-approvals": "Offers & approvals",
+    "onboarding": "Onboarding",
+    "deployments": "Deployments",
+    "replacements": "Replacements",
+    "development-costs": "Development costs",
+    "invoices-payments": "Invoices & payments"
   },
   "Workflow": {
     "plan": {
@@ -947,6 +960,38 @@
     "how-long-does-onboarding-take": {
       "q": "How long does onboarding take?",
       "a": "It depends on your organization's size, the modules you start with, and how ready your masters and opening stock are. Plants go live module by module, on a rollout plan agreed with you during discovery. We import part, BOM and stock data from Excel."
+    },
+    "can-we-mix-our-own-compound-and-trace-each-part-to-its-mix-lot": {
+      "q": "Can we mix our own compound and trace each part to its mix lot?",
+      "a": "Yes. Mixing orders come from approved formulas, each ingredient is weighed on the live scale within its tolerance band, and the lab passes or rejects the compound lot. Every moulded part then traces back to its mix lot and the ingredient lots in it."
+    },
+    "can-we-trace-a-delivered-part-back-to-its-material-lot-and-inspection": {
+      "q": "Can we trace a delivered part back to its material lot and inspection?",
+      "a": "Yes. Material is tracked by challan and Material ID from gate entry, each operation and inspection is recorded against the route card, and quality genealogy traces a delivered part back to them. The certificate of conformance is issued from that same record."
+    },
+    "can-synax-plan-machine-load-and-show-live-production-status": {
+      "q": "Can Synax plan machine load and show live production status?",
+      "a": "Yes. The load chart and schedules show which job runs on which machine and when, and machine counts, alarms and downtime reach the route card as they happen, with shift OEE for each machine."
+    },
+    "can-we-connect-our-biometric-devices-for-attendance": {
+      "q": "Can we connect our biometric devices for attendance?",
+      "a": "Yes. Attendance can come from biometric devices, synced into Synax, or from the daily log where there is no device. Leave, overtime approval and payroll then work from the same attendance record."
+    },
+    "can-we-manage-candidates-interviews-and-deployments-in-one-place": {
+      "q": "Can we manage candidates, interviews and deployments in one place?",
+      "a": "Yes. Requirements, candidates, interviews, offers, onboarding and deployments are tracked against each client requirement, with approvals along the way."
+    },
+    "can-timesheets-feed-project-billing": {
+      "q": "Can timesheets feed project billing?",
+      "a": "Yes. Timesheets, work logs and development costs are recorded against the project, and project billing and a view of profitability follow from them."
+    },
+    "what-does-synax-cover": {
+      "q": "What does Synax cover?",
+      "a": "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver."
+    },
+    "does-synax-make-us-as9100d-certified": {
+      "q": "Does Synax make us AS9100D certified?",
+      "a": "No. Synax gives you the controls and the records that AS9100D asks for, such as quality gates attached at critical workflow checkpoints, so the evidence is created by the work itself. Certification belongs to your organisation and its auditor, not to the software."
     }
   },
   "SolutionPaths": {
@@ -982,7 +1027,7 @@
       "tag": "Aerospace & Defence",
       "titleHead": "ERP for ",
       "titleTail": "aerospace and defence suppliers",
-      "lead": "Built for aerospace, defence and automotive suppliers who machine customer-supplied material: contract review before the PO is accepted, the current drawing revision on one record, a FAIR register, calibration, NCR and CAPA, and a certificate of conformance released against a complete record behind every part.",
+      "lead": "Contract review before the PO is accepted, the current drawing revision on one record, a FAIR register, calibration, NCR and CAPA, and a certificate of conformance released against a complete record behind every part.",
       "whoFor": "Aerospace, defence and automotive suppliers who machine customer-supplied material.",
       "seoTitle": "ERP for Aerospace & Defence",
       "seoDescription": "Contract review, part revisions and supersessions, FAIR register, calibration, NCR, CAPA, supplier quality, genealogy, certificates of conformance and dispatch release for aerospace, defence and automotive suppliers.",
@@ -1004,7 +1049,7 @@
       },
       "flowTitle": "Contract to release",
       "flowLead": "Each step records its evidence as the work happens, so the part is released against a complete record.",
-      "heroAlt": "A business jet, a fighter and an unmanned aircraft in flight",
+      "heroAlt": "Illustration of three jets climbing through a dusk sky, each with its afterburner lit and a contrail streaming behind",
       "flow": {
         "f1": {
           "title": "Contract & requirements",
@@ -1030,6 +1075,39 @@
           "title": "Release & trace",
           "copy": "Final inspection and the COC, the quality dispatch release, and quality genealogy with the traveler timeline for the audit that comes later."
         }
+      },
+      "visual": {
+        "alt": "Illustration: a flight-structure lug fitting with its bore tolerance and datum, an inspection beam scanning it, and cards around it for the contract review, the drawing revision, the first article inspection, the gauge calibration, the certificate of conformance and the part genealogy (sample data)",
+        "contract": {
+          "tag": "CONTRACT",
+          "title": "Contract review done",
+          "sub": "Rev C drawing checked"
+        },
+        "fair": {
+          "tag": "FAIR",
+          "title": "Measured {done} of 12"
+        },
+        "revision": {
+          "tag": "REVISION",
+          "title": "Drawing Rev C",
+          "sub": "Rev B superseded"
+        },
+        "calibration": {
+          "tag": "CALIBRATION",
+          "title": "Gauge in date",
+          "sub": "Certificate on file"
+        },
+        "coc": {
+          "tag": "COC",
+          "title": "COC released",
+          "sub": "Against a complete record"
+        },
+        "genealogy": {
+          "tag": "TRACE",
+          "title": "Genealogy",
+          "status": "Traced"
+        },
+        "sample": "Sample data"
       }
     },
     "oil-gas-energy": {
@@ -1122,7 +1200,47 @@
         "c3": "Route card to invoice",
         "c4": "COC, GST invoice, e-way bill"
       },
-      "heroAlt": "A CNC spindle machining a metal part"
+      "heroAlt": "A CNC spindle machining a metal part",
+      "visual": {
+        "alt": "Illustration: a turned shaft with its tolerance, and cards around it for the customer material by challan, the route card, the live operation count, the stage buy-off, the certificate of conformance and the e-way bill (sample data)",
+        "inTolerance": "In tolerance",
+        "route": {
+          "tag": "ROUTE CARD",
+          "title": "RC-7731 released",
+          "sub": "Against the BOM"
+        },
+        "live": {
+          "tag": "LIVE",
+          "title": "Op 20 · {count} of 100"
+        },
+        "material": {
+          "tag": "CUSTOMER MATERIAL",
+          "title": "Challan CH-1180",
+          "sub": "412 of 500 pcs left"
+        },
+        "buyoff": {
+          "tag": "BUY-OFF",
+          "title": "Stage buy-off passed",
+          "sub": "Op 20 · Ø 24 h7"
+        },
+        "coc": {
+          "tag": "COC",
+          "title": "COC-0912 issued",
+          "sub": "Carries the machining record"
+        },
+        "dispatch": {
+          "tag": "DISPATCH",
+          "title": "E-way bill",
+          "status": "Generated"
+        },
+        "sample": "Sample data"
+      },
+      "hero": {
+        "lead": "Customer material, machine counts and the GST invoice, in one record from PO to dispatch.",
+        "p1": "Customer material tracked by challan and Material ID",
+        "p2": "Route cards confirmed from the machine's own counts",
+        "p3": "Inspection, COC, GST invoice and e-way bill from the same record"
+      }
     },
     "it-services-staffing": {
       "name": "IT Services & Consulting",
@@ -1213,9 +1331,35 @@
         "title": "Accounts in one tool, operations in another",
         "text": "Purchase, stores, production and dispatch are re-keyed into the books."
       },
-      "flowTitle": "Machine to invoice",
-      "flowLead": "Each document carries the one before it, so any part can be traced back to its PO, material lot, machine and operator.",
-      "heroAlt": "Blueprint illustration of a centrifugal pump driving a pair of gears"
+      "flowTitle": "Part master to invoice",
+      "flowLead": "Part masters, machine load and stock sit on the same record as the jobs, so nothing is re-keyed into the books.",
+      "heroAlt": "Illustration of a factory at dusk with a train of three meshing gears turning above it, smoke rising from two chimneys and sparks drifting up",
+      "flow": {
+        "f1": {
+          "title": "Part master & BOM",
+          "copy": "Parts, bills of material and operation routings live on one record, with revisions and approvals."
+        },
+        "f2": {
+          "title": "Orders & purchasing",
+          "copy": "Customer POs and their amendments, and an MRP run that turns demand into vendor purchase orders with a receipt tolerance."
+        },
+        "f3": {
+          "title": "Machine load",
+          "copy": "A load chart shows which job runs on which machine and when, and the schedules follow it."
+        },
+        "f4": {
+          "title": "Route card & machines",
+          "copy": "The route card releases the job, and counts, alarms and downtime reach it from the machine as they happen."
+        },
+        "f5": {
+          "title": "Stores & inspection",
+          "copy": "Stock is issued to production against the ledger, with receiving and final inspection and a buy-off at each stage."
+        },
+        "f6": {
+          "title": "Dispatch & invoice",
+          "copy": "Packing, delivery challans, then the GST invoice, IRN and e-way bill, with the vouchers sent across to Tally."
+        }
+      }
     },
     "plant-workforce-hcm": {
       "name": "Plant Workforce & HR",
@@ -1333,7 +1477,46 @@
           "copy": "Delivery challans, then the GST invoice, IRN and e-way bill from the same record."
         }
       },
-      "heroAlt": "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould"
+      "heroAlt": "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould",
+      "visual": {
+        "alt": "Illustration: a rubber compression moulding press with its hydraulic cylinder, heated platens, mould and control cabinet, and cards around it for the approved compound formula, the weight on the live scale, the mould and cavity, the cure recipe, the trace from the part to its mix lot and the ITC-04 job-work data (sample data)",
+        "formula": {
+          "tag": "FORMULA",
+          "title": "NR-45 v3 approved",
+          "sub": "Version and approval"
+        },
+        "mix": {
+          "tag": "MIXING",
+          "title": "Weighed {weight} of 25 kg"
+        },
+        "mould": {
+          "tag": "MOULD",
+          "title": "Mould M-12",
+          "sub": "Cavity 4 blocked, reason noted"
+        },
+        "cure": {
+          "tag": "CURE",
+          "title": "Recipe CR-18",
+          "sub": "Post-cure logged"
+        },
+        "trace": {
+          "tag": "TRACE",
+          "title": "Part to mix lot 0457",
+          "sub": "And its ingredient lots"
+        },
+        "itc": {
+          "tag": "ITC-04",
+          "title": "Data pack",
+          "status": "Ready"
+        },
+        "sample": "Sample data"
+      },
+      "hero": {
+        "lead": "From compound formula and cure recipe to mix-lot trace and GST dispatch, in one record.",
+        "p1": "Compound formulas mixed on a live scale, within tolerance",
+        "p2": "Moulds, cure recipes and a moulding and post-cure log on the route card",
+        "p3": "Every part traced to its mix lot, with ITC-04 data and GST dispatch"
+      }
     }
   },
   "ProductData": {
@@ -1397,13 +1580,58 @@
       "text": "Synax AI is powered by Google Gemini. It is part of Manufacturing ERP, HRMS and Staffing, not a separate product.",
       "cta": "See how Synax AI works"
     },
-    "supports": "Built for"
+    "supports": "Built for",
+    "visual": {
+      "alt": "Illustration: a hub called Synax joined to its three products, Manufacturing ERP, HRMS and Staffing & Resource Management, with cards around it for each product, the AI proposals waiting for approval, the record the products share and who they are built for (sample data)",
+      "erp": {
+        "tag": "MANUFACTURING ERP",
+        "title": "Machine to invoice",
+        "sub": "Precision and rubber"
+      },
+      "ai": {
+        "tag": "SYNAX AI",
+        "title": "{n} to approve"
+      },
+      "hrms": {
+        "tag": "HRMS",
+        "title": "Hire to payslip",
+        "sub": "Attendance and payroll"
+      },
+      "staffing": {
+        "tag": "STAFFING",
+        "title": "Need to invoice",
+        "sub": "Candidates, deployments"
+      },
+      "record": {
+        "tag": "ONE RECORD",
+        "title": "Shared people",
+        "sub": "Same records, approvals"
+      },
+      "built": {
+        "tag": "BUILT FOR",
+        "title": "Plants and teams",
+        "sub": "Start with one product"
+      },
+      "sample": "Sample data"
+    },
+    "hero": {
+      "head": "Three products.",
+      "tail": "One platform.",
+      "p1": "Manufacturing ERP, HRMS and Staffing & Resource Management",
+      "p2": "One record, shared people and approvals across all three",
+      "p3": "AI built into each, powered by Google Gemini, proposing only"
+    },
+    "shortNames": {
+      "precision": "Manufacturing ERP",
+      "hrms": "HRMS",
+      "staffing": "Staffing"
+    }
   },
   "SolutionsPage": {
     "pickStart": "Pick your starting point",
     "tag": "Services by industry & business need",
-    "title": "Start with what hurts most. Add the rest when you are ready.",
-    "lead": "Pick the problem in front of you. For each service you will see the modules to switch on first, what to add next, how far it reaches across the platform, and the full module directory.",
+    "title": "Start with what hurts most. Add the rest at your pace.",
+    "lead": "Pick the problem in front of you. Each of the six services shows the modules to switch on first, what to add next, and how far it reaches across the platform.",
     "start": {
       "tag": "Where to start",
       "title": "Six starting points",
@@ -1468,7 +1696,7 @@
   },
   "Live": {
     "positioning": {
-      "headline": "Synax comes from Senwell Group, which runs industrial operations itself, with 100+ IT professionals building the software.",
+      "headline": "Synax comes from Senwell Group, which runs industrial operations itself and built the software around that experience.",
       "sub": "From the machine to the GST invoice, in one workspace, with AI that chases your exceptions."
     },
     "pillars": {
@@ -1674,7 +1902,7 @@
     "compare": {
       "tag": "Market benchmark",
       "title": "How Synax compares with the usual alternatives",
-      "lead": "Most businesses run either a heavy legacy ERP with add-ons, or a set of disconnected tools. Synax is purpose-built software backed by 100+ IT professionals. Here is how each handles the same jobs.",
+      "lead": "Most businesses run either a heavy legacy ERP with add-ons, or a set of disconnected tools. Synax is purpose-built software from Senwell Group. Here is how each handles the same jobs.",
       "caption": "Synax compared with legacy ERP suites and disconnected point tools",
       "capability": "Capability",
       "note": "The alternatives column describes typical setups, not a specific product. Ask us to walk through your own current tools."
@@ -1897,7 +2125,9 @@
         "title": "AI that proposes, you approve",
         "summary": "Synax agents only propose. Every action waits for an approver with the right role, and the decision is recorded.",
         "a": "The AI cannot change your data on its own",
-        "b": "Each approval is kept in the event history"
+        "b": "Each approval is kept in the event history",
+        "c": "Off until your administrator turns it on",
+        "d": "Only the records a request needs go to the provider your administrator chooses, and Senwell does not train its own models on Customer Data"
       },
       "material": {
         "title": "Customer material stays with its owner",
@@ -2172,6 +2402,130 @@
         "i3": "Reports across business workflows",
         "i4": "Performance insights"
       }
+    },
+    "rubber": {
+      "kicker": "Rubber & Polymer Moulding",
+      "subtitle": "From compound formula to GST dispatch, with every part traced to its mix lot",
+      "g1": {
+        "title": "Compound & Mixing",
+        "desc": "Approved formulas drive the mixing orders, and each ingredient is weighed on the live scale within its tolerance band.",
+        "i1": "Ingredients & Formulas",
+        "i2": "Formula Versions & Approval",
+        "i3": "Mixing Orders from Approved Formulas",
+        "i4": "Weighing on the Live Scale",
+        "i5": "Compound Lab Pass or Reject"
+      },
+      "g2": {
+        "title": "Moulds & Production",
+        "desc": "Each customer part is linked to its mould and cure recipe, and the route card follows the job through moulding and post-cure.",
+        "i1": "Customer PO & Amendments",
+        "i2": "Moulds & Cure Recipes",
+        "i3": "Route Card Production Order",
+        "i4": "Moulding & Post-Cure Log",
+        "i5": "Mould Cavities Blocked with a Reason"
+      },
+      "g3": {
+        "title": "Quality, Traceability & Dispatch",
+        "desc": "Rejections stay with the job, every part traces to its mix lot, and the ITC-04 data and GST documents come from the same record.",
+        "i1": "Quality Planning",
+        "i2": "Receiving & Final Inspection",
+        "i3": "Part-to-Mix-Lot Traceability",
+        "i4": "ITC-04 Job-Work Data Pack",
+        "i5": "GST Invoice, E-Way Bill & Delivery Challans"
+      }
+    },
+    "oilgas": {
+      "kicker": "Oil, Gas & Energy",
+      "subtitle": "From material receipt to the certificate, with every failed check followed through",
+      "g1": {
+        "title": "Material & Traceability",
+        "desc": "Customer material is followed by challan and Material ID, from gate entry to the delivered part.",
+        "i1": "Inward Challans & Material ID Ranges",
+        "i2": "Gate Entry, GRN & Store Inward",
+        "i3": "Customer Material Balances",
+        "i4": "Material Issued to Production",
+        "i5": "Quality Genealogy"
+      },
+      "g2": {
+        "title": "Production & Machines",
+        "desc": "The route card carries the job, and machine counts are confirmed by the operator.",
+        "i1": "Customer PO & Amendments",
+        "i2": "BOM and Operation Routing",
+        "i3": "Route Card Production Order",
+        "i4": "Machine Monitoring & Jobs",
+        "i5": "Operator-Confirmed Count Variances"
+      },
+      "g3": {
+        "title": "Inspection, NCR/CAPA & Dispatch",
+        "desc": "Checks are recorded against the job, failures raise an NCR with its CAPA, and the certificate comes from the same record.",
+        "i1": "Receiving & Final Inspection",
+        "i2": "Stage Buy-Offs",
+        "i3": "NCR / CAPA",
+        "i4": "Certificate of Conformance",
+        "i5": "E-Invoice (IRN) & E-Way Bill"
+      }
+    },
+    "machinery": {
+      "kicker": "Industrial Machinery & Equipment",
+      "subtitle": "From the part master and routing to machine load, shop-floor status and GST dispatch",
+      "g1": {
+        "title": "Parts, BOMs & Routings",
+        "desc": "Part masters, bills of material and operation routings live next to the jobs that use them.",
+        "i1": "Part Master & BOM Suite",
+        "i2": "Operation Master & Routing",
+        "i3": "Part Revisions & Supersessions",
+        "i4": "Master Price Card",
+        "i5": "Tool Inventory"
+      },
+      "g2": {
+        "title": "Planning & Shop Floor",
+        "desc": "Plan machine load, and see counts, alarms and downtime as they happen.",
+        "i1": "Load Chart & Schedules",
+        "i2": "Route Card Production Order",
+        "i3": "Machine Monitoring & Jobs",
+        "i4": "Downtime, Alarms & Shift OEE",
+        "i5": "Maintenance & NC Programs"
+      },
+      "g3": {
+        "title": "Purchase, Stores & Dispatch",
+        "desc": "Purchase, stores, production and dispatch run in one place, so nothing is re-keyed into the books.",
+        "i1": "MRP Run",
+        "i2": "Vendor PO & Receipt Tolerance",
+        "i3": "Stock Ledger & Goods Issue",
+        "i4": "Packing & Customer Invoice",
+        "i5": "E-Invoice, E-Way Bill & Tally Bridge"
+      }
+    },
+    "services": {
+      "kicker": "IT Services & Consulting",
+      "subtitle": "From the client's requirement and the candidate to the deployed person and the invoice",
+      "g1": {
+        "title": "Requirements & Candidates",
+        "desc": "Capture what the client needs and who can fill it.",
+        "i1": "Customer Requirements",
+        "i2": "SOWs",
+        "i3": "Candidate Management",
+        "i4": "Interviews",
+        "i5": "Offers & Approvals"
+      },
+      "g2": {
+        "title": "Onboarding & Deployment",
+        "desc": "Move a chosen candidate to day one, and keep track of who is where.",
+        "i1": "Onboarding",
+        "i2": "Deployments & Resource Allocation",
+        "i3": "Replacements",
+        "i4": "Performance & Risk",
+        "i5": "Audit Trail"
+      },
+      "g3": {
+        "title": "Time & Billing",
+        "desc": "Turn hours and costs into billing and a view of profitability.",
+        "i1": "Timesheets & Work Logs",
+        "i2": "Development Costs",
+        "i3": "Project Billing Tracker",
+        "i4": "Budget Planner",
+        "i5": "Invoices & Payments"
+      }
     }
   },
   "SolutionPage": {
@@ -2209,7 +2563,9 @@
       "title": "The products behind this service",
       "lead": "Start with the first and add the others when you are ready.",
       "start": "Start here",
-      "explore": "Explore"
+      "explore": "Explore",
+      "titleOne": "The product behind this service",
+      "leadOne": "Everything on this page runs in one product, with AI built in."
     },
     "proof": {
       "tag": "Running on Synax",
@@ -2222,13 +2578,15 @@
     },
     "industries": {
       "tag": "Explore",
-      "title": "Other industries"
+      "title": "Other industries",
+      "fixes": "Fixes: {title}",
+      "cta": "See the page"
     },
     "cta": {
       "tag": "Get started",
       "title": "See Synax on your own process",
       "text": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes.",
-      "demo": "Schedule a Demo"
+      "demo": "Schedule a Free Demo"
     },
     "hero": {
       "crumbHome": "Synax",
@@ -2254,39 +2612,6 @@
       "startWith": "Start with",
       "thenAdd": "Then add"
     },
-    "rollout": {
-      "tag": "Getting live",
-      "title": "Phased, module by module",
-      "lead": "The portal's rollout guide. Start with your highest-impact team, then expand in planned waves. Timelines are tailored to your organization's size, complexity and requirements.",
-      "p1": {
-        "week": "Phase 1",
-        "title": "Discovery & mapping",
-        "a": "Map departments, process owners and current tools",
-        "b": "Define the must-have workflows for Day 1 go-live",
-        "c": "Finalize the role matrix and access boundaries"
-      },
-      "p2": {
-        "week": "Phase 2",
-        "title": "Configuration & data setup",
-        "a": "Configure modules by domain: IT, HR, finance, manufacturing",
-        "b": "Import core records: employees, projects, customers, vendors, inventory",
-        "c": "Set approval chains and notification rules"
-      },
-      "p3": {
-        "week": "Phase 3",
-        "title": "Pilot launch",
-        "a": "Run one controlled team or plant-cell pilot",
-        "b": "Track blockers daily and close priority process gaps",
-        "c": "Train managers and process champions using real workflows"
-      },
-      "p4": {
-        "week": "Phase 4",
-        "title": "Full rollout & optimization",
-        "a": "Expand to all target teams with phased onboarding batches",
-        "b": "Monitor adoption KPIs and compliance metrics weekly",
-        "c": "Automate repeat approvals and reporting after stabilization"
-      }
-    },
     "worksWith": {
       "tag": "One workspace",
       "title": "Works with the rest of Synax",
@@ -2302,13 +2627,22 @@
       "text": "A short walkthrough with a Senwell Group systems engineer, focused on the modules that matter to you."
     },
     "ai": {
-      "tag": "AI built in",
       "title": "AI powered by Google Gemini, inside {name}",
       "lead": "Synax AI is not a separate product. It is powered by Google Gemini and works inside every Synax product, on your own records.",
       "p1": "Ask questions about your data in plain language",
       "p2": "Agents watch for problems and propose the next step",
       "p3": "Nothing changes until an approver with the right role says yes",
       "cta": "See how Synax AI works"
+    },
+    "modules": {
+      "tag": "What is inside",
+      "title": "The modules in {name}",
+      "lead": "Switch on what you need first and add the rest when you are ready. They all work on one record, so nothing is typed twice."
+    },
+    "builtFor": {
+      "tag": "Built for your teams",
+      "title": "Where {name} is used",
+      "lead": "Each page shows the challenges, the flow and the modules behind it."
     }
   },
   "ProductPage": {
@@ -2318,10 +2652,6 @@
       "lead": "Built for precision and job-work machine shops. Customer orders and supplied-material challans connect to route cards, machine-confirmed production, inspection, dispatch and invoicing, so every part carries one traceable record.",
       "second": "Watch overview 2",
       "third": "Watch overview 3",
-      "imgAlt": "CNC machines and workbenches in a machine shop",
-      "badge": "Count from the machine",
-      "passportCard": "Part passport",
-      "passportCardSub": "Material ID · Route card · COC",
       "passportHead": "Part passport: one part, one record",
       "passportTrace": "Traced back to its PO, material lot, machine and operator",
       "passport": {
@@ -2410,7 +2740,86 @@
         "shopfloor": "Live machines, job cards and downtime.",
         "ai": "Challan chasers, dispatch readiness and approvals.",
         "hrms": "Plant attendance, overtime and payroll.",
-        "aerospace": "AS9100D controls, FAIR and certificates."
+        "aerospace": "AS9100D controls, FAIR and certificates.",
+        "staffing": "Candidates, offers and deployments."
+      },
+      "faq": {
+        "q1": "Can we keep customer-supplied material separate from our own stock?",
+        "a1": "Yes. Customer material is its own record, not a spreadsheet on the side. Every challan, Material ID range and rejection stays tied to the customer who owns it, with a running balance per customer that includes returns and scrap.",
+        "q2": "Does Synax support ITC-04 for job work?",
+        "a2": "Yes. Customer material balances, return deliveries and scrap documents feed the ITC-04 data pack, so the job-work details are not put together by hand at the end of the period.",
+        "q3": "Can a job be started by barcode?",
+        "a3": "Yes. Start a job by route card number or barcode scan. The machine's cycle counts are then proposed, and the operator confirms them with a variance reason.",
+        "q4": "What does the certificate of conformance carry?",
+        "a4": "The certificate of conformance is issued from the record and carries the machining record, including OEE per job, together with the receiving and final inspection results and the FAIR register.",
+        "q5": "Can our customers see their own material?",
+        "a5": "Yes, through a read-only customer portal. Your customer can see their own material without being able to change it.",
+        "q6": "Do we need a separate MES to connect our machines?",
+        "a6": "No. Real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Machines that cannot connect still work: operators confirm counts on the shop-floor screen."
+      },
+      "shop": {
+        "tag": "Shop floor and machines",
+        "title": "The machine reports the count",
+        "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
+        "connectTag": "Connect your machines"
+      },
+      "modules": {
+        "tag": "What is inside",
+        "title": "Every step from quotation to dispatch, as modules",
+        "lead": "Switch on the modules you need first and add the rest when you are ready. They all work on one record, so nothing is typed twice.",
+        "g1": "Sales",
+        "g2": "Procurement and stores",
+        "g3": "Masters, formulas and tools",
+        "g4": "Production, mixing and shop floor",
+        "g5": "Quality and traceability",
+        "g6": "Dispatch and finance",
+        "count": "{n} modules",
+        "g1d": "Quote customers, accept their purchase orders and plan what you will deliver.",
+        "g2d": "Order from vendors, receive goods at the gate and keep the stock ledger right.",
+        "g3d": "The master data every job relies on: parts, bills of material, routings, formulas, tools and prices.",
+        "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
+        "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
+        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally."
+      },
+      "industries": {
+        "tag": "Built for your industry",
+        "title": "Made for job-work and precision manufacturing",
+        "lead": "Each industry has its own page, with its challenges, its flow and the modules behind it.",
+        "cta": "See the page",
+        "fixes": "Fixes: {title}"
+      },
+      "hero": {
+        "alt": "Illustration: a CNC machining centre with its live part count, and cards around it for the customer PO, the live machine count, the material ID, the first article report, the certificate of conformance and the GST invoice (sample data)",
+        "sample": "Sample data",
+        "po": {
+          "tag": "CUSTOMER PO",
+          "title": "PO-4471 · Rev B",
+          "sub": "Open quantity 120"
+        },
+        "machine": {
+          "tag": "LIVE",
+          "title": "M-03 · {count} / 50"
+        },
+        "material": {
+          "tag": "MATERIAL",
+          "title": "Material ID MID-2087",
+          "sub": "Customer-supplied, by challan"
+        },
+        "fair": {
+          "tag": "FAIR",
+          "title": "First article approved",
+          "sub": "AS9100D controls"
+        },
+        "coc": {
+          "tag": "CERTIFICATE OF CONFORMANCE",
+          "title": "COC-0912 issued",
+          "sub": "Carries the machining record"
+        },
+        "invoice": {
+          "tag": "GST INVOICE",
+          "title": "INV-2201",
+          "status": "IRN done"
+        }
       }
     },
     "hrms": {
@@ -2505,6 +2914,45 @@
         "a1": "Yes. Biometric attendance can be switched on for your organisation; without it, attendance is entered in the daily attendance log. Overtime is then approved in Synax.",
         "q2": "Is payroll approved before it is processed?",
         "a2": "Yes. Payroll runs with approvals, and payroll access needs a verification code and locks again after 15 minutes of inactivity."
+      },
+      "hero": {
+        "alt": "Illustration: an employee ID badge with a biometric ring, and cards around it for biometric sync, a month of attendance, payroll approval, overtime, leave and the audit trail (sample data)",
+        "sample": "Sample data",
+        "badge": "EMPLOYEE RECORD",
+        "biometric": {
+          "tag": "BIOMETRIC",
+          "title": "Logs synced",
+          "sub": "Attendance from the devices"
+        },
+        "payroll": {
+          "tag": "PAYROLL",
+          "title": "Approval {n} of 4"
+        },
+        "attendance": {
+          "tag": "ATTENDANCE",
+          "title": "A month at a glance"
+        },
+        "overtime": {
+          "tag": "OVERTIME",
+          "title": "Overtime approved",
+          "sub": "By the right approver"
+        },
+        "leave": {
+          "tag": "LEAVE",
+          "title": "Leave and WFH",
+          "sub": "One flow, with approvals"
+        },
+        "audit": {
+          "tag": "AUDIT TRAIL",
+          "title": "Who changed what",
+          "sub": "On every posting"
+        },
+        "titleHead": "HRMS",
+        "titleTail": "From the first day to the payslip",
+        "lead": "Employee records, attendance, leave, overtime approval and payroll, in the same workspace as operations.",
+        "p1": "One record per person, from hiring to offboarding",
+        "p2": "Attendance from biometric devices, with leave and overtime approvals",
+        "p3": "Payroll prepared and approved in the same workspace"
       }
     },
     "staffing": {
@@ -2596,6 +3044,46 @@
         "a1": "No. It runs in the same workspace as HRMS and Work & Delivery, so people, projects and approvals are shared.",
         "q2": "Are timesheets billed to the customer?",
         "a2": "Yes. Work logs and timesheets sit alongside invoices and payments in Staffing & Resource Management."
+      },
+      "hero": {
+        "alt": "Illustration: a candidate in a ring of the six hiring stages, and cards around it for the client requirement, matched candidates, interviews, the offer, deployment and timesheets (sample data)",
+        "sample": "Sample data",
+        "requirement": {
+          "tag": "REQUIREMENT",
+          "title": "2 CNC programmers",
+          "sub": "Linked to the client"
+        },
+        "deployed": {
+          "tag": "DEPLOYED",
+          "title": "On site: {n} of 2"
+        },
+        "candidates": {
+          "tag": "CANDIDATES",
+          "title": "3 matched",
+          "sub": "Linked to the requirement"
+        },
+        "offer": {
+          "tag": "OFFER",
+          "title": "Offer approved",
+          "sub": "Before it goes out"
+        },
+        "interviews": {
+          "tag": "INTERVIEWS",
+          "title": "Feedback on file",
+          "sub": "Kept against the requirement"
+        },
+        "timesheets": {
+          "tag": "TIMESHEETS",
+          "title": "Hours billed",
+          "status": "Invoiced"
+        },
+        "titleHead": "Staffing &",
+        "titleTail": "Resource Management",
+        "lead": "From the client's requirement to the person on site and the invoice, in one workspace.",
+        "p1": "Requirements, SOWs, candidates and interviews in one place",
+        "p2": "Offers, onboarding and deployments, with approvals along the way",
+        "p3": "Work logs, timesheets, invoices and payments follow the deployment",
+        "note": "AI is built in. It only proposes, and a person approves every action."
       }
     },
     "it": {
@@ -3107,6 +3595,51 @@
       "hr": "hr,hrms,payroll,attendance,leave,employee",
       "security": "security,secure,privacy,audit,data,tenant",
       "products": "product,products,modules,which,erp,staffing,ai"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "tag": "Contact",
+      "title": "Talk to the Synax team",
+      "lead": "Book a free demo, ask a question or send a request. We are a Senwell Group team in Pune."
+    },
+    "card": {
+      "title": "Reach us",
+      "email": "Email",
+      "address": "Address",
+      "website": "Website"
+    },
+    "address": "Gera's Imperium Alpha, Near EON IT Park, Kharadi, Pune, Maharashtra, India-411014.",
+    "ways": {
+      "tag": "How to reach us",
+      "title": "Pick what you need",
+      "lead": "Four ways to get in touch.",
+      "writeToUs": "Write to us",
+      "demo": {
+        "title": "Book a free demo",
+        "text": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
+      },
+      "sales": {
+        "title": "Sales and general questions",
+        "text": "Ask about the products, the free plan for SMEs with fewer than 50 employees, or how Synax fits your process."
+      },
+      "support": {
+        "title": "Support for your workspace",
+        "text": "Customers can use the in-app help desk, or write to us by email."
+      },
+      "privacy": {
+        "title": "Privacy requests and grievances",
+        "text": "Write to us to use your rights under the Digital Personal Data Protection Act, 2023. We verify your identity and respond within 30 days."
+      }
+    },
+    "more": {
+      "tag": "Before you write",
+      "title": "Find your answer first",
+      "lead": "These pages answer most first questions."
+    },
+    "cta": {
+      "title": "See Synax on your own process",
+      "text": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
     }
   }
 }
