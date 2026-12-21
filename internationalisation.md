@@ -600,6 +600,14 @@ While the English content is still being written, the header's language menu off
 3. Decide about search engines: until then /fr and /de still exist if someone types the address, and they are in `sitemap.xml` and in the `hreflang` links. If they should stay
    out of search while the English text changes, remove them from `routing.locales` temporarily (this also removes the routes) or mark them `noindex`.
 
+## Waiting for translation (English copied into fr and de)
+
+The English content is being changed first. These message groups were changed or added in English and the same English text was copied into `fr.json` and `de.json`
+as a placeholder, so they must be translated before French and German are switched on:
+
+- **`Usp` (home "What sets Synax apart")**, 76 keys: `title`, `lead`, `highlights.products`, and the new groups `erp`, `hrms`, `staffing` and `aiBand`.
+- Earlier English-only changes whose French and German were rewritten or left as they were: see the README entries for "Solutions" to "Services", the Google Gemini wording, the /why-synax headline, the footer demo band and the removed Manufacturing ERP chain section.
+
 ## 14. How to add a new language
 
 Example: Spanish (`es`).

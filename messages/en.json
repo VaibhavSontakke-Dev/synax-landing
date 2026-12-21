@@ -365,8 +365,8 @@
   },
   "Usp": {
     "tag": "What sets Synax apart (USP)",
-    "title": "Built in, not bolted on: <b>AI</b>, live machines, <b>Tally</b> and GST",
-    "lead": "Most plants stitch these together from separate tools. In Synax they share one record, from the machine to the GST invoice.",
+    "title": "Built in, not bolted on: <b>manufacturing</b>, <b>people</b> and <b>staffing</b> in one workspace",
+    "lead": "Synax is three products on one record: Manufacturing ERP, HRMS and Staffing & Resource Management. Each does the job a generic tool leaves out, and AI works inside all three.",
     "highlightsAria": "Highlights",
     "highlights": {
       "agents": "Agents only propose",
@@ -374,32 +374,11 @@
       "irn": "IRN on approval",
       "tally": "Works with Tally",
       "india": "Built in India",
-      "audit": "Audit trail on every posting"
+      "audit": "Audit trail on every posting",
+      "products": "Three products, one workspace"
     },
     "guaranteesAria": "Guarantees",
-    "band": {
-      "title": "One record from the machine to the ledger",
-      "sub": "With AI watching each step"
-    },
-    "flow": {
-      "machine": "Machine count",
-      "route": "Route card",
-      "inspection": "Inspection & COC",
-      "gst": "GST invoice · IRN",
-      "tally": "Tally voucher"
-    },
     "ai": {
-      "label": "AI that acts",
-      "title": "Synax AI finds the exception and proposes the fix. You approve.",
-      "body": "Ask Synax anything about your ERP data, and let its agents watch for the problems that cost you money. Nothing changes until an approver says yes.",
-      "p1": "Challan reconciliation and overdue chasers",
-      "p2": "Dispatch readiness and receivables follow-up",
-      "p3": "Quality compliance and shop-floor watch",
-      "p4": "Maker-checker approval with a full event history",
-      "cta": "See how Synax AI works",
-      "alt": "Synax home screen with the Overview card and Synax AI",
-      "altDark": "Synax home screen with the Overview card and Synax AI, in the dark theme",
-      "ask": "Ask anything about your ERP data",
       "approvedTitle": "Approved by you",
       "approvedBody": "2 reminders drafted. Recorded in the event history.",
       "proposesTitle": "Synax AI proposes",
@@ -408,14 +387,6 @@
       "agentsOnly": "Agents only propose."
     },
     "machines": {
-      "label": "Live machine monitoring",
-      "title": "The machine reports the count.",
-      "body": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator.",
-      "p1": "OEM connection or open FOCAS",
-      "p2": "Live machine board with alarms and downtime reasons",
-      "p3": "Machines that cannot connect still work: operators confirm counts",
-      "p4": "Biometric devices sync attendance and overtime approvals",
-      "cta": "Explore machine monitoring",
       "alt": "Live machine board with six machines, their cycle counts and an alarm on M-03 (illustration)",
       "altDark": "Live machine board with six machines, their cycle counts and an alarm on M-03, in the dark theme (illustration)",
       "illustration": "Illustration",
@@ -426,50 +397,119 @@
       "running": "Running",
       "alarm": "M-03 Alarm · tool life"
     },
-    "billing": {
-      "label": "Tally and GST",
-      "title": "GST invoices carry their IRN. Your books stay in Tally.",
-      "body": "Run purchase, stores, production and dispatch in Synax. GST invoices, IRN and e-way bills come from the same flow, and vouchers go to Tally, so your accountant changes nothing.",
-      "p1": "GST tax invoice, IRN and e-way bill in one flow",
-      "p2": "IRN through ClearTax or Masters India, on approval",
-      "p3": "ITC-04 data pack for job work",
-      "p4": "Tally bridge for vouchers",
-      "cta": "Explore Manufacturing ERP",
-      "plug": "ClearTax or Masters India connected",
-      "voucher": "Voucher sent to Tally",
-      "accountant": "Your accountant changes nothing",
-      "invoice": "Tax invoice",
-      "sample": "Sample",
-      "billedTo": "Billed to <b>Sample customer</b>",
-      "gst": "GST",
-      "total": "Total",
-      "irn": "IRN",
-      "irnOn": "Generated on approval",
-      "irnOff": "Generated once approved",
-      "afterAria": "What happens after approval",
-      "chain": {
-        "approved": {
-          "title": "Invoice approved",
-          "note": "By an approver with the right role"
+    "erp": {
+      "label": "Manufacturing ERP",
+      "title": "From the machine to the GST invoice, on one record.",
+      "body": "Customer orders, material challans, route cards, machine-confirmed production, inspection, dispatch and the GST invoice share one record. Your books stay in Tally.",
+      "p1": "Machines report their own counts (OEM connection or open FOCAS)",
+      "p2": "Customer material tracked by challan and Material ID",
+      "p3": "COC, GST invoice, IRN and e-way bill in one flow",
+      "p4": "Tally bridge: your accountant changes nothing",
+      "cta": "Explore Manufacturing ERP"
+    },
+    "hrms": {
+      "label": "HRMS",
+      "title": "Attendance, overtime and payroll, approved before they are paid.",
+      "body": "One record per person, from hire to exit. Biometric devices sync attendance, overtime is approved, and payroll starts from data that has been checked.",
+      "p1": "Attendance, leave and work from home in one flow",
+      "p2": "Biometric device sync and shift break passes",
+      "p3": "Payroll with approvals and an audit trail",
+      "p4": "Department KPIs and performance management",
+      "cta": "Explore HRMS",
+      "visualUrl": "synax.senwellgroup.com/hrms",
+      "month": "A month of attendance",
+      "sample": "Sample data",
+      "legend": {
+        "p": "Present",
+        "l": "Leave",
+        "w": "Work from home",
+        "o": "Overtime"
+      },
+      "stepsAria": "How a payroll month runs",
+      "steps": {
+        "s1": {
+          "title": "Biometric logs synced",
+          "note": "Attendance from the devices"
         },
-        "irn": {
-          "title": "IRN generated",
-          "note": "Through your GST suvidha provider"
+        "s2": {
+          "title": "Overtime approved",
+          "note": "By the right approver"
         },
-        "eway": {
-          "title": "E-way bill",
-          "note": "In the same flow"
+        "s3": {
+          "title": "Payroll approved",
+          "note": "Before it is posted"
         },
-        "tally": {
-          "title": "Voucher to Tally",
-          "note": "Your accountant changes nothing"
+        "s4": {
+          "title": "Posted with audit trail",
+          "note": "Who changed what, and when"
         }
       },
-      "lines": {
-        "housing": "Machined housing",
-        "shaft": "Shaft, ground",
-        "bracket": "Bracket, drilled",
-        "qty": "{count} nos"
+      "float": "Payroll with approval",
+      "floatNote": "Checked data in, audit trail out"
+    },
+    "staffing": {
+      "label": "Staffing & Resource Management",
+      "title": "From the client's requirement to the person on site, and the invoice.",
+      "body": "Manage requirements and candidates, run interviews, offers and onboarding, then track deployments, timesheets and project billing, with approvals along the way.",
+      "p1": "Every candidate stays linked to the requirement it fills",
+      "p2": "Interviews, offers and onboarding with approvals",
+      "p3": "Deployments, replacements and resource performance",
+      "p4": "Timesheets and project billing in the same workspace",
+      "cta": "Explore Staffing & Resource Management",
+      "visualUrl": "synax.senwellgroup.com/staffing",
+      "requirement": "Requirement",
+      "sample": "Sample data",
+      "sampleTitle": "2 CNC programmers, Pune",
+      "stepsAria": "The hiring pipeline",
+      "steps": {
+        "s1": {
+          "title": "Requirement logged",
+          "status": "Linked to the client"
+        },
+        "s2": {
+          "title": "Candidates matched",
+          "status": "3 candidates"
+        },
+        "s3": {
+          "title": "Interviews",
+          "status": "Feedback kept on file"
+        },
+        "s4": {
+          "title": "Offer",
+          "status": "Approved before it goes out"
+        },
+        "s5": {
+          "title": "Deployment",
+          "status": "1 deployed"
+        },
+        "s6": {
+          "title": "Timesheets and billing",
+          "status": "Hours billed to the client"
+        }
+      },
+      "float": "Replacement keeps the history",
+      "floatNote": "Not starting again"
+    },
+    "aiBand": {
+      "tag": "AI inside all three",
+      "title": "AI that proposes. You approve.",
+      "body": "Synax AI is powered by Google Gemini and works inside Manufacturing ERP, HRMS and Staffing & Resource Management, on your own records. Agents only propose: nothing changes until an approver says yes.",
+      "cta": "See how Synax AI works",
+      "examplesTitle": "Ask it, for example",
+      "examplesAria": "Example questions",
+      "ex": {
+        "erp": {
+          "product": "Manufacturing ERP",
+          "q": "Which challans are past their return date?"
+        },
+        "hrms": {
+          "product": "HRMS",
+          "q": "Who is on leave today?"
+        },
+        "staffing": {
+          "product": "Staffing",
+          "q": "Which requirements have no candidate yet?"
+        }
       }
     }
   },
