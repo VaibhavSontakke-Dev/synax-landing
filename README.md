@@ -258,6 +258,14 @@ Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with I
 - **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
 - **Rollback**: revert the commit (the button, the labels and the video go away).
 
+### Pending (next commit) — Fix: the HRMS and Staffing tabs in "Market-Ready Platforms" did nothing
+Commit subject: `home products: make the tabs work now that there are three products`
+- **Cause**: the tabs (Manufacturing ERP, HRMS, Staffing) only scrolled the card row sideways. When the carousel had six products that worked. With three products, the three cards fit side by side on a desktop (each is a third of the width), so the row has nothing to scroll and the click had no visible effect. The old slider controls (position counter, progress bar and the two arrows) were just as useless there.
+- **What changed**: a tab click now also marks that card as picked (an orange outline), moves keyboard focus to it and scrolls it into view if it is off screen; on phones and tablets, where the cards still slide, it scrolls the row as before. On desktop (`lg` and up) the slider controls are hidden and the row no longer has its own scroll or snap, since all three cards are visible. The outline shows for keyboard focus too.
+- **Changed**: `app/erp/_components/home-products.tsx` only.
+- **Checks**: the served home page carries the new classes and returns 200. Not seen in a browser, so please click each tab on a wide screen and on a phone width. No type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
 ### Pending (next commit) — Home "What sets Synax apart": one row per product, AI as a band
 Commit subject: `home USP: rows for Manufacturing ERP, HRMS and Staffing, AI band powered by Google Gemini`
 - **Why**: the section showed AI, live machines and Tally/GST, while the site now sells three products (Manufacturing ERP, HRMS, Staffing & Resource Management). HRMS and Staffing were missing and everything read as manufacturing.

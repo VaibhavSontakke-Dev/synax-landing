@@ -69,6 +69,9 @@ export function Products() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
+  /** The card picked with a tab; on wide screens (all three cards visible, nothing to scroll) it is shown with an orange outline. */
+  const [picked, setPicked] = useState<number | null>(null);
+  const cardRefs = useRef<(HTMLElement | null)[]>([]);
   const [edges, setEdges] = useState({ canPrev: false, canNext: true });
 
   const step = () => {
@@ -88,6 +91,20 @@ export function Products() {
 
   const scrollToIndex = (index: number) => {
     trackRef.current?.scrollTo({ left: index * step(), behavior: behavior() });
+  };
+
+  /**
+   * A tab click: scrolls the row on phones and tablets (where the cards slide), and on every screen marks the card as picked,
+   * brings it into view if it is off screen, and moves keyboard focus to it. With three products the row does not scroll
+   * on a desktop, so scrolling alone did nothing there.
+   */
+  const pick = (index: number) => {
+    setActiveIndex(index);
+    setPicked(index);
+    scrollToIndex(index);
+    const card = cardRefs.current[index];
+    card?.focus({ preventScroll: true });
+    card?.scrollIntoView({ behavior: behavior(), block: "nearest", inline: "nearest" });
   };
 
   const onScroll = (event: React.UIEvent<HTMLDivElement>) => {
@@ -128,7 +145,7 @@ export function Products() {
             <li key={p.key}>
               <button
                 type="button"
-                onClick={() => scrollToIndex(i)}
+                onClick={() => pick(i)}
                 aria-current={active ? "true" : undefined}
                 className={`flex cursor-pointer items-center gap-2 rounded-full bg-surface py-1.5 pr-3 pl-1.5 text-xs transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
                   active
@@ -147,7 +164,7 @@ export function Products() {
       </ul>
 
       {/* Carousel controls */}
-      <div className="mb-3 flex items-center justify-end gap-3">
+      <div className="mb-3 flex items-center justify-end gap-3 lg:hidden">
         <span className="text-xs font-medium text-slate-500">
           {t("position", { current: activeIndex + 1, total: PRODUCTS.length })}
         </span>
@@ -194,17 +211,21 @@ export function Products() {
         onScroll={onScroll}
         onKeyDown={onKeyDown}
         data-anim="rise-lg"
-        className="grid auto-cols-[84%] grid-flow-col grid-rows-[minmax(32rem,auto)] snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] [&::-webkit-scrollbar]:hidden"
+        className="grid auto-cols-[84%] grid-flow-col grid-rows-[minmax(32rem,auto)] snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] lg:snap-none lg:overflow-visible [&::-webkit-scrollbar]:hidden"
       >
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
           return (
             <article
               key={p.key}
+              ref={(el) => {
+                cardRefs.current[i] = el;
+              }}
+              tabIndex={-1}
               data-product-slide
               aria-roledescription="slide"
               aria-label={t("slide", { current: i + 1, total: PRODUCTS.length, title: tp(`${p.key}.name`) })}
-              className={`flex h-full min-w-0 snap-start flex-col rounded-b-2xl rounded-t-sm border border-t-[3px] border-slate-200 bg-surface p-4 shadow-sm transition-shadow duration-200 hover:shadow-xl ${tone.bar}`}
+              className={`flex h-full min-w-0 snap-start flex-col rounded-b-2xl rounded-t-sm border border-t-[3px] border-slate-200 bg-surface p-4 shadow-sm transition-[box-shadow,outline-color] duration-200 outline-2 outline-offset-2 hover:shadow-xl focus-visible:outline-orange-400 ${picked === i ? "outline-orange-400 shadow-lg" : "outline-transparent"} ${tone.bar}`}
             >
               <div className="flex items-center justify-between gap-2">
                 <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
