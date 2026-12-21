@@ -25,7 +25,7 @@ import { DemoButton, TourButton } from "./demo-buttons";
 import { hrefFor } from "../_data/products";
 import { SectionTag } from "./section-tag";
 import { useDemo } from "./demo-provider";
-import { LIVE_CLIENTS, LIVE_SECURITY } from "../_data/live";
+import { LIVE_SECURITY } from "../_data/live";
 import { ModuleIcon } from "./icons";
 
 /* =========================================================================
@@ -100,7 +100,6 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
 
       {/* USP: AI, live machines, Tally and GST */}
       <Usp />
-
 
       {/* =========================================================================
          Product Ecosystem
@@ -425,31 +424,6 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
         </div>
       </section>
 
-         {/* =========================================================================
-         SENWELL GROUP PARENTAGE & HERITAGE
-         ========================================================================= */}
-      <section id="senwell" className="scroll-mt-20 py-10 bg-surface border-y border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
-            <div data-anim-stagger="rise" className="space-y-3 text-center lg:text-left max-w-xl">
-              <SectionTag>{t("heritage.tag")}</SectionTag>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">{t("heritage.title")}</h2>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                {t.rich("heritage.body", { b: (chunks) => <strong className="text-slate-800">{chunks}</strong> })}
-              </p>
-            </div>
-
-            <div data-anim-stagger="scale" className="grid grid-cols-2 sm:grid-cols-4 gap-3.5 w-full lg:w-auto">
-              {LIVE_CLIENTS.slice(1).map((name) => (
-                <div key={name} className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
-                  <div className="text-sm sm:text-base font-extrabold text-slate-900">{name}</div>
-                  <div className="text-[10px] text-slate-500 font-medium mt-1">{t("clients.tag")}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* =========================================================================
          BOTTOM EXECUTIVE CTA SECTION

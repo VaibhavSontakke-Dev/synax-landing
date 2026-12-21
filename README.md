@@ -258,6 +258,14 @@ Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with I
 - **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
 - **Rollback**: revert the commit (the button, the labels and the video go away).
 
+### Pending (next commit) — Home: "Manufacturing Pedigree" section removed
+Commit subject: `home: remove the Manufacturing Pedigree (Industrial Heritage) section`
+- **What**: the section with the label "Manufacturing Pedigree", the heading "Industrial Heritage. Purpose-Built Software.", the paragraph about Senwell Group's precision aerospace heritage and the four group-company tiles on its right is removed from the home page. The "Running on Synax" logos section and the security section stay.
+- **Not removed**: the same wording is still used by the "Industrial heritage" block on /why-synax (it reads the same `Home.heritage` messages), so those messages stay.
+- **Changed**: `app/erp/_components/landingpage.tsx` (the section and an unused import).
+- **Checks**: the served home page no longer contains it. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
 ### Pending (next commit) — Home "Market-Ready Platforms": the "AI built into every product" strip removed
 Commit subject: `home products: remove the AI built into every product strip`
 - **What**: the orange strip under the three product cards ("AI built into every product / Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing" with a link to the AI page) is gone. The same text still appears in the Products menu hover (`Nav.aiFeatureTitle`, `Nav.aiFeatureText`), and the AI is covered by the band at the end of "What sets Synax apart".
