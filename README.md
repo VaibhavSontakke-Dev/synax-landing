@@ -258,6 +258,13 @@ Commit subject: `Manufacturing ERP: Watch overview 3, a new dialogue film with I
 - **Checks**: whoever speaks is in frame and visible, overlays stay on screen and clear of faces, no text overflows, and the panel numbers add up. I viewed only the poster image. **I did not watch or listen to the film**, and I did not run lint or type checks or open the page.
 - **Rollback**: revert the commit (the button, the labels and the video go away).
 
+### Pending (next commit) — Home "Market-Ready Platforms": the "AI built into every product" strip removed
+Commit subject: `home products: remove the AI built into every product strip`
+- **What**: the orange strip under the three product cards ("AI built into every product / Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing" with a link to the AI page) is gone. The same text still appears in the Products menu hover (`Nav.aiFeatureTitle`, `Nav.aiFeatureText`), and the AI is covered by the band at the end of "What sets Synax apart".
+- **Changed**: `app/erp/_components/home-products.tsx` (the strip and its unused imports).
+- **Checks**: the served home page no longer contains the strip. Not seen in a browser; no type check or lint, as agreed.
+- **Rollback**: revert the commit.
+
 ### Pending (next commit) — Fix: the HRMS and Staffing tabs in "Market-Ready Platforms" did nothing
 Commit subject: `home products: make the tabs work now that there are three products`
 - **Cause**: the tabs (Manufacturing ERP, HRMS, Staffing) only scrolled the card row sideways. When the carousel had six products that worked. With three products, the three cards fit side by side on a desktop (each is a third of the width), so the row has nothing to scroll and the click had no visible effect. The old slider controls (position counter, progress bar and the two arrows) were just as useless there.

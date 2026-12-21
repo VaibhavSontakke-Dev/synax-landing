@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { LucideIcon } from "lucide-react";
-import { ArrowRight, Building2, Check, ChevronLeft, ChevronRight, Factory, Sparkles, Users } from "lucide-react";
+import { Building2, Check, ChevronLeft, ChevronRight, Factory, Users } from "lucide-react";
 import { SectionTag } from "./section-tag";
 import { ERP_SUPPORTS, hrefFor, type ProductKey } from "../_data/products";
 
@@ -65,7 +65,6 @@ export function Products() {
   const t = useTranslations("Carousel");
   const tp = useTranslations("Products");
   const tn = useTranslations("Nav");
-  const tpp = useTranslations("ProductsPage");
   const trackRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -282,23 +281,6 @@ export function Products() {
             </article>
           );
         })}
-      </div>
-
-      {/* AI is a feature of every product, not a product of its own. */}
-      <div data-anim="rise" className="mt-2 flex flex-col gap-3 rounded-2xl border border-orange-200 bg-orange-50/60 p-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex items-start gap-3">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-orange-200 bg-surface text-accent-strong">
-            <Sparkles className="size-5" aria-hidden="true" />
-          </span>
-          <div>
-            <p className="text-sm font-bold text-slate-900">{tn("aiFeatureTitle")}</p>
-            <p className="text-xs text-slate-600">{tn("aiFeatureText")}</p>
-          </div>
-        </div>
-        <Link href={hrefFor("ai")} className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-brand hover:underline">
-          {tpp("ai.cta")}
-          <ArrowRight className="size-3.5" aria-hidden="true" />
-        </Link>
       </div>
     </section>
   );
