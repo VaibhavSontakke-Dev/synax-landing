@@ -2776,7 +2776,9 @@
         "q6": "Do we need a separate MES to connect our machines?",
         "a6": "No. Real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Machines that cannot connect still work: operators confirm counts on the shop-floor screen.",
         "q7": "Where is our data stored, and who can see it?",
-        "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data."
+        "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
+        "q8": "Who helps us if something goes wrong?",
+        "a8": "Support is available through the in-app help desk and by email."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -2855,6 +2857,10 @@
         "tag": "What goes wrong today",
         "title": "Records made after the fact",
         "lead": "The problems we hear most from machine shops and rubber moulders."
+      },
+      "demoCall": {
+        "title": "See these modules on your own process",
+        "text": "A short walkthrough with a Senwell Group systems engineer."
       }
     },
     "hrms": {

@@ -607,6 +607,7 @@ as a placeholder, so they must be translated before French and German are switch
 
 - **`SolutionPage.products.titleOne` / `leadOne`** (service pages with one product), 2 keys.
 - **`ProductModules.services`** (IT Services page modules) and two **`Faq`** entries (`can-we-manage-candidates-...`, `can-timesheets-feed-project-billing`), about 33 keys.
+- **`ProductPage.precision.demoCall` and `.faq.q8` / `.a8`** (Manufacturing ERP page), 4 keys.
 - **`ProductPage.precision.problems` and `.jump.problems`** (new section heading), 4 keys.
 - **`ProductPage.precision.passport.p2`, `.p5`, `.p7`** (Part passport; the other four steps keep their French and German), 6 keys.
 - **`ProductPage.precision.eyebrow`, `.lead`, `.jump`, `.faq.q7` / `.a7`, `ProductMeta.precision`** (Manufacturing ERP page; earlier French and German were replaced by the English), about 12 keys.

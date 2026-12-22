@@ -23,6 +23,10 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Manufacturing ERP: demo call halfway down, support question in the FAQ
+
+After the module section there is now a short band with "Schedule a Free Demo" (new `manufacturing-erp/demo-call.tsx`). The FAQ gains "Who helps us if something goes wrong?", answered from the Terms (in-app help desk and email). Messages `ProductPage.precision.demoCall` and `.faq.q8` / `.a8` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
 ### Pending (next commit) — Manufacturing ERP: "What goes wrong today" section, features reordered
 
 A new section under the hero lists four problems, reusing the Precision and Rubber pages' own words (material tracked on the side, counts keyed by hand, mix weights written by hand, dispatch paperwork at the end). Page order is now: hero, problems, shop floor, customer material, modules, Tally & GST, industries, closing; the section links follow, with "The problem" first. The module section lost its white band so two white bands don't touch. New `manufacturing-erp/problems.tsx`; messages `ProductPage.precision.problems` and `.jump.problems` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.

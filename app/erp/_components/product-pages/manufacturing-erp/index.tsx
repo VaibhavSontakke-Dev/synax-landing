@@ -8,6 +8,7 @@ import { TallyGst } from "./tally-gst";
 import { ErpModules } from "./modules";
 import { ErpIndustries } from "./industries";
 import { ErpClosing } from "./closing";
+import { ErpDemoCall } from "./demo-call";
 
 /**
  * Manufacturing ERP (/products/manufacturing-erp), one file per section, in page order. To move or drop a section, change it
@@ -25,6 +26,7 @@ export function ManufacturingErpPage() {
       <ShopFloor />
       <CustomerMaterial />
       <ErpModules />
+      <ErpDemoCall />
       <TallyGst />
       <ErpIndustries />
       <ErpClosing />

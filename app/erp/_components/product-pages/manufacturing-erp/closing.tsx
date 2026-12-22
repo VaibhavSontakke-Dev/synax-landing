@@ -18,8 +18,8 @@ export function ErpClosing() {
           "How long does onboarding take?",
           "Is Synax free for small manufacturers?",
         ],
-        // Written for this product (messages "ProductPage.precision.faq"); they come first. 4 = the certificate of conformance, 6 = no separate MES, 7 = where data is stored (from the Privacy Policy).
-        (["4", "6", "7"] as const).map((n) => ({ q: tf(`q${n}`), a: tf(`a${n}`) })),
+        // Written for this product (messages "ProductPage.precision.faq"); they come first. 4 = the certificate of conformance, 6 = no separate MES, 7 = where data is stored (from the Privacy Policy), 8 = support (from the Terms).
+        (["4", "6", "7", "8"] as const).map((n) => ({ q: tf(`q${n}`), a: tf(`a${n}`) })),
       )}
     />
   );
