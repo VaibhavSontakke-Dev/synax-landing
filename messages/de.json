@@ -164,7 +164,22 @@
       "ai": "KI schlägt vor, Sie genehmigen",
       "machines": "Maschinenüberwachung in Echtzeit (OEM oder FOCAS)",
       "tally": "Tally und GST integriert"
-    }
+    },
+    "features": {
+      "floor": {
+        "name": "Shop floor & machines",
+        "menu": "Part of Manufacturing ERP"
+      },
+      "projects": {
+        "name": "Projects & timesheets",
+        "menu": "Part of Staffing"
+      },
+      "agents": {
+        "name": "AI that proposes",
+        "menu": "In all three products"
+      }
+    },
+    "lead": "Manufacturing ERP, HRMS and Staffing in one workspace, from the machine to the GST invoice."
   },
   "Home": {
     "ai": {
@@ -178,11 +193,11 @@
         },
         "hrms": {
           "title": "HRMS & Workforce Intelligence",
-          "desc": "Fragen Sie Anwesenheitsdaten, Lohnstatus, Urlaubssalden, Qualifikationszertifikate und biometrische Stempelungen in einfacher Sprache ab."
+          "desc": "Query attendance records, payroll status, leave balances, and biometric punch logs in plain language."
         },
         "floor": {
           "title": "Shop-Floor- & Produktionsdaten",
-          "desc": "Erhalten Sie OEE in Echtzeit, den Status der Laufkarten, die verbleibende Werkzeugstandzeit, Ausschussquoten und die Maschinenwarteschlange — mit einer einzigen Chat-Anfrage."
+          "desc": "Get real-time OEE, job traveler status, scrap rates, and machine queue depth — all from a single chat prompt."
         },
         "compliance": {
           "title": "Compliance & Auditbereitschaft",
@@ -260,8 +275,8 @@
         "short": "HRMS",
         "tag": "Eigenständige oder integrierte Lösung",
         "tagline": "Mitarbeiterprozesse und Personaladministration.",
-        "statLabel": "Dauer des monatlichen Lohnlaufs",
-        "statValue": "< 60 Sek.",
+        "statLabel": "Payroll Flow",
+        "statValue": "Checked to Posted",
         "b1": "Mitarbeiterlebenszyklus, Recruiting und Offboarding",
         "b2": "Anwesenheit, Urlaub, Lohnabrechnung und Compliance",
         "b3": "Tägliches Arbeitsmanagement (DWM)",
@@ -547,7 +562,7 @@
   },
   "Comparison": {
     "tag": "Marktvergleich",
-    "title": "Warum Branchenführer zu Synax wechseln",
+    "title": "How Synax Compares with the Usual Alternatives",
     "lead": "Modern, purpose-built manufacturing software from Senwell Group. See how it compares with legacy monoliths and disjointed point solutions.",
     "timelineTitle": "Implementierungszeitplan",
     "timelineNote": "Illustrative Skala, basierend auf typischen Einführungen",
@@ -2647,9 +2662,9 @@
   },
   "ProductPage": {
     "precision": {
-      "eyebrow": "ERP für Präzision & Lohnfertigung",
+      "eyebrow": "Precision & rubber manufacturing ERP",
       "subtitle": "Von der Maschine bis zur GST-Rechnung",
-      "lead": "Entwickelt für Präzisions- und Lohnfertigungsbetriebe. Kundenaufträge und Challans für beigestelltes Material werden mit Laufkarten, maschinenbestätigter Produktion, Prüfung, Versand und Fakturierung verbunden, sodass jedes Teil einen durchgängig nachvollziehbaren Datensatz trägt.",
+      "lead": "Built for precision machine shops and rubber moulders. Customer orders and supplied-material challans connect to route cards, machine-confirmed production, inspection, dispatch and invoicing, so every part carries one traceable record.",
       "second": "Überblick 2 ansehen",
       "third": "Überblick 3 ansehen",
       "passportHead": "Bauteilpass: ein Teil, ein Datensatz",
@@ -2660,8 +2675,8 @@
           "note": "Angebot und Revision"
         },
         "p2": {
-          "title": "Materialcharge",
-          "note": "Material-ID-Bereich"
+          "title": "Material lot",
+          "note": "Material ID, checked at receipt"
         },
         "p3": {
           "title": "Laufkarte",
@@ -2672,12 +2687,16 @@
           "note": "Zykluszählung, Freigabe"
         },
         "p5": {
+          "title": "Inspection",
+          "note": "Final check and FAIR, rejections recorded"
+        },
+        "p6": {
           "title": "COC",
           "note": "Trägt den Bearbeitungsnachweis"
         },
-        "p6": {
-          "title": "Rechnung",
-          "note": "IRN und E-Way-Bill"
+        "p7": {
+          "title": "Invoice and dispatch",
+          "note": "Challan, IRN and e-way bill"
         }
       },
       "material": {
@@ -2755,7 +2774,9 @@
         "q5": "Can our customers see their own material?",
         "a5": "Yes, through a read-only customer portal. Your customer can see their own material without being able to change it.",
         "q6": "Do we need a separate MES to connect our machines?",
-        "a6": "No. Real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Machines that cannot connect still work: operators confirm counts on the shop-floor screen."
+        "a6": "No. Real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Machines that cannot connect still work: operators confirm counts on the shop-floor screen.",
+        "q7": "Where is our data stored, and who can see it?",
+        "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -2820,6 +2841,20 @@
           "title": "INV-2201",
           "status": "IRN done"
         }
+      },
+      "jump": {
+        "customer-material": "Customer material",
+        "shop-floor": "Shop floor",
+        "accounts": "Tally & GST",
+        "modules": "Modules",
+        "industries": "Industries",
+        "faq": "FAQ",
+        "problems": "The problem"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Records made after the fact",
+        "lead": "The problems we hear most from machine shops and rubber moulders."
       }
     },
     "hrms": {
@@ -3501,8 +3536,8 @@
   },
   "ProductMeta": {
     "precision": {
-      "seoTitle": "Manufacturing ERP",
-      "seoDescription": "Kundenmaterial, Laufkarten, Prüfung, Versand und Fakturierung in einem durchgängig nachvollziehbaren Ablauf von der Maschine bis zur Rechnung."
+      "seoTitle": "Manufacturing ERP for Precision and Rubber Manufacturers",
+      "seoDescription": "Manufacturing ERP for precision job-work shops and rubber moulders: customer material, route cards, inspection, dispatch and GST invoicing in one traceable workflow."
     },
     "it": {
       "seoTitle": "Work & Delivery Management",

@@ -23,6 +23,42 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Manufacturing ERP: "What goes wrong today" section, features reordered
+
+A new section under the hero lists four problems, reusing the Precision and Rubber pages' own words (material tracked on the side, counts keyed by hand, mix weights written by hand, dispatch paperwork at the end). Page order is now: hero, problems, shop floor, customer material, modules, Tally & GST, industries, closing; the section links follow, with "The problem" first. The module section lost its white band so two white bands don't touch. New `manufacturing-erp/problems.tsx`; messages `ProductPage.precision.problems` and `.jump.problems` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP page split into one file per section
+
+`product-pages/manufacturing-erp.tsx` (one 324-line file) is now the folder `product-pages/manufacturing-erp/`: `index.tsx` (page order and section links), `hero.tsx`, `customer-material.tsx`, `shop-floor.tsx`, `tally-gst.tsx`, `modules.tsx`, `industries.tsx`, `closing.tsx`. Each section keeps its own icons and lists. No change on screen: the rendered `<main>` HTML is identical before and after (compared on the dev server). Rollback: revert the commit.
+
+### Pending (next commit) — Part passport: seven steps, with inspection, and a rubber line
+
+The passport on `/products/manufacturing-erp` went from the machine straight to the COC. It now has seven steps: an Inspection step (final check and FAIR, rejections recorded) before the COC; "Material lot" says it is checked at receipt; the last step is "Invoice and dispatch" with the challan. (A line about rubber parts was added under it and then removed as not needed.) `product-pages/manufacturing-erp.tsx`, messages `ProductPage.precision.passport` (English; fr/de hold the English for p2, p5 and p7, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP page: demo button in the hero, rubber in the wording, section links, data FAQ
+
+- The hero now has "Schedule a Free Demo" beside "Watch overview" (`HeroCopy` gets `demoProduct`).
+- Eyebrow and lead name rubber moulding too ("Precision & rubber manufacturing ERP", "Built for precision machine shops and rubber moulders…").
+- A sticky row of section links under the hero: Customer material, Shop floor, Tally & GST, Modules, Industries, FAQ.
+- Page title and search description: "Manufacturing ERP for Precision and Rubber Manufacturers".
+- New FAQ "Where is our data stored, and who can see it?", answered from the Privacy Policy (Google Cloud, Mumbai; isolated workspace; roles; the company owns its data).
+- Files: `product-pages/shared.tsx`, `product-pages/manufacturing-erp.tsx`, messages `ProductPage.precision.eyebrow`, `.lead`, `.jump`, `.faq.q7`/`.a7`, `ProductMeta.precision` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home hero: a line saying what Synax is
+
+Under the headline: "Manufacturing ERP, HRMS and Staffing in one workspace, from the machine to the GST invoice." A "Free for SMEs" line under the buttons was added too and then removed as asked. The dashboard is drawn a little smaller on large screens (36vh cap, was 37.6vh) so the hero still fits the first screen. `home-hero.tsx`, message `Hero.lead` (English; fr/de copied, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home hero: six cards, three products and three features
+
+The hero dashboard again has six cards, three on each side: the three products (solid border, bold) and three features, lighter with a dashed border and a "Part of …" line: Shop floor & machines (Manufacturing ERP), Projects & timesheets (Staffing), AI that proposes (all three). They use the six spots the dashboard picture was drawn for. The headline names the product of the active card (the AI card shows its own name); the screen-reader headline lists the three products only. `home-hero.tsx`, messages `Hero.features` (English; fr/de copied, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: three products in the hero and search text; unsupported claims removed
+
+- The home hero showed six product cards (and named six in the screen-reader headline). It now shows the three products: Manufacturing ERP, HRMS, Staffing & Resource Management; cards repositioned (one left, two right) and in a row of three below `lg` (`home-hero.tsx`).
+- Page title, search description and share image now name the three products ("Manufacturing ERP, HRMS and Staffing Software"), instead of the precision-only title and a description listing retired products (`app/[locale]/layout.tsx`, `opengraph-image.png` text redrawn, `opengraph-image.alt.txt`).
+- Claims removed or reworded: "Monthly Payroll Run Speed < 60 Sec" is now "Payroll Flow: Checked to Posted"; "Why Industry Leaders Migrate to Synax" is now "How Synax Compares with the Usual Alternatives"; the AI section no longer mentions skill certifications or remaining tool life (`Carousel.items.hrms`, `Comparison.title`, `Home.ai.cards`; fr/de hold the English, listed in `internationalisation.md`).
+- Checks: `check-messages` consistent; home returns 200 in en, fr, de. Hero card positions not seen in a browser. Rollback: revert the commit.
+
 ### Pending (next commit) — Industrial Machinery hero: a full drawn background with turning gears
 
 The hero of `/solutions/industrial-machinery-equipment` (a blueprint poster image with a six-step line) is now a full-background scene like the Aerospace one, with the same layout (headline and buttons on the left over a navy fade, orange corner brackets, the glass bar of the six steps along the bottom; `FlightDeckHero` in `industry-heroes.tsx` now takes `scene="aero" | "machinery"`). The background is drawn in code (new `_components/machine-scene.tsx`): a dusk sky with a faint blueprint grid and a furnace glow, a train of three meshing gears on the right (a big blue one with 24 teeth turning clockwise, a 14-tooth orange one and an 18-tooth blue one turning the other way, each at the speed its tooth count asks for so the teeth keep meshing and every loop is seamless), a factory skyline of sawtooth-roofed sheds along the bottom with two chimneys, smoke drifting up from them, sparks rising from the glow and windows that flicker. In front of the skyline, on the right, a shop floor was added (asked for after the first look): a conveyor with crates travelling along it, a robot arm (shoulder and elbow swinging) over it, and a CNC machining centre with a moving spindle, a screen and a status light, standing on the floor. Motion in `globals.css` ("Machinery scene"), all off for reduced motion (the arm then rests in a middle pose). A card picture with two gears was built first and removed again (its component, CSS and messages are gone). `Industries.industrial-machinery-equipment.heroAlt` is the new picture description (English; fr/de copied, listed in `internationalisation.md`). The old poster image `industry-machinery.webp` is no longer used. Checks: rendered the scene and checked the gears mesh; `check-messages` 2,379 keys consistent; page returns 200. Motion not seen in a browser. Rollback: revert the commit.

@@ -607,6 +607,12 @@ as a placeholder, so they must be translated before French and German are switch
 
 - **`SolutionPage.products.titleOne` / `leadOne`** (service pages with one product), 2 keys.
 - **`ProductModules.services`** (IT Services page modules) and two **`Faq`** entries (`can-we-manage-candidates-...`, `can-timesheets-feed-project-billing`), about 33 keys.
+- **`ProductPage.precision.problems` and `.jump.problems`** (new section heading), 4 keys.
+- **`ProductPage.precision.passport.p2`, `.p5`, `.p7`** (Part passport; the other four steps keep their French and German), 6 keys.
+- **`ProductPage.precision.eyebrow`, `.lead`, `.jump`, `.faq.q7` / `.a7`, `ProductMeta.precision`** (Manufacturing ERP page; earlier French and German were replaced by the English), about 12 keys.
+- **`Hero.lead`** (line under the home headline), 1 key.
+- **`Hero.features`** (three feature cards on the home hero), 6 keys.
+- **`Carousel.items.hrms.statLabel` / `.statValue`, `Comparison.title`, `Home.ai.cards.hrms.desc`, `Home.ai.cards.floor.desc`** (unsupported claims reworded; the earlier French and German were replaced by the English), 5 keys.
 - **`Industries.industrial-machinery-equipment.heroAlt`** (description of the new Machinery hero scene; the earlier French and German were replaced by the English), 1 key.
 - **`ProductsPage.shortNames`** (short product names on the Explore buttons), 3 keys.
 - **`ProductsPage.hero` and `ProductsPage.visual`** (Products page hero copy and picture), about 28 keys.

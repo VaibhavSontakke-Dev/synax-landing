@@ -11,7 +11,7 @@ import type { SolutionKey } from "../../_data/solutions";
 import type { SolutionPath } from "../../_data/solution-paths";
 import { Block, Breadcrumb, CtaBand, Faq } from "../site-page";
 import { SectionTag } from "../section-tag";
-import { TourButton } from "../demo-buttons";
+import { DemoButton, TourButton } from "../demo-buttons";
 import { HeroBackdrop } from "../home-hero";
 import { HeroFit } from "../hero-fit";
 
@@ -58,8 +58,11 @@ export function HeroCopy({
   thirdTourLabel,
   soleTour,
   nextTour,
+  demoProduct,
 }: {
   productKey: ProductKey;
+  /** Also show "Schedule a Free Demo", opening the form with this product chosen. */
+  demoProduct?: string;
   eyebrow: string;
   /** Defaults to the product name. */
   title?: string;
@@ -100,6 +103,7 @@ export function HeroCopy({
       <p className="mt-2 text-base font-semibold text-slate-700">{subtitle}</p>
       <p className="mt-4 text-sm leading-relaxed text-slate-700 sm:text-base">{lead}</p>
       <div className={`mt-7 flex flex-wrap gap-3 ${center ? "justify-center" : centerBelowLg ? "justify-center lg:justify-start" : ""}`}>
+        {demoProduct ? <DemoButton product={demoProduct} /> : null}
         {soleTour ? (
           <>
             <TourButton title={`${route.name} Tour ${soleTour}`} />

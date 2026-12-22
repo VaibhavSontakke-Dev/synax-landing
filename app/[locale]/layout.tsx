@@ -48,11 +48,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = hasLocale(routing.locales, requested) ? requested : routing.defaultLocale;
   return {
     metadataBase: new URL(SITE_URL),
-    title: "Synax by Senwell | The ERP for Precision & Job-Work Manufacturers",
+    title: "Synax by Senwell | Manufacturing ERP, HRMS and Staffing Software",
     description:
-      "From the machine to the GST invoice in one workspace, with AI that chases your exceptions. Manufacturing ERP, work and delivery management, HRMS, staffing, shop-floor monitoring and AI. Free for SMEs under 50 employees.",
+      "Manufacturing ERP, HRMS and Staffing & Resource Management in one workspace, from the machine to the GST invoice, with AI that proposes and you approve. Free for SMEs under 50 employees.",
     openGraph: {
-      title: "Synax by Senwell | The ERP for Precision & Job-Work Manufacturers",
+      title: "Synax by Senwell | Manufacturing ERP, HRMS and Staffing Software",
       description:
         "From the machine to the GST invoice in one workspace, with AI that chases your exceptions. Free for SMEs under 50 employees.",
       type: "website",

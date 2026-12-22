@@ -21,7 +21,7 @@ import { Activity, ArrowRight, Bot, Briefcase, Building2, CircleCheck, Factory, 
  *  - It steps through the products every few seconds until the visitor hovers, focuses or taps one;
  *    it never auto-advances for `prefers-reduced-motion`.
  *
- * The dashboard is an illustration, not a portal screenshot (source: tools/hero-dashboard/). What the six products point at
+ * The dashboard is an illustration, not a portal screenshot (source: tools/hero-dashboard/). What the six cards point at
  * stays sharp (the Projects and Staffing menus; the Overview, Planning & Production, Purchase & SCM and People cards);
  * every other menu and card is frosted. Light: `hero-dashboard-v3.webp` (1748x1045) and the lens master
  * `hero-dashboard-v3-master.webp` (2x); dark: the same with `-dark`. Both themes share one layout, so each product's
@@ -60,8 +60,15 @@ const CROP_X = (1 - VISIBLE_W) / 2;
 const mapX = (x: number) => Math.min(1, Math.max(0, (x - CROP_X) / VISIBLE_W));
 
 interface HeroProduct {
-  /** Message id: the name and short description live in messages/*.json under "Products.<id>". */
-  id: "precision" | "it" | "hrms" | "staffing" | "shopfloor" | "ai";
+  /**
+   * Message id. A product's name and short line live in messages/*.json under "Products.<id>", a feature's under
+   * "Hero.features.<id>".
+   */
+  id: "precision" | "hrms" | "staffing" | "floor" | "projects" | "agents";
+  /** A feature of a product, not a product: drawn a little lighter. */
+  feature?: boolean;
+  /** The product the headline names while this card is active (none: the feature is in all three). */
+  product?: "precision" | "hrms" | "staffing";
   Icon: typeof Factory;
   /** Same colours the Products menu uses for this product. */
   tile: string;
@@ -85,10 +92,11 @@ interface HeroProduct {
   dark: { region: [number, number, number, number]; lens: { crop: [number, number, number, number]; at: "right" | "below" | "above" } };
 }
 
-// Listed in cycle order.
+// Listed in cycle order: the three products first, then three features of them.
 const HERO_PRODUCTS: HeroProduct[] = [
   {
     id: "precision",
+    product: "precision",
     Icon: Factory,
     tile: "bg-emerald-50 text-emerald-600",
     side: "right",
@@ -99,18 +107,8 @@ const HERO_PRODUCTS: HeroProduct[] = [
     dark: { region: [0.3604, 0.4536, 0.5641, 0.6067], lens: { crop: [0.3564, 0.4476, 0.5681, 0.6127], at: "right" } },
   },
   {
-    id: "it",
-    Icon: Briefcase,
-    tile: "bg-slate-100 text-brand",
-    side: "left",
-    slot: 0,
-    shift: [-0.89, -0.16],
-    region: [0.0069, 0.1684, 0.1281, 0.2067],
-    lens: { crop: [0, 0.1334, 0.155, 0.2417], at: "right" },
-    dark: { region: [0.0069, 0.1684, 0.1281, 0.2067], lens: { crop: [0, 0.1334, 0.155, 0.2417], at: "right" } },
-  },
-  {
     id: "hrms",
+    product: "hrms",
     Icon: Building2,
     tile: "bg-slate-100 text-brand",
     side: "right",
@@ -122,6 +120,7 @@ const HERO_PRODUCTS: HeroProduct[] = [
   },
   {
     id: "staffing",
+    product: "staffing",
     Icon: Users,
     tile: "bg-orange-50 text-accent-strong",
     side: "left",
@@ -132,7 +131,9 @@ const HERO_PRODUCTS: HeroProduct[] = [
     dark: { region: [0.0069, 0.2565, 0.1281, 0.2947], lens: { crop: [0, 0.2215, 0.155, 0.3297], at: "right" } },
   },
   {
-    id: "shopfloor",
+    id: "floor",
+    feature: true,
+    product: "precision",
     Icon: Activity,
     tile: "bg-emerald-50 text-emerald-600",
     side: "right",
@@ -143,7 +144,21 @@ const HERO_PRODUCTS: HeroProduct[] = [
     dark: { region: [0.3604, 0.2794, 0.5641, 0.4325], lens: { crop: [0.3564, 0.2734, 0.5681, 0.4385], at: "right" } },
   },
   {
-    id: "ai",
+    id: "projects",
+    feature: true,
+    product: "staffing",
+    Icon: Briefcase,
+    tile: "bg-slate-100 text-brand",
+    side: "left",
+    slot: 0,
+    shift: [-0.89, -0.16],
+    region: [0.0069, 0.1684, 0.1281, 0.2067],
+    lens: { crop: [0, 0.1334, 0.155, 0.2417], at: "right" },
+    dark: { region: [0.0069, 0.1684, 0.1281, 0.2067], lens: { crop: [0, 0.1334, 0.155, 0.2417], at: "right" } },
+  },
+  {
+    id: "agents",
+    feature: true,
     Icon: Bot,
     tile: "bg-orange-50 text-accent-strong",
     side: "left",
@@ -165,16 +180,17 @@ const ROW_START = ["lg:row-start-1", "lg:row-start-2", "lg:row-start-3"] as cons
 /** The gradient product name; all names share one grid cell so the block never jumps. */
 function ActiveProductName({ active }: { active: number }) {
   const tp = useTranslations("Products");
+  const tf = useTranslations("Hero.features");
   return (
     <span className="mt-4 grid justify-items-center text-[0.78em] lg:mt-[clamp(0.625rem,1.8vh,1.25rem)]" aria-hidden="true">
-      {HERO_PRODUCTS.map(({ id }, i) => (
+      {HERO_PRODUCTS.map(({ id, product }, i) => (
         <span
           key={id}
           className={`col-start-1 row-start-1 w-fit bg-gradient-to-r from-violet-600 via-indigo-500 to-teal-500 bg-clip-text pb-1 text-transparent transition-all dark:bg-none dark:text-slate-900 duration-500 ${
             i === active ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0"
           }`}
         >
-          {tp(`${id}.name`)}
+          {product ? tp(`${product}.name`) : tf(`${id}.name`)}
         </span>
       ))}
     </span>
@@ -216,6 +232,7 @@ export function Hero({
 }) {
   const t = useTranslations("Hero");
   const tp = useTranslations("Products");
+  const tf = useTranslations("Hero.features");
   const tb = useTranslations("Buttons");
   const [active, setActive] = useState(0);
   const dark = useIsDark();
@@ -382,10 +399,13 @@ export function Hero({
               })}
             </span>
             {/* Screen readers get the full list once instead of a changing name. */}
-            <span className="sr-only">: {HERO_PRODUCTS.map((p) => tp(`${p.id}.name`)).join(", ")}</span>
+            <span className="sr-only">: {HERO_PRODUCTS.filter((p) => !p.feature).map((p) => tp(`${p.id}.name`)).join(", ")}</span>
             <ActiveProductName active={active} />
           </h1>
 
+          <p className="synax-enter [--enter-d:180ms] max-w-xl text-sm leading-relaxed text-slate-700 lg:text-[clamp(0.8125rem,1.8vh,0.9375rem)] lg:leading-snug">
+            {t("lead")}
+          </p>
 
           <div className="synax-enter [--enter-d:260ms] flex w-full flex-col items-stretch justify-center gap-2.5 sm:w-auto sm:flex-row sm:items-center">
             <button
@@ -422,7 +442,7 @@ export function Hero({
             on lg+, so the whole stage (and the CTAs below it) fits the first screen. */}
         <div
           ref={stageRef}
-          className="synax-hero-visual relative order-1 mx-auto grid w-full gap-4 lg:max-w-[calc(37.6vh*2.1+2*var(--g)+3rem)] lg:grid-cols-[var(--g)_minmax(0,1fr)_var(--g)] lg:grid-rows-3 lg:gap-x-5 lg:gap-y-2 lg:[--g:9.5rem] xl:[--g:11.5rem]"
+          className="synax-hero-visual relative order-1 mx-auto grid w-full gap-4 lg:max-w-[calc(36vh*2.1+2*var(--g)+3rem)] lg:grid-cols-[var(--g)_minmax(0,1fr)_var(--g)] lg:grid-rows-3 lg:gap-x-5 lg:gap-y-2 lg:[--g:9.5rem] xl:[--g:11.5rem]"
         >
           {/* Connector (lg+): from the active card to its module */}
           <svg
@@ -504,7 +524,7 @@ export function Hero({
             </div>
           </div>
 
-          {/* The six products (a grid below lg; placed beside the dashboard from lg) */}
+          {/* The three products and three of their features (a grid below lg; placed beside the dashboard from lg) */}
           <ul
             aria-label={t("productsAria")}
             className="grid gap-2 min-[480px]:grid-cols-2 sm:grid-cols-3 lg:contents"
@@ -529,16 +549,20 @@ export function Hero({
                     className={`flex w-full cursor-pointer items-center gap-2 rounded-lg border bg-surface/90 p-2 text-left shadow-[0_14px_28px_-10px_rgba(56,189,248,0.5),0_4px_10px_-4px_rgba(125,211,252,0.4)] backdrop-blur-sm transition-[transform,box-shadow,border-color] duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-400 ${
                       on
                         ? "-translate-y-0.5 border-orange-400 ring-1 ring-orange-400"
-                        : "border-sky-100 hover:border-sky-200"
+                        : p.feature
+                          ? "border-dashed border-sky-200 hover:border-sky-300"
+                          : "border-sky-300 hover:border-sky-400"
                     }`}
                   >
                     <span className={`flex size-7 shrink-0 items-center justify-center rounded-md ${p.tile}`}>
                       <p.Icon className="size-3.5" aria-hidden="true" />
                     </span>
                     <span className="min-w-0 hyphens-auto break-words">
-                      <span className="block text-[11.5px] leading-tight font-semibold text-slate-900">{tp(`${p.id}.name`)}</span>
+                      <span className={`block text-[11.5px] leading-tight text-slate-900 ${p.feature ? "font-medium" : "font-bold"}`}>
+                        {p.feature ? tf(`${p.id}.name`) : tp(`${p.id}.name`)}
+                      </span>
                       <span className="mt-0.5 hidden text-[11px] leading-tight text-slate-500 xl:block">
-                        {tp(`${p.id}.menu`)}
+                        {p.feature ? tf(`${p.id}.menu`) : tp(`${p.id}.menu`)}
                       </span>
                     </span>
                   </button>
