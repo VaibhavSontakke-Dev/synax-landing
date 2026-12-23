@@ -114,7 +114,7 @@ export function Sectors() {
         </div>
       </div>
 
-      <div data-anim="rise-lg" className="grid gap-5 lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-6">
+      <div data-anim="rise-lg" className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-6">
         {/* The lens's list: horizontal scroller on small screens, a list from lg */}
         <div>
           <p className="mb-2 hidden px-2.5 text-[11px] font-semibold tracking-wide text-slate-400 uppercase lg:block">

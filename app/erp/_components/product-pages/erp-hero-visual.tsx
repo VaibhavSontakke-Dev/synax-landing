@@ -10,7 +10,7 @@ import { useTranslations } from "next-intl";
  *   - the HRMS and Staffing pictures in `people-hero-visuals.tsx` use `HeroFrame`, `HeroDefs`, `HeroCard`, `HERO_LINKS`.
  * They always use their light palette (`keep-light-palette` on the frame), as the other illustrated screens do. Motion: the cards
  * drift gently (`synax-erp-bob`), the orange ring turns slowly (`synax-erp-spin`), a LIVE dot pulses; all of it stops for
- * prefers-reduced-motion (globals.css, "Manufacturing ERP hero picture"). Every figure is sample data and the picture says so.
+ * prefers-reduced-motion (globals.css, "Manufacturing ERP hero picture"). Every figure is made up and the picture says "Illustration".
  */
 
 export const HERO_CX = 340;
@@ -126,15 +126,12 @@ export function HeroLiveCard({ tag, title, fill, delay = "-1.6s" }: { tag: strin
   );
 }
 
-/** "Sample data" chip, bottom left. */
+/** A small "Illustration" note, bottom left: the pictures are drawings with made-up figures. */
 export function HeroSample({ text }: { text: string }) {
   return (
-    <g transform="translate(24,436)">
-      <rect width="100" height="20" rx="10" fill="#ffffff" stroke="#cbd5e1" />
-      <text x="50" y="14" textAnchor="middle" fontFamily="system-ui,sans-serif" fontSize="10" fill="#64748b">
-        {text}
-      </text>
-    </g>
+    <text x="24" y="456" fontFamily="system-ui,sans-serif" fontSize="9" fill="#94a3b8">
+      {text}
+    </text>
   );
 }
 
@@ -159,44 +156,121 @@ export function ErpHeroVisual() {
 
   return (
     <HeroFrame label={t("alt")}>
-      {/* The machine */}
+      {/* The machine: a vertical machining centre with its door window, spindle, vise, control pendant and stack light */}
       <circle cx={CX} cy={CY} r="140" fill="none" stroke="#1e3a8a" strokeOpacity=".16" strokeWidth="1.5" />
       <circle className="synax-erp-spin" cx={CX} cy={CY} r="126" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
-      <ellipse cx={CX} cy="326" rx="104" ry="11" fill="#1e3a8a" opacity=".14" />
-      {/* Stack light */}
-      <rect x="270" y="146" width="12" height="18" rx="2" fill="#14275f" />
-      <circle cx="276" cy="151" r="3" fill="#4ade80" className="synax-erp-pulse" />
-      <circle cx="276" cy="158" r="3" fill="#fdba74" />
-      {/* Body */}
-      <rect x="258" y="162" width="164" height="156" rx="14" fill="url(#erp-metal)" />
-      <rect x="258" y="162" width="164" height="10" rx="5" fill="#ffffff" opacity=".12" />
-      {/* Window with the cutting space */}
-      <rect x="272" y="178" width="102" height="90" rx="8" fill="url(#erp-face)" />
-      <rect x="278" y="184" width="90" height="78" rx="5" fill="#14275f" />
-      <rect x="314" y="184" width="18" height="26" fill="#2f4fa8" />
-      <rect x="319" y="210" width="8" height="22" rx="2" fill="#9db6dc" />
-      <path d="M323 232 L 323 240" stroke="#f97316" strokeWidth="2.4" strokeLinecap="round" />
-      <circle cx="323" cy="242" r="3.4" fill="#fdba74" className="synax-erp-pulse" />
-      <rect x="298" y="244" width="50" height="10" rx="2" fill="url(#erp-face)" />
-      <rect x="284" y="254" width="78" height="8" rx="2" fill="#2f4fa8" />
-      <path d="M283 190 L 296 190 M 283 190 L 283 203" stroke="#7dd3fc" strokeWidth="1.2" fill="none" opacity=".6" />
-      {/* Control panel with the live count */}
-      <rect x="382" y="178" width="30" height="90" rx="6" fill="#14275f" />
-      <rect x="386" y="183" width="22" height="26" rx="3" fill="#0b1b45" />
-      <text x="397" y="201" textAnchor="middle" fontFamily="ui-monospace,Menlo,monospace" fontSize="13" fontWeight="700" fill="#7dd3fc">
-        {count}
+      <defs>
+        <linearGradient id="vmc-enamel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset=".6" stopColor="#e2e8f0" />
+          <stop offset="1" stopColor="#b6c2d4" />
+        </linearGradient>
+        <linearGradient id="vmc-inside" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#47597c" />
+          <stop offset=".45" stopColor="#1c2942" />
+          <stop offset="1" stopColor="#0b1220" />
+        </linearGradient>
+        <linearGradient id="vmc-steel" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#64748b" />
+          <stop offset=".35" stopColor="#f1f5f9" />
+          <stop offset=".65" stopColor="#94a3b8" />
+          <stop offset="1" stopColor="#475569" />
+        </linearGradient>
+        <radialGradient id="vmc-spark">
+          <stop offset="0" stopColor="#fffbeb" />
+          <stop offset=".35" stopColor="#fbbf24" />
+          <stop offset="1" stopColor="#f97316" stopOpacity="0" />
+        </radialGradient>
+        <clipPath id="vmc-window">
+          <rect x="244" y="182" width="138" height="96" rx="6" />
+        </clipPath>
+      </defs>
+      <ellipse cx={CX} cy="328" rx="126" ry="10" fill="#0f172a" opacity=".18" />
+
+      {/* Cabinet with its side and roof, so it has depth */}
+      <path d="M426 160 L444 150 V308 L426 320 Z" fill="#8c9bb3" />
+      <path d="M234 160 L252 150 H444 L426 160 Z" fill="#cbd5e1" />
+      <rect x="232" y="158" width="196" height="162" rx="8" fill="url(#vmc-enamel)" stroke="#94a3b8" />
+      <rect x="232" y="158" width="196" height="18" rx="8" fill="url(#erp-metal)" />
+      <rect x="232" y="168" width="196" height="8" fill="url(#erp-metal)" />
+      <text x="246" y="171" fontSize="9" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#ffffff" letterSpacing="1">
+        VMC 850
       </text>
-      <circle cx="391" cy="222" r="3.4" fill="#f97316" />
-      <circle cx="403" cy="222" r="3.4" fill="#e8f3fc" />
-      <circle cx="391" cy="236" r="3.4" fill="#e8f3fc" />
-      <circle cx="403" cy="236" r="3.4" fill="#e8f3fc" />
-      <rect x="386" y="250" width="22" height="8" rx="4" fill="#1e3a8a" />
-      {/* Lower doors and feet */}
-      <rect x="272" y="278" width="140" height="30" rx="6" fill="#14275f" opacity=".55" />
-      <path d="M338 284 V 302" stroke="#9db6dc" strokeWidth="2" strokeLinecap="round" />
-      <path d="M282 288 H 322 M 282 294 H 322 M 358 288 H 402 M 358 294 H 402" stroke="#9db6dc" strokeOpacity=".5" strokeWidth="1" />
-      <rect x="270" y="316" width="22" height="6" rx="2" fill="#14275f" />
-      <rect x="388" y="316" width="22" height="6" rx="2" fill="#14275f" />
+      <rect x="352" y="165" width="66" height="3" rx="1.5" fill="#f97316" />
+
+      {/* Stack light: green on */}
+      <rect x="410" y="148" width="3" height="8" fill="#334155" />
+      <rect x="405" y="127" width="13" height="7" rx="2" fill="#7f1d1d" />
+      <rect x="405" y="134" width="13" height="7" fill="#92650f" />
+      <rect x="405" y="141" width="13" height="7" rx="2" fill="#22c55e" />
+      <circle cx="411.5" cy="144.5" r="10" fill="#4ade80" opacity=".3" className="synax-erp-pulse" />
+
+      {/* Inside the door window */}
+      <rect x="244" y="182" width="138" height="96" rx="6" fill="url(#vmc-inside)" />
+      <g clipPath="url(#vmc-window)">
+        <path d="M250 200 H376 M250 208 H376 M250 216 H376" stroke="#ffffff" strokeOpacity=".07" strokeWidth="3" />
+        {/* Table with T-slots, vise and the part */}
+        <rect x="252" y="256" width="122" height="12" rx="2" fill="url(#vmc-steel)" />
+        <path d="M254 260 H372 M254 264 H372" stroke="#334155" strokeWidth="1" />
+        <rect x="262" y="268" width="102" height="10" fill="#334155" />
+        <rect x="278" y="243" width="14" height="14" rx="1.5" fill="#334155" />
+        <rect x="340" y="243" width="14" height="14" rx="1.5" fill="#334155" />
+        <rect x="292" y="240" width="48" height="16" rx="1.5" fill="url(#vmc-steel)" />
+        <path className="synax-vmc-cut" d="M296 242 H336" stroke="#f97316" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="40" fill="none" />
+
+        {/* The spindle head moves along the cut, with its coolant and chips */}
+        <g className="synax-vmc-head">
+          <rect x="300" y="178" width="32" height="30" rx="3" fill="url(#vmc-steel)" />
+          <rect x="304" y="186" width="24" height="3" fill="#1e3a8a" />
+          <rect x="306" y="208" width="20" height="9" rx="2" fill="#64748b" />
+          <path d="M309 217 H323 L320 227 H312 Z" fill="url(#vmc-steel)" />
+          <rect x="313" y="227" width="6" height="14" fill="#e2e8f0" />
+          <path className="synax-vmc-spin" d="M313 229 L319 232 M313 233 L319 236 M313 237 L319 240" stroke="#475569" strokeWidth="1.3" strokeDasharray="3 2" />
+          <path className="synax-vmc-coolant" d="M296 214 L312 238 M336 214 L320 238" stroke="#7dd3fc" strokeWidth="2.2" strokeLinecap="round" strokeDasharray="4 4" fill="none" />
+          <circle className="synax-lathe-hot" cx="316" cy="241" r="9" fill="url(#vmc-spark)" />
+          {[
+            { dx: 24, dy: 22, d: "0s" },
+            { dx: -22, dy: 26, d: "-.3s" },
+            { dx: 34, dy: 12, d: "-.55s" },
+            { dx: -30, dy: 14, d: "-.75s" },
+          ].map((c) => (
+            <rect key={c.d} className="synax-lathe-chip" x="314" y="239" width="5" height="2" rx="1" fill="#fde68a" style={{ "--dx": c.dx, "--dy": c.dy, animationDelay: c.d } as React.CSSProperties} />
+          ))}
+        </g>
+      </g>
+      {/* Door glass, frame and handle */}
+      <path d="M252 184 H286 L246 252 V194 Z" fill="#ffffff" opacity=".09" />
+      <path d="M296 184 H308 L262 262 H250 Z" fill="#ffffff" opacity=".05" />
+      <rect x="244" y="182" width="138" height="96" rx="6" fill="none" stroke="#64748b" strokeWidth="3" />
+      <rect x="374" y="212" width="4" height="34" rx="2" fill="#e2e8f0" />
+
+      {/* Lower cabinet: chip tray, vents and feet */}
+      <rect x="244" y="286" width="138" height="26" rx="4" fill="#dbe3ee" stroke="#94a3b8" />
+      <rect x="252" y="292" width="62" height="14" rx="3" fill="#1e293b" />
+      <path d="M256 304 l5 -5 l4 4 l6 -6 l5 6 l7 -4 l5 5 l8 -7 l5 6 l5 -3 l4 4 Z" fill="#cbd5e1" />
+      <path d="M326 293 H372 M326 298 H372 M326 303 H372" stroke="#94a3b8" strokeWidth="1.6" />
+      <rect x="240" y="320" width="24" height="7" rx="2" fill="#1e293b" />
+      <rect x="396" y="320" width="24" height="7" rx="2" fill="#1e293b" />
+
+      {/* Control pendant with the live read-out */}
+      <rect x="388" y="182" width="58" height="102" rx="7" fill="#1e293b" stroke="#475569" />
+      <rect x="393" y="187" width="48" height="44" rx="3" fill="#06121f" />
+      <g fontFamily="ui-monospace,Menlo,monospace" fontWeight="700">
+        <text x="397" y="198" fontSize="8" fill="#7dd3fc">
+          X {(118.2 + count * 0.85).toFixed(2)}
+        </text>
+        <text x="397" y="208" fontSize="8" fill="#7dd3fc">
+          S 8000
+        </text>
+        <text x="397" y="224" fontSize="12" fill="#4ade80">
+          {count}/50
+        </text>
+      </g>
+      <rect x="393" y="234" width="48" height="3" rx="1.5" fill="#334155" />
+      <rect x="393" y="234" width={(48 * count) / 50} height="3" rx="1.5" fill="#4ade80" />
+      {[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => <rect key={r * 4 + c} x={394 + c * 12} y={242 + r * 8} width="9" height="5" rx="1.2" fill="#94a3b8" />))}
+      <circle cx="401" cy="273" r="6" fill="#dc2626" stroke="#facc15" strokeWidth="2.5" />
+      <circle cx="430" cy="273" r="5" fill="#22c55e" />
 
       <g fontFamily="system-ui,-apple-system,Segoe UI,sans-serif">
         <HeroCard x={24} y={24} tag={t("po.tag")} tagW={70} title={t("po.title")} sub={t("po.sub")} delay="0s" />

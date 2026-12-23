@@ -183,9 +183,9 @@
   },
   "Home": {
     "ai": {
-      "tag": "Synax AI — Always On",
-      "title": "Your Enterprise, Answered <em>Instantly</em>",
-      "lead": "Synax AI is a built-in intelligent assistant that understands your entire enterprise — orders, HRMS records, live transactions, inventory, compliance status, and more. Just ask.",
+      "tag": "Synax AI",
+      "title": "Ask your business a question. <em>Get an answer.</em>",
+      "lead": "Ask about orders, attendance, production or compliance in plain language. Synax AI answers from your own records, and it only proposes: you approve.",
       "cards": {
         "live": {
           "title": "Live Transaction Queries",
@@ -205,7 +205,7 @@
         }
       },
       "connected": "Connected to your enterprise data",
-      "user1": "What are the current open transactions today?",
+      "user1": "What is still open today?",
       "reply1": "Here's a live summary of today's open transactions:",
       "tiles": {
         "poLabel": "Purchase Orders",
@@ -222,16 +222,17 @@
       "inputPlaceholder": "Ask anything about your enterprise data...",
       "send": "Send message",
       "note": "Synax AI is powered by Google Gemini. It is off until your administrator turns it on, it only proposes, and a person approves every action.",
-      "explore": "See how Synax AI works"
+      "explore": "See how Synax AI works",
+      "illustration": "Illustration"
     },
     "clients": {
-      "tag": "Running on Synax",
-      "title": "Senwell Group & Ecosystem Companies",
-      "lead": "Companies across the Senwell ecosystem run their operations on Synax."
+      "tag": "Who uses Synax",
+      "title": "Our trusted clients",
+      "lead": "Senwell Group and ecosystem companies run their operations on Synax."
     },
     "security": {
-      "tag": "Security & control",
-      "title": "Audit-ready by design, not by report.",
+      "tag": "Security",
+      "title": "Your data stays yours, and every change is recorded",
       "lead": "Each company runs in its own workspace, and every material change leaves a record.",
       "more": "Read more about security & trust"
     },
@@ -241,14 +242,58 @@
       "body": "Synax was not engineered in a generic software incubator. It was born out of <b>Senwell Group’s</b> multi-decade heritage in precision aerospace manufacturing, global industrial export (Senwell Exports, Stacwell Rubber, Stacem France & Morocco), and high-volume engineering operations."
     },
     "cta": {
-      "tag": "Senwell Group Enterprise Software",
-      "title": "See Synax on your own process.",
+      "tag": "Talk to us",
+      "title": "See it working on your own business",
       "lead": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
+    },
+    "faq": {
+      "tag": "Before you book",
+      "title": "Questions before you decide",
+      "lead": "Short answers, before you spend time on a demo.",
+      "q1": "Is Synax right for a small business?",
+      "a1": "Yes. You can start with one product, or a few modules of it, and add the rest when you are ready.",
+      "q2": "How long does it take to get started?",
+      "a2": "It depends on your organization's size, the modules you start with and how ready your records are. You go live module by module, on a plan agreed with you.",
+      "q3": "Does it work with Tally and GST?",
+      "a3": "Yes. Your books stay in Tally and the Tally bridge sends the vouchers across. With your GST suvidha provider (ClearTax or Masters India) connected, the IRN is generated when an invoice is approved.",
+      "q4": "Where is our data stored, and who can see it?",
+      "a4": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
+      "q5": "Who helps us if something goes wrong?",
+      "a5": "Support is available through the in-app help desk and by email."
+    },
+    "integrations": {
+      "tag": "Works with what you use",
+      "title": "Keep your tools. Synax connects to them.",
+      "lead": "Each connection is switched on only if you use it.",
+      "tally": {
+        "name": "Tally",
+        "note": "Vouchers go across; your books stay in Tally"
+      },
+      "gst": {
+        "name": "GST e-invoice",
+        "note": "IRN and e-way bill through ClearTax or Masters India"
+      },
+      "machines": {
+        "name": "CNC machines",
+        "note": "Counts and alarms by OEM connection or open FOCAS"
+      },
+      "biometric": {
+        "name": "Biometric devices",
+        "note": "Attendance syncs from the devices"
+      },
+      "m365": {
+        "name": "Microsoft 365",
+        "note": "Connect it if your company uses it"
+      },
+      "ai": {
+        "name": "Google Gemini",
+        "note": "Powers Synax AI, which only proposes"
+      }
     }
   },
   "Carousel": {
-    "tag": "Market-Ready Platforms",
-    "title": "Three connected products, with AI built in",
+    "tag": "Our products",
+    "title": "Start with the one that hurts most",
     "lead": "Manufacturing ERP for precision components and rubber manufacturing, plus HRMS and Staffing & Resource Management. AI powered by Google Gemini runs inside all three.",
     "jumpAria": "Jump to a product",
     "position": "{current} of {total}",
@@ -263,24 +308,28 @@
       "precision": {
         "short": "Manufacturing ERP",
         "tag": "Core ERP",
-        "tagline": "Customer material, route cards, and machine-to-invoice control.",
-        "statLabel": "Production Flow",
-        "statValue": "Machine to Invoice",
-        "b1": "POs, challans & material ID ranges",
-        "b2": "Material balances, use, returns & scrap",
-        "b3": "Machine counts & downtime on route cards",
-        "b4": "Inspection, COC, dispatch & Tally"
+        "tagline": "Know where every job and every gram of material stands.",
+        "statLabel": "Covers",
+        "statValue": "Order to GST invoice",
+        "b1": "Customer orders, challans and material IDs",
+        "b2": "Every customer's material balance, returns and scrap",
+        "b3": "Live machine counts and downtime on each job",
+        "b4": "Quality certificate and dispatch without retyping",
+        "hook": "Where is your customer's material right now?",
+        "b5": "Rubber compound formulas, mixing and curing records"
       },
       "hrms": {
         "short": "HRMS",
         "tag": "Standalone or Integrated Solution",
-        "tagline": "Employee operations and workforce administration.",
-        "statLabel": "Payroll Flow",
-        "statValue": "Checked to Posted",
-        "b1": "Employee lifecycle, recruitment, and offboarding",
-        "b2": "Attendance, leave, payroll, and compliance",
-        "b3": "Daily Work Management (DWM)",
-        "b4": "Performance management"
+        "tagline": "Every employee's record, attendance and pay in one place.",
+        "statLabel": "Covers",
+        "statValue": "Hiring to exit",
+        "b1": "Hiring, joining and exit on one record",
+        "b2": "Attendance and leave that feed payroll",
+        "b3": "Daily work targets and follow-up (DWM)",
+        "b4": "Performance reviews that are not forgotten",
+        "hook": "Is this month's payroll right?",
+        "b5": "Biometric attendance and approved overtime"
       },
       "shopfloor": {
         "short": "Shop floor",
@@ -307,13 +356,15 @@
       "staffing": {
         "short": "Staffing",
         "tag": "Product Solution",
-        "tagline": "Source, deploy, and manage customer staffing requirements.",
-        "statLabel": "Product Focus",
-        "statValue": "Talent Deployment",
-        "b1": "Customer requirements and candidate management",
-        "b2": "Interviews, offers, and onboarding",
-        "b3": "Deployments and resource performance",
-        "b4": "Replacements and approvals"
+        "tagline": "Fill the client's need, then bill every approved hour.",
+        "statLabel": "Covers",
+        "statValue": "Requirement to billing",
+        "b1": "Each client requirement with its candidates",
+        "b2": "Interviews, offers and joining in one flow",
+        "b3": "See who is deployed where, and how they are doing",
+        "b4": "Replacements with approval and full history",
+        "hook": "Who is on site today, and have you billed them?",
+        "b5": "Timesheets that become invoices and payments"
       },
       "ai": {
         "short": "AI and BI",
@@ -379,9 +430,9 @@
     }
   },
   "Usp": {
-    "tag": "What sets Synax apart (USP)",
-    "title": "Built in, not bolted on: <b>manufacturing</b>, <b>people</b> and <b>staffing</b> in one workspace",
-    "lead": "Synax is three products on one record: Manufacturing ERP, HRMS and Staffing & Resource Management. Each does the job a generic tool leaves out, and AI works inside all three.",
+    "tag": "Why businesses choose Synax",
+    "title": "Your <b>manufacturing</b>, <b>people</b> and <b>staffing</b>, finally in one place",
+    "lead": "Three products that share one record: Manufacturing ERP, HRMS and Staffing & Resource Management, with AI working inside all three.",
     "highlightsAria": "Highlights",
     "highlights": {
       "agents": "Agents only propose",
@@ -433,7 +484,7 @@
       "cta": "Explore HRMS",
       "visualUrl": "synax.senwellgroup.com/hrms",
       "month": "A month of attendance",
-      "sample": "Sample data",
+      "sample": "Illustration",
       "legend": {
         "p": "Present",
         "l": "Leave",
@@ -447,7 +498,7 @@
           "note": "Attendance from the devices"
         },
         "s2": {
-          "title": "Overtime approved",
+          "title": "Leave and overtime approved",
           "note": "By the right approver"
         },
         "s3": {
@@ -473,7 +524,7 @@
       "cta": "Explore Staffing & Resource Management",
       "visualUrl": "synax.senwellgroup.com/staffing",
       "requirement": "Requirement",
-      "sample": "Sample data",
+      "sample": "Illustration",
       "sampleTitle": "2 CNC programmers, Pune",
       "stepsAria": "The hiring pipeline",
       "steps": {
@@ -495,7 +546,7 @@
         },
         "s5": {
           "title": "Deployment",
-          "status": "1 deployed"
+          "status": "1 of 2 deployed"
         },
         "s6": {
           "title": "Timesheets and billing",
@@ -503,7 +554,7 @@
         }
       },
       "float": "Replacement keeps the history",
-      "floatNote": "Not starting again"
+      "floatNote": "No need to start again"
     },
     "aiBand": {
       "tag": "AI inside all three",
@@ -526,7 +577,8 @@
           "q": "Which requirements have no candidate yet?"
         }
       }
-    }
+    },
+    "aiTag": "AI powered"
   },
   "Benchmark": {
     "cpu": {
@@ -561,9 +613,9 @@
     }
   },
   "Comparison": {
-    "tag": "Market Benchmark",
-    "title": "How Synax Compares with the Usual Alternatives",
-    "lead": "Modern, purpose-built manufacturing software from Senwell Group. See how it compares with legacy monoliths and disjointed point solutions.",
+    "tag": "How we compare",
+    "title": "Still juggling software and spreadsheets?",
+    "lead": "The same daily jobs, the way many businesses do them now and the way they work in Synax.",
     "timelineTitle": "Implementation Timeline",
     "timelineNote": "Illustrative scale, based on typical deployments",
     "timeline": {
@@ -584,7 +636,47 @@
     "ctaTitle": "Built and supported by Senwell Group",
     "ctaCopy": "More than a software vendor: Synax comes from Senwell Group, which runs industrial operations itself. Its team helps with your technical needs and supports you as you grow, well beyond go-live.",
     "explore": "Explore the products",
-    "footnote": "Comparison reflects typical deployments and Synax's own assessment; results vary with scope and data readiness."
+    "footnote": "Comparison reflects typical deployments and Synax's own assessment; results vary with scope and data readiness.",
+    "today": "Today, with spreadsheets",
+    "withSynax": "With Synax",
+    "rows": {
+      "r1": {
+        "area": "Production count",
+        "today": "Someone walks the floor and writes it down",
+        "synax": "Connected machines report their counts, and the operator confirms them"
+      },
+      "r2": {
+        "area": "Customer material",
+        "today": "Challans and balances are matched by hand",
+        "synax": "Every challan and Material ID stays tied to its customer"
+      },
+      "r3": {
+        "area": "Quality certificates",
+        "today": "Collected from files after the part has shipped",
+        "synax": "Issued from the inspection record in the same flow"
+      },
+      "r4": {
+        "area": "Attendance and payroll",
+        "today": "Sheets are typed again before salaries are run",
+        "synax": "Biometric devices feed attendance, and payroll is approved before it runs"
+      },
+      "r5": {
+        "area": "Tally and GST",
+        "today": "Invoices are keyed in again for accounts",
+        "synax": "The Tally bridge sends vouchers across, with IRN and e-way bill in the flow"
+      },
+      "r6": {
+        "area": "Follow-ups",
+        "today": "Someone has to remember to chase",
+        "synax": "Synax AI proposes the next step, and a person approves it"
+      }
+    },
+    "pickHint": "Tap the jobs that trouble you",
+    "pickPrompt": "Which of these happen in your business? Tap them and see how Synax handles each one.",
+    "picked": "You picked {count} of {total}",
+    "pickCta": "Show me these in a free demo",
+    "clear": "Clear",
+    "demoMessage": "In the demo, please show us: {jobs}"
   },
   "Rollout": {
     "tag": "Rollout blueprint",
@@ -645,7 +737,7 @@
   "SolutionGroups": {
     "industry": {
       "label": "Industries we serve",
-      "lead": "The markets our customers supply.",
+      "lead": "Markets we build for.",
       "short": "Industry"
     },
     "process": {
@@ -769,9 +861,9 @@
     }
   },
   "Sectors": {
-    "tag": "Sector & Challenge Alignment",
-    "title": "Built for your industry, your process and your people",
-    "lead": "Pick the market you serve, the way you manufacture, or the problem you need solved. Each shows the challenge, how Synax handles it, and the products involved.",
+    "tag": "Industries and business needs",
+    "title": "Made for the way your business works",
+    "lead": "Choose your industry or your problem, and see how Synax handles it and which products you need.",
     "viewBy": "View services by",
     "poweredBy": "Powered by <b>{name}</b>",
     "challengeTitle": "The Business Challenge",
@@ -1122,7 +1214,7 @@
           "title": "Genealogy",
           "status": "Traced"
         },
-        "sample": "Sample data"
+        "sample": "Illustration"
       }
     },
     "oil-gas-energy": {
@@ -1248,7 +1340,7 @@
           "title": "E-way bill",
           "status": "Generated"
         },
-        "sample": "Sample data"
+        "sample": "Illustration"
       },
       "hero": {
         "lead": "Customer material, machine counts and the GST invoice, in one record from PO to dispatch.",
@@ -1379,51 +1471,51 @@
     "plant-workforce-hcm": {
       "name": "Plant Workforce & HR",
       "menu": "Attendance, payroll & shift break passes",
-      "tag": "Workforce & HCM",
+      "tag": "Plant Workforce & HR",
       "titleHead": "HRMS for ",
-      "titleTail": "plant workforces",
-      "lead": "Employee records, attendance and leave, overtime approval, payroll with approvals and department KPIs, in the same workspace as operations.",
-      "whoFor": "High-intensity industrial plants, multi-facility manufacturers and shift-based engineering teams.",
+      "titleTail": "factories that run in shifts",
+      "lead": "Know who is on the floor, approve the extra hours and run payroll with approvals, from one record for every worker.",
+      "whoFor": "Factories and engineering teams of any size, with workers on shifts.",
       "seoTitle": "HRMS for Plant Workforces",
       "seoDescription": "Employee records, attendance and leave, biometric device sync, overtime approvals, payroll with approvals and department KPIs for plants and shift-based teams.",
       "ch1": {
-        "title": "Buddy punching",
-        "text": "Attendance that depends on a card or a colleague cannot be trusted at payroll time."
+        "title": "Proxy attendance",
+        "text": "When one worker can mark another present, payroll pays for hours nobody worked."
       },
       "ch2": {
-        "title": "Unaccounted break passes",
-        "text": "Operators away from active machining lines leave machines unattended."
+        "title": "Machines left waiting",
+        "text": "Break passes go untracked, so operators are away while their machines stand unattended."
       },
       "ch3": {
-        "title": "Multi-day manual payroll",
-        "text": "Shift differentials, overtime and deductions are worked out by hand, then checked again."
+        "title": "Payroll takes days",
+        "text": "Shift allowances, overtime and deductions are worked out by hand, then checked all over again."
       },
       "ch4": {
-        "title": "Approvals on paper",
-        "text": "Overtime and attendance exceptions are signed off outside the system."
+        "title": "Approvals lost on paper",
+        "text": "Overtime and attendance corrections are signed on paper, and argued about later."
       },
-      "flowTitle": "From the first day to the payslip",
-      "flowLead": "One record per person, with attendance and approvals feeding payroll.",
+      "flowTitle": "From joining day to payday",
+      "flowLead": "One record for each worker, so attendance and approvals flow straight into payroll.",
       "flow": {
         "f1": {
-          "title": "Employee record",
-          "copy": "One record per person, from recruitment to offboarding."
+          "title": "Employee records",
+          "copy": "One record for each worker, from recruitment to exit."
         },
         "f2": {
-          "title": "Attendance & leave",
-          "copy": "Attendance comes from biometric devices or the daily log, and leave follows your own policies and holiday calendar."
+          "title": "Attendance and leave",
+          "copy": "Attendance comes from biometric devices or a daily log, and leave follows your own policy and holiday calendar."
         },
         "f3": {
           "title": "Overtime approval",
-          "copy": "Overtime and attendance exceptions are approved in the workflow."
+          "copy": "Overtime and attendance corrections are approved in the system, not on paper."
         },
         "f4": {
-          "title": "Payroll with approvals",
-          "copy": "Payroll is prepared and approved in the same workspace."
+          "title": "Payroll",
+          "copy": "Payroll is prepared and approved in the same place as attendance."
         },
         "f5": {
-          "title": "Department KPIs",
-          "copy": "See how each department is performing."
+          "title": "Department performance",
+          "copy": "See how each department is doing against its KPIs."
         }
       },
       "roster": {
@@ -1524,7 +1616,7 @@
           "title": "Data pack",
           "status": "Ready"
         },
-        "sample": "Sample data"
+        "sample": "Illustration"
       },
       "hero": {
         "lead": "From compound formula and cure recipe to mix-lot trace and GST dispatch, in one record.",
@@ -1627,7 +1719,7 @@
         "title": "Plants and teams",
         "sub": "Start with one product"
       },
-      "sample": "Sample data"
+      "sample": "Illustration"
     },
     "hero": {
       "head": "Three products.",
@@ -1773,7 +1865,7 @@
     "security": {
       "tenant": {
         "title": "Isolated workspaces",
-        "copy": "Every company runs in its own tenant. Data never crosses between them."
+        "copy": "Every company runs in its own separate workspace. Data never crosses between them."
       },
       "server": {
         "title": "Server-checked postings",
@@ -2701,7 +2793,7 @@
       },
       "material": {
         "tag": "Job-work native",
-        "title": "Your customer's material, accounted to the last piece",
+        "title": "Know where every customer's material is",
         "lead": "Customer-supplied material is a first-class record, not a spreadsheet on the side. Every challan, Material ID range and rejection stays tied to the customer who owns it.",
         "step": "Step {n}",
         "l1": {
@@ -2739,7 +2831,7 @@
       },
       "accounts": {
         "tag": "Accounts and GST",
-        "title": "GST invoices with IRN. Books stay in Tally.",
+        "title": "Your accountant keeps Tally. GST invoices come from Synax.",
         "lead": "Run purchase, stores, production and dispatch in Synax. GST invoices, IRN and e-way bills come from the same flow, and vouchers go to Tally, so your accountant changes nothing.",
         "inSynax": {
           "title": "In Synax",
@@ -2782,13 +2874,13 @@
       },
       "shop": {
         "tag": "Shop floor and machines",
-        "title": "The machine reports the count",
+        "title": "Stop walking the floor to ask how many are done",
         "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
         "connectTag": "Connect your machines"
       },
       "modules": {
         "tag": "What is inside",
-        "title": "Every step from quotation to dispatch, as modules",
+        "title": "Quotation to dispatch, without typing anything twice",
         "lead": "Switch on the modules you need first and add the rest when you are ready. They all work on one record, so nothing is typed twice.",
         "g1": "Sales",
         "g2": "Procurement and stores",
@@ -2806,14 +2898,14 @@
       },
       "industries": {
         "tag": "Built for your industry",
-        "title": "Made for job-work and precision manufacturing",
+        "title": "Made for factories like yours",
         "lead": "Each industry has its own page, with its challenges, its flow and the modules behind it.",
         "cta": "See the page",
         "fixes": "Fixes: {title}"
       },
       "hero": {
         "alt": "Illustration: a CNC machining centre with its live part count, and cards around it for the customer PO, the live machine count, the material ID, the first article report, the certificate of conformance and the GST invoice (sample data)",
-        "sample": "Sample data",
+        "sample": "Illustration",
         "po": {
           "tag": "CUSTOMER PO",
           "title": "PO-4471 · Rev B",
@@ -2855,16 +2947,16 @@
       },
       "problems": {
         "tag": "What goes wrong today",
-        "title": "Records made after the fact",
-        "lead": "The problems we hear most from machine shops and rubber moulders."
+        "title": "The audit is on Monday. Where is the file?",
+        "lead": "If any of these sound like your week, you're not alone."
       },
       "demoCall": {
-        "title": "See these modules on your own process",
+        "title": "Bring us your hardest job. We'll trace it with you.",
         "text": "A short walkthrough with a Senwell Group systems engineer."
       }
     },
     "hrms": {
-      "eyebrow": "Employee lifecycle, attendance & payroll",
+      "eyebrow": "For the people who keep your business running",
       "subtitle": "Employee operations and workforce administration",
       "lead": "Run employee records, attendance, leave, overtime approval and payroll with approvals in the same workspace as operations. Attendance can come straight from biometric devices.",
       "imgAlt": "A team seated around a long meeting-room table with laptops",
@@ -2894,38 +2986,38 @@
       },
       "lifecycle": {
         "tag": "Employee lifecycle",
-        "title": "One record per person, from hire to exit",
-        "lead": "Every stage reads from the same employee record, so nothing is typed twice.",
+        "title": "From the first interview to the last goodbye",
+        "lead": "Your people shouldn't have to tell you the same thing twice. Every stage reads from one record.",
         "stage": "Stage {n}",
         "s1": {
-          "title": "Hire",
-          "copy": "Interviews, the talent pool and employee referrals in one place, with each referral tracked from applied to joined."
+          "title": "Recruitment",
+          "copy": "Manage interviews, your talent pool and employee referrals in one place, and track each referral from application to joining."
         },
         "s2": {
-          "title": "Record",
-          "copy": "One employee list with department, designation, joining date, experience and CTC, live and bench counts, and export to Excel."
+          "title": "Employee records",
+          "copy": "Keep each employee's department, designation, joining date, experience and CTC in one list, and export it to Excel."
         },
         "s3": {
-          "title": "Attend",
-          "copy": "A daily attendance log flags missing punches, late in and early out. Leave follows your own policies and holiday calendar, and break passes are capped for the floor."
+          "title": "Attendance and leave",
+          "copy": "See missing punches, late arrivals and early exits every day. Leave follows your own policy and holiday calendar."
         },
         "s4": {
-          "title": "Approve",
-          "copy": "Overtime is requested and approved, with who approved it and when, and shown against productivity before it reaches payroll."
+          "title": "Overtime approval",
+          "copy": "Employees request overtime and an approver signs it off before it reaches payroll, with a record of who approved it and when."
         },
         "s5": {
-          "title": "Pay",
-          "copy": "Payroll runs from CTC templates with approvals. It opens only with a verification code and locks again after 15 minutes of inactivity."
+          "title": "Payroll",
+          "copy": "Run payroll from salary (CTC) templates with approvals. Payroll access needs a verification code and locks after 15 minutes without activity."
         },
         "s6": {
-          "title": "Grow and exit",
-          "copy": "Review cycles with a score and variable pay, department KPIs, and offboarding with HR, IT, Admin and Finance clearance, full and final settlement and an exit interview. A compliance dashboard shows what is still pending."
+          "title": "Performance and exit",
+          "copy": "Run performance reviews and track department KPIs. When someone leaves, manage clearances, final settlement and the exit interview."
         }
       },
       "month": {
         "tag": "Every month",
-        "title": "What a payroll month looks like in Synax",
-        "lead": "Attendance, leave and overtime are approved first, so payroll starts from checked data.",
+        "title": "Payroll day, without the guesswork",
+        "lead": "Attendance, leave and overtime are approved first, so nobody has to argue about their salary from memory.",
         "step": "Step {n}",
         "m1": "Attendance logged, biometric or manual",
         "m2": "Leave approved",
@@ -2935,12 +3027,12 @@
       },
       "plantOffice": {
         "tag": "Standalone or integrated",
-        "title": "Use it alone, or alongside operations",
-        "lead": "HRMS runs on its own, or in the same workspace as Manufacturing ERP and Work & Delivery, so people data meets production and projects.",
-        "plantTitle": "On the shop floor",
+        "title": "Shop floor or office, everyone counted fairly",
+        "lead": "HRMS runs on its own, or in the same workspace as Manufacturing ERP and Staffing, so people data meets production and hiring.",
+        "plantTitle": "For the people on the floor",
         "plantCopy": "Biometric attendance, missing-punch and late-in flags, overtime approval and break passes with a limit for the floor.",
         "plantLink": "See the <link>Plant Workforce page</link>",
-        "officeTitle": "In the office",
+        "officeTitle": "For the people at their desks",
         "officeCopy": "The daily work board, performance review cycles and department KPIs for office teams.",
         "officeNote": "Leave policies, the holiday calendar and payroll for both"
       },
@@ -2954,11 +3046,13 @@
         "q1": "Does attendance connect to biometric devices?",
         "a1": "Yes. Biometric attendance can be switched on for your organisation; without it, attendance is entered in the daily attendance log. Overtime is then approved in Synax.",
         "q2": "Is payroll approved before it is processed?",
-        "a2": "Yes. Payroll runs with approvals, and payroll access needs a verification code and locks again after 15 minutes of inactivity."
+        "a2": "Yes. Payroll runs with approvals, and payroll access needs a verification code and locks again after 15 minutes of inactivity.",
+        "q3": "How long does it take to get started?",
+        "a3": "It depends on your organization's size, the modules you start with and how ready your employee records are. You go live module by module, on a plan agreed with you."
       },
       "hero": {
-        "alt": "Illustration: an employee ID badge with a biometric ring, and cards around it for biometric sync, a month of attendance, payroll approval, overtime, leave and the audit trail (sample data)",
-        "sample": "Sample data",
+        "alt": "Illustration: a biometric attendance terminal showing a punch-in, with a fingerprint reader and an ID card, and cards around it for biometric sync, a month of attendance, payroll approval, overtime, leave and the audit trail (sample data)",
+        "sample": "Illustration",
         "badge": "EMPLOYEE RECORD",
         "biometric": {
           "tag": "BIOMETRIC",
@@ -2989,11 +3083,15 @@
           "sub": "On every posting"
         },
         "titleHead": "HRMS",
-        "titleTail": "From the first day to the payslip",
-        "lead": "Employee records, attendance, leave, overtime approval and payroll, in the same workspace as operations.",
-        "p1": "One record per person, from hiring to offboarding",
-        "p2": "Attendance from biometric devices, with leave and overtime approvals",
-        "p3": "Payroll prepared and approved in the same workspace"
+        "titleTail": "Payday without the panic",
+        "lead": "Know who came in, who is on leave and whose overtime is approved, before you run payroll.",
+        "p1": "Every employee's story in one place, from joining to leaving",
+        "p2": "No more chasing attendance sheets: biometric devices feed them in",
+        "p3": "Payroll is checked and approved before anyone is paid",
+        "terminal": {
+          "punch": "PUNCH IN",
+          "present": "PRESENT"
+        }
       }
     },
     "staffing": {
@@ -3087,8 +3185,8 @@
         "a2": "Yes. Work logs and timesheets sit alongside invoices and payments in Staffing & Resource Management."
       },
       "hero": {
-        "alt": "Illustration: a candidate in a ring of the six hiring stages, and cards around it for the client requirement, matched candidates, interviews, the offer, deployment and timesheets (sample data)",
-        "sample": "Sample data",
+        "alt": "Illustration: a laptop running a candidate's video interview with the hiring stage moving on underneath, and cards around it for the client requirement, matched candidates, interviews, the offer, deployment and timesheets (sample data)",
+        "sample": "Illustration",
         "requirement": {
           "tag": "REQUIREMENT",
           "title": "2 CNC programmers",
@@ -3124,7 +3222,8 @@
         "p1": "Requirements, SOWs, candidates and interviews in one place",
         "p2": "Offers, onboarding and deployments, with approvals along the way",
         "p3": "Work logs, timesheets, invoices and payments follow the deployment",
-        "note": "AI is built in. It only proposes, and a person approves every action."
+        "note": "AI is built in. It only proposes, and a person approves every action.",
+        "call": "INTERVIEW"
       }
     },
     "it": {

@@ -6,6 +6,8 @@ import { Link } from "@/i18n/navigation";
 import type { LucideIcon } from "lucide-react";
 import { Building2, Check, ChevronLeft, ChevronRight, Factory, Users } from "lucide-react";
 import { SectionTag } from "./section-tag";
+import { industryHref } from "../_data/industries";
+import { useDemo } from "./demo-provider";
 import { ERP_SUPPORTS, hrefFor, type ProductKey } from "../_data/products";
 
 /**
@@ -19,28 +21,10 @@ import { ERP_SUPPORTS, hrefFor, type ProductKey } from "../_data/products";
 
 type Tone = "emerald" | "navy" | "orange";
 
-const TONES: Record<Tone, { bar: string; tile: string; chipTile: string; tag: string; check: string }> = {
-  emerald: {
-    bar: "border-t-emerald-600",
-    tile: "bg-emerald-50 border-emerald-200 text-emerald-600",
-    chipTile: "bg-emerald-50 text-emerald-600",
-    tag: "bg-emerald-50 text-emerald-700",
-    check: "text-emerald-600",
-  },
-  navy: {
-    bar: "border-t-blue-900",
-    tile: "bg-slate-100 border-slate-300 text-brand",
-    chipTile: "bg-slate-100 text-brand",
-    tag: "bg-slate-100 text-brand",
-    check: "text-brand",
-  },
-  orange: {
-    bar: "border-t-orange-600",
-    tile: "bg-orange-50 border-orange-200 text-accent-strong",
-    chipTile: "bg-orange-50 text-accent-strong",
-    tag: "bg-orange-50 text-accent-strong",
-    check: "text-accent",
-  },
+const TONES: Record<Tone, { bar: string; chipTile: string }> = {
+  emerald: { bar: "border-t-emerald-600", chipTile: "bg-emerald-50 text-emerald-600" },
+  navy: { bar: "border-t-blue-900", chipTile: "bg-slate-100 text-brand" },
+  orange: { bar: "border-t-orange-600", chipTile: "bg-orange-50 text-accent-strong" },
 };
 
 interface Product {
@@ -59,12 +43,21 @@ const PRODUCTS: Product[] = [
   { Icon: Users, tone: "orange", key: "staffing", demoName: "Staffing & Resource Management" },
 ];
 
-const BULLETS = ["b1", "b2", "b3", "b4"] as const;
+const BULLETS = ["b1", "b2", "b3", "b4", "b5"] as const;
+
+/** The industry pages each product is used in: the same ones its own page lists. */
+const BUILT_FOR: Record<string, readonly string[]> = {
+  hrms: ["plant-workforce-hcm", "it-services-staffing"],
+  staffing: ["it-services-staffing"],
+};
 
 export function Products() {
   const t = useTranslations("Carousel");
   const tp = useTranslations("Products");
   const tn = useTranslations("Nav");
+  const tb = useTranslations("Buttons");
+  const ti = useTranslations("Industries");
+  const { openDemo } = useDemo();
   const trackRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -123,7 +116,7 @@ export function Products() {
   };
 
   return (
-    <section id="products" aria-labelledby="products-heading" className="mx-auto max-w-7xl scroll-mt-20 px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
+    <section id="products" aria-labelledby="products-heading" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
       {/* Header */}
       <div data-anim-stagger="rise" className="mb-8 space-y-3 text-center">
         <SectionTag>{t("tag")}</SectionTag>
@@ -135,8 +128,8 @@ export function Products() {
         </p>
       </div>
 
-      {/* Quick picks */}
-      <ul data-anim="rise" className="mb-6 flex flex-wrap justify-center gap-2" aria-label={t("jumpAria")}>
+      {/* Quick picks: only where the cards slide (from lg all three are on screen). */}
+      <ul data-anim="rise" className="mb-6 flex flex-wrap justify-center gap-2 lg:hidden" aria-label={t("jumpAria")}>
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
           const active = i === activeIndex;
@@ -210,7 +203,7 @@ export function Products() {
         onScroll={onScroll}
         onKeyDown={onKeyDown}
         data-anim="rise-lg"
-        className="grid auto-cols-[84%] grid-flow-col grid-rows-[minmax(32rem,auto)] snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] lg:snap-none lg:overflow-visible [&::-webkit-scrollbar]:hidden"
+        className="grid auto-cols-[84%] grid-flow-col snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] lg:snap-none lg:overflow-visible [&::-webkit-scrollbar]:hidden"
       >
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
@@ -224,59 +217,65 @@ export function Products() {
               data-product-slide
               aria-roledescription="slide"
               aria-label={t("slide", { current: i + 1, total: PRODUCTS.length, title: tp(`${p.key}.name`) })}
-              className={`flex h-full min-w-0 snap-start flex-col rounded-b-2xl rounded-t-sm border border-t-[3px] border-slate-200 bg-surface p-4 shadow-sm transition-[box-shadow,outline-color] duration-200 outline-2 outline-offset-2 hover:shadow-xl focus-visible:outline-orange-400 ${picked === i ? "outline-orange-400 shadow-lg" : "outline-transparent"} ${tone.bar}`}
+              className={`group flex h-full min-w-0 snap-start flex-col overflow-hidden rounded-3xl border border-slate-200 bg-surface shadow-md transition-[box-shadow,outline-color,transform] duration-300 outline-2 outline-offset-2 hover:-translate-y-1.5 hover:shadow-2xl focus-visible:outline-orange-400 ${picked === i ? "outline-orange-400 shadow-xl" : "outline-transparent"}`}
             >
-              <div className="flex items-center justify-between gap-2">
-                <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
-                  <p.Icon className="size-[22px]" aria-hidden="true" />
-                </span>
-                <span className={`rounded-md px-2 py-0.5 text-right text-[11px] leading-tight font-semibold ${tone.tag}`}>
-                  {t(`items.${p.key}.tag`)}
-                </span>
-              </div>
-
-              <h3 className="mt-3 min-h-[2.75rem] text-lg leading-tight font-extrabold text-slate-900">{tp(`${p.key}.name`)}</h3>
-              <p className="mt-1 min-h-[2rem] line-clamp-2 text-xs font-medium text-slate-500">{t(`items.${p.key}.tagline`)}</p>
-
-              <div className="mt-3 flex items-center justify-between gap-2 rounded-lg bg-slate-50 px-3 py-2 text-xs">
-                <span className="text-slate-500">{t(`items.${p.key}.statLabel`)}</span>
-                <span className="text-right font-semibold text-slate-900">{t(`items.${p.key}.statValue`)}</span>
-              </div>
-
-              <ul className="mt-3 space-y-2 text-xs text-slate-700">
-                {BULLETS.map((bullet) => (
-                  <li key={bullet} className="flex items-start gap-2">
-                    <Check className={`mt-0.5 size-4 shrink-0 ${tone.check}`} aria-hidden="true" />
-                    <span className="line-clamp-2">{t(`items.${p.key}.${bullet}`)}</span>
-                  </li>
-                ))}
-              </ul>
-
-              {p.key === "precision" ? (
-                <div className="mt-3 rounded-lg border border-emerald-100 bg-emerald-50/50 px-3 py-2">
-                  <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">{tn("erpSupports")}</p>
-                  <ul className="mt-1 space-y-1">
-                    {ERP_SUPPORTS.map((s) => (
-                      <li key={s.key}>
-                        <Link href={s.href} className="flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline">
-                          <ChevronRight className="size-3" aria-hidden="true" />
-                          {tn(s.key)}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
+              {/* Head: name, the question the product answers, and where its work ends up. One quiet style for all three; only the thin bar differs. */}
+              <div className={`border-b border-t-4 border-b-slate-200 bg-slate-50 p-4 ${tone.bar}`}>
+                <div className="flex items-center">
+                  <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-surface text-brand">
+                    <p.Icon className="size-[18px]" aria-hidden="true" />
+                  </span>
                 </div>
-              ) : null}
+                <h3 className="mt-2.5 min-h-[2.75rem] text-lg leading-tight font-extrabold text-slate-900">{tp(`${p.key}.name`)}</h3>
+                <p className="mt-1 min-h-[2.5rem] text-[13px] leading-snug font-semibold text-brand">{t(`items.${p.key}.hook`)}</p>
+                <p className="mt-1.5 text-[11px] text-slate-500">
+                  {t(`items.${p.key}.statLabel`)}: <span className="font-bold text-slate-700">{t(`items.${p.key}.statValue`)}</span>
+                </p>
+              </div>
 
-              <div className="mt-auto flex items-center gap-2 border-t border-slate-100 pt-4">
-                <Link
-                  href={hrefFor(p.key)}
-                  aria-label={t("exploreAria", { title: tp(`${p.key}.name`) })}
-                  className="flex flex-1 items-center justify-center gap-1 rounded-lg border-2 border-orange-500 bg-transparent px-3 py-[10px] text-xs font-semibold text-slate-900 transition-colors hover:bg-orange-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                >
-                  <span>{t("explore")}</span>
-                  <ChevronRight className="size-4" aria-hidden="true" />
-                </Link>
+              <div className="flex flex-1 flex-col p-4">
+                <p className="min-h-[2.25rem] text-xs leading-snug font-medium text-slate-600">{t(`items.${p.key}.tagline`)}</p>
+                <ul className="mt-3 space-y-1.5 text-xs font-medium text-slate-800">
+                  {BULLETS.map((bullet) => (
+                    <li key={bullet} className="flex items-start gap-2.5">
+                      <span className={`mt-px flex size-[18px] shrink-0 items-center justify-center rounded-full ${tone.chipTile}`}>
+                        <Check className="size-3" strokeWidth={3} aria-hidden="true" />
+                      </span>
+                      <span>{t(`items.${p.key}.${bullet}`)}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                  <p className="w-full text-[10px] font-bold tracking-wide text-slate-500 uppercase">{tn("erpSupports")}</p>
+                  {(p.key === "precision"
+                    ? ERP_SUPPORTS.map((s) => ({ href: s.href, label: tn(s.key) }))
+                    : BUILT_FOR[p.key].map((id) => ({ href: industryHref(id), label: ti(`${id}.name`) }))
+                  ).map((l) => (
+                    <Link key={l.href} href={l.href} className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-semibold text-slate-700 hover:border-slate-400">
+                      {l.label}
+                      <ChevronRight className="size-3" aria-hidden="true" />
+                    </Link>
+                  ))}
+                </div>
+
+                <div className="mt-auto flex flex-wrap items-center gap-2 pt-4">
+                  <button
+                    type="button"
+                    onClick={() => openDemo(p.demoName)}
+                    className="flex flex-1 cursor-pointer items-center justify-center rounded-lg bg-brand-solid px-3 py-2.5 text-xs font-semibold whitespace-nowrap text-white transition-colors hover:bg-brand-solid-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                  >
+                    {tb("scheduleDemo")}
+                  </button>
+                  <Link
+                    href={hrefFor(p.key)}
+                    aria-label={t("exploreAria", { title: tp(`${p.key}.name`) })}
+                    className="flex items-center justify-center gap-1 rounded-lg border-2 border-orange-500 px-3 py-2 text-xs font-semibold text-slate-900 transition-colors hover:bg-orange-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                  >
+                    <span>{t("explore")}</span>
+                    <ChevronRight className="size-4" aria-hidden="true" />
+                  </Link>
+                </div>
               </div>
             </article>
           );

@@ -23,6 +23,152 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Home on phones: text cut off at the right edge
+
+The Manufacturing ERP text in "Why businesses choose Synax" and the industry details in "Made for the way your business works" were wider than a phone screen and cut off; both columns are now limited to the screen width. `home-usp.tsx`, `home-sectors.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home: row numbers removed from "Why businesses choose Synax"
+
+The 1, 2, 3 circles are gone; the dashed line down the middle stays as the divider. `home-usp.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home product cards: smaller
+
+Narrower row with tighter padding, smaller icon, headings and list text. `home-products.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home product cards: plainer labels and points
+
+The three cards have new one-line summaries and five new points each, written as what the owner gets, and one matching label, "Covers: …", in place of "Production Flow / Payroll Flow / Product Focus". `messages/{en,fr,de}.json` (`Carousel.items`). Rollback: revert the commit.
+
+### Pending (next commit) — Home page: small wording and label fixes
+
+The AI chat is labelled "Illustration" and asks "What is still open today?"; product cards lose their mismatched corner tags, and the three jump buttons show only where the cards slide; industries lead reads "Markets we build for."; the security card says "its own separate workspace" instead of "tenant" (also on the Security page). `home-products.tsx`, `landingpage.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Home Staffing picture: clearer wording
+
+Step 5 reads "1 of 2 deployed", the floating card "No need to start again", and the badge on the Staffing and HRMS pictures is "Illustration" (was "Sample data"). `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — How we compare: visitors tick their own problems
+
+The jobs in "Today, with spreadsheets" can be tapped; the matching Synax row ticks and lights up (on phones the answer also shows under the job), a line counts the picks, and "Show me these in a free demo" opens the demo form with the picked jobs written in the message. Replaces the automatic step animation. `home-comparison.tsx`, `demo-provider.tsx` (`openDemo(product, note)`), `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Home: "AI powered" tag on all three product screens
+
+The Manufacturing ERP and Staffing screens now carry the same tag as HRMS. `home-usp.tsx`, `messages/{en,fr,de}.json` (`Usp.aiTag`). Rollback: revert the commit.
+
+### Pending (next commit) — Home HRMS picture: "AI powered" tag and leave in the steps
+
+The HRMS screen in "Why businesses choose Synax" now carries an "AI powered" tag in its title bar, and step 2 reads "Leave and overtime approved" (was "Overtime approved"). The row numbers 1 to 3 now sit above each row, not on top of the pictures, where they hid step text. `home-usp.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — How we compare: Synax column ticks off like the Staffing steps
+
+In "With Synax" each job has a numbered circle joined by a line; once the list is in view they turn into orange ticks one by one (1.1 s each), hold, and start again, the same rhythm as the step list in "Why businesses choose Synax". With reduced motion all are ticked. `home-comparison.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home page shorter on phones
+
+Below 640px only: the first section keeps the machine screen but drops its floating cards, the HRMS and Staffing pictures and the AI band's three examples; the AI section shows card titles without descriptions; comparison rows are tighter without icons; security cards sit two in a row. Tablet and desktop are unchanged. `home-usp.tsx`, `landingpage.tsx`, `home-comparison.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home hero on phones: headline and demo button first
+
+Below desktop width the headline, lead line and buttons now come before the dashboard picture, and the six cards sit two in a row on narrow phones. Desktop is unchanged. `home-hero.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: AI section before the trusted clients
+
+Order: hero, "Why businesses choose Synax", "How we compare", product cards, AI demo, trusted clients, industries, integrations, security, FAQ, demo call. `landingpage.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: trusted clients after the product cards
+
+Order: hero, "Why businesses choose Synax", "How we compare", product cards, trusted clients, industries, AI demo, integrations, security, FAQ, demo call. `landingpage.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: "Why businesses choose Synax" and "How we compare" straight after the hero
+
+The order now starts hero, the three products ("Why businesses choose Synax"), the spreadsheets comparison, then trusted clients, product cards and the rest as before. `landingpage.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: sections reordered
+
+Order is now: hero, trusted clients, spreadsheets vs Synax, the three products with the AI band, product cards, industries, AI chat demo, integrations, security, FAQ, demo call, so trust and the problem come before the product detail. `landingpage.tsx`; no section changed. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home comparison: rows level across the two panels
+
+From tablet width the two panels share the same row heights (CSS subgrid), so each job sits level on both sides even when one line wraps. `home-comparison.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home comparison: two tall panels with icons
+
+The two columns are now two panels: "Today, with spreadsheets" (muted, dashed border, crosses) and "With Synax" (navy, lifted, orange ticks), each job with its own icon; stacked on phones. Same words. `home-comparison.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home comparison: two columns, spreadsheets against Synax
+
+"How we compare" no longer sets Synax against "legacy ERP suites" and "point tools" (implementation-time bars, five cards, footnote). It is now six daily jobs in two columns, "Today, with spreadsheets" and "With Synax", then the Senwell Group box. `home-comparison.tsx` rewritten; messages `Comparison.today`, `.withSynax`, `.rows`, `.lead` (English; fr/de hold the English, listed in `internationalisation.md`). The old `Comparison.timeline` messages are unused; `_data/benchmark.ts` stays for /why-synax. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home client list: headed "Our trusted clients"
+
+The heading over the four logos is now "Our trusted clients" (was "We run our own businesses on it"); the line under it still says they are Senwell Group and ecosystem companies. Messages `Home.clients` (English; fr/de hold the English). Rollback: revert the commit.
+
+### Pending (next commit) — Home "Who uses Synax": Exxon Info added back
+
+The list shows four again, with Exxon Info (exxoninfo.com) second, as before it was removed; asked for explicitly. `landingpage.tsx`. Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home product cards: calmer colours, five points and industries on every card
+
+The coloured heads are gone: all three cards share a quiet light head with a thin coloured bar. Each card now has five points (new b5 for all three) and a "Built for" row: Precision and Rubber for Manufacturing ERP; Plant Workforce & HR and IT Services for HRMS; IT Services for Staffing (the industry pages the site has for them). `home-products.tsx`, messages `Carousel.items.<product>.b5` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: bolder product cards
+
+The three "Our products" cards have a coloured head (green, navy, orange) with a large faded icon, the product name, one question the product answers ("Where is your customer's material right now?" and so on) and its flow; below, the four points with tick badges, the Precision and Rubber links as pills, and "Schedule a Free Demo" beside "Explore". Cards lift on hover. `home-products.tsx`, messages `Carousel.items.<product>.hook` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: section labels and headings in plainer, warmer words
+
+Jargon headings ("What sets Synax apart (USP)", "Built in, not bolted on", "Market-Ready Platforms", "Sector & Challenge Alignment", "Market Benchmark", "Ecosystem Companies") rewritten in a buyer's words, and the AI section no longer claims to understand "your entire enterprise". Messages `Usp`, `Carousel`, `Sectors`, `Comparison`, `Home.ai`/`.clients`/`.security`/`.cta`/`.faq` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: a "works with" row
+
+After the product tabs, six small cards: Tally, GST e-invoice and e-way bill (ClearTax or Masters India), CNC machines (OEM or open FOCAS), biometric devices, Microsoft 365 and Google Gemini; all already named on the site or in the legal pages. New `home-integrations.tsx`, `landingpage.tsx`, messages `Home.integrations` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Home page: a short FAQ before the demo call
+
+Five questions above the closing band (small business, time to start, Tally and GST, where data is stored, who helps), answered from wording already on the site (FAQ answers, Privacy Policy, Terms). `landingpage.tsx`, messages `Home.faq` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Plant Workforce page: clearer, warmer headings and labels
+
+The page's own words on `/solutions/plant-workforce-hcm` rewritten in plain HR language: label "Plant Workforce & HR", headline "HRMS for factories that run in shifts", lead, "Built for", the four problems, the flow heading "From joining day to payday" and its five step cards. Section headings shared with the other service pages are unchanged. Messages `Industries.plant-workforce-hcm` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS lifecycle cards: standard HR labels and plainer text
+
+The six lifecycle cards on `/products/hrms` are now titled Recruitment, Employee records, Attendance and leave, Overtime approval, Payroll, Performance and exit (they replaced "Welcome them", "Know them" and the like), with shorter, plainer descriptions of the same features; the section label is "Employee lifecycle". Messages `ProductPage.hrms.lifecycle` (English; fr/de hold the English). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS page: headings and labels written for the people it serves; errors fixed
+
+- Eyebrow, hero headline ("Payday without the panic"), promise and three points, lifecycle heading and its six stage names, payroll month, and the floor/office section rewritten in plain, human wording. No new features are claimed.
+- Removed the retired "Work & Delivery" from the text, the parts-and-BOMs onboarding answer (now an HRMS answer) and the second Plant Workforce link in the related cards.
+- `product-pages/hrms.tsx`, messages `ProductPage.hrms` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Hero pictures: a small "Illustration" note instead of the "Sample data" pill
+
+All drawn hero pictures now carry a small grey "Illustration" at the bottom left in place of the white "Sample data" pill (`HeroSample` in `erp-hero-visual.tsx`; the `sample` messages of those pictures). The word is the same in English and French; German is "Illustration" too. Rollback: revert the commit.
+
+### Pending (next commit) — Staffing hero: a live video interview instead of the candidate ring
+
+The centre of the `/products/staffing-resource-management` hero picture is now a laptop running a candidate interview: recording dot and clock, the candidate on camera, interviewer tile, sound bars, an "Offer approved" tag from the offer stage, and a six-step bar that moves through Requirement to Timesheets. Record cards unchanged. `people-hero-visuals.tsx`, messages `ProductPage.staffing.hero.call` and `.alt` (English; fr/de hold the English, listed in `internationalisation.md`). Checked as a still frame only. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS hero: a working attendance terminal instead of the ID badge
+
+The centre of the `/products/hrms` hero picture is now a biometric attendance terminal: punch screen that steps through sample employees and times, "Present" bar, fingerprint reader with a scan line, and an ID card moving in to tap it. The six cards are unchanged. `people-hero-visuals.tsx`, `globals.css` (`synax-hr-*`, off for reduced motion), messages `ProductPage.hrms.hero.terminal` and `.alt` (English; fr/de hold the English, listed in `internationalisation.md`). Checked as a still frame only. Rollback: revert the commit.
+
+### Pending (next commit) — Rubber Manufacturing hero: the press redrawn to match the other two machines
+
+The moulding press on `/products/manufacturing-erp/rubber-manufacturing` now has an enamel head and base, shaded steel ram, columns and platens, a light-curtain guard, a three-lamp stack light, finished seals visible in the mould when it opens, heat rising, and a control panel with 170 °C and a cure timer counting down. Record cards unchanged. `product-pages/rubber-hero-visual.tsx`, `globals.css` (press travels 15px, new `synax-mould-heat`; off for reduced motion). Checked as a still frame only. Rollback: revert the commit.
+
+### Pending (next commit) — Precision Components hero: a lifelike CNC turning centre
+
+The drawn shaft on `/products/manufacturing-erp/precision-components` is now shown inside a CNC turning centre, in the same style as the Manufacturing ERP machine but a different machine: enamel cabinet, door window, chuck and jaws, shaft held by a tailstock, tool travelling with coolant, chips and spark, stack light, control panel with a live read-out, and the "Ø 24 h7 / In tolerance" plate under the window. Record cards unchanged. `product-pages/precision-hero-visual.tsx`; no new messages or CSS. Checked as a still frame only; motion not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP hero: a lifelike, working CNC machine
+
+The drawn machine on `/products/manufacturing-erp` is redrawn as a vertical machining centre: light enamel cabinet with depth, door window with glass reflections, spindle head travelling along the cut with a turning tool, coolant, flying chips and a spark, vise and part on a slotted table, chip tray, three-lamp stack light, and a control pendant whose position, count and progress update. The six record cards are unchanged. `product-pages/erp-hero-visual.tsx`, `globals.css` (`synax-vmc-*`; all motion off for reduced motion). Checked as a rendered still frame only; motion not seen in a browser. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP: headings written from the owner's day
+
+Eight headings and one intro line on `/products/manufacturing-erp` rewritten so a business owner recognises their own week: problems ("The audit is on Monday. Where is the file?"), shop floor, customer material, modules, demo band, Tally & GST and industries. The text under them is unchanged and no new claim is made. Four were then made clearer: "Made for factories like yours", "Your accountant keeps Tally. GST invoices come from Synax.", "Quotation to dispatch, without typing anything twice" and "Know where every customer's material is". Messages `ProductPage.precision.*.title` and `.problems.lead` (English; fr/de now hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.
+
 ### Pending (next commit) — Manufacturing ERP: demo call halfway down, support question in the FAQ
 
 After the module section there is now a short band with "Schedule a Free Demo" (new `manufacturing-erp/demo-call.tsx`). The FAQ gains "Who helps us if something goes wrong?", answered from the Terms (in-app help desk and email). Messages `ProductPage.precision.demoCall` and `.faq.q8` / `.a8` (English; fr/de hold the English, listed in `internationalisation.md`). Not seen in a browser. Rollback: revert the commit.

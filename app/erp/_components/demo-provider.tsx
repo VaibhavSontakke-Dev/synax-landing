@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, CheckCircle2, Play, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -26,7 +26,8 @@ const PRODUCT_OPTIONS = [
 ];
 
 interface DemoApi {
-  openDemo: (product?: string) => void;
+  /** `note` prefills the message field (the visitor can edit it before sending). */
+  openDemo: (product?: string, note?: string) => void;
   openTour: (title?: string) => void;
   /** True while either modal is open (the mobile sticky CTA hides itself then). */
   modalOpen: boolean;
@@ -85,9 +86,15 @@ export function DemoProvider({ children }: { children: React.ReactNode }) {
   const optionLabel = (name: string) =>
     name === DEFAULT_PRODUCT ? t("options.suite") : name === "Aerospace & Defence" ? t("options.aerospace") : name === "Security & Trust Review" ? t("options.securityReview") : name;
 
-  const openDemo = useCallback((product = DEFAULT_PRODUCT) => {
+  /** The last prefilled message, so it is not carried over to a later request unless the visitor changed it. */
+  const noteRef = useRef("");
+
+  const openDemo = useCallback((product = DEFAULT_PRODUCT, note = "") => {
+    const last = noteRef.current;
+    noteRef.current = note;
     setForm((prev) => ({
       ...prev,
+      message: note || (prev.message === last ? "" : prev.message),
       product: PRODUCT_OPTIONS.includes(product) ? product : DEFAULT_PRODUCT,
       consent: false,
     }));

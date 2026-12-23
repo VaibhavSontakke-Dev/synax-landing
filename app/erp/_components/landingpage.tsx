@@ -15,6 +15,7 @@ import {
 import { HomeMotion } from "./home-motion";
 import { Hero } from "./home-hero";
 import { Products } from "./home-products";
+import { HomeIntegrations } from "./home-integrations";
 import { Sectors } from "./home-sectors";
 import { Comparison } from "./home-comparison";
 import { Link } from "@/i18n/navigation";
@@ -25,6 +26,7 @@ import { SectionTag } from "./section-tag";
 import { useDemo } from "./demo-provider";
 import { LIVE_SECURITY } from "../_data/live";
 import { ModuleIcon } from "./icons";
+import { Block, Faq } from "./site-page";
 
 /* =========================================================================
    TYPES
@@ -100,16 +102,14 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
       <Usp />
 
       {/* =========================================================================
+          WHY SYNAX
+         ========================================================================= */}
+      <Comparison onSeeProducts={() => document.getElementById("products")?.scrollIntoView({ behavior: "smooth" })} />
+
+      {/* =========================================================================
          Product Ecosystem
          ========================================================================= */}
       <Products />
-
-      {/* <Modules /> */}
-
-      {/* =========================================================================
-         Solutions by Industry / Business Need
-         ========================================================================= */}
-      <Sectors />
 
       {/* =========================================================================
          SYNAX AI — INTELLIGENT ENTERPRISE ASSISTANT
@@ -121,7 +121,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Header */}
-          <div data-anim-stagger="rise" className="text-center max-w-3xl mx-auto mb-14 space-y-4">
+          <div data-anim-stagger="rise" className="text-center max-w-3xl mx-auto mb-8 space-y-4 sm:mb-14">
             <SectionTag tone="dark">{t("ai.tag")}</SectionTag>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               {t.rich("ai.title", {
@@ -166,7 +166,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
                   </div>
                   <div>
                     <div className="text-sm font-bold text-white">{t(`ai.cards.${item.key}.title`)}</div>
-                    <div className="text-xs text-slate-400 mt-1 leading-relaxed">{t(`ai.cards.${item.key}.desc`)}</div>
+                    <div className="text-xs text-slate-400 mt-1 leading-relaxed max-sm:hidden">{t(`ai.cards.${item.key}.desc`)}</div>
                   </div>
                 </div>
               ))}
@@ -186,6 +186,8 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
                     {t("ai.connected")}
                   </div>
                 </div>
+                {/* The questions and figures below are examples. */}
+                <span className="ml-auto rounded-full border border-slate-700 px-2 py-0.5 text-[10px] font-semibold text-slate-400">{t("ai.illustration")}</span>
               </div>
 
               {/* Chat messages */}
@@ -267,7 +269,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
           </div>
 
           {/* Bottom CTA */}
-          <div className="mt-14 text-center space-y-4">
+          <div className="mt-8 text-center space-y-4 sm:mt-14">
             <p className="text-xs text-slate-500">{t("ai.note")}</p>
             <Link
               href={hrefFor("ai")}
@@ -282,12 +284,6 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
       </section>
 
       {/* =========================================================================
-          WHY SYNAX
-         ========================================================================= */}
-      <Comparison onSeeProducts={() => document.getElementById("products")?.scrollIntoView({ behavior: "smooth" })} />
-
-
-      {/* =========================================================================
          TRUSTED ENTERPRISE CLIENTS & ECOSYSTEM PARTNERS
          ========================================================================= */}
       <section className="py-10 sm:py-12 bg-surface border-t border-slate-200">
@@ -298,8 +294,8 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
             <p className="text-sm text-slate-600">{t("clients.lead")}</p>
           </div>
 
-          {/* The three logos are made for light backgrounds (dark lettering), so in dark mode each sits on a white plate. */}
-          <div data-anim-stagger="scale" className="grid grid-cols-1 sm:grid-cols-3 gap-6 items-center">
+          {/* The four logos are made for light backgrounds (dark lettering), so in dark mode each sits on a white plate. */}
+          <div data-anim-stagger="scale" className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
             {/* Client 1: Senwell Exports */}
             <a
               href="https://senwellexports.com/"
@@ -320,7 +316,30 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
               </span>
             </a>
 
-            {/* Client 2: Stacwell */}
+            {/* Client 2: Exxon Info */}
+            <a
+              href="https://exxoninfo.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group p-6 rounded-2xl border border-slate-200/90 hover:border-slate-300 bg-surface hover:bg-slate-50/60 shadow-xs hover:shadow-md transition-all flex flex-col items-center justify-center text-center gap-3 min-h-[140px]"
+            >
+              <div className="flex items-center gap-2 transition-transform duration-300 group-hover:scale-105 rounded-xl dark:bg-white dark:px-4 dark:py-2.5 dark:shadow-[0_8px_20px_-10px_rgba(0,0,0,0.7)]">
+                <img
+                  src="https://exxoninfo.com/favicon.ico" referrerPolicy="no-referrer"
+                  alt="Exxon Info"
+                  className="w-7 h-7 object-contain"
+                  loading="lazy"
+                />
+                <span className="font-extrabold text-[#0a1128] tracking-tight text-lg sm:text-xl">
+                  EXXON <span className="text-[#0b6cff]">INFO</span>
+                </span>
+              </div>
+              <span className="text-[11px] font-semibold text-slate-500 group-hover:text-brand transition-colors">
+                exxoninfo.com
+              </span>
+            </a>
+
+            {/* Client 3: Stacwell */}
             <a
               href="https://stacwell.com/"
               target="_blank"
@@ -340,7 +359,7 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
               </span>
             </a>
 
-            {/* Client 3: Stacem */}
+            {/* Client 4: Stacem */}
             <a
               href="https://www.stacem.com/"
               target="_blank"
@@ -364,19 +383,29 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
       </section>
 
       {/* =========================================================================
+         Solutions by Industry / Business Need
+         ========================================================================= */}
+      <Sectors />
+
+      {/* Works with what you already use */}
+      <HomeIntegrations />
+
+      {/* <Modules /> */}
+
+      {/* =========================================================================
          SECURITY & ARCHITECTURE PILLARS
          ========================================================================= */}
       <section id="security" className="scroll-mt-20 py-10 bg-surface border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div data-anim-stagger="rise" className="text-center max-w-xl mx-auto mb-12 space-y-2">
+          <div data-anim-stagger="rise" className="text-center max-w-xl mx-auto mb-8 space-y-2 sm:mb-12">
             <SectionTag>{t("security.tag")}</SectionTag>
             <h2 className="text-2xl font-extrabold text-slate-900">{t("security.title")}</h2>
             <p className="text-xs text-slate-600">{t("security.lead")}</p>
           </div>
 
-          <div data-anim-stagger="scale" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div data-anim-stagger="scale" className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {LIVE_SECURITY.map((item, i) => (
-              <div key={item.icon} className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3">
+              <div key={item.icon} className="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3 sm:p-6">
                 <ModuleIcon name={item.icon} className="w-6 h-6 text-brand" />
                 <h3 className="text-sm font-bold text-slate-900">{live(`security.${(["tenant", "server", "audit", "roles"] as const)[i]}.title`)}</h3>
                 <p className="text-xs text-slate-500 leading-relaxed">{live(`security.${(["tenant", "server", "audit", "roles"] as const)[i]}.copy`)}</p>
@@ -392,6 +421,10 @@ function HomeView({ openModal, openTourModal }: HomeViewProps) {
         </div>
       </section>
 
+      {/* The doubts an owner has just before booking a demo */}
+      <Block id="faq" tag={t("faq.tag")} title={t("faq.title")} lead={t("faq.lead")}>
+        <Faq items={(["1", "2", "3", "4", "5"] as const).map((n) => ({ q: t(`faq.q${n}`), a: t(`faq.a${n}`) }))} />
+      </Block>
 
       {/* =========================================================================
          BOTTOM EXECUTIVE CTA SECTION

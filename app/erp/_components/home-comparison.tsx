@@ -1,203 +1,170 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import type { LucideIcon } from "lucide-react";
-import {
-  Calendar,
-  CircleCheck,
-  Clock,
-  Cpu,
-  FileCheck,
-  MoveRight,
-  Receipt,
-  Scale,
-  Sparkles,
-} from "lucide-react";
+import { BadgeCheck, BellRing, Check, CircleX, FileSpreadsheet, Fingerprint, Gauge, PackageOpen, ReceiptText, Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { useState } from "react";
+import { useDemo } from "./demo-provider";
 import { SectionTag } from "./section-tag";
-import { BENCHMARK, type BenchmarkIcon } from "../_data/benchmark";
 
 /**
- * "Market Benchmark" — why industry leaders migrate to Synax.
- *
- * A bento layout: one timeline card that draws the implementation-time claim as three bars (they grow
- * in when scrolled into view), then one card per remaining dimension with the Synax advantage first
- * and the two alternatives beneath, and a navy call-to-action card in the sixth slot. Every string is
- * the original section's; the leading "✓" glyphs became icons.
- *
- * NOTE: the alternatives describe typical setups, not named products. Synax's own rollout line follows the live
- * portal ("module by module within a few weeks"); the bar lengths are illustrative, not measurements.
+ * "How we compare": the same daily jobs in two columns, "Today, with spreadsheets" and "With Synax". No other vendor is
+ * named or described. Two tall panels side by side (stacked on phones), an icon for each job. The visitor taps the
+ * jobs that trouble them in the first column; the matching Synax row ticks and lights up, and the picked jobs can be sent
+ * with a demo request (they prefill the form's message). Words: "Comparison" (rows "Comparison.rows.r<n>").
+ * The older three-way benchmark in _data/benchmark.ts is still used by /why-synax.
  */
-
-const BENCHMARK_ICONS: Record<BenchmarkIcon, LucideIcon> = {
-  cpu: Cpu,
-  filecheck: FileCheck,
-  clock: Clock,
-  sparkles: Sparkles,
-  receipt: Receipt,
-};
-
-// Rows live in _data/benchmark.ts (shared with the /why-synax page).
-const DIMENSIONS = BENCHMARK.map((d) => ({ ...d, Icon: BENCHMARK_ICONS[d.icon] }));
-
-/** Bar lengths are illustrative (a share of the track), not measurements. */
-/** The words are in messages/*.json under "Comparison.timeline.<kind>". */
-const TIMELINE = [
-  { width: "12%", kind: "synax" },
-  { width: "64%", kind: "legacy" },
-  { width: "46%", kind: "point" },
+const ROWS = [
+  { id: "r1", Icon: Gauge },
+  { id: "r2", Icon: PackageOpen },
+  { id: "r3", Icon: BadgeCheck },
+  { id: "r4", Icon: Fingerprint },
+  { id: "r5", Icon: ReceiptText },
+  { id: "r6", Icon: BellRing },
 ] as const;
 
 export function Comparison({ onSeeProducts }: { onSeeProducts: () => void }) {
   const t = useTranslations("Comparison");
-  const tb = useTranslations("Benchmark");
-  const timelineRef = useRef<HTMLDivElement>(null);
-  const [shown, setShown] = useState(false);
-
-  // Grow the bars once the timeline card is on screen.
-  useEffect(() => {
-    const el = timelineRef.current;
-    if (!el) return;
-    if (typeof IntersectionObserver === "undefined") {
-      const frame = requestAnimationFrame(() => setShown(true));
-      return () => cancelAnimationFrame(frame);
-    }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) {
-          setShown(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 },
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
+  const { openDemo } = useDemo();
+  const [picked, setPicked] = useState<string[]>([]);
+  const toggle = (id: string) => setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+  // In the table's order, whatever order they were tapped in.
+  const jobs = ROWS.filter(({ id }) => picked.includes(id)).map(({ id }) => t(`rows.${id}.area`));
 
   return (
-    <section
-      id="comparison"
-      aria-labelledby="comparison-heading"
-      className="relative mx-auto max-w-7xl scroll-mt-20 px-4 py-10 sm:px-6 sm:py-12 lg:px-8"
-    >
-      {/* Header */}
+    <section id="comparison" aria-labelledby="comparison-heading" className="relative mx-auto max-w-7xl scroll-mt-20 px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
       <div data-anim-stagger="rise" className="mx-auto mb-8 max-w-2xl space-y-3 text-center">
         <SectionTag>{t("tag")}</SectionTag>
-        <h2
-          id="comparison-heading"
-          className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl"
-        >
+        <h2 id="comparison-heading" className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
           {t("title")}
         </h2>
-        <p className="text-xs text-slate-600 sm:text-sm md:text-base">
-          {t("lead")}
-        </p>
+        <p className="text-xs text-slate-600 sm:text-sm md:text-base">{t("lead")}</p>
       </div>
 
-      {/* Timeline */}
-      <div ref={timelineRef} data-anim="rise" className="mb-4 rounded-2xl border border-slate-200 bg-surface p-5 shadow-sm sm:p-6">
-        <div className="flex items-center gap-3">
-          <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-brand">
-            <Calendar className="size-[18px]" aria-hidden="true" />
-          </span>
-          <div>
-            <h3 className="text-base font-bold text-slate-900">{t("timelineTitle")}</h3>
-            <p className="text-xs text-slate-400">{t("timelineNote")}</p>
+      <div data-anim="rise" className="mx-auto max-w-5xl">
+        {/* From md the two panels share the same row tracks (subgrid), so each job sits level in both. */}
+        <div className="grid gap-4 md:grid-cols-2 md:grid-rows-[repeat(7,auto)] md:gap-y-0">
+          {/* Today: plain and muted, with a dashed border */}
+          <div className="rounded-3xl border-2 border-dashed border-slate-300 bg-slate-50 p-5 sm:p-6 md:row-span-7 md:grid md:grid-rows-subgrid">
+            <div className="flex items-center gap-3 pb-5">
+              <span className="flex size-12 items-center justify-center rounded-2xl bg-slate-200 text-slate-500">
+                <FileSpreadsheet className="size-6" aria-hidden="true" />
+              </span>
+              <div>
+                <h3 className="text-lg font-extrabold text-slate-600">{t("today")}</h3>
+                <p className="text-xs font-semibold text-accent-strong">{t("pickHint")}</p>
+              </div>
+            </div>
+            <ul className="divide-y divide-slate-200 md:row-span-6 md:grid md:grid-rows-subgrid">
+              {ROWS.map(({ id, Icon }) => {
+                const on = picked.includes(id);
+                return (
+                  <li key={id} className="flex">
+                    <button
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => toggle(id)}
+                      className={`-mx-2 flex w-full cursor-pointer items-center gap-3 rounded-lg px-2 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-500 sm:py-3.5 ${
+                        on ? "bg-orange-100/70 dark:bg-orange-400/15" : "hover:bg-surface"
+                      }`}
+                    >
+                      <span className="max-sm:hidden flex size-10 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-surface text-slate-400">
+                        <Icon className="size-5" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-[11px] font-bold tracking-wider text-slate-500 uppercase">{t(`rows.${id}.area`)}</span>
+                        <span className="block text-sm leading-snug text-slate-600">{t(`rows.${id}.today`)}</span>
+                        {/* Stacked panels: the answer shows right under the job. */}
+                        {on ? <span className="mt-1.5 block text-sm leading-snug font-semibold text-brand md:hidden">{t(`rows.${id}.synax`)}</span> : null}
+                      </span>
+                      <span
+                        className={`flex size-6 shrink-0 items-center justify-center rounded-md border-2 transition-colors ${
+                          on ? "border-orange-400 bg-orange-400 text-blue-950" : "border-slate-300 bg-surface"
+                        }`}
+                        aria-hidden="true"
+                      >
+                        {on ? <Check className="size-4" /> : null}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+
+          {/* With Synax: navy, lifted, ticked */}
+          <div className="keep-light-palette relative overflow-hidden rounded-3xl border-2 border-transparent bg-gradient-to-br from-blue-900 to-blue-950 p-5 text-white shadow-2xl sm:p-6 md:row-span-7 md:grid md:grid-rows-subgrid">
+            <span className="absolute -top-20 -right-16 size-64 rounded-full bg-orange-400/20 blur-3xl" aria-hidden="true" />
+            <div className="relative flex items-center gap-3 pb-5">
+              <span className="flex size-12 items-center justify-center rounded-2xl bg-orange-400 text-blue-950">
+                <Sparkles className="size-6" aria-hidden="true" />
+              </span>
+              <h3 className="text-lg font-extrabold">{t("withSynax")}</h3>
+            </div>
+            <ul className="relative divide-y divide-white/10 md:row-span-6 md:grid md:grid-rows-subgrid">
+              {ROWS.map(({ id }, i) => {
+                const on = picked.includes(id);
+                return (
+                  <li
+                    key={id}
+                    className={`-mx-2 flex items-center gap-3 rounded-lg px-2 py-2.5 transition-[background-color,opacity] duration-300 sm:py-3.5 ${
+                      on ? "bg-white/12" : picked.length ? "opacity-55" : ""
+                    }`}
+                  >
+                    <span className="flex size-10 shrink-0 items-center justify-center" aria-hidden="true">
+                      <span
+                        className={`flex size-7 items-center justify-center rounded-full border-2 text-[11px] font-bold transition-all duration-300 ${
+                          on ? "scale-125 border-orange-300 bg-orange-400 text-blue-950" : "border-white/30 text-white/60"
+                        }`}
+                      >
+                        {on ? <Check className="size-4" /> : i + 1}
+                      </span>
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-[11px] font-bold tracking-wider text-sky-300 uppercase">{t(`rows.${id}.area`)}</span>
+                      <span className="block text-sm leading-snug font-semibold">{t(`rows.${id}.synax`)}</span>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </div>
 
-        <ul className="mt-5 space-y-4">
-          {TIMELINE.map((row) => (
-            <li key={row.kind}>
-              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 text-sm">
-                <span className={row.kind === "synax" ? "font-semibold text-slate-900" : "text-slate-500"}>
-                  {t(`timeline.${row.kind}.name`)}
-                </span>
-                <span className={row.kind === "synax" ? "font-semibold text-slate-900" : "text-slate-500"}>
-                  {t(`timeline.${row.kind}.value`)}
-                </span>
-              </div>
-              <div className="relative mt-1.5 h-3.5 rounded-full bg-slate-100" aria-hidden="true">
-                <div
-                  className={`h-full rounded-full transition-[width] duration-1000 ease-out motion-reduce:transition-none ${
-                    row.kind === "synax"
-                      ? "bg-brand-solid"
-                      : row.kind === "legacy"
-                        ? "bg-slate-300"
-                        : "bg-[repeating-linear-gradient(90deg,#cbd5e1_0_8px,transparent_8px_14px)]"
-                  }`}
-                  style={{ width: shown ? row.width : "0%" }}
-                />
-                {row.kind === "point" && (
-                  <MoveRight
-                    className={`absolute top-1/2 size-5 -translate-y-1/2 text-slate-400 transition-[left] duration-1000 ease-out motion-reduce:transition-none`}
-                    style={{ left: shown ? `calc(${row.width} + 0.25rem)` : "0.25rem" }}
-                  />
-                )}
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
+        {/* What the visitor picked, and the way to see exactly that. */}
+        <div className="mt-4 flex flex-col items-center justify-between gap-3 rounded-2xl border border-orange-300 bg-surface p-4 text-center sm:flex-row sm:text-left">
+          <p className="text-sm font-semibold text-slate-900" aria-live="polite">
+            {picked.length ? t("picked", { count: picked.length, total: ROWS.length }) : t("pickPrompt")}
+          </p>
+          {picked.length ? (
+            <div className="flex shrink-0 items-center gap-3">
+              <button type="button" onClick={() => setPicked([])} className="cursor-pointer text-xs font-semibold text-slate-500 underline">
+                {t("clear")}
+              </button>
+              <button
+                type="button"
+                onClick={() => openDemo(undefined, t("demoMessage", { jobs: jobs.join(", ") }))}
+                className="cursor-pointer rounded-lg bg-brand-solid px-4 py-2.5 text-[0.8125rem] font-semibold text-white shadow-sm transition-colors hover:bg-brand-solid-hover"
+              >
+                {t("pickCta")}
+              </button>
+            </div>
+          ) : null}
+        </div>
 
-      {/* Dimension cards + CTA */}
-      <div data-anim-stagger="rise" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {DIMENSIONS.map((d) => (
-          <article key={d.icon} className="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-surface p-4 shadow-sm">
-            <h3 className="flex items-center gap-3 text-sm font-bold text-slate-900">
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-brand">
-                <d.Icon className="size-[18px]" aria-hidden="true" />
-              </span>
-              {tb(`${d.icon}.title`)}
-            </h3>
-
-            <p className="flex items-start gap-2 rounded-xl border-2 border-brand-line bg-blue-900/[0.05] px-3 py-2.5 text-sm font-semibold text-slate-900">
-              <CircleCheck className="mt-0.5 size-[18px] shrink-0 text-orange-500" aria-hidden="true" />
-              <span>
-                <span className="sr-only">{t("synaxSr")}</span>
-                {tb(`${d.icon}.synax`)}
-              </span>
-            </p>
-
-            <dl className="space-y-2.5 text-xs">
-              <div>
-                <dt className="text-[11px] font-semibold text-slate-400">{t("timeline.legacy.name")}</dt>
-                <dd className="mt-0.5 leading-snug text-slate-500">{tb(`${d.icon}.legacy`)}</dd>
-              </div>
-              <div>
-                <dt className="text-[11px] font-semibold text-slate-400">{t("timeline.point.name")}</dt>
-                <dd className="mt-0.5 leading-snug text-slate-500">{tb(`${d.icon}.point`)}</dd>
-              </div>
-            </dl>
-          </article>
-        ))}
-
-        <div className="keep-light-palette flex flex-col justify-between gap-5 rounded-2xl bg-brand-solid p-5 text-white shadow-sm">
+        <div className="keep-light-palette mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl bg-brand-solid p-5 text-white shadow-sm sm:flex-row sm:items-center sm:p-6">
           <div>
-            <span className="flex size-9 items-center justify-center rounded-lg bg-white/15 text-orange-300">
-              <Scale className="size-[18px]" aria-hidden="true" />
-            </span>
-            <h3 className="mt-3 text-lg leading-snug font-extrabold">{t("ctaTitle")}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-              {t("ctaCopy")}
-            </p>
+            <h3 className="text-lg leading-snug font-extrabold">{t("ctaTitle")}</h3>
+            <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-slate-300">{t("ctaCopy")}</p>
           </div>
-          <div className="flex flex-col gap-2.5">
-            <button
-              type="button"
-              onClick={onSeeProducts}
-              className="cursor-pointer rounded-lg border-2 border-orange-400 bg-transparent px-4 py-[10px] text-xs font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
-            >
-              {t("explore")}
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={onSeeProducts}
+            className="shrink-0 cursor-pointer rounded-lg border-2 border-orange-400 bg-transparent px-4 py-[10px] text-xs font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300"
+          >
+            {t("explore")}
+          </button>
         </div>
       </div>
-
-      <p className="mt-5 text-center text-xs text-slate-400">
-        {t("footnote")}
-      </p>
     </section>
   );
 }

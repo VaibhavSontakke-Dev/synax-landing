@@ -21,8 +21,8 @@ const MACHINES_HAZE: HazeBox[] = [["kpi",0.1442,0.1722,0.2975,0.2641],["kpi",0.3
 const MACHINES_ALARM = { left: "56.96%", top: "34.74%", width: "19.87%", height: "17.6%" };
 
 /**
- * "What sets Synax apart" — the USP section right after the hero. One numbered story row per product the site sells
- * (1 Manufacturing ERP, 2 HRMS, 3 Staffing & Resource Management), each a screen in a browser frame with floating live
+ * "What sets Synax apart" — the USP section right after the hero. One story row per product the site sells
+ * (Manufacturing ERP, HRMS, Staffing & Resource Management), each a screen in a browser frame with floating live
  * cards, then a navy band: Synax AI (powered by Google Gemini) works inside all three and only proposes. Messages "Usp.*".
  * The pictures are illustrations and every figure in them is sample data. Animations stop for prefers-reduced-motion.
  */
@@ -69,18 +69,23 @@ function LiveDot({ children, dark = false }: { children: React.ReactNode; dark?:
 }
 
 function Frame({ url, tilt, children }: { url: string; tilt: "left" | "right"; children: React.ReactNode }) {
+  const t = useTranslations("Usp");
   return (
     <div
       className={`relative rounded-2xl border border-sky-200 bg-surface shadow-[0_40px_70px_-34px_rgba(30,58,138,0.55)] transition-transform duration-500 motion-reduce:[transform:none] lg:hover:[transform:none] ${
         tilt === "left" ? FRAME_LEFT : FRAME_RIGHT
       }`}
     >
-      {/* Gray browser-style title bar. */}
-      <div className="flex items-center gap-2.5 rounded-t-2xl border-b border-slate-300 bg-slate-200 px-4 py-2.5 text-xs text-slate-600" aria-hidden="true">
-        <span className="size-3 rounded-full bg-rose-500" />
-        <span className="size-3 rounded-full bg-amber-500" />
-        <span className="size-3 rounded-full bg-emerald-500" />
-        <span className="ml-2 truncate font-mono text-[11px] text-slate-500">{url}</span>
+      {/* Gray browser-style title bar; the "AI powered" tag follows the address. */}
+      <div className="flex items-center gap-2.5 rounded-t-2xl border-b border-slate-300 bg-slate-200 px-4 py-2.5 text-xs text-slate-600">
+        <span className="size-3 rounded-full bg-rose-500" aria-hidden="true" />
+        <span className="size-3 rounded-full bg-amber-500" aria-hidden="true" />
+        <span className="size-3 rounded-full bg-emerald-500" aria-hidden="true" />
+        <span className="ml-2 truncate font-mono text-[11px] text-slate-500" aria-hidden="true">{url}</span>
+        <span className="keep-light-palette ml-1 inline-flex shrink-0 items-center gap-1 rounded-full bg-brand-solid px-2.5 py-0.5 text-[11px] font-bold text-white">
+          <Sparkles className="size-3 text-orange-300" aria-hidden="true" />
+          {t("aiTag")}
+        </span>
       </div>
       {children}
     </div>
@@ -88,31 +93,26 @@ function Frame({ url, tilt, children }: { url: string; tilt: "left" | "right"; c
 }
 
 function Row({
-  n,
   reverse = false,
   text,
   visual,
+  visualClass = "max-sm:hidden",
 }: {
-  n: number;
   reverse?: boolean;
   text: React.ReactNode;
   visual: React.ReactNode;
+  /** Classes for the picture column: phones drop pictures that are too long or too small to read there. */
+  visualClass?: string;
 }) {
   return (
     <article
       data-anim="rise-lg"
-      className={`relative mb-14 grid items-center gap-8 last:mb-12 lg:mb-20 lg:gap-12 lg:last:mb-14 ${
+      className={`relative mb-10 grid grid-cols-[minmax(0,1fr)] items-center gap-6 sm:mb-14 sm:gap-8 last:mb-12 lg:mb-20 lg:gap-12 lg:last:mb-14 ${
         reverse ? "lg:grid-cols-[7fr_5fr]" : "lg:grid-cols-[5fr_7fr]"
       }`}
     >
-      <span
-        className="absolute top-1/2 left-1/2 z-10 hidden size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-brand-solid text-sm font-extrabold text-white ring-8 ring-surface outline-2 outline-sky-200 lg:flex"
-        aria-hidden="true"
-      >
-        {n}
-      </span>
       <div className={reverse ? "lg:order-2" : ""}>{text}</div>
-      <div className={`relative ${reverse ? "lg:order-1" : ""}`}>{visual}</div>
+      <div className={`relative ${reverse ? "lg:order-1" : ""} ${visualClass}`}>{visual}</div>
     </article>
   );
 }
@@ -202,7 +202,7 @@ function MachineBoard() {
   const m2 = 31 + tick;
   return (
     <div
-      className={`${FLOAT.replace("border-slate-200 bg-surface", "keep-light-palette border-blue-800 bg-brand-solid")} text-white lg:-bottom-6 lg:-left-6 lg:w-64`}
+      className={`${FLOAT.replace("border-slate-200 bg-surface", "keep-light-palette border-blue-800 bg-brand-solid")} text-white lg:-bottom-6 lg:-left-6 lg:w-64 max-sm:hidden`}
       style={{ animationDelay: "1s" }}
     >
       <div className="flex items-center justify-between font-bold text-white">
@@ -239,7 +239,7 @@ function ErpRow() {
   const tm = useTranslations("Usp.machines");
   return (
     <Row
-      n={1}
+      visualClass=""
       text={
         <UspText
           tile={
@@ -288,7 +288,7 @@ function ErpRow() {
               <span className="absolute top-2 right-2 rounded bg-surface/90 px-2 py-0.5 text-[10px] leading-none font-semibold text-slate-600 shadow-xs">{tm("illustration")}</span>
             </div>
           </Frame>
-          <div className={`${FLOAT} lg:top-[12%] lg:-right-4`} style={{ animationDelay: "0.2s" }}>
+          <div className={`${FLOAT} max-sm:hidden lg:top-[12%] lg:-right-4`} style={{ animationDelay: "0.2s" }}>
             <LiveDot>{tm("focas")}</LiveDot>
             <p className="text-xs text-slate-500">{tm("cycles")}</p>
           </div>
@@ -358,7 +358,6 @@ function HrmsRow() {
   const t = useTranslations("Usp.hrms");
   return (
     <Row
-      n={2}
       reverse
       text={
         <UspText
@@ -439,7 +438,6 @@ function StaffingRow() {
   const t = useTranslations("Usp.staffing");
   return (
     <Row
-      n={3}
       text={
         <UspText
           tile={
@@ -536,7 +534,8 @@ function AiBand() {
             )}
           </div>
 
-          <div>
+          {/* Phones skip the examples: the AI section further down shows a whole chat. */}
+          <div className="max-sm:hidden">
             <p className="text-[11px] font-bold tracking-wider text-blue-100 uppercase">{t("examplesTitle")}</p>
             <ul className="mt-2 grid gap-2" aria-label={t("examplesAria")}>
               {AI_EXAMPLES.map((p) => (
@@ -582,6 +581,7 @@ export function Usp() {
         </div>
 
         <div className="relative mt-8">
+          {/* A line down the middle that leads from one product to the next (it passes behind the pictures). */}
           <div className="absolute inset-y-8 left-1/2 hidden border-l-2 border-dashed border-sky-300 lg:block" aria-hidden="true" />
           <ErpRow />
           <HrmsRow />

@@ -607,6 +607,17 @@ as a placeholder, so they must be translated before French and German are switch
 
 - **`SolutionPage.products.titleOne` / `leadOne`** (service pages with one product), 2 keys.
 - **`ProductModules.services`** (IT Services page modules) and two **`Faq`** entries (`can-we-manage-candidates-...`, `can-timesheets-feed-project-billing`), about 33 keys.
+- **`ProductPage.precision` headings** (`problems.title`/`.lead`, `shop`, `material`, `modules`, `demoCall`, `accounts`, `industries` titles; earlier French and German were replaced by the English), 8 keys.
+- **`Carousel.items.precision/hrms/staffing.hook`** (question on each home product card), 3 keys.
+- **`Carousel.items.precision/hrms/staffing.b5`** (fifth point on each home product card), 3 keys.
+- **`Comparison.today`, `.withSynax`, `.rows`, `.lead`** (two-column comparison on the home page), 21 keys.
+- **Home page headings** (`Usp`, `Carousel`, `Sectors`, `Comparison`, `Home.ai`, `.clients`, `.security`, `.cta`, `.faq.title`; earlier French and German were replaced by the English), about 22 keys.
+- **`Home.integrations`** (works-with row on the home page), 15 keys.
+- **`Home.faq`** (home page FAQ), 13 keys.
+- **`Industries.plant-workforce-hcm`** (headings, problems and flow; earlier French and German were replaced by the English), about 22 keys.
+- **`ProductPage.hrms`** (rewritten headings, labels and hero text; earlier French and German were replaced by the English), about 25 keys.
+- **`ProductPage.staffing.hero.call` and `.alt`** (Staffing hero picture), 2 keys.
+- **`ProductPage.hrms.hero.terminal` and `.alt`** (HRMS hero picture), 3 keys.
 - **`ProductPage.precision.demoCall` and `.faq.q8` / `.a8`** (Manufacturing ERP page), 4 keys.
 - **`ProductPage.precision.problems` and `.jump.problems`** (new section heading), 4 keys.
 - **`ProductPage.precision.passport.p2`, `.p5`, `.p7`** (Part passport; the other four steps keep their French and German), 6 keys.

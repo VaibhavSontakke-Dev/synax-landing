@@ -14,7 +14,8 @@ import { Activity, ArrowRight, Bot, Briefcase, Building2, CircleCheck, Factory, 
  *    product name, paragraph, CTAs, tick lines) comes after, set smaller on purpose. The cards sit on
  *    the sides — not in a row underneath — so the CTAs stay inside the first viewport. On wide screens the
  *    cards are scattered (`shift`) into the empty space beside the stage; the dashboard keeps its size.
- *  - The intro stays first in the DOM (reading order / SEO) and is moved below with `order`.
+ *  - The intro stays first in the DOM (reading order / SEO). Below `lg` it is also shown first, so phone visitors read
+ *    the headline and see the demo button before the picture; from `lg` it is moved below with `order`.
  *  - One product is active at a time. Its card is highlighted, an orange outline glides to the matching
  *    module on the dashboard (`region`, % of the screenshot) and — from `lg` — a dashed line is drawn
  *    from the card to that module. The headline's product name follows.
@@ -367,8 +368,8 @@ export function Hero({
       <HeroBackdrop />
 
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-6 lg:gap-[clamp(0.75rem,2vh,1.5rem)]">
-        {/* Intro: first in the DOM, shown below the image */}
-        <div className="order-2 mx-auto flex max-w-2xl flex-col items-center gap-3 text-center lg:gap-[clamp(0.75rem,1.9vh,1.25rem)]">
+        {/* Intro: first in the DOM and first on phones and tablets; below the image from lg */}
+        <div className="order-1 mx-auto flex max-w-2xl flex-col items-center gap-3 text-center lg:order-2 lg:gap-[clamp(0.75rem,1.9vh,1.25rem)]">
           <h1
             id="hero-heading"
             className="synax-enter [--enter-d:80ms] text-[2rem] leading-[1.08] font-black tracking-tight text-slate-900 sm:text-5xl lg:text-[clamp(2rem,5vh,3rem)]"
@@ -442,7 +443,7 @@ export function Hero({
             on lg+, so the whole stage (and the CTAs below it) fits the first screen. */}
         <div
           ref={stageRef}
-          className="synax-hero-visual relative order-1 mx-auto grid w-full gap-4 lg:max-w-[calc(36vh*2.1+2*var(--g)+3rem)] lg:grid-cols-[var(--g)_minmax(0,1fr)_var(--g)] lg:grid-rows-3 lg:gap-x-5 lg:gap-y-2 lg:[--g:9.5rem] xl:[--g:11.5rem]"
+          className="synax-hero-visual relative order-2 mx-auto grid w-full gap-4 lg:order-1 lg:max-w-[calc(36vh*2.1+2*var(--g)+3rem)] lg:grid-cols-[var(--g)_minmax(0,1fr)_var(--g)] lg:grid-rows-3 lg:gap-x-5 lg:gap-y-2 lg:[--g:9.5rem] xl:[--g:11.5rem]"
         >
           {/* Connector (lg+): from the active card to its module */}
           <svg
@@ -527,7 +528,7 @@ export function Hero({
           {/* The three products and three of their features (a grid below lg; placed beside the dashboard from lg) */}
           <ul
             aria-label={t("productsAria")}
-            className="grid gap-2 min-[480px]:grid-cols-2 sm:grid-cols-3 lg:contents"
+            className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:contents"
           >
             {HERO_PRODUCTS.map((p, i) => {
               const on = i === active;

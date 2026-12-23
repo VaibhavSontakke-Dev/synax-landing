@@ -7,9 +7,9 @@ import { HERO_CX, HeroCard, HeroFrame, HeroLiveCard, HeroSample, useHeroTick } f
  * The hero pictures of the HRMS and Staffing pages, in the same style as the Manufacturing ERP one (see erp-hero-visual.tsx for the
  * kit and the rules): a centrepiece with six cards around it, drawn in SVG, every word a message
  * ("ProductPage.hrms.hero" and "ProductPage.staffing.hero"), all figures sample data.
- *   - HrmsHeroVisual     an employee ID badge (avatar, biometric arcs, a month of attendance) with biometric sync, attendance,
+ *   - HrmsHeroVisual     a working biometric attendance terminal (punch screen, fingerprint scan, ID card) with biometric sync, attendance,
  *                        payroll approval, overtime, leave and the audit trail around it.
- *   - StaffingHeroVisual a candidate in a ring of the six hiring stages with the requirement, candidates, interviews, offer,
+ *   - StaffingHeroVisual a laptop running a candidate's video interview, the hiring stage moving under it, with the requirement, candidates, interviews, offer,
  *                        deployment and timesheets around it.
  */
 
@@ -20,41 +20,97 @@ const CY = 236;
 const STRIP = "pppp-pppo-ppl-p".split("");
 const STRIP_FILL: Record<string, string> = { p: "#1e3a8a", l: "#fcd34d", o: "#fdba74", "-": "#cbd5e1" };
 
+/** Sample punches the terminal steps through. */
+const PUNCHES = [
+  { id: "EMP-0317", time: "09:01" },
+  { id: "EMP-0204", time: "09:02" },
+  { id: "EMP-0452", time: "09:04" },
+  { id: "EMP-0118", time: "09:05" },
+];
+
 export function HrmsHeroVisual() {
   const t = useTranslations("ProductPage.hrms.hero");
   // Payroll approval steps 1 to 4, then again. Reduced motion keeps it at 3.
   const step = 1 + useHeroTick(4, 2);
+  // The terminal shows one sample punch after another.
+  const punch = PUNCHES[useHeroTick(PUNCHES.length)];
 
   return (
     <HeroFrame label={t("alt")}>
       <circle cx={CX} cy={CY} r="130" fill="none" stroke="#1e3a8a" strokeOpacity=".18" strokeWidth="1.5" />
       <circle className="synax-erp-spin" cx={CX} cy={CY} r="116" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
-      <ellipse cx={CX} cy="344" rx="80" ry="10" fill="#1e3a8a" opacity=".12" />
+      <ellipse cx={CX} cy="346" rx="96" ry="9" fill="#0f172a" opacity=".16" />
 
-      {/* The employee badge */}
-      <rect x={CX - 75} y="138" width="150" height="196" rx="16" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.2" />
-      <rect x={CX - 75} y="138" width="150" height="46" rx="16" fill="url(#erp-metal)" />
-      <rect x={CX - 75} y="162" width="150" height="22" fill="url(#erp-metal)" />
-      <rect x={CX - 18} y="147" width="36" height="8" rx="4" fill="#e8f3fc" />
-      <text x={CX} y="174" textAnchor="middle" fontFamily="system-ui,sans-serif" fontSize="8.5" fontWeight="700" fill="#bfdbfe" letterSpacing=".6">
-        {t("badge")}
-      </text>
-      <circle cx={CX} cy="222" r="32" fill="url(#erp-face)" stroke="#9db6dc" strokeWidth="1.5" />
-      <circle cx={CX} cy="214" r="11" fill="#1e3a8a" />
-      <path d="M318 246 C 320 232, 332 228, 340 228 C 348 228, 360 232, 362 246 C 354 252, 326 252, 318 246 Z" fill="#1e3a8a" />
-      <g fill="none" stroke="#f97316" strokeWidth="1.6" strokeLinecap="round" strokeOpacity=".8">
-        <path d="M300 222 A 40 40 0 0 1 380 222" />
-        <path d="M294 222 A 46 46 0 0 1 386 222" strokeOpacity=".45" />
-      </g>
-      <rect x={CX - 40} y="268" width="80" height="8" rx="4" fill="#0f172a" />
-      <rect x={CX - 28} y="283" width="56" height="6" rx="3" fill="#94a3b8" />
-      <text x={CX} y="308" textAnchor="middle" fontFamily="ui-monospace,Menlo,monospace" fontSize="10" fill="#475569">
-        EMP-0317
-      </text>
-      <g>
-        {STRIP.slice(0, 7).map((c, i) => (
-          <rect key={i} x={CX - 49 + i * 14} y="318" width="10" height="7" rx="2" fill={STRIP_FILL[c]} />
+      {/* The machine: a biometric attendance terminal. The screen shows who just punched in, a card taps it and a finger scan runs. */}
+      <defs>
+        <linearGradient id="hr-body" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#475569" />
+          <stop offset=".4" stopColor="#1e293b" />
+          <stop offset="1" stopColor="#0f172a" />
+        </linearGradient>
+        <linearGradient id="hr-screen" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset="1" stopColor="#dbeafe" />
+        </linearGradient>
+        <clipPath id="hr-finger">
+          <rect x="316" y="268" width="48" height="50" rx="14" />
+        </clipPath>
+      </defs>
+      {/* Wall plate, then the device with its side edge */}
+      <rect x="258" y="128" width="164" height="212" rx="18" fill="#cbd5e1" />
+      <rect x="266" y="132" width="156" height="204" rx="18" fill="#0f172a" />
+      <rect x="262" y="130" width="154" height="202" rx="18" fill="url(#hr-body)" stroke="#64748b" />
+      <circle cx="339" cy="141" r="4" fill="#020617" stroke="#64748b" />
+      <circle cx="340" cy="140" r="1.2" fill="#7dd3fc" />
+      <circle cx="398" cy="141" r="3.5" fill="#22c55e" className="synax-erp-pulse" />
+      <g fill="#64748b">
+        {[0, 1, 2, 3].map((i) => (
+          <circle key={i} cx={276 + i * 7} cy="141" r="1.6" />
         ))}
+      </g>
+
+      {/* Screen: the last punch */}
+      <rect x="272" y="152" width="134" height="108" rx="7" fill="url(#hr-screen)" />
+      <rect x="272" y="152" width="134" height="20" rx="7" fill="url(#erp-metal)" />
+      <rect x="272" y="162" width="134" height="10" fill="url(#erp-metal)" />
+      <text x="280" y="166" fontSize="8" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#ffffff" letterSpacing=".6">
+        {t("terminal.punch")}
+      </text>
+      <text x="398" y="166" textAnchor="end" fontSize="9" fontWeight="700" fontFamily="ui-monospace,Menlo,monospace" fill="#bfdbfe">
+        {punch.time}
+      </text>
+      <circle cx="300" cy="201" r="20" fill="url(#erp-face)" stroke="#1e3a8a" strokeWidth="1.5" />
+      <circle cx="300" cy="196" r="7" fill="#1e3a8a" />
+      <path d="M287 214 C 288 205, 294 204, 300 204 C 306 204, 312 205, 313 214 C 308 219, 292 219, 287 214 Z" fill="#1e3a8a" />
+      <text x="328" y="197" fontSize="12" fontWeight="700" fontFamily="ui-monospace,Menlo,monospace" fill="#0f172a">
+        {punch.id}
+      </text>
+      <rect x="328" y="203" width="62" height="5" rx="2.5" fill="#94a3b8" />
+      <rect x="328" y="212" width="44" height="5" rx="2.5" fill="#cbd5e1" />
+      <rect x="282" y="232" width="114" height="20" rx="10" fill="#16a34a" />
+      <path d="M294 242 l4 4 l7 -8" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <text x="345" y="246" textAnchor="middle" fontSize="10" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#ffffff" letterSpacing=".8">
+        {t("terminal.present")}
+      </text>
+      <path d="M278 176 H300 L280 232 H278 Z" fill="#ffffff" opacity=".25" />
+
+      {/* Fingerprint reader with its scan line */}
+      <rect x="316" y="268" width="48" height="50" rx="14" fill="#020617" stroke="#38bdf8" strokeWidth="1.5" />
+      <g fill="none" stroke="#7dd3fc" strokeWidth="1.6" strokeLinecap="round">
+        <path d="M327 302 C 325 286, 330 278, 340 278 C 350 278, 355 286, 353 298" />
+        <path d="M332 307 C 331 290, 333 284, 340 284 C 347 284, 349 290, 348 305" />
+        <path d="M337 310 C 337 296, 336 291, 340 291 C 344 291, 343 298, 343 308" />
+      </g>
+      <g clipPath="url(#hr-finger)">
+        <rect className="synax-hr-scan" x="316" y="272" width="48" height="3" fill="#4ade80" />
+      </g>
+      {/* The employee's card tapping the reader */}
+      <g className="synax-hr-card">
+        <rect x="392" y="272" width="62" height="40" rx="6" fill="#ffffff" stroke="#94a3b8" />
+        <rect x="392" y="272" width="62" height="10" rx="5" fill="#f97316" />
+        <circle cx="404" cy="296" r="7" fill="#1e3a8a" />
+        <rect x="416" y="290" width="30" height="4" rx="2" fill="#0f172a" />
+        <rect x="416" y="298" width="22" height="4" rx="2" fill="#94a3b8" />
       </g>
 
       <g fontFamily="system-ui,-apple-system,Segoe UI,sans-serif">
@@ -76,46 +132,94 @@ export function HrmsHeroVisual() {
   );
 }
 
-/** The six hiring stages on the ring: done, done, done, done, current, to come. */
-const STAGES = Array.from({ length: 6 }, (_, i) => {
-  const a = ((-90 + i * 60) * Math.PI) / 180;
-  return { x: CX + 118 * Math.cos(a), y: CY + 118 * Math.sin(a), state: i < 4 ? "done" : i === 4 ? "now" : "next" };
-});
+/** The six hiring stages, by the message key of each stage's card. */
+const STAGE_KEYS = ["requirement", "candidates", "interviews", "offer", "deployed", "timesheets"] as const;
 
 export function StaffingHeroVisual() {
   const t = useTranslations("ProductPage.staffing.hero");
   // Resources on site: 1 of 2, then 2 of 2. Reduced motion keeps it at 2.
   const onSite = 1 + useHeroTick(2, 1);
+  // The stage under the video moves on one step at a time, and the call clock runs.
+  const stage = useHeroTick(STAGE_KEYS.length, 2);
+  const clock = `04:${String(12 + useHeroTick(48)).padStart(2, "0")}`;
 
   return (
     <HeroFrame label={t("alt")}>
-      <circle cx={CX} cy={CY} r="118" fill="none" stroke="#1e3a8a" strokeOpacity=".18" strokeWidth="1.5" />
-      <circle className="synax-erp-spin" cx={CX} cy={CY} r="102" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
-      {STAGES.map((s, i) => (
-        <circle
-          key={i}
-          cx={s.x}
-          cy={s.y}
-          r={s.state === "now" ? 7 : 5.5}
-          fill={s.state === "done" ? "#1e3a8a" : s.state === "now" ? "#f97316" : "#ffffff"}
-          stroke={s.state === "next" ? "#94a3b8" : "#ffffff"}
-          strokeWidth="2"
-        />
-      ))}
-      <ellipse cx={CX} cy={CY + 100} rx="80" ry="10" fill="#1e3a8a" opacity=".12" />
+      <circle cx={CX} cy={CY} r="140" fill="none" stroke="#1e3a8a" strokeOpacity=".16" strokeWidth="1.5" />
+      <circle className="synax-erp-spin" cx={CX} cy={CY} r="126" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
+      <ellipse cx={CX} cy="322" rx="134" ry="9" fill="#0f172a" opacity=".16" />
 
-      {/* The candidate */}
-      <circle cx={CX} cy={CY} r="74" fill="url(#erp-metal)" />
-      <circle cx={CX} cy={CY} r="62" fill="url(#erp-face)" />
-      <clipPath id="st-clip">
-        <circle cx={CX} cy={CY} r="62" />
-      </clipPath>
-      <g clipPath="url(#st-clip)" fill="#1e3a8a">
-        <circle cx={CX} cy="222" r="19" />
-        <path d="M296 304 L 298 276 C 302 258, 322 250, 340 250 C 358 250, 378 258, 382 276 L 384 304 Z" />
+      {/* The machine: a laptop running a candidate's video interview, with the hiring stage moving on underneath */}
+      <defs>
+        <linearGradient id="st-room" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#dbeafe" />
+          <stop offset="1" stopColor="#93b4e0" />
+        </linearGradient>
+        <linearGradient id="st-alu" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#f1f5f9" />
+          <stop offset="1" stopColor="#94a3b8" />
+        </linearGradient>
+        <clipPath id="st-video">
+          <rect x="244" y="166" width="192" height="94" rx="5" />
+        </clipPath>
+      </defs>
+      {/* Lid and screen */}
+      <rect x="234" y="140" width="212" height="164" rx="12" fill="#1e293b" stroke="#64748b" />
+      <circle cx="340" cy="145" r="1.8" fill="#64748b" />
+      <rect x="241" y="150" width="198" height="147" rx="6" fill="#0f172a" />
+      <circle cx="250" cy="158" r="3.5" fill="#ef4444" className="synax-erp-pulse" />
+      <text x="258" y="161" fontSize="8" fontWeight="700" fontFamily="ui-monospace,Menlo,monospace" fill="#fca5a5">
+        {clock}
+      </text>
+      <text x="434" y="161" textAnchor="end" fontSize="8" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#e2e8f0" letterSpacing=".8">
+        {t("call")}
+      </text>
+
+      {/* The candidate on camera */}
+      <rect x="244" y="166" width="192" height="94" rx="5" fill="url(#st-room)" />
+      <g clipPath="url(#st-video)">
+        <rect x="252" y="178" width="34" height="50" rx="2" fill="#ffffff" opacity=".55" />
+        <path d="M252 202 H286 M269 178 V228" stroke="#93b4e0" strokeWidth="2" />
+        <path d="M296 262 C 298 232, 316 226, 340 226 C 364 226, 382 232, 384 262 Z" fill="#1e3a8a" />
+        <path d="M330 226 L340 240 L350 226 Z" fill="#ffffff" />
+        <rect x="333" y="214" width="14" height="14" fill="#c98a5e" />
+        <ellipse cx="340" cy="201" rx="18" ry="21" fill="#d99a6c" />
+        <path d="M321 200 C 318 172, 362 170, 360 200 C 356 190, 350 186, 340 188 C 330 186, 325 190, 321 200 Z" fill="#1f2937" />
+        <g fill="#1f2937">
+          <circle cx="333" cy="202" r="2" />
+          <circle cx="348" cy="202" r="2" />
+        </g>
+        <path d="M333 212 Q 340 217 347 212" fill="none" stroke="#7c2d12" strokeWidth="1.8" strokeLinecap="round" />
       </g>
-      <circle cx="388" cy="288" r="15" fill="#16a34a" stroke="#ffffff" strokeWidth="3" />
-      <path d="M381 288 l5 5 l10 -11" fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      {/* The interviewer, and the sound of the answer */}
+      <rect x="394" y="170" width="38" height="28" rx="4" fill="#334155" stroke="#ffffff" strokeWidth="1.2" />
+      <circle cx="413" cy="181" r="6" fill="#cbd5e1" />
+      <path d="M402 198 C 403 189, 423 189, 424 198 Z" fill="#cbd5e1" />
+      <g fill="#16a34a">
+        {[8, 14, 20, 12, 16].map((h, i) => (
+          <rect key={i} className="synax-erp-pulse" x={250 + i * 6} y={254 - h} width="3.5" height={h} rx="1.75" style={{ animationDelay: `${-i * 0.3}s` }} />
+        ))}
+      </g>
+      {stage >= 3 ? (
+        <g>
+          <rect x="356" y="236" width="76" height="18" rx="9" fill="#16a34a" />
+          <text x="394" y="248" textAnchor="middle" fontSize="7.5" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#ffffff">
+            {t("offer.title")}
+          </text>
+        </g>
+      ) : null}
+
+      {/* The hiring stage, moving on */}
+      {STAGE_KEYS.map((k, i) => (
+        <rect key={k} className={i === stage ? "synax-erp-pulse" : undefined} x={246 + i * 32} y="268" width="28" height="6" rx="3" fill={i < stage ? "#38bdf8" : i === stage ? "#f97316" : "#334155"} />
+      ))}
+      <text x={CX} y="290" textAnchor="middle" fontSize="9" fontWeight="800" fontFamily="system-ui,sans-serif" fill="#ffffff" letterSpacing=".8">
+        {t(`${STAGE_KEYS[stage]}.tag`)}
+      </text>
+
+      {/* The base of the laptop */}
+      <path d="M214 304 H466 L456 316 H224 Z" fill="url(#st-alu)" />
+      <rect x="316" y="304" width="48" height="4" rx="2" fill="#64748b" />
 
       <g fontFamily="system-ui,-apple-system,Segoe UI,sans-serif">
         <HeroCard x={24} y={24} tag={t("requirement.tag")} tagW={80} title={t("requirement.title")} sub={t("requirement.sub")} delay="0s" />

@@ -2580,6 +2580,49 @@ body {
   animation: synax-erp-pulse 1.6s ease-in-out infinite;
 }
 
+/* The ERP machine: the spindle head travels along the cut, the cut line follows, the tool turns and coolant flows. */
+@keyframes synax-vmc-head {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(20px);
+  }
+}
+@keyframes synax-vmc-cut {
+  from {
+    stroke-dashoffset: 40;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes synax-vmc-flow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+.synax-vmc-head {
+  animation: synax-vmc-head 3s ease-in-out infinite alternate;
+}
+.synax-vmc-cut {
+  animation: synax-vmc-cut 3s ease-in-out infinite alternate;
+}
+.synax-vmc-spin {
+  animation: synax-vmc-flow 0.25s linear infinite;
+}
+.synax-vmc-coolant {
+  animation: synax-vmc-flow 0.5s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-vmc-head,
+  .synax-vmc-cut,
+  .synax-vmc-spin,
+  .synax-vmc-coolant {
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .synax-erp-bob,
   .synax-erp-spin,
@@ -2863,24 +2906,73 @@ body {
 }
 
 /* ============================================================================
+   HRMS hero picture (product-pages/people-hero-visuals.tsx)
+   The finger scan line runs up and down and the ID card moves in to tap the reader. Off for reduced motion.
+   ========================================================================== */
+@keyframes synax-hr-scan {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(40px);
+  }
+}
+@keyframes synax-hr-card {
+  0%,
+  100% {
+    transform: translate(26px, 8px);
+  }
+  40%,
+  60% {
+    transform: translate(0, 0);
+  }
+}
+.synax-hr-scan {
+  animation: synax-hr-scan 1.3s ease-in-out infinite alternate;
+}
+.synax-hr-card {
+  animation: synax-hr-card 2.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .synax-hr-scan,
+  .synax-hr-card {
+    animation: none;
+  }
+}
+
+/* ============================================================================
    Rubber hero picture (product-pages/rubber-hero-visual.tsx)
    The upper platen and mould half press down and lift again. Units are the picture's own. Off for reduced motion.
    ========================================================================== */
 @keyframes synax-mould-press {
   0%,
   100% {
-    transform: translateY(-9px);
+    transform: translateY(-15px);
   }
   45%,
   60% {
     transform: translateY(0);
   }
 }
+@keyframes synax-mould-heat {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  35%,
+  70% {
+    opacity: 0;
+  }
+}
+.synax-mould-heat {
+  animation: synax-mould-heat 3.2s ease-in-out infinite;
+}
 .synax-mould-press {
   animation: synax-mould-press 3.2s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
-  .synax-mould-press {
+  .synax-mould-press,
+  .synax-mould-heat {
     animation: none;
   }
 }

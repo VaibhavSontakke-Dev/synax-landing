@@ -52,7 +52,6 @@ const MONTHLY = ["m1", "m2", "m3", "m4", "m5"] as const;
 export function HrmsPage() {
   const t = useTranslations("ProductPage.hrms");
   const tm = useTranslations("Modules");
-  const ti = useTranslations("Industries");
   const tf = useTranslations("ProductPage.hrms.faq");
   return (
     <main>
@@ -185,11 +184,11 @@ export function HrmsPage() {
         related={[
           relatedProduct("precision", t("related.precision")),
           relatedProduct("staffing", t("related.staffing")),
-          { label: ti("plant-workforce-hcm.name"), note: t("related.plant"), href: industryHref("plant-workforce-hcm") },
         ]}
-        faq={faqItems(["Is Synax free for small manufacturers?", "How long does onboarding take?"], [
+        faq={faqItems(["Is Synax free for small manufacturers?"], [
           { q: tf("q1"), a: tf("a1") },
           { q: tf("q2"), a: tf("a2") },
+          { q: tf("q3"), a: tf("a3") },
         ])}
       />
     </main>
