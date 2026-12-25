@@ -86,7 +86,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
   const section = own?.section ?? meta.moduleSection;
   const modules = section ? localizeModules(section, own?.key ?? page.modulesFrom, tp) : undefined;
   const faq = LIVE_FAQ.filter((f) => page.faq.includes(f.q)).map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }));
-  const others = INDUSTRY_PAGES.filter((i) => i.slug !== page.slug);
+  const others = INDUSTRY_PAGES.filter((i) => i.slug !== page.slug && (!page.otherSlugs || page.otherSlugs.includes(i.slug)));
   const moduleCount = modules?.groups.reduce((n, g) => n + g.items.length, 0) ?? 0;
   // When the flow cards already show the modules behind each step (chips), a separate module section would list them a second time.
   const showModules = Boolean(modules) && !page.flow.some((step) => step.chips && step.chips.length > 0);
@@ -110,7 +110,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
   return (
     <main>
       <IndustryHero page={page} />
-      <HeroFoot page={page} stats={stats} />
+      <HeroFoot page={page} stats={page.hideStats ? [] : stats} />
 
       <JumpBar items={jump} />
 
@@ -301,7 +301,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
       <section id="industries" aria-labelledby="industries-heading" className="scroll-mt-32">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
           <SectionHead id="industries-heading" tag={t("industries.tag")} title={t("industries.title")} />
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className={`grid gap-4 sm:grid-cols-2 ${others.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
             {others.map((o, i) => {
               const OIcon = INDUSTRY_ICON[o.icon];
               return (

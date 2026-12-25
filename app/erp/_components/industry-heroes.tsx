@@ -449,7 +449,7 @@ export function HeroFoot({ page, stats }: { page: IndustryPage; stats: { value: 
   return (
     <section aria-label={t("glanceAria")} className="border-b border-slate-200 bg-gradient-to-b from-page to-slate-50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-0 divide-y divide-slate-200 lg:grid-cols-[1fr_1.15fr_auto] lg:divide-x lg:divide-y-0">
+        <div className={`grid gap-0 divide-y divide-slate-200 lg:divide-x lg:divide-y-0 ${stats.length ? "lg:grid-cols-[1fr_1.15fr_auto]" : "lg:grid-cols-[1fr_1.15fr]"}`}>
           {/* Built for */}
           <div className="flex items-start gap-4 py-6 lg:pr-8">
             <span className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-surface text-brand shadow-xs">
@@ -487,6 +487,7 @@ export function HeroFoot({ page, stats }: { page: IndustryPage; stats: { value: 
           </div>
 
           {/* Counts */}
+          {stats.length ? (
           <ul className="grid grid-cols-4 gap-2 py-6 lg:gap-0 lg:pl-8" aria-label={t("countsAria")}>
             {stats.map((s, i) => (
               <Reveal key={s.label} as="li" delay={i * 60}>
@@ -497,6 +498,7 @@ export function HeroFoot({ page, stats }: { page: IndustryPage; stats: { value: 
               </Reveal>
             ))}
           </ul>
+          ) : null}
         </div>
       </div>
     </section>

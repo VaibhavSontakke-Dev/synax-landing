@@ -285,6 +285,10 @@
         "name": "Microsoft 365",
         "note": "Connect it if your company uses it"
       },
+      "whatsapp": {
+        "name": "WhatsApp",
+        "note": "Benachrichtigungen per WhatsApp erhalten"
+      },
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
@@ -1537,7 +1541,7 @@
       "titleHead": "ERP für ",
       "titleTail": "Gummi- und Polymerformer",
       "lead": "Mischungsrezepturen und Mischen an der Live-Waage, Formen und Vulkanisationsrezepte, Laufkarten mit Form- und Nachheizprotokoll, Prüfung und Rückverfolgung jedes Teils bis zu seinem Mischlos, zusammen mit Kundenbestellungen, ITC-04-Lohnarbeitsdaten und der GST-Rechnung.",
-      "whoFor": "Former und Extrudeure von Dichtungen, Flachdichtungen, Schläuchen und anderen Gummi- und Polymerteilen, auch mit eigener Mischerei, die nach Kundenbestellungen und oft mit beigestelltem Material arbeiten.",
+      "whoFor": "Gummi- und Polymerformer und -extrudeure, auch solche, die ihre Mischung selbst herstellen.",
       "seoTitle": "ERP für Gummi- & Polymerformung",
       "seoDescription": "Mischungsrezepturen, Mischen und Wiegen an der Live-Waage, Formen und Vulkanisationsrezepte, Laufkarten mit Form- und Nachheizprotokoll, Prüfung, Rückverfolgung vom Teil zum Mischlos, ITC-04-Lohnarbeitsdaten, GST-Versand und Tally für Gummi- und Polymerformer.",
       "ch1": {
@@ -1569,7 +1573,7 @@
         },
         "f3": {
           "title": "Form & Laufkarte",
-          "copy": "Jedes Kundenteil ist mit einem freigegebenen Gummiartikel verknüpft, mit Form, Vulkanisationsrezept und Teilespezifikation. Die Laufkarte begleitet den Auftrag, Formen, Extrudieren, Nachheizen und Endbearbeitung werden auf ihren Stufen bestätigt, und ein Formnest kann mit Begründung gesperrt werden."
+          "copy": "Jedes Teil ist mit Form und Vulkanisationsrezept verknüpft. Die Laufkarte erfasst jede Stufe, und ein fehlerhaftes Formnest kann gesperrt werden."
         },
         "f4": {
           "title": "Prüfung",
@@ -1847,7 +1851,7 @@
       },
       "f3": {
         "title": "Laufkarte",
-        "copy": "Freigegeben gegen die Stückliste, mit Material, das je RI-Einheit reserviert ist."
+        "copy": "Freigegeben gegen die Stückliste, mit dem für den Auftrag reservierten Material."
       },
       "f4": {
         "title": "Maschinenbestätigte Arbeitsgänge",
@@ -2727,7 +2731,7 @@
     "faq": {
       "tag": "Fragen",
       "title": "Über {name}",
-      "lead": "Antworten aus dem Portal und einige, die für dieses Produkt geschrieben wurden."
+      "lead": "Was Unternehmen vor dem Start fragen."
     },
     "cta": {
       "title": "Erleben Sie {name} mit Ihren Daten",
@@ -2735,7 +2739,7 @@
     },
     "ai": {
       "title": "KI auf Basis von Google Gemini, in {name}",
-      "lead": "Synax KI ist kein eigenes Produkt. Sie basiert auf Google Gemini und arbeitet in jedem Synax-Produkt, mit Ihren eigenen Daten.",
+      "lead": "Sie antwortet aus Ihren eigenen Daten und schlägt nur vor.",
       "p1": "Fragen zu Ihren Daten in normaler Sprache stellen",
       "p2": "Agenten erkennen Probleme und schlagen den nächsten Schritt vor",
       "p3": "Nichts ändert sich, bevor eine berechtigte Person zustimmt",
@@ -2792,9 +2796,9 @@
         }
       },
       "material": {
-        "tag": "Für Lohnfertigung gemacht",
+        "tag": "Gemacht für Lohnfertigung",
         "title": "Know where every customer's material is",
-        "lead": "Kundenbeigestelltes Material ist ein vollwertiger Datensatz und keine Tabelle nebenher. Jeder Challan, jeder Material-ID-Bereich und jeder Ausschuss bleibt dem Kunden zugeordnet, dem er gehört.",
+        "lead": "Beigestelltes Material hat einen eigenen Datensatz statt einer Tabelle nebenher. Jeder Lieferschein, Material-ID-Bereich und Ausschuss bleibt dem Kunden zugeordnet, dem er gehört.",
         "step": "Schritt {n}",
         "l1": {
           "title": "Eingangs-Challan",
@@ -2870,7 +2874,8 @@
         "q7": "Where is our data stored, and who can see it?",
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
-        "a8": "Support is available through the in-app help desk and by email."
+        "a8": "Support is available through the in-app help desk and by email.",
+        "lead": "Was Hersteller vor dem Start fragen."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -2894,7 +2899,8 @@
         "g3d": "The master data every job relies on: parts, bills of material, routings, formulas, tools and prices.",
         "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
         "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
-        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally."
+        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally.",
+        "show": "Module ansehen"
       },
       "industries": {
         "tag": "Built for your industry",
@@ -2957,7 +2963,7 @@
     },
     "hrms": {
       "eyebrow": "For the people who keep your business running",
-      "subtitle": "Mitarbeiterprozesse und Personalverwaltung",
+      "subtitle": "Anwesenheit, Urlaub und Lohnabrechnung an einem Ort",
       "lead": "Führen Sie Mitarbeiterdaten, Anwesenheit, Urlaub, Überstundenfreigabe und Gehaltsabrechnung mit Freigaben im selben Arbeitsbereich wie den Betrieb. Die Anwesenheit kann direkt von biometrischen Geräten kommen.",
       "imgAlt": "Ein Team sitzt mit Laptops um einen langen Besprechungstisch",
       "monthTitle": "Ein Monat Anwesenheit",
@@ -3022,8 +3028,7 @@
         "m1": "Anwesenheit erfasst, biometrisch oder manuell",
         "m2": "Urlaub freigegeben",
         "m3": "Überstunden freigegeben",
-        "m4": "Abrechnung freigegeben und gesperrt",
-        "m5": "Abteilungskennzahlen geprüft"
+        "m4": "Abrechnung freigegeben und gesperrt"
       },
       "plantOffice": {
         "tag": "Eigenständig oder integriert",

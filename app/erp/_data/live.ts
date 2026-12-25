@@ -66,7 +66,7 @@ export const LIVE_PILLARS = [
 export const LIVE_FLOW = [
   { title: "RFQ & customer PO", copy: "Quotations per line, revisions and PO open-quantity control.", chips: ["RFQ & quotations", "Customer PO & amendments"] },
   { title: "Gate entry & GRN", copy: "Inward against PO or challan, with receipt tolerance and inspection.", chips: ["Gate entry, GRN & store inward"] },
-  { title: "Route card", copy: "Released against the BOM, with material reserved by RI unit.", chips: ["Part master & BOM suite", "Route card production order"] },
+  { title: "Route card", copy: "Released against the BOM, with material reserved for the job.", chips: ["Part master & BOM suite", "Route card production order"] },
   { title: "Machine-confirmed operations", copy: "Operations confirmed from the machine, with buy-offs per stage.", chips: ["Machine monitoring & jobs", "Stage buy-offs"] },
   { title: "Inspection & COC", copy: "Final inspection, FAIR and certificate of conformance.", chips: ["Receiving & final inspection", "FAIR register", "Certificate of conformance"] },
   { title: "Invoice & dispatch", copy: "Packing, GST invoice, IRN and e-way bill in one flow.", chips: ["Packing & customer invoice", "E-invoice (IRN) & e-way bill", "Tally bridge"] },

@@ -285,6 +285,10 @@
         "name": "Microsoft 365",
         "note": "Connect it if your company uses it"
       },
+      "whatsapp": {
+        "name": "WhatsApp",
+        "note": "Recevez les notifications sur WhatsApp"
+      },
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
@@ -1537,7 +1541,7 @@
       "titleHead": "ERP pour les ",
       "titleTail": "mouleurs de caoutchouc et de polymères",
       "lead": "Formules de mélange et malaxage sur balance en direct, moules et recettes de cuisson, fiches suiveuses avec le journal de moulage et de post-cuisson, contrôle et traçabilité de chaque pièce jusqu'à son lot de mélange, avec les commandes clients, les données ITC-04 et la facture GST.",
-      "whoFor": "Mouleurs et extrudeurs de joints, garnitures, tuyaux et autres pièces en caoutchouc et polymère, y compris ceux qui préparent leur propre mélange, travaillant sur commandes clients et souvent avec la matière du client.",
+      "whoFor": "Mouleurs et extrudeurs de caoutchouc et de polymères, y compris ceux qui préparent leur propre mélange.",
       "seoTitle": "ERP pour le moulage du caoutchouc et des polymères",
       "seoDescription": "Formules de mélange, malaxage et pesée sur balance en direct, moules et recettes de cuisson, fiches suiveuses avec journal de moulage et post-cuisson, contrôle, traçabilité de la pièce au lot de mélange, données ITC-04, expédition GST et Tally pour les mouleurs caoutchouc et polymère.",
       "ch1": {
@@ -1569,7 +1573,7 @@
         },
         "f3": {
           "title": "Moule et fiche suiveuse",
-          "copy": "Chaque pièce client est liée à un article caoutchouc validé, avec son moule, sa recette de cuisson et sa spécification. La fiche suiveuse accompagne l'ordre, le moulage, l'extrusion, la post-cuisson et la finition sont confirmés sur ses étapes, et une empreinte de moule peut être bloquée avec un motif."
+          "copy": "Chaque pièce est liée à son moule et à sa recette de cuisson. La fiche suiveuse enregistre chaque étape, et une empreinte défectueuse peut être bloquée."
         },
         "f4": {
           "title": "Contrôle",
@@ -1847,7 +1851,7 @@
       },
       "f3": {
         "title": "Fiche de route",
-        "copy": "Lancée à partir de la nomenclature, avec la matière réservée par unité RI."
+        "copy": "Lancée à partir de la nomenclature, avec la matière réservée pour le travail."
       },
       "f4": {
         "title": "Opérations confirmées par la machine",
@@ -2727,7 +2731,7 @@
     "faq": {
       "tag": "Questions",
       "title": "À propos de {name}",
-      "lead": "Des réponses issues du portail, et quelques-unes écrites pour ce produit."
+      "lead": "Les questions des entreprises avant de démarrer."
     },
     "cta": {
       "title": "Voyez {name} fonctionner avec vos données",
@@ -2735,7 +2739,7 @@
     },
     "ai": {
       "title": "L’IA propulsée par Google Gemini, dans {name}",
-      "lead": "L’IA de Synax n’est pas un produit à part. Elle est propulsée par Google Gemini et fonctionne dans chaque produit Synax, sur vos propres données.",
+      "lead": "Il répond à partir de vos propres données et ne fait que proposer.",
       "p1": "Posez vos questions sur vos données en langage courant",
       "p2": "Des agents repèrent les problèmes et proposent l’étape suivante",
       "p3": "Rien ne change tant qu’un approbateur habilité n’a pas dit oui",
@@ -2792,9 +2796,9 @@
         }
       },
       "material": {
-        "tag": "Conçu pour la sous-traitance",
+        "tag": "Conçu pour le travail à façon",
         "title": "Know where every customer's material is",
-        "lead": "La matière fournie par le client est un enregistrement à part entière, pas un tableur à côté. Chaque challan, plage d'identifiants matière et rebut reste rattaché au client à qui il appartient.",
+        "lead": "La matière fournie par le client a son propre dossier, pas un tableur à côté. Chaque bon de livraison, plage d’identifiants matière et rebut reste lié au client qui en est propriétaire.",
         "step": "Étape {n}",
         "l1": {
           "title": "Challan d'entrée",
@@ -2870,7 +2874,8 @@
         "q7": "Where is our data stored, and who can see it?",
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
-        "a8": "Support is available through the in-app help desk and by email."
+        "a8": "Support is available through the in-app help desk and by email.",
+        "lead": "Les questions des industriels avant de démarrer."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -2894,7 +2899,8 @@
         "g3d": "The master data every job relies on: parts, bills of material, routings, formulas, tools and prices.",
         "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
         "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
-        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally."
+        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally.",
+        "show": "Voir les modules"
       },
       "industries": {
         "tag": "Built for your industry",
@@ -2957,7 +2963,7 @@
     },
     "hrms": {
       "eyebrow": "For the people who keep your business running",
-      "subtitle": "Gestion des employés et administration des effectifs",
+      "subtitle": "Présences, congés et paie au même endroit",
       "lead": "Gérez les dossiers des salariés, la présence, les congés, la validation des heures supplémentaires et la paie avec validations dans le même espace que les opérations. La présence peut venir directement des appareils biométriques.",
       "imgAlt": "Une équipe assise autour d'une longue table de réunion avec des ordinateurs portables",
       "monthTitle": "Un mois de présence",
@@ -3022,8 +3028,7 @@
         "m1": "Présence enregistrée, biométrique ou manuelle",
         "m2": "Congés validés",
         "m3": "Heures supplémentaires validées",
-        "m4": "Paie validée et verrouillée",
-        "m5": "Indicateurs par service examinés"
+        "m4": "Paie validée et verrouillée"
       },
       "plantOffice": {
         "tag": "Autonome ou intégré",

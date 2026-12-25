@@ -285,6 +285,10 @@
         "name": "Microsoft 365",
         "note": "Connect it if your company uses it"
       },
+      "whatsapp": {
+        "name": "WhatsApp",
+        "note": "Get notifications on WhatsApp"
+      },
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
@@ -1537,7 +1541,7 @@
       "titleHead": "ERP for ",
       "titleTail": "rubber and polymer moulders",
       "lead": "Compound formulas and mixing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, and traceability from every part to its mix lot, together with customer POs, ITC-04 job-work records and the GST invoice.",
-      "whoFor": "Moulders and extruders of seals, gaskets, hoses and other rubber and polymer parts, including those who mix their own compound, working to customer POs and, often, customer-supplied material.",
+      "whoFor": "Rubber and polymer moulders and extruders, including those who mix their own compound.",
       "seoTitle": "ERP for Rubber & Polymer Moulding",
       "seoDescription": "Compound formulas, mixing and weighing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, part-to-mix-lot traceability, ITC-04 job-work records, GST dispatch and Tally for rubber and polymer moulders.",
       "ch1": {
@@ -1569,7 +1573,7 @@
         },
         "f3": {
           "title": "Mould & route card",
-          "copy": "Each customer part is linked to an approved rubber article, with its mould, cure recipe and part spec. The route card follows the job, moulding, extrusion, post-cure and finishing are confirmed on its stages, and a mould cavity can be blocked with a reason."
+          "copy": "Each part is linked to its mould and cure recipe. The route card records every stage, and a faulty mould cavity can be blocked."
         },
         "f4": {
           "title": "Inspection",
@@ -1847,7 +1851,7 @@
       },
       "f3": {
         "title": "Route card",
-        "copy": "Released against the BOM, with material reserved by RI unit."
+        "copy": "Released against the BOM, with material reserved for the job."
       },
       "f4": {
         "title": "Machine-confirmed operations",
@@ -2727,7 +2731,7 @@
     "faq": {
       "tag": "Questions",
       "title": "About {name}",
-      "lead": "Answers from the portal, and a few written for this product."
+      "lead": "What businesses ask before they start."
     },
     "cta": {
       "title": "See {name} working with your data",
@@ -2735,7 +2739,7 @@
     },
     "ai": {
       "title": "AI powered by Google Gemini, inside {name}",
-      "lead": "Synax AI is not a separate product. It is powered by Google Gemini and works inside every Synax product, on your own records.",
+      "lead": "It answers from your own records, and it only proposes.",
       "p1": "Ask questions about your data in plain language",
       "p2": "Agents watch for problems and propose the next step",
       "p3": "Nothing changes until an approver with the right role says yes",
@@ -2792,9 +2796,9 @@
         }
       },
       "material": {
-        "tag": "Job-work native",
+        "tag": "Made for job work",
         "title": "Know where every customer's material is",
-        "lead": "Customer-supplied material is a first-class record, not a spreadsheet on the side. Every challan, Material ID range and rejection stays tied to the customer who owns it.",
+        "lead": "Customer-supplied material has a proper record of its own, not a spreadsheet on the side. Every challan, Material ID range and rejection stays tied to the customer who owns it.",
         "step": "Step {n}",
         "l1": {
           "title": "Inward challan",
@@ -2870,7 +2874,8 @@
         "q7": "Where is our data stored, and who can see it?",
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
-        "a8": "Support is available through the in-app help desk and by email."
+        "a8": "Support is available through the in-app help desk and by email.",
+        "lead": "What manufacturers ask before they start."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -2894,7 +2899,8 @@
         "g3d": "The master data every job relies on: parts, bills of material, routings, formulas, tools and prices.",
         "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
         "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
-        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally."
+        "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally.",
+        "show": "See the modules"
       },
       "industries": {
         "tag": "Built for your industry",
@@ -2957,7 +2963,7 @@
     },
     "hrms": {
       "eyebrow": "For the people who keep your business running",
-      "subtitle": "Employee operations and workforce administration",
+      "subtitle": "Attendance, leave and payroll in one place",
       "lead": "Run employee records, attendance, leave, overtime approval and payroll with approvals in the same workspace as operations. Attendance can come straight from biometric devices.",
       "imgAlt": "A team seated around a long meeting-room table with laptops",
       "monthTitle": "A month of attendance",
@@ -3022,8 +3028,7 @@
         "m1": "Attendance logged, biometric or manual",
         "m2": "Leave approved",
         "m3": "Overtime approved",
-        "m4": "Payroll approved and locked",
-        "m5": "Department KPIs reviewed"
+        "m4": "Payroll approved and locked"
       },
       "plantOffice": {
         "tag": "Standalone or integrated",

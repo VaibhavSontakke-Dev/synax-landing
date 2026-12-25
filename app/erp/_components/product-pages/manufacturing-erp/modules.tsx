@@ -43,7 +43,12 @@ export function ErpModules() {
               </div>
               <h3 className="mt-4 text-base font-bold text-slate-900">{t(`modules.g${i + 1}`)}</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t(`modules.g${i + 1}d`)}</p>
-              <ModChips items={items.map((m) => tm(MODULE_KEY[m] ?? slug(m)))} className="mt-4 border-t border-slate-100 pt-4" />
+              <ModChips items={items.map((m) => tm(MODULE_KEY[m] ?? slug(m)))} className="mt-4 border-t border-slate-100 pt-4 max-sm:hidden" />
+              {/* Phones: the list opens on a tap, so six long cards do not fill the screen. */}
+              <details className="mt-3 border-t border-slate-100 pt-3 sm:hidden">
+                <summary className="cursor-pointer py-1 text-sm font-semibold text-brand">{t("modules.show")}</summary>
+                <ModChips items={items.map((m) => tm(MODULE_KEY[m] ?? slug(m)))} className="mt-3" />
+              </details>
             </li>
           );
         })}

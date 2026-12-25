@@ -49,6 +49,10 @@ export interface IndustryPage {
   modulesFrom: ProductKey;
   /** Leave out the "Other industries" cards (the other service pages are not relevant to this page's buyers). */
   hideOthers?: boolean;
+  /** Show only these industries under "Other industries" (default: all the others). */
+  otherSlugs?: string[];
+  /** Leave the count column out of the strip under the hero. */
+  hideStats?: boolean;
   /** Module groups of the page's own (rubber): shown in place of the product's; texts are under ProductModules.<modulesKey>. */
   ownModules?: { key: string; section: ModuleSection };
   /** Group companies shown as proof (names as the portal lists them). */
@@ -184,7 +188,9 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flow: LIVE_FLOW,
     products: ["precision"],
     modulesFrom: "precision",
-    faq: [Q_MACHINES, Q_ONBOARD, Q_FREE],
+    faq: [Q_MACHINES, Q_ONBOARD],
+    otherSlugs: ["aerospace-defence", "oil-gas-energy", "rubber-polymer-moulding", "industrial-machinery-equipment"],
+    hideStats: true,
     demoName: "Manufacturing ERP",
   },
   {
@@ -197,7 +203,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     tag: "Rubber & Polymer Moulding",
     title: "ERP for rubber and polymer moulders",
     lead: "Compound formulas and mixing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, and traceability from every part to its mix lot, together with customer POs, ITC-04 job-work records and the GST invoice.",
-    whoFor: "Moulders and extruders of seals, gaskets, hoses and other rubber and polymer parts, including those who mix their own compound, working to customer POs and, often, customer-supplied material.",
+    whoFor: "Rubber and polymer moulders and extruders, including those who mix their own compound.",
     seoTitle: "ERP for Rubber & Polymer Moulding",
     seoDescription:
       "Compound formulas, mixing and weighing on a live scale, moulds and cure recipes, route cards with the moulding and post-cure log, inspection, part-to-mix-lot traceability, ITC-04 job-work records, GST dispatch and Tally for rubber and polymer moulders.",
@@ -213,7 +219,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flow: [
       { title: "Order & material", copy: "The customer's PO and its amendments, and gate entry, GRN and store inward, with customer-supplied material tracked by challan and Material ID.", chips: ["Customer PO & amendments", "Gate entry, GRN & store inward"] },
       { title: "Compound & mixing", copy: "Ingredients and compound formulas, with versions and approval. Mixing orders come from approved formulas, each ingredient is weighed on the live scale within its tolerance band, and the lab passes or rejects the compound lot.", chips: ["Ingredients & formulas", "Mixing & weighing", "Compound lab release"] },
-      { title: "Mould & route card", copy: "Each customer part is linked to an approved rubber article, with its mould, cure recipe and part spec. The route card follows the job, moulding, extrusion, post-cure and finishing are confirmed on its stages, and a mould cavity can be blocked with a reason.", chips: ["Moulds & cure recipes", "Route card production order", "Rubber process log"] },
+      { title: "Mould & route card", copy: "Each part is linked to its mould and cure recipe. The route card records every stage, and a faulty mould cavity can be blocked.", chips: ["Moulds & cure recipes", "Route card production order", "Rubber process log"] },
       { title: "Inspection", copy: "Quality plans for compound and incoming material, receiving and final inspection, and rejections recorded against the job that produced them.", chips: ["Quality planning", "Receiving & final inspection"] },
       { title: "Traceability & job work", copy: "Trace every part to its compound mix lot and ingredient lots. Customer material balances, returns and scrap documents feed the ITC-04 data pack.", chips: ["Rubber traceability", "ITC-04 data pack"] },
       { title: "Dispatch & GST", copy: "Delivery challans, then the GST invoice, IRN and e-way bill from the same record.", chips: ["Delivery challans", "E-invoice (IRN) & e-way bill"] },
@@ -234,6 +240,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     },
     faq: [Q_MIX, Q_ONBOARD],
     demoName: "Manufacturing ERP",
+    otherSlugs: ["aerospace-defence", "oil-gas-energy", "precision-cnc-machining", "industrial-machinery-equipment"],
+    hideStats: true,
     heroImage: { src: "/images/industry-rubber-open.webp", alt: "Blueprint illustration of an O-ring, a lip seal profile and a two-plate mould" },
   },
   {
@@ -329,7 +337,6 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         ],
       },
     },
-    proof: ["Senwell Exports", "Stacwell Rubber", "Stacem France", "Stacem Morocco"],
     faq: [Q_LOAD, Q_MACHINES],
     demoName: "Manufacturing ERP",
     heroImage: { src: "/images/industry-machinery.webp", alt: "Blueprint illustration of a centrifugal pump driving a pair of gears" },

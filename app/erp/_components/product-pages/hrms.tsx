@@ -10,7 +10,7 @@ import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
 import { Reveal } from "../reveal";
 import { HrmsHeroVisual } from "./people-hero-visuals";
-import { BuiltFor, HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./shared";
+import { HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
  * HRMS — our own hero picture (an employee badge), a six-stage lifecycle, a monthly cycle and a plant/office split.
@@ -43,11 +43,11 @@ const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
   },
   {
     icon: LogOut,
-    modules: ["Performance reviews", "Department KPIs", "Offboarding", "HRMS compliance"],
+    modules: ["Performance reviews", "Department KPIs", "Offboarding"],
   },
 ];
 
-const MONTHLY = ["m1", "m2", "m3", "m4", "m5"] as const;
+const MONTHLY = ["m1", "m2", "m3", "m4"] as const;
 
 export function HrmsPage() {
   const t = useTranslations("ProductPage.hrms");
@@ -128,7 +128,7 @@ export function HrmsPage() {
         lead={t("month.lead")}
         tone="white"
       >
-        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {MONTHLY.map((m, i) => (
             <li key={m} className={`rounded-2xl border border-t-4 border-slate-200 bg-surface p-4 shadow-sm ${i === 3 ? "border-t-orange-600" : "border-t-blue-900"}`}>
               <p className="text-[11px] font-bold tracking-wider text-slate-500 uppercase">{t("month.step", { n: i + 1 })}</p>
@@ -177,15 +177,13 @@ export function HrmsPage() {
         </div>
       </Block>
 
-      <BuiltFor productKey="hrms" slugs={["plant-workforce-hcm", "it-services-staffing"]} />
-
       <ProductTail
         productKey="hrms"
         related={[
           relatedProduct("precision", t("related.precision")),
           relatedProduct("staffing", t("related.staffing")),
         ]}
-        faq={faqItems(["Is Synax free for small manufacturers?"], [
+        faq={faqItems([], [
           { q: tf("q1"), a: tf("a1") },
           { q: tf("q2"), a: tf("a2") },
           { q: tf("q3"), a: tf("a3") },

@@ -23,6 +23,42 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — WhatsApp in "Works with what you use"
+
+A seventh card, "WhatsApp: Get notifications on WhatsApp", on the home page. `home-integrations.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS page: five fixes
+
+No free-plan question; "Payroll day" ends at "Payroll approved and locked" (four steps); "Where HRMS is used" removed; hero subtitle "Attendance, leave and payroll in one place"; no "HRMS compliance" tag. `product-pages/hrms.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Rubber page: four fixes
+
+On `/products/manufacturing-erp/rubber-manufacturing`: no "6 Flow steps" count, only the four manufacturing industries under "Other industries", shorter "Built for" line and "Mould & route card" step. `_data/industries.ts`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — no client list on the Industrial Machinery page
+
+The "Running on Synax" company names are removed from `/solutions/industrial-machinery-equipment` (and its "Proof" tab). `_data/industries.ts`. Rollback: revert the commit.
+
+### Pending (next commit) — trusted clients on the home page only
+
+"Our trusted clients" is removed from the product pages and the Precision page (supersedes that part of the two entries below). `product-pages/shared.tsx`, `industry-page-premium.tsx`, `_data/industries.ts`, `home-clients.tsx`, `landingpage.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Precision page: five fixes
+
+On `/products/manufacturing-erp/precision-components`: no "6 Flow steps" count, no free-plan question, only the four manufacturing industries under "Other industries", the "Our trusted clients" section added, and "RI unit" replaced with "reserved for the job". `_data/{industries,live}.ts` (new `otherSlugs`, `showClients`, `hideStats`), `industry-page-premium.tsx`, `industry-heroes.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — product page FAQ intro
+
+The shared line under the FAQ title now reads "What businesses ask before they start." (was "Answers from the portal, and a few written for this product."). `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP FAQ intro
+
+The line under the FAQ title now reads "What manufacturers ask before they start." on this page; other product pages keep the shared line. `product-pages/shared.tsx` (new `faqLead`), `manufacturing-erp/closing.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP page: five fixes
+
+The "Is Synax free" question is removed from this page's FAQ; product pages show the same "Our trusted clients" section as the home page (new `home-clients.tsx`, replaces "Running on Synax"); plainer job-work wording; the AI box no longer repeats itself (all product pages); on phones each module list opens on a tap. `home-clients.tsx`, `landingpage.tsx`, `product-pages/shared.tsx`, `manufacturing-erp/{closing,modules}.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
 ### Pending (next commit) — Home on phones: text cut off at the right edge
 
 The Manufacturing ERP text in "Why businesses choose Synax" and the industry details in "Made for the way your business works" were wider than a phone screen and cut off; both columns are now limited to the screen width. `home-usp.tsx`, `home-sectors.tsx`. Rollback: revert the commit.

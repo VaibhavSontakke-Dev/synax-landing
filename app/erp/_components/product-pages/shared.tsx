@@ -242,33 +242,6 @@ export function BuiltFor({ productKey, slugs }: { productKey: ProductKey; slugs:
   );
 }
 
-/** "Running on Synax": the Senwell Group companies that run on it (the same names and words as the solution pages). */
-function ProofStrip() {
-  const t = useTranslations("SolutionPage.proof");
-  const names = industryBySlug("industrial-machinery-equipment")?.proof ?? [];
-  if (names.length === 0) return null;
-  return (
-    <section id="proof" aria-labelledby="proof-heading" className="scroll-mt-32 border-y border-slate-200 bg-slate-50/70">
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
-        <div className="mx-auto mb-6 max-w-2xl space-y-2 text-center">
-          <SectionTag>{t("tag")}</SectionTag>
-          <h2 id="proof-heading" className="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
-            {t("title")}
-          </h2>
-          <p className="text-sm text-slate-600">{t("lead")}</p>
-        </div>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {names.map((name) => (
-            <li key={name} className="rounded-2xl border border-slate-200 bg-surface p-4 text-center text-sm font-extrabold tracking-tight text-slate-900 shadow-sm">
-              {name}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 const WORKS_WITH_COLS: Record<number, string> = {
   1: "max-w-sm sm:grid-cols-1",
   2: "max-w-3xl",
@@ -292,12 +265,15 @@ export function ProductTail({
   related,
   faq,
   soleTour,
+  faqLead,
 }: {
   productKey: ProductKey;
   related: Related[];
   faq: { q: string; a: string }[];
   /** The tour number the closing band plays ("<product> Tour <n>"), as in HeroCopy. */
   soleTour?: number;
+  /** The line under the FAQ title, when the product has its own. */
+  faqLead?: string;
 }) {
   const route = routeFor(productKey);
   const t = useTranslations("ProductShared");
@@ -353,9 +329,7 @@ export function ProductTail({
         </ul>
       </Block>
 
-      <ProofStrip />
-
-      <Block id="faq" tag={t("faq.tag")} title={t("faq.title", { name })} lead={t("faq.lead")} tone="white">
+      <Block id="faq" tag={t("faq.tag")} title={t("faq.title", { name })} lead={faqLead ?? t("faq.lead")} tone="white">
         <Faq items={items} />
       </Block>
 
