@@ -5,24 +5,19 @@ import type { LucideIcon } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { hrefFor } from "../../erp/_data/products";
-import { MENU_SOLUTIONS as SOLUTIONS, MENU_SOLUTION_GROUPS as SOLUTION_GROUPS, type Solution } from "../../erp/_data/solutions";
+import { MENU_SOLUTIONS as SOLUTIONS, type Solution } from "../../erp/_data/solutions";
 import { AREAS, SOLUTION_PATHS, type AreaName } from "../../erp/_data/solution-paths";
-import { INDUSTRY_PAGES as ALL_INDUSTRY_PAGES, industryHref, isProductHosted } from "../../erp/_data/industries";
 import { WORKFLOW_STAGES } from "../../erp/_data/content";
-import { LIVE_FAQ, LIVE_MODULES } from "../../erp/_data/live";
+import { LIVE_FAQ } from "../../erp/_data/live";
 import { Block, CtaBand, Faq, PageHero } from "../../erp/_components/site-page";
 import { TONE } from "../../erp/_components/route-tone";
 import { Reveal } from "../../erp/_components/reveal";
 import { SectionTag } from "../../erp/_components/section-tag";
-import { INDUSTRY_ICON } from "../../erp/_components/industry-icons";
 import { SolutionsScene } from "../../erp/_components/solutions-scene";
 import { SOLUTION_ICON } from "../../erp/_components/solution-icons";
 import { localizedAlternates } from "@/i18n/seo";
 import { slug } from "@/i18n/slug";
 import type { Locale } from "@/i18n/routing";
-
-// Precision and Rubber belong to Manufacturing ERP now (/products/manufacturing-erp/...), so this page leaves them out.
-const INDUSTRY_PAGES = ALL_INDUSTRY_PAGES.filter((p) => !isProductHosted(p.slug));
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = (await getLocale()) as Locale;
@@ -57,15 +52,14 @@ const START_FAQ = LIVE_FAQ.filter((f) =>
     "Do we have to move our accounts out of Tally?",
     "Does Synax generate e-invoices and e-way bills?",
     "Which machines can Synax connect to?",
-    "Is Synax free for small manufacturers?",
   ].includes(f.q),
 );
 const WHO_Q = "What does Synax cover?";
 
 /**
- * /solutions — where to start for each solution, how far each reaches, the module directory, then the shared workflow.
+ * /solutions — where to start for each solution, how far each reaches, then the shared workflow.
  * Structure (icons, order, coverage) comes from the data files; every word comes from messages/*.json:
- * "SolutionsPage", "Solutions", "SolutionGroups", "SolutionPaths", "Modules", "Areas", "Industries", "Workflow", "Faq", "Scene".
+ * "SolutionsPage", "Solutions", "SolutionGroups", "SolutionPaths", "Modules", "Areas", "Workflow", "Faq", "Scene".
  */
 export default function SolutionsPage() {
   const t = useTranslations("SolutionsPage");
@@ -76,7 +70,6 @@ export default function SolutionsPage() {
   const tm = useTranslations("Modules");
   const ta = useTranslations("Areas");
   const tas = useTranslations("AreasShort");
-  const ti = useTranslations("Industries");
   const tw = useTranslations("Workflow");
   const tf = useTranslations("Faq");
   const nav = useTranslations("Nav");
@@ -259,7 +252,7 @@ export default function SolutionsPage() {
 
       {/* How far each solution reaches */}
       <Block id="reach" tag={t("reach.tag")} title={t("reach.title")} lead={t("reach.lead")} tone="white">
-        <div className="overflow-x-auto rounded-2xl border border-slate-200">
+        <div className="relative overflow-x-auto rounded-2xl border border-slate-200">
           <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
             <caption className="sr-only">{t("reach.caption")}</caption>
             <thead>
@@ -321,42 +314,8 @@ export default function SolutionsPage() {
           <li className="flex items-center gap-2"><span className="size-3.5 rounded-full border-2 border-brand-line bg-surface" aria-hidden="true" /> {t("reach.legendOptional")}</li>
           <li className="flex items-center gap-2"><span className="h-0.5 w-3 rounded bg-slate-300" aria-hidden="true" /> {t("reach.legendNot")}</li>
         </ul>
-      </Block>
-
-      {/* Module directory (portal) */}
-      <Block id="modules" tag={t("modules.tag")} title={t("modules.title")} lead={t("modules.lead")}>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {LIVE_MODULES.map((m) => {
-            const areaName = m.area as AreaName;
-            const AIcon = AREA_ICON[areaName] ?? Layers;
-            const users = SOLUTIONS.filter((s) => SOLUTION_PATHS[s.key].coverage[areaName] === 2);
-            return (
-              <li key={m.area} className="flex flex-col rounded-2xl border border-slate-200 bg-surface p-5 shadow-sm">
-                <div className="flex items-center gap-3">
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-sky-200 bg-sky-100 text-brand">
-                    <AIcon className="size-[18px]" aria-hidden="true" />
-                  </span>
-                  <h3 className="text-[15px] font-bold text-slate-900">{area(m.area)}</h3>
-                </div>
-                <ul className="mt-3 flex-1 space-y-1.5 text-[13px] text-slate-700">
-                  {m.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2">
-                      <Check className="mt-0.5 size-3.5 shrink-0 text-orange-500" aria-hidden="true" />
-                      {mod(item)}
-                    </li>
-                  ))}
-                </ul>
-                {users.length > 0 ? (
-                  <p className="mt-4 border-t border-slate-100 pt-3 text-[11px] leading-snug text-slate-500">
-                    {t("modules.coreTo", { list: users.map((u) => ts(`${u.key}.title`)).join(", ") })}
-                  </p>
-                ) : null}
-              </li>
-            );
-          })}
-        </ul>
         <p className="mt-6 text-center text-sm text-slate-600">
-          {t.rich("modules.notListed", {
+          {t.rich("notListed", {
             link: (chunks) => (
               <Link href="/products" className="font-semibold text-brand hover:underline">
                 {chunks}
@@ -364,34 +323,6 @@ export default function SolutionsPage() {
             ),
           })}
         </p>
-      </Block>
-
-      {/* Industry pages */}
-      <Block id="industries" tag={t("pages.tag")} title={t("pages.title")} lead={t("pages.lead")} tone="white">
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {SOLUTION_GROUPS.flatMap((g) => INDUSTRY_PAGES.filter((p) => p.group === g.id)).map((i) => {
-            const tone = TONE[i.tone];
-            const IIcon = INDUSTRY_ICON[i.icon];
-            return (
-              <li key={i.slug}>
-                <Link
-                  href={industryHref(i.slug)}
-                  className="group flex h-full items-center gap-3 rounded-2xl border border-slate-200 bg-surface p-4 transition-all hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
-                >
-                  <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>
-                    <IIcon className="size-5" aria-hidden="true" />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-[10px] font-semibold tracking-wider text-slate-400 uppercase">{tg(`${i.group}.label`)}</span>
-                    <span className="block text-sm font-bold text-slate-900">{ti(`${i.slug}.name`)}</span>
-                    <span className="block text-xs text-slate-500">{ti(`${i.slug}.menu`)}</span>
-                  </span>
-                  <ArrowRight className="size-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-accent" aria-hidden="true" />
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
       </Block>
 
       {/* Shared workflow */}

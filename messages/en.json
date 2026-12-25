@@ -1705,12 +1705,12 @@
       },
       "hrms": {
         "tag": "HRMS",
-        "title": "Hire to payslip",
+        "title": "Hire to payroll",
         "sub": "Attendance and payroll"
       },
       "staffing": {
         "tag": "STAFFING",
-        "title": "Need to invoice",
+        "title": "Requirement to invoice",
         "sub": "Candidates, deployments"
       },
       "record": {
@@ -1736,6 +1736,20 @@
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
       "staffing": "Staffing"
+    },
+    "cards": {
+      "precision": {
+        "badge": "Precision and rubber manufacturing",
+        "line": "From the machine to the GST invoice"
+      },
+      "hrms": {
+        "line": "Attendance, leave and payroll in one place",
+        "extra": "Biometric attendance from your devices"
+      },
+      "staffing": {
+        "line": "Hire, place and bill from one record",
+        "extra": "Timesheets and invoices follow the deployment"
+      }
     }
   },
   "SolutionsPage": {
@@ -1767,18 +1781,6 @@
       "legendOptional": "Optional, add when ready",
       "legendNot": "Not usually part of it"
     },
-    "modules": {
-      "tag": "Module directory",
-      "title": "What you can switch on",
-      "lead": "The portal's own directory, by area. Start with what hurts most and add the rest when you are ready.",
-      "coreTo": "Core to: {list}",
-      "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all three products</link>."
-    },
-    "pages": {
-      "tag": "Service pages",
-      "title": "A dedicated page for your industry or need",
-      "lead": "Who it is for, the challenges, the flow that answers them, and the products behind it."
-    },
     "workflow": {
       "tag": "One workflow behind every service",
       "title": "Plan, execute, inspect, release",
@@ -1793,7 +1795,8 @@
     "cta": {
       "title": "Tell us the problem. We will show you the service.",
       "text": "A short walkthrough with a Senwell Group systems engineer, focused on the service that fits your business."
-    }
+    },
+    "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all three products</link>."
   },
   "Scene": {
     "description": "Animated overview: for each service, the modules to switch on first, what to add next, and how many of the eight module areas are core to it. The same information is in the sections below.",
@@ -2378,8 +2381,7 @@
         "desc": "From hiring to offboarding, one record per person.",
         "i1": "Employee records",
         "i2": "Interviews & referrals",
-        "i3": "Offboarding",
-        "i4": "HRMS compliance"
+        "i3": "Offboarding"
       },
       "g2": {
         "title": "Attendance & Payroll",
@@ -2711,6 +2713,49 @@
       "builtFor": "Built for",
       "deliveredBy": "Delivered by",
       "countsAria": "Counts"
+    },
+    "machines": {
+      "jump": "Your machines",
+      "tag": "Your machines",
+      "title": "Will it work with your machines?",
+      "lead": "Counts come from the machine where it can connect. Where it cannot, the operator confirms them on screen."
+    },
+    "quality": {
+      "jump": "Quality",
+      "tag": "Quality records",
+      "title": "Quality your customer can audit",
+      "lead": "The records an auditor asks for, made while the work is done.",
+      "d1": "First article reports kept with the part",
+      "d2": "Issued from the record, with the machining record",
+      "d3": "Rejections and the actions taken on them",
+      "d4": "Gauges and instruments with their calibration records",
+      "d5": "Each stage signed off as the job moves"
+    },
+    "mixing": {
+      "jump": "Mixing",
+      "tag": "Compound mixing",
+      "title": "Mix it right every time",
+      "lead": "No weights on paper: the mix follows an approved formula and each ingredient is weighed on the live scale.",
+      "s1": "Approved formula",
+      "d1": "Mixing orders come from formulas with versions and approval",
+      "s2": "Weighed live",
+      "d2": "Each ingredient is weighed on the live scale within its tolerance band",
+      "s3": "Lab release",
+      "d3": "The lab passes or rejects the compound lot"
+    },
+    "trace": {
+      "jump": "Traceability",
+      "tag": "Traceability",
+      "title": "From a failed part back to its ingredients",
+      "lead": "When a customer returns a part, follow it back step by step.",
+      "s1": "The part",
+      "d1": "Delivered against your customer's order",
+      "s2": "Route card and mould",
+      "d2": "The mould, cure recipe and stages it went through",
+      "s3": "Compound mix lot",
+      "d3": "The mixed batch it was moulded from",
+      "s4": "Ingredient lots",
+      "d4": "The raw material lots weighed into that batch"
     }
   },
   "ProductShared": {
@@ -3101,7 +3146,7 @@
     },
     "staffing": {
       "eyebrow": "Candidates, interviews & deployments",
-      "subtitle": "Source, deploy and manage customer staffing requirements",
+      "subtitle": "Hire, place and bill from one record",
       "lead": "Manage customers, their requirements and SOWs, take candidates through interviews, offers and onboarding, and track deployments, work logs, timesheets, invoices and payments, with performance and risk, replacements and approvals in the same module.",
       "matchAria": "A requirement matched to candidates",
       "imgAlt": "An interviewer taking notes while a candidate sits across the desk",
@@ -3167,15 +3212,6 @@
           "title": "Dashboard, reports & audit trail",
           "copy": "A staffing dashboard and reports, with an audit trail of who changed what."
         }
-      },
-      "sides": {
-        "tag": "Two sides, one record",
-        "title": "Approvals and an audit trail",
-        "lead": "Approvals and the audit trail sit in the same module, so sign-offs and changes stay on record.",
-        "customerTitle": "Customer side",
-        "customerCopy": "Customers, their requirements and SOWs, and the deployments against them.",
-        "candidateTitle": "Candidate side",
-        "candidateCopy": "Candidates, their interviews, offers and onboarding."
       },
       "related": {
         "hrms": "Employee records, attendance and payroll.",

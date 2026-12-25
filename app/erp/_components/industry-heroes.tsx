@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import Image from "next/image";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Check, ChevronRight, Users } from "lucide-react";
 import { PRODUCT_DATA, hrefFor } from "../_data/products";
@@ -125,6 +125,7 @@ function FlightDeckHero({ page, scene = "aero" }: { page: IndustryPage; scene?: 
             </h1>
             <p className="mt-5 text-sm leading-relaxed text-slate-200 sm:text-base">{page.lead}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <DemoButton product={page.demoName} onDark />
               <TourButton title={tourTitleOf(page.slug)} onDark />
             </div>
           </div>
@@ -140,7 +141,7 @@ function FlightDeckHero({ page, scene = "aero" }: { page: IndustryPage; scene?: 
               >
                 <p className="font-mono text-[11px] font-semibold opacity-70">{String(i + 1).padStart(2, "0")}</p>
                 <p className="text-sm font-bold">{s.title}</p>
-                {s.chips?.[0] ? <p className={`truncate text-[11px] ${on ? "text-brand" : "text-slate-300"}`}>{s.chips[0]}</p> : null}
+                {s.chips?.[0] ? <p className={`line-clamp-2 text-[11px] leading-snug ${on ? "text-brand" : "text-slate-300"}`}>{s.chips[0]}</p> : null}
               </li>
             );
           })}
@@ -248,6 +249,7 @@ function PipelineHero({ page }: { page: IndustryPage }) {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">{page.lead}</p>
           <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <DemoButton product={page.demoName} onDark />
             <TourButton title={tourTitleOf(page.slug)} onDark />
           </div>
         </div>
@@ -298,7 +300,6 @@ function PipelineHero({ page }: { page: IndustryPage }) {
 
 function PosterHero({ page }: { page: IndustryPage }) {
   const t = useTranslations("SolutionPage.hero");
-  const locale = useLocale();
   const { head, tail } = splitTitle(page);
   const active = Math.min(3, page.flow.length - 1);
   return (
@@ -339,7 +340,7 @@ function PosterHero({ page }: { page: IndustryPage }) {
       <div className="mx-auto max-w-7xl px-4 pt-8 pb-8 sm:px-6 lg:px-8 lg:pt-10 lg:pb-10">
         <DarkCrumbs page={page} />
 
-        <div className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
+        <div>
           <div className="relative pl-5 sm:pl-7">
             <span className="absolute top-1 bottom-1 left-0 w-1.5 rounded-full bg-orange-300" aria-hidden="true" />
             <SectionTag tone="dark" lines="start">
@@ -351,14 +352,11 @@ function PosterHero({ page }: { page: IndustryPage }) {
             </h1>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-slate-200 sm:text-base">{page.lead}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <DemoButton product={page.demoName} onDark />
               <TourButton title={tourTitleOf(page.slug)} onDark />
             </div>
           </div>
 
-          <div className="hidden text-right lg:block">
-            <p className="text-7xl leading-none font-black tracking-tight text-white">{page.flow.length}</p>
-            <p className="mt-1 text-sm text-slate-300">{t("stepsLine", { title: locale === "de" ? page.flowTitle : page.flowTitle.toLowerCase() })}</p>
-          </div>
         </div>
 
         {/* The production line */}
@@ -407,6 +405,7 @@ function RosterHero({ page }: { page: IndustryPage }) {
             </h1>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-slate-700 sm:text-base">{page.lead}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <DemoButton product={page.demoName} />
               <TourButton title={tourTitleOf(page.slug)} />
             </div>
           </div>

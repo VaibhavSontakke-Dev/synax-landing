@@ -53,6 +53,16 @@ export interface IndustryPage {
   otherSlugs?: string[];
   /** Leave the count column out of the strip under the hero. */
   hideStats?: boolean;
+  /** Add the machine connection and quality sections and the separate-MES question (precision page). */
+  machiningExtras?: boolean;
+  /** Add the mixing and part-trace sections and the material and ITC-04 questions (rubber page). */
+  rubberExtras?: boolean;
+  /** Numbers of Manufacturing ERP page questions ("ProductPage.precision.faq") to add after the first one. */
+  erpQuestions?: string[];
+  /** Leave out the product cards ("Delivered by" under the hero already names them). */
+  hideProducts?: boolean;
+  /** Numbers of Staffing page questions ("ProductPage.staffing.faq") to add after the listed ones. */
+  staffingQuestions?: string[];
   /** Module groups of the page's own (rubber): shown in place of the product's; texts are under ProductModules.<modulesKey>. */
   ownModules?: { key: string; section: ModuleSection };
   /** Group companies shown as proof (names as the portal lists them). */
@@ -114,6 +124,9 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     modulesFrom: "aerospace",
     faq: [Q_CERT, Q_AI, Q_ONBOARD],
     demoName: "Manufacturing ERP",
+    erpQuestions: ["6", "1"],
+    otherSlugs: ["oil-gas-energy", "precision-cnc-machining", "rubber-polymer-moulding", "industrial-machinery-equipment"],
+    hideStats: true,
   },
   {
     slug: "oil-gas-energy",
@@ -161,6 +174,9 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     },
     faq: [Q_TRACE, Q_AI, Q_ONBOARD],
     demoName: "Manufacturing ERP",
+    erpQuestions: ["6", "1"],
+    otherSlugs: ["aerospace-defence", "precision-cnc-machining", "rubber-polymer-moulding", "industrial-machinery-equipment"],
+    hideStats: true,
     heroImage: { src: "/images/industry-oil-gas-calm.webp", alt: "Illustration of a refinery at dusk, with wind turbines on the horizon and a pipeline valve in front" },
   },
   {
@@ -188,7 +204,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     flow: LIVE_FLOW,
     products: ["precision"],
     modulesFrom: "precision",
-    faq: [Q_MACHINES, Q_ONBOARD],
+    faq: [Q_MACHINES, Q_TALLY, Q_ONBOARD],
+    machiningExtras: true,
     otherSlugs: ["aerospace-defence", "oil-gas-energy", "rubber-polymer-moulding", "industrial-machinery-equipment"],
     hideStats: true,
     demoName: "Manufacturing ERP",
@@ -238,7 +255,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         ],
       },
     },
-    faq: [Q_MIX, Q_ONBOARD],
+    faq: [Q_MIX, Q_TALLY, Q_ONBOARD],
+    rubberExtras: true,
     demoName: "Manufacturing ERP",
     otherSlugs: ["aerospace-defence", "oil-gas-energy", "precision-cnc-machining", "industrial-machinery-equipment"],
     hideStats: true,
@@ -289,8 +307,11 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         ],
       },
     },
-    faq: [Q_PIPE, Q_BILL, Q_AI],
+    faq: [Q_PIPE, Q_BILL, Q_AI, Q_ONBOARD],
     demoName: "Staffing & Resource Management",
+    staffingQuestions: ["1"],
+    hideStats: true,
+    hideProducts: true,
   },
   {
     slug: "industrial-machinery-equipment",
@@ -337,7 +358,11 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         ],
       },
     },
-    faq: [Q_LOAD, Q_MACHINES],
+    faq: [Q_LOAD, Q_MACHINES, Q_TALLY, Q_ONBOARD],
+    erpQuestions: ["6"],
+    otherSlugs: ["aerospace-defence", "oil-gas-energy", "precision-cnc-machining", "rubber-polymer-moulding"],
+    hideStats: true,
+    hideProducts: true,
     demoName: "Manufacturing ERP",
     heroImage: { src: "/images/industry-machinery.webp", alt: "Blueprint illustration of a centrifugal pump driving a pair of gears" },
   },
@@ -372,7 +397,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     ],
     products: ["hrms", "staffing"],
     modulesFrom: "hrms",
-    faq: [Q_BIO, Q_AI, Q_FREE],
+    faq: [Q_BIO, Q_AI, Q_ONBOARD],
+    otherSlugs: ["aerospace-defence", "oil-gas-energy", "precision-cnc-machining", "rubber-polymer-moulding", "industrial-machinery-equipment"],
+    hideStats: true,
+    hideProducts: true,
     demoName: "HRMS",
   },
 ];

@@ -13,6 +13,8 @@ import { Faq } from "./site-page";
 import { SectionTag } from "./section-tag";
 import { DemoButton, TourButton } from "./demo-buttons";
 import { JumpBar } from "./jump-bar";
+import { Machines, Quality } from "./precision-extras";
+import { Mixing, Trace } from "./rubber-extras";
 import { Reveal } from "./reveal";
 
 /**
@@ -79,13 +81,20 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
   const tpr = useTranslations("Products");
   const tpd = useTranslations("ProductData");
   const tf = useTranslations("Faq");
+  const tmes = useTranslations("ProductPage.precision.faq");
+  const tst = useTranslations("ProductPage.staffing.faq");
 
   const page = localizeIndustry(english, ti, tm, tw, tl);
   const meta = PRODUCT_DATA[page.modulesFrom];
   const own = page.ownModules;
   const section = own?.section ?? meta.moduleSection;
   const modules = section ? localizeModules(section, own?.key ?? page.modulesFrom, tp) : undefined;
-  const faq = LIVE_FAQ.filter((f) => page.faq.includes(f.q)).map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }));
+  const listed = LIVE_FAQ.filter((f) => page.faq.includes(f.q)).map((f) => ({ q: tf(`${slug(f.q)}.q`), a: tf(`${slug(f.q)}.a`) }));
+  // Rubber's material and ITC-04 answers are the Manufacturing ERP page's too; they follow the mixing question.
+  // The MES answer is the one written for the Manufacturing ERP page; it follows the machines question.
+  const added = page.erpQuestions ?? (page.machiningExtras ? ["6"] : page.rubberExtras ? ["2", "1"] : []);
+  const staffing = (page.staffingQuestions ?? []).map((n) => ({ q: tst(`q${n}`), a: tst(`a${n}`) }));
+  const faq = [...listed.slice(0, 1), ...added.map((n) => ({ q: tmes(`q${n}`), a: tmes(`a${n}`) })), ...listed.slice(1), ...staffing];
   const others = INDUSTRY_PAGES.filter((i) => i.slug !== page.slug && (!page.otherSlugs || page.otherSlugs.includes(i.slug)));
   const moduleCount = modules?.groups.reduce((n, g) => n + g.items.length, 0) ?? 0;
   // When the flow cards already show the modules behind each step (chips), a separate module section would list them a second time.
@@ -93,9 +102,13 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
 
   const jump = [
     { id: "challenges", label: t("jump.challenge") },
+    ...(page.machiningExtras ? [{ id: "machines", label: t("machines.jump") }] : []),
+    ...(page.rubberExtras ? [{ id: "mixing", label: t("mixing.jump") }] : []),
     { id: "flow", label: t("jump.answer") },
+    ...(page.rubberExtras ? [{ id: "trace", label: t("trace.jump") }] : []),
+    ...(page.machiningExtras ? [{ id: "quality", label: t("quality.jump") }] : []),
     ...(showModules ? [{ id: "modules", label: t("jump.modules") }] : []),
-    ...(page.products.length > 1 ? [{ id: "products", label: t("jump.products") }] : []),
+    ...(page.products.length > 1 && !page.hideProducts ? [{ id: "products", label: t("jump.products") }] : []),
     ...(page.proof ? [{ id: "proof", label: t("jump.proof") }] : []),
     ...(faq.length > 0 ? [{ id: "faq", label: t("jump.faq") }] : []),
     ...(page.hideOthers ? [] : [{ id: "industries", label: t("jump.industries") }]),
@@ -149,6 +162,10 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
         </div>
       </section>
 
+      {page.machiningExtras ? <Machines /> : null}
+
+      {page.rubberExtras ? <Mixing /> : null}
+
       {/* Flow */}
       <section id="flow" aria-labelledby="flow-heading" className="scroll-mt-32 border-y border-slate-200 bg-surface">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
@@ -184,6 +201,10 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
           </ol>
         </div>
       </section>
+
+      {page.machiningExtras ? <Quality /> : null}
+
+      {page.rubberExtras ? <Trace /> : null}
 
       {/* Modules */}
       {showModules && modules ? (
@@ -223,7 +244,7 @@ export function IndustryPagePremium({ page: english }: { page: IndustryPage }) {
       ) : null}
 
       {/* Products: only when two or more deliver the page; one product is already named in the strip under the hero */}
-      {page.products.length > 1 ? (
+      {page.products.length > 1 && !page.hideProducts ? (
         <section id="products" aria-labelledby="products-heading" className="scroll-mt-32">
           <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
             <SectionHead

@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { ClipboardCheck, LayoutDashboard, RefreshCw, ShieldCheck, Timer, Users } from "lucide-react";
+import { LayoutDashboard, RefreshCw, Timer, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { industryHref } from "../../_data/industries";
 import { Check } from "lucide-react";
@@ -8,10 +8,10 @@ import { Block } from "../site-page";
 import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
 import { StaffingHeroVisual } from "./people-hero-visuals";
-import { BuiltFor, HeroBand, ModuleDirectory, ProductTail, faqItems, relatedProduct } from "./shared";
+import { HeroBand, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
- * Staffing & Resource Management — copy left, our own hero picture right, a narrowing hiring funnel and two sides.
+ * Staffing & Resource Management — copy left, our own hero picture right, a narrowing hiring funnel and what happens after day one.
  * The words come from messages/*.json ("ProductPage.staffing"); the arrays keep icons, widths and keys.
  */
 
@@ -102,34 +102,6 @@ export function StaffingPage() {
         </ul>
       </Block>
 
-      {/* Two sides */}
-      <Block
-        id="sides"
-        tag={t("sides.tag")}
-        title={t("sides.title")}
-        lead={t("sides.lead")}
-      >
-        <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
-          <div className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
-            <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
-              <ClipboardCheck className="size-5" aria-hidden="true" />
-            </span>
-            <h3 className="mt-3 text-base font-bold text-slate-900">{t("sides.customerTitle")}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t("sides.customerCopy")}</p>
-          </div>
-          <div className="rounded-2xl border border-t-4 border-slate-200 border-t-orange-600 bg-surface p-5 shadow-sm">
-            <span className="flex size-10 items-center justify-center rounded-xl border border-orange-200 bg-orange-50 text-accent-strong">
-              <ShieldCheck className="size-5" aria-hidden="true" />
-            </span>
-            <h3 className="mt-3 text-base font-bold text-slate-900">{t("sides.candidateTitle")}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t("sides.candidateCopy")}</p>
-          </div>
-        </div>
-      </Block>
-
-      <ModuleDirectory productKey="staffing" />
-      <BuiltFor productKey="staffing" slugs={["it-services-staffing"]} />
-
       <ProductTail
         productKey="staffing"
         related={[
@@ -137,7 +109,7 @@ export function StaffingPage() {
           relatedProduct("precision", t("related.precision")),
           { label: ts("workforce.title"), note: ts("workforce.short"), href: industryHref("plant-workforce-hcm") },
         ]}
-        faq={faqItems(["Is Synax free for small manufacturers?", "How long does onboarding take?"], [
+        faq={faqItems(["How long does onboarding take?"], [
           { q: tf("q1"), a: tf("a1") },
           { q: tf("q2"), a: tf("a2") },
         ])}

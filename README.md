@@ -23,6 +23,46 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Services page: four fixes
+
+No sideways scroll on phones (coverage table wrapper is `relative`), free-plan question removed, and the repeated "service pages" cards and module directory removed. `app/[locale]/solutions/page.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Plant Workforce page: six fixes
+
+Demo button in the hero, no stat counts, no repeated product cards, no free-plan question (onboarding added), no IT Services card, and no "HRMS compliance" module tag. `industry-heroes.tsx`, `_data/{industries,products}.ts`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — IT Services page: four fixes
+
+Demo button in the hero, no stat counts, no repeated product cards, two more questions. `industry-heroes.tsx`, `industry-page-premium.tsx`, `_data/industries.ts` (`staffingQuestions`). Rollback: revert the commit.
+
+### Pending (next commit) — Industrial Machinery page: four fixes
+
+No stat counts, no repeated product cards, manufacturing-only "Other industries", and three more questions (separate MES, Tally, onboarding). `_data/industries.ts` (`hideProducts`), `industry-page-premium.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Oil & Gas page: four fixes
+
+Demo button in the hero; the big "6 steps" number and the "6 Flow steps" count removed; manufacturing-only "Other industries"; two more questions. `industry-heroes.tsx`, `_data/industries.ts`. Rollback: revert the commit.
+
+### Pending (next commit) — Aerospace page: five fixes
+
+Demo button in the hero (also on Industrial Machinery, which shares the layout), step labels wrap instead of being cut, no "6 Flow steps" count, manufacturing-only "Other industries", and two questions (separate MES, customer material). `industry-heroes.tsx`, `industry-page-premium.tsx`, `_data/industries.ts` (`erpQuestions`). Rollback: revert the commit.
+
+### Pending (next commit) — Products page wording
+
+Plainer card lines, "Precision and rubber manufacturing" label, one more point on the HRMS and Staffing cards, and "Hire to payroll" / "Requirement to invoice" in the hero picture. `app/[locale]/products/page.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Staffing page: remove repetition
+
+Removed "Approvals and an audit trail", the module list, "Where ... is used" and the free-plan question; hero subtitle now "Hire, place and bill from one record". `product-pages/staffing.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Rubber page: mixing, traceability and FAQ
+
+Adds "Mix it right every time", "From a failed part back to its ingredients" and three questions (ITC-04, customer material, Tally). New `rubber-extras.tsx`; `industry-page-premium.tsx`, `_data/industries.ts` (`rubberExtras`), `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Precision page: machines, quality and FAQ
+
+Adds "Will it work with your machines?" (three ways to connect), "Quality your customer can audit" (FAIR, COC, NCR/CAPA, calibration, stage buy-offs) and two questions (separate MES, Tally). New `precision-extras.tsx`; `industry-page-premium.tsx`, `_data/industries.ts` (`machiningExtras`), `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
 ### Pending (next commit) — WhatsApp in "Works with what you use"
 
 A seventh card, "WhatsApp: Get notifications on WhatsApp", on the home page. `home-integrations.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.

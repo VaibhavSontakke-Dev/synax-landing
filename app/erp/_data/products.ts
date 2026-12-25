@@ -249,7 +249,7 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
           id: "employee-lifecycle",
           title: "Employee Lifecycle",
           description: "From hiring to offboarding, one record per person.",
-          items: ["Employee records", "Interviews & referrals", "Offboarding", "HRMS compliance"],
+          items: ["Employee records", "Interviews & referrals", "Offboarding"],
         },
         {
           id: "attendance-payroll",

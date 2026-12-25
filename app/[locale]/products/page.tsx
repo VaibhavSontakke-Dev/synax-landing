@@ -92,15 +92,15 @@ export default function ProductsIndexPage() {
                   </span>
                   <div>
                     <h2 className="text-base font-bold text-slate-900">{name}</h2>
-                    <p className="text-xs text-slate-500">{td(`${r.key}.badge`)}</p>
+                    <p className="text-xs text-slate-500">{t.has(`cards.${r.key}.badge`) ? t(`cards.${r.key}.badge`) : td(`${r.key}.badge`)}</p>
                   </div>
                 </div>
-                <p className="mt-4 text-sm leading-relaxed text-slate-600">{td(`${r.key}.subtitle`)}.</p>
+                <p className="mt-4 text-sm font-semibold text-slate-700">{t(`cards.${r.key}.line`)}</p>
                 <ul className="mt-4 flex-1 space-y-2">
-                  {HIGHLIGHTS.map((h) => (
-                    <li key={h} className="flex items-start gap-2.5 text-sm text-slate-700">
+                  {[...HIGHLIGHTS.map((h) => td(`${r.key}.${h}`)), ...(t.has(`cards.${r.key}.extra`) ? [t(`cards.${r.key}.extra`)] : [])].map((point) => (
+                    <li key={point} className="flex items-start gap-2.5 text-sm text-slate-700">
                       <Check className={`mt-0.5 size-4 shrink-0 ${tone.check}`} aria-hidden="true" />
-                      <span>{td(`${r.key}.${h}`)}</span>
+                      <span>{point}</span>
                     </li>
                   ))}
                 </ul>

@@ -1705,12 +1705,12 @@
       },
       "hrms": {
         "tag": "HRMS",
-        "title": "Hire to payslip",
+        "title": "Einstellung bis Lohn",
         "sub": "Attendance and payroll"
       },
       "staffing": {
         "tag": "STAFFING",
-        "title": "Need to invoice",
+        "title": "Bedarf bis Rechnung",
         "sub": "Candidates, deployments"
       },
       "record": {
@@ -1736,6 +1736,20 @@
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
       "staffing": "Staffing"
+    },
+    "cards": {
+      "precision": {
+        "badge": "Präzisions- und Gummifertigung",
+        "line": "Von der Maschine zur GST-Rechnung"
+      },
+      "hrms": {
+        "line": "Anwesenheit, Urlaub und Lohnabrechnung an einem Ort",
+        "extra": "Biometrische Zeiterfassung von Ihren Geräten"
+      },
+      "staffing": {
+        "line": "Einstellen, einsetzen und abrechnen aus einem Datensatz",
+        "extra": "Zeitnachweise und Rechnungen folgen dem Einsatz"
+      }
     }
   },
   "SolutionsPage": {
@@ -1767,18 +1781,6 @@
       "legendOptional": "Optional, bei Bedarf ergänzen",
       "legendNot": "Gehört üblicherweise nicht dazu"
     },
-    "modules": {
-      "tag": "Modulverzeichnis",
-      "title": "Was Sie einschalten können",
-      "lead": "Das Verzeichnis des Portals, nach Bereich. Beginnen Sie mit dem, was am meisten schmerzt, und ergänzen Sie den Rest, wenn Sie bereit sind.",
-      "coreTo": "Zentral für: {list}",
-      "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle drei Produkte</link>."
-    },
-    "pages": {
-      "tag": "Leistungsseiten",
-      "title": "Eine eigene Seite für Ihre Branche oder Ihren Bedarf",
-      "lead": "Für wen sie ist, die Herausforderungen, der Ablauf, der sie löst, und die Produkte dahinter."
-    },
     "workflow": {
       "tag": "Ein Ablauf hinter jeder Leistung",
       "title": "Planen, ausführen, prüfen, freigeben",
@@ -1793,7 +1795,8 @@
     "cta": {
       "title": "Nennen Sie uns das Problem. Wir zeigen Ihnen die Leistung.",
       "text": "Ein kurzer Rundgang mit einem Systemingenieur der Senwell Group, ausgerichtet auf die Leistung, die zu Ihrem Unternehmen passt."
-    }
+    },
+    "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle drei Produkte</link>."
   },
   "Scene": {
     "description": "Animierte Übersicht: für jede Leistung die Module, die zuerst eingeschaltet werden, was als Nächstes hinzukommt und wie viele der acht Modulbereiche zentral sind. Dieselben Informationen stehen in den Abschnitten unten.",
@@ -2378,8 +2381,7 @@
         "desc": "Von der Einstellung bis zum Offboarding, ein Datensatz pro Person.",
         "i1": "Mitarbeiterdaten",
         "i2": "Interviews & Empfehlungen",
-        "i3": "Offboarding",
-        "i4": "HRMS-Compliance"
+        "i3": "Offboarding"
       },
       "g2": {
         "title": "Anwesenheit & Lohnabrechnung",
@@ -2711,6 +2713,49 @@
       "builtFor": "Gemacht für",
       "deliveredBy": "Geliefert von",
       "countsAria": "Kennzahlen"
+    },
+    "machines": {
+      "jump": "Ihre Maschinen",
+      "tag": "Ihre Maschinen",
+      "title": "Funktioniert es mit Ihren Maschinen?",
+      "lead": "Stückzahlen kommen von der Maschine, wo sie angeschlossen werden kann. Sonst bestätigt sie der Bediener am Bildschirm."
+    },
+    "quality": {
+      "jump": "Qualität",
+      "tag": "Qualitätsnachweise",
+      "title": "Qualität, die Ihr Kunde prüfen kann",
+      "lead": "Die Nachweise, die ein Auditor verlangt, entstehen während der Arbeit.",
+      "d1": "Erstmusterberichte beim Teil abgelegt",
+      "d2": "Aus dem Datensatz erstellt, mit Bearbeitungsnachweis",
+      "d3": "Ausschuss und die Maßnahmen dazu",
+      "d4": "Messmittel mit ihren Kalibrierungen",
+      "d5": "Jede Stufe wird im Ablauf freigegeben"
+    },
+    "mixing": {
+      "jump": "Mischen",
+      "tag": "Mischungsherstellung",
+      "title": "Jedes Mal richtig gemischt",
+      "lead": "Keine Gewichte auf Papier: Die Mischung folgt einer freigegebenen Rezeptur, jede Zutat wird auf der angeschlossenen Waage gewogen.",
+      "s1": "Freigegebene Rezeptur",
+      "d1": "Mischaufträge kommen aus versionierten, freigegebenen Rezepturen",
+      "s2": "Live gewogen",
+      "d2": "Jede Zutat wird innerhalb ihrer Toleranz auf der Waage gewogen",
+      "s3": "Laborfreigabe",
+      "d3": "Das Labor gibt die Mischungscharge frei oder sperrt sie"
+    },
+    "trace": {
+      "jump": "Rückverfolgung",
+      "tag": "Rückverfolgbarkeit",
+      "title": "Vom fehlerhaften Teil zu seinen Zutaten",
+      "lead": "Kommt ein Teil zurück, verfolgen Sie es Schritt für Schritt.",
+      "s1": "Das Teil",
+      "d1": "Für den Auftrag Ihres Kunden geliefert",
+      "s2": "Laufkarte und Form",
+      "d2": "Form, Vulkanisationsrezept und durchlaufene Stufen",
+      "s3": "Mischungscharge",
+      "d3": "Die Mischung, aus der es geformt wurde",
+      "s4": "Zutatenchargen",
+      "d4": "Die Rohstoffchargen in dieser Mischung"
     }
   },
   "ProductShared": {
@@ -3101,7 +3146,7 @@
     },
     "staffing": {
       "eyebrow": "Kandidaten, Interviews & Einsätze",
-      "subtitle": "Kundenbedarf an Personal finden, einsetzen und verwalten",
+      "subtitle": "Einstellen, einsetzen und abrechnen aus einem Datensatz",
       "lead": "Verwalten Sie Kunden, ihre Anforderungen und SOWs, führen Sie Kandidaten durch Interviews, Angebote und Onboarding, und verfolgen Sie Einsätze, Arbeitsprotokolle, Zeitnachweise, Rechnungen und Zahlungen, mit Leistung und Risiko, Ersatz und Freigaben im selben Modul.",
       "matchAria": "Eine Anforderung, Kandidaten zugeordnet",
       "imgAlt": "Eine Interviewerin macht sich Notizen, während ihr ein Kandidat gegenübersitzt",
@@ -3167,15 +3212,6 @@
           "title": "Dashboard, Berichte & Audit-Trail",
           "copy": "Ein Staffing-Dashboard und Berichte, mit einem Audit-Trail, wer was geändert hat."
         }
-      },
-      "sides": {
-        "tag": "Zwei Seiten, ein Datensatz",
-        "title": "Freigaben und ein Audit-Trail",
-        "lead": "Freigaben und Audit-Trail liegen im selben Modul, so bleiben Freigaben und Änderungen nachvollziehbar.",
-        "customerTitle": "Kundenseite",
-        "customerCopy": "Kunden, ihre Anforderungen und SOWs und die Einsätze dazu.",
-        "candidateTitle": "Kandidatenseite",
-        "candidateCopy": "Kandidaten, ihre Interviews, Angebote und das Onboarding."
       },
       "related": {
         "hrms": "Mitarbeiterdaten, Anwesenheit und Lohnabrechnung.",

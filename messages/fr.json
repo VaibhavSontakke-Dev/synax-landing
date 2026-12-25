@@ -1705,12 +1705,12 @@
       },
       "hrms": {
         "tag": "HRMS",
-        "title": "Hire to payslip",
+        "title": "De l’embauche à la paie",
         "sub": "Attendance and payroll"
       },
       "staffing": {
         "tag": "STAFFING",
-        "title": "Need to invoice",
+        "title": "Du besoin à la facture",
         "sub": "Candidates, deployments"
       },
       "record": {
@@ -1736,6 +1736,20 @@
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
       "staffing": "Staffing"
+    },
+    "cards": {
+      "precision": {
+        "badge": "Industrie de précision et du caoutchouc",
+        "line": "De la machine à la facture GST"
+      },
+      "hrms": {
+        "line": "Présences, congés et paie au même endroit",
+        "extra": "Pointage biométrique depuis vos appareils"
+      },
+      "staffing": {
+        "line": "Recrutez, placez et facturez depuis un seul dossier",
+        "extra": "Feuilles de temps et factures suivent la mission"
+      }
     }
   },
   "SolutionsPage": {
@@ -1767,18 +1781,6 @@
       "legendOptional": "Facultatif, à ajouter le moment venu",
       "legendNot": "Ne fait généralement pas partie de la solution"
     },
-    "modules": {
-      "tag": "Annuaire des modules",
-      "title": "Ce que vous pouvez activer",
-      "lead": "L'annuaire du portail, par domaine. Commencez par ce qui pèse le plus et ajoutez le reste le moment venu.",
-      "coreTo": "Essentiel pour : {list}",
-      "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les trois produits</link>."
-    },
-    "pages": {
-      "tag": "Pages de services",
-      "title": "Une page dédiée à votre secteur ou à votre besoin",
-      "lead": "À qui elle s'adresse, les défis, le flux qui y répond et les produits qui la soutiennent."
-    },
     "workflow": {
       "tag": "Un seul flux derrière chaque service",
       "title": "Planifier, exécuter, contrôler, libérer",
@@ -1793,7 +1795,8 @@
     "cta": {
       "title": "Dites-nous le problème. Nous vous montrerons le service.",
       "text": "Une courte présentation avec un ingénieur systèmes de Senwell Group, centrée sur le service adapté à votre activité."
-    }
+    },
+    "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les trois produits</link>."
   },
   "Scene": {
     "description": "Aperçu animé : pour chaque service, les modules à activer en premier, ce qu'il faut ajouter ensuite et combien des huit domaines de modules sont essentiels. Les mêmes informations figurent dans les sections ci-dessous.",
@@ -2378,8 +2381,7 @@
         "desc": "De l'embauche au départ, un dossier par personne.",
         "i1": "Dossiers des employés",
         "i2": "Entretiens et cooptation",
-        "i3": "Départ",
-        "i4": "Conformité RH"
+        "i3": "Départ"
       },
       "g2": {
         "title": "Présence et paie",
@@ -2711,6 +2713,49 @@
       "builtFor": "Conçu pour",
       "deliveredBy": "Fourni par",
       "countsAria": "Chiffres"
+    },
+    "machines": {
+      "jump": "Vos machines",
+      "tag": "Vos machines",
+      "title": "Cela fonctionnera-t-il avec vos machines ?",
+      "lead": "Les comptages viennent de la machine lorsqu’elle peut être connectée. Sinon, l’opérateur les confirme à l’écran."
+    },
+    "quality": {
+      "jump": "Qualité",
+      "tag": "Dossiers qualité",
+      "title": "Une qualité que votre client peut auditer",
+      "lead": "Les dossiers que demande un auditeur, créés pendant le travail.",
+      "d1": "Rapports de premier article conservés avec la pièce",
+      "d2": "Émis à partir du dossier, avec le relevé d’usinage",
+      "d3": "Rebuts et actions menées à leur sujet",
+      "d4": "Instruments de mesure avec leurs étalonnages",
+      "d5": "Chaque étape validée au fil du travail"
+    },
+    "mixing": {
+      "jump": "Mélange",
+      "tag": "Préparation du mélange",
+      "title": "Le bon mélange à chaque fois",
+      "lead": "Plus de pesées sur papier : le mélange suit une formule approuvée et chaque ingrédient est pesé sur la balance connectée.",
+      "s1": "Formule approuvée",
+      "d1": "Les ordres de mélange viennent de formules versionnées et approuvées",
+      "s2": "Pesée en direct",
+      "d2": "Chaque ingrédient est pesé sur la balance dans sa tolérance",
+      "s3": "Libération labo",
+      "d3": "Le laboratoire accepte ou rejette le lot de mélange"
+    },
+    "trace": {
+      "jump": "Traçabilité",
+      "tag": "Traçabilité",
+      "title": "D’une pièce défaillante à ses ingrédients",
+      "lead": "Quand un client retourne une pièce, remontez étape par étape.",
+      "s1": "La pièce",
+      "d1": "Livrée pour la commande de votre client",
+      "s2": "Fiche suiveuse et moule",
+      "d2": "Le moule, la recette de cuisson et les étapes suivies",
+      "s3": "Lot de mélange",
+      "d3": "Le mélange à partir duquel elle a été moulée",
+      "s4": "Lots d’ingrédients",
+      "d4": "Les lots de matières pesés dans ce mélange"
     }
   },
   "ProductShared": {
@@ -3101,7 +3146,7 @@
     },
     "staffing": {
       "eyebrow": "Candidats, entretiens et déploiements",
-      "subtitle": "Recherchez, déployez et gérez les besoins en personnel de vos clients",
+      "subtitle": "Recrutez, placez et facturez depuis un seul dossier",
       "lead": "Gérez les clients, leurs besoins et leurs SOW, faites passer les candidats par les entretiens, les offres et l'intégration, et suivez les affectations, les journaux de travail, les feuilles de temps, les factures et les paiements, avec performance et risques, remplacements et validations dans le même module.",
       "matchAria": "Une exigence mise en relation avec des candidats",
       "imgAlt": "Un recruteur prend des notes pendant qu'un candidat est assis en face de lui",
@@ -3167,15 +3212,6 @@
           "title": "Tableau de bord, rapports et piste d'audit",
           "copy": "Un tableau de bord et des rapports, avec une piste d'audit de qui a modifié quoi."
         }
-      },
-      "sides": {
-        "tag": "Deux côtés, un seul enregistrement",
-        "title": "Validations et piste d'audit",
-        "lead": "Les validations et la piste d'audit sont dans le même module, si bien que les accords et les modifications restent tracés.",
-        "customerTitle": "Côté client",
-        "customerCopy": "Les clients, leurs besoins et leurs SOW, et les affectations correspondantes.",
-        "candidateTitle": "Côté candidat",
-        "candidateCopy": "Les candidats, leurs entretiens, offres et intégration."
       },
       "related": {
         "hrms": "Dossiers des employés, présence et paie.",
