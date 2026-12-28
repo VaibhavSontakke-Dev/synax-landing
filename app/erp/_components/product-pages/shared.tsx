@@ -266,7 +266,10 @@ export function ProductTail({
   faq,
   soleTour,
   faqLead,
+  bare = false,
 }: {
+  /** For a product with no overview film and no confirmed AI yet: leaves out both. */
+  bare?: boolean;
   productKey: ProductKey;
   related: Related[];
   faq: { q: string; a: string }[];
@@ -285,31 +288,33 @@ export function ProductTail({
     <>
       {/* One section: Synax AI (a feature of every product, powered by Google Gemini) first, then the products and pages this one works with. */}
       <Block id="works-with" tag={t("worksWith.tag")} title={t("worksWith.title")} lead={t("worksWith.lead")}>
-        <div className="rounded-2xl border border-orange-200 bg-orange-50/60 p-5 sm:p-6">
-          <div className="flex items-start gap-3">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-orange-200 bg-surface text-accent-strong">
-              <Sparkles className="size-5" aria-hidden="true" />
-            </span>
-            <div>
-              <h3 className="text-base font-bold text-slate-900">{t("ai.title", { name })}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-slate-600">{t("ai.lead")}</p>
+        {bare ? null : (
+          <div className="rounded-2xl border border-orange-200 bg-orange-50/60 p-5 sm:p-6">
+            <div className="flex items-start gap-3">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-orange-200 bg-surface text-accent-strong">
+                <Sparkles className="size-5" aria-hidden="true" />
+              </span>
+              <div>
+                <h3 className="text-base font-bold text-slate-900">{t("ai.title", { name })}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-slate-600">{t("ai.lead")}</p>
+              </div>
             </div>
+            <ul className="mt-4 grid gap-2.5 sm:grid-cols-3">
+              {(["p1", "p2", "p3"] as const).map((p) => (
+                <li key={p} className="flex items-start gap-2 text-sm text-slate-700">
+                  <Check className="mt-0.5 size-4 shrink-0 text-orange-500" aria-hidden="true" />
+                  <span>{t(`ai.${p}`)}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4">
+              <Link href={hrefFor("ai")} className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline">
+                {t("ai.cta")}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </p>
           </div>
-          <ul className="mt-4 grid gap-2.5 sm:grid-cols-3">
-            {(["p1", "p2", "p3"] as const).map((p) => (
-              <li key={p} className="flex items-start gap-2 text-sm text-slate-700">
-                <Check className="mt-0.5 size-4 shrink-0 text-orange-500" aria-hidden="true" />
-                <span>{t(`ai.${p}`)}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-4">
-            <Link href={hrefFor("ai")} className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline">
-              {t("ai.cta")}
-              <ArrowRight className="size-4" aria-hidden="true" />
-            </Link>
-          </p>
-        </div>
+        )}
         {/* As many columns as cards (up to four), centred, so three cards do not leave an empty slot on the right. */}
         <ul className={`mx-auto mt-4 grid gap-3 sm:grid-cols-2 ${WORKS_WITH_COLS[Math.min(related.length, 4)] ?? WORKS_WITH_COLS[4]}`}>
           {related.map((r) => (
@@ -335,7 +340,7 @@ export function ProductTail({
 
       <CtaBand
         tone="light"
-        tourTitle={soleTour ? `${route.name} Tour ${soleTour}` : `${route.name} Tour`}
+        tourTitle={bare ? undefined : soleTour ? `${route.name} Tour ${soleTour}` : `${route.name} Tour`}
         product={route.name}
         title={t("cta.title", { name })}
         text={t("cta.text")}

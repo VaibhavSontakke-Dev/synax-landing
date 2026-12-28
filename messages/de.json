@@ -24,8 +24,153 @@
     "erpSupports": "Entwickelt für",
     "precisionComponents": "Fertigung von Präzisionskomponenten",
     "rubberManufacturing": "Gummifertigung",
-    "aiFeatureTitle": "KI in jedem Produkt",
-    "aiFeatureText": "Angetrieben von Google Gemini – in Fertigungs-ERP, HRMS und Staffing"
+    "aiFeatureTitle": "Synax AI",
+    "aiFeatureText": "Angetrieben von Google Gemini – in Fertigungs-ERP, HRMS und Staffing",
+    "menu": {
+      "products": "Produkte",
+      "features": "Wichtige Funktionen",
+      "ai": "Sie schlägt nur vor. Sie geben frei.",
+      "watch": "Überblick ansehen",
+      "contact": "Kontakt",
+      "precision": {
+        "f1": {
+          "title": "Laufkarten",
+          "text": "Jeder Arbeitsgang wird auf der Laufkarte bestätigt."
+        },
+        "f2": {
+          "title": "Maschinenüberwachung",
+          "text": "Live von verbundenen CNC-Maschinen; den Rest bestätigt der Bediener."
+        },
+        "f3": {
+          "title": "Kundenmaterial",
+          "text": "Lohnfertigungsbestand vom Lieferschein bis zur Rückgabe."
+        },
+        "f4": {
+          "title": "Qualität und Zertifikate",
+          "text": "Stufenfreigaben, FAIR und Konformitätsbescheinigung."
+        },
+        "f5": {
+          "title": "GST und Tally",
+          "text": "E-Rechnung über Ihren GST-Anbieter, E-Way-Bill und Tally."
+        },
+        "f6": {
+          "title": "Gummimischungen",
+          "text": "Verwiegen an der Waage, Vulkanisierrezepte und Chargenrückverfolgung."
+        },
+        "video": "So wird aus dem Auftrag an der Maschine die GST-Rechnung."
+      },
+      "hrms": {
+        "f1": {
+          "title": "Personalakten",
+          "text": "Eine Akte je Person, vom Eintritt bis zum Austritt."
+        },
+        "f2": {
+          "title": "Biometrische Zeiterfassung",
+          "text": "Daten Ihrer Geräte oder ein Tagesprotokoll."
+        },
+        "f3": {
+          "title": "Urlaub",
+          "text": "Ihre eigene Urlaubsregelung und Ihr Feiertagskalender."
+        },
+        "f4": {
+          "title": "Überstundenfreigabe",
+          "text": "Im System freigegeben, nicht auf Papier."
+        },
+        "f5": {
+          "title": "Lohnabrechnung",
+          "text": "Vorbereitet und freigegeben, wo die Zeiten erfasst werden."
+        },
+        "f6": {
+          "title": "Leistung",
+          "text": "Abteilungskennzahlen und Beurteilungen."
+        },
+        "video": "So bleiben Zeiten, Urlaub und Lohn in einer Akte."
+      },
+      "staffing": {
+        "f1": {
+          "title": "Anforderungen",
+          "text": "Was jeder Kunde braucht, mit SOWs."
+        },
+        "f2": {
+          "title": "Kandidaten",
+          "text": "Kandidaten und Gespräche je Anforderung."
+        },
+        "f3": {
+          "title": "Angebote und Einstieg",
+          "text": "Freigaben und Arbeitsbeginn in einem Ablauf."
+        },
+        "f4": {
+          "title": "Einsätze",
+          "text": "Wer wo ist, und Ersatz bei Bedarf."
+        },
+        "f5": {
+          "title": "Stundenzettel",
+          "text": "Arbeitszeiten am jeweiligen Einsatz."
+        },
+        "f6": {
+          "title": "Rechnungen und Zahlungen",
+          "text": "Abrechnung, die der geleisteten Arbeit folgt."
+        },
+        "video": "So wird aus einer Anforderung ein Einsatz und eine Rechnung."
+      },
+      "projects": {
+        "f1": {
+          "title": "Projektanlage",
+          "text": "Kunden, Technologien, Ort und Status."
+        },
+        "f2": {
+          "title": "Vertrag und Zeitplan",
+          "text": "Termine, Arbeitszeit, Schicht und Vertrag."
+        },
+        "f3": {
+          "title": "Abrechnung",
+          "text": "Wert, Währung, GST und Rechnungszyklus."
+        },
+        "f4": {
+          "title": "Projektabrechnung",
+          "text": "Berechnet, erhalten und offen je Jahr."
+        },
+        "f5": {
+          "title": "Auswertungen",
+          "text": "Erlös aus Zeiterfassung gegen Vertragswert."
+        },
+        "f6": {
+          "title": "Hinweise",
+          "text": "Fehlende Zeiten und endende Verträge."
+        },
+        "video": "Ein Projekt vom Vertrag bis zum Zahlungseingang."
+      },
+      "assets": {
+        "f1": {
+          "title": "Verzeichnis",
+          "text": "Eigene Arten, jedes Gerät mit Code."
+        },
+        "f2": {
+          "title": "Gerätedaten",
+          "text": "Marke, Modell, Serie, Firma und Standort."
+        },
+        "f3": {
+          "title": "Garantie",
+          "text": "Kaufdatum und Garantieende."
+        },
+        "f4": {
+          "title": "Ausgabe",
+          "text": "An wen, seit wann, Rückgabe geplant."
+        },
+        "f5": {
+          "title": "Rückgaben",
+          "text": "Datum und Zustand, oder Verlust abschließen."
+        },
+        "f6": {
+          "title": "Historie",
+          "text": "Was mit jedem Gerät passiert ist."
+        },
+        "video": "Jedes Laptop und Telefon im Blick."
+      },
+      "explore": "Zur Seite",
+      "sound": "Für Ton klicken"
+    },
+    "projectsGroup": "Projekte und Geräte"
   },
   "Buttons": {
     "scheduleDemo": "Demo vereinbaren",
@@ -153,6 +298,14 @@
     "ai": {
       "name": "KI & Business Intelligence",
       "menu": "KI-Assistenz, Agenten, Analysen & Berichte"
+    },
+    "projects": {
+      "name": "Projektmanagement",
+      "menu": "Verträge, Team, Abrechnung und Auswertungen"
+    },
+    "assets": {
+      "name": "Anlagenverwaltung",
+      "menu": "Laptops, Telefone und andere Geräte, zugewiesen und verfolgt"
     }
   },
   "Hero": {
@@ -170,16 +323,12 @@
         "name": "Shop floor & machines",
         "menu": "Part of Manufacturing ERP"
       },
-      "projects": {
-        "name": "Projects & timesheets",
-        "menu": "Part of Staffing"
-      },
       "agents": {
         "name": "AI that proposes",
-        "menu": "In all three products"
+        "menu": "In ERP, HRMS und Vermittlung"
       }
     },
-    "lead": "Manufacturing ERP, HRMS and Staffing in one workspace, from the machine to the GST invoice."
+    "lead": "Fertigungs-ERP, HRMS, Personalvermittlung, Projekte und Geräte in einem Arbeitsbereich, von der Maschine bis zur GST-Rechnung."
   },
   "Home": {
     "ai": {
@@ -283,7 +432,7 @@
       },
       "m365": {
         "name": "Microsoft 365",
-        "note": "Connect it if your company uses it"
+        "note": "Zusatz: Outlook-Mail, Kalender und Teams-Links"
       },
       "whatsapp": {
         "name": "WhatsApp",
@@ -292,13 +441,17 @@
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
+      },
+      "google": {
+        "name": "Google Workspace",
+        "note": "Zusatz: Kalenderabgleich und Meet-Links"
       }
     }
   },
   "Carousel": {
     "tag": "Our products",
     "title": "Start with the one that hurts most",
-    "lead": "Fertigungs-ERP für Präzisionskomponenten und Gummifertigung, dazu HRMS sowie Personalvermittlung & Ressourcenmanagement. KI auf Basis von Google Gemini arbeitet in allen drei.",
+    "lead": "Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung. KI mit Google Gemini arbeitet in ERP, HRMS und Personalvermittlung.",
     "jumpAria": "Zu einem Produkt springen",
     "position": "{current} von {total}",
     "progressAria": "Position im Produktkarussell",
@@ -380,6 +533,32 @@
         "b2": "Operative Analysen und Business-Dashboards",
         "b3": "Berichte über alle Geschäftsabläufe",
         "b4": "Leistungskennzahlen für fundierte Entscheidungen"
+      },
+      "projects": {
+        "short": "Projekte",
+        "tagline": "Vertrag, Team und Abrechnung je Kundenprojekt.",
+        "statValue": "Vom Vertrag zum Zahlungseingang",
+        "hook": "Wo steht jedes Projekt?",
+        "tag": "Projekte",
+        "statLabel": "Umfasst",
+        "b1": "Anlage mit Kunde, Ort und Technologien",
+        "b2": "Zeitplan, Arbeitszeit und Vertrag",
+        "b3": "Abrechnung: Wert, Währung, GST und Zyklus",
+        "b4": "Berechnete, erhaltene und offene Beträge",
+        "b5": "Hinweise auf fehlende Zeiten und endende Verträge"
+      },
+      "assets": {
+        "short": "Geräte",
+        "tagline": "Ein Verzeichnis für Firmengeräte.",
+        "statValue": "Erfassung bis Rückgabe",
+        "hook": "Wer hat das Laptop?",
+        "tag": "Geräte",
+        "statLabel": "Umfasst",
+        "b1": "Eigene Gerätearten, ein Code je Gerät",
+        "b2": "Marke, Modell und Seriennummer",
+        "b3": "Kaufdatum und Garantieende",
+        "b4": "Ausgabe und Rückgabe je Mitarbeiter",
+        "b5": "Historie jedes Geräts"
       }
     }
   },
@@ -436,7 +615,7 @@
   "Usp": {
     "tag": "Why businesses choose Synax",
     "title": "Your <b>manufacturing</b>, <b>people</b> and <b>staffing</b>, finally in one place",
-    "lead": "Three products that share one record: Manufacturing ERP, HRMS and Staffing & Resource Management, with AI working inside all three.",
+    "lead": "Fünf Produkte mit einem gemeinsamen Datensatz: Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung.",
     "highlightsAria": "Highlights",
     "highlights": {
       "agents": "Agenten schlagen nur vor",
@@ -445,7 +624,7 @@
       "tally": "Funktioniert mit Tally",
       "india": "In Indien entwickelt",
       "audit": "Prüfpfad bei jeder Buchung",
-      "products": "Three products, one workspace"
+      "products": "Fünf Produkte, ein Arbeitsbereich"
     },
     "guaranteesAria": "Zusicherungen",
     "ai": {
@@ -561,7 +740,7 @@
       "floatNote": "Kein Neuanfang nötig"
     },
     "aiBand": {
-      "tag": "AI inside all three",
+      "tag": "KI in Ihrer Kernarbeit",
       "title": "AI that proposes. You approve.",
       "body": "Synax AI is powered by Google Gemini and works inside Manufacturing ERP, HRMS and Staffing & Resource Management, on your own records. Agents only propose: nothing changes until an approver says yes.",
       "cta": "See how Synax AI works",
@@ -881,7 +1060,7 @@
   "Meta": {
     "products": {
       "title": "Produkte | Synax by Senwell",
-      "description": "Drei Synax-Produkte: Fertigungs-ERP (Präzisionskomponenten und Gummifertigung), HRMS sowie Personalvermittlung & Ressourcenmanagement, jeweils mit integrierter KI auf Basis von Google Gemini."
+      "description": "Fünf Synax-Produkte: Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung."
     },
     "solutions": {
       "title": "Leistungen nach Branche & Geschäftsbedarf | Synax by Senwell",
@@ -1098,7 +1277,7 @@
     },
     "what-does-synax-cover": {
       "q": "What does Synax cover?",
-      "a": "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver."
+      "a": "Fünf Produkte auf einer Plattform: Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung. KI mit Google Gemini ist in ERP, HRMS und Personalvermittlung eingebaut und schlägt nur vor: Jede Aktion wartet auf eine Freigabe."
     },
     "does-synax-make-us-as9100d-certified": {
       "q": "Does Synax make us AS9100D certified?",
@@ -1678,16 +1857,30 @@
       "h2": "Operative Analysen und Business-Dashboards",
       "h3": "Berichte über alle Geschäftsabläufe",
       "h4": "Leistungskennzahlen für fundierte Entscheidungen"
+    },
+    "projects": {
+      "badge": "Verträge, Abrechnung und Auswertungen",
+      "subtitle": "Verträge, Abrechnung und Auswertungen",
+      "h1": "Vertrag, Zeitplan, Abrechnung und Team je Projekt",
+      "h2": "Vertragswert, berechnet, erhalten und offen",
+      "h3": "Hinweise auf fehlende Zeiten und endende Verträge"
+    },
+    "assets": {
+      "badge": "Verzeichnis der Firmengeräte",
+      "subtitle": "Verzeichnis der Firmengeräte",
+      "h1": "Ein Verzeichnis mit Code, Marke, Modell und Seriennummer",
+      "h2": "An Mitarbeiter ausgeben, Rückgaben erfassen",
+      "h3": "Historie, Garantie und Status je Gerät"
     }
   },
   "ProductsPage": {
     "tag": "Marktreife Plattformen",
-    "title": "Drei Produkte. Eine Plattform.",
+    "title": "Fünf Produkte. Eine Plattform.",
     "lead": "Beginnen Sie mit dem Produkt, das Ihr Unternehmen heute braucht. Die Produkte sind für das Zusammenspiel gebaut, sodass das nächste nicht bedeutet, von vorn zu beginnen.",
     "allAria": "Alle Produkte",
     "explore": "{name} entdecken",
     "ai": {
-      "title": "KI in jedem Produkt",
+      "title": "KI in Ihrer Kernarbeit",
       "text": "Synax KI basiert auf Google Gemini. Sie ist Teil von Fertigungs-ERP, HRMS und Staffing, kein eigenes Produkt.",
       "cta": "So funktioniert Synax KI"
     },
@@ -1726,16 +1919,18 @@
       "sample": "Illustration"
     },
     "hero": {
-      "head": "Three products.",
+      "head": "Fünf Produkte.",
       "tail": "One platform.",
-      "p1": "Manufacturing ERP, HRMS and Staffing & Resource Management",
-      "p2": "One record, shared people and approvals across all three",
-      "p3": "AI built into each, powered by Google Gemini, proposing only"
+      "p1": "Fertigungs-ERP, HRMS, Personalvermittlung, Projekte und Geräte",
+      "p2": "Ein Datensatz, gemeinsame Personen und Freigaben",
+      "p3": "KI mit Google Gemini, die nur vorschlägt"
     },
     "shortNames": {
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
-      "staffing": "Staffing"
+      "staffing": "Staffing",
+      "projects": "Projektmanagement",
+      "assets": "Anlagenverwaltung"
     },
     "cards": {
       "precision": {
@@ -1749,6 +1944,14 @@
       "staffing": {
         "line": "Einstellen, einsetzen und abrechnen aus einem Datensatz",
         "extra": "Zeitnachweise und Rechnungen folgen dem Einsatz"
+      },
+      "projects": {
+        "line": "Vom unterschriebenen Vertrag zum Zahlungseingang",
+        "extra": "Projektauswertungen im selben Arbeitsbereich"
+      },
+      "assets": {
+        "line": "Wissen, wer was hat und wie lange die Garantie gilt",
+        "extra": "Ausgabe, Rückgabe und Historie"
       }
     }
   },
@@ -1796,7 +1999,7 @@
       "title": "Nennen Sie uns das Problem. Wir zeigen Ihnen die Leistung.",
       "text": "Ein kurzer Rundgang mit einem Systemingenieur der Senwell Group, ausgerichtet auf die Leistung, die zu Ihrem Unternehmen passt."
     },
-    "notListed": "Ihre Branche ist nicht dabei? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt – siehe <link>alle drei Produkte</link>."
+    "notListed": "Ihre Branche fehlt? Beginnen Sie mit dem Produkt, das zu Ihrem Problem passt: <link>alle fünf Produkte</link>."
   },
   "Scene": {
     "description": "Animierte Übersicht: für jede Leistung die Module, die zuerst eingeschaltet werden, was als Nächstes hinzukommt und wie viele der acht Modulbereiche zentral sind. Dieselben Informationen stehen in den Abschnitten unten.",
@@ -2023,7 +2226,7 @@
     },
     "pricing": {
       "tag": "Preise",
-      "cta": "Die drei Produkte ansehen"
+      "cta": "Zu den Produkten"
     },
     "faq": {
       "tag": "FAQ",
@@ -2042,8 +2245,8 @@
       "title": "Sechs Gründe für Synax",
       "lead": "Ein Arbeitsbereich für Werk, Mitarbeitende und Projekte, gebaut für die tatsächliche Arbeitsweise indischer Fertiger und Dienstleister.",
       "workspace": {
-        "title": "Ein Arbeitsbereich, drei Produkte",
-        "copy": "Fertigungs-ERP, HRMS und Personalvermittlung teilen dieselben Personen, Daten und Freigaben – nichts wird zwischen Systemen doppelt erfasst."
+        "title": "Ein Arbeitsbereich, fünf Produkte",
+        "copy": "Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung teilen sich einen Arbeitsbereich und dieselben Personen: Nichts wird doppelt erfasst."
       },
       "compliance": {
         "title": "Indische Compliance eingebaut",
@@ -2994,7 +3197,8 @@
         "modules": "Modules",
         "industries": "Industries",
         "faq": "FAQ",
-        "problems": "The problem"
+        "problems": "The problem",
+        "more": "Außerdem"
       },
       "problems": {
         "tag": "What goes wrong today",
@@ -3004,6 +3208,35 @@
       "demoCall": {
         "title": "Bring us your hardest job. We'll trace it with you.",
         "text": "A short walkthrough with a Senwell Group systems engineer."
+      },
+      "more": {
+        "tag": "Außerdem enthalten",
+        "title": "Die täglichen Fragen, schon beantwortet",
+        "lead": "Berichte, Instandhaltung, Qualitätskosten und Nachfassen nutzen dieselben Daten.",
+        "m1": {
+          "title": "Fertige Berichte",
+          "copy": "Verkauf, Einkauf, Lager, Produktion, Qualität und Versand, mit Excel-Registern."
+        },
+        "m2": {
+          "title": "Instandhaltung",
+          "copy": "Arbeitsaufträge, Wartungspläne, Werkzeugstandzeit und Zuverlässigkeit."
+        },
+        "m3": {
+          "title": "Fehlerkosten",
+          "copy": "Was Ausschuss und Nacharbeit kosten, je Laufkarte, Teil und Kunde."
+        },
+        "m4": {
+          "title": "Reklamationen und 8D",
+          "copy": "Kundenreklamationen erfassen und jede Maßnahme nach 8D bearbeiten."
+        },
+        "m5": {
+          "title": "Alarm bei Lohnarbeit",
+          "copy": "Eine Meldung, wenn ein Lieferant Ihr Material zu lange hält."
+        },
+        "m6": {
+          "title": "Daten befragen",
+          "copy": "Synax AI antwortet aus Live-Daten und zeigt die Herkunft jeder Zahl."
+        }
       }
     },
     "hrms": {
@@ -3532,7 +3765,7 @@
       },
       "agents": {
         "tag": "Synax-Agenten",
-        "title": "Sechs Aufgaben, die die Agenten überwachen",
+        "title": "Sieben Aufgaben, die Agenten überwachen",
         "lead": "Jeder Agent sucht ein bestimmtes Problem und bringt Ihnen einen Lösungsvorschlag.",
         "a1": {
           "title": "Challan-Abgleich",
@@ -3557,6 +3790,10 @@
         "a6": {
           "title": "Fertigungsüberwachung",
           "copy": "Bringt Alarme und Stillstände, die eine Person brauchen, zu Ihrer Aufmerksamkeit."
+        },
+        "a7": {
+          "title": "Wartungswache",
+          "copy": "Behält die Maschinenwartung im Blick und meldet, was Aufmerksamkeit braucht."
         }
       },
       "ask": {
@@ -3597,6 +3834,212 @@
         "shopfloor": "Alarme, Stillstände und Maschinenzählungen.",
         "hrms": "Anwesenheit, Lohnabrechnung und Abteilungskennzahlen.",
         "security": "Rollen, Prüfverlauf und Freigaben."
+      }
+    },
+    "projects": {
+      "hero": {
+        "eyebrow": "Für Teams mit Kundenprojekten",
+        "titleHead": "Projektmanagement",
+        "titleTail": "Jedes Projekt im Blick",
+        "subtitle": "Vertrag, Menschen und Geld in einem Datensatz",
+        "lead": "Jedes Kundenprojekt mit Vertrag, Zeitplan, Abrechnung und Team anlegen und dann Erlöse, Rechnungen und Zahlungen sehen.",
+        "p1": "Termine, Arbeitszeit, Wert und Rechnungszyklus an einem Ort",
+        "p2": "Berechnet, erhalten und offen je Geschäftsjahr",
+        "p3": "Frühe Hinweise auf fehlende Zeiten und endende Verträge",
+        "alt": "Illustration: ein Laptop mit Projektzeitplan und Karten rundherum (Beispieldaten)",
+        "sample": "Illustration",
+        "screen": "ZEITPLAN",
+        "contract": {
+          "tag": "VERTRAG",
+          "title": "Unterschrieben",
+          "sub": "Termine, Wert"
+        },
+        "billing": {
+          "tag": "RECHNUNG",
+          "title": "Rechnung {n} von 4"
+        },
+        "team": {
+          "tag": "TEAM",
+          "title": "Team benannt",
+          "sub": "Leitung, Koordination"
+        },
+        "signal": {
+          "tag": "HINWEIS",
+          "title": "Ende in 30 T.",
+          "sub": "Rechtzeitig handeln"
+        },
+        "hours": {
+          "tag": "ZEITEN",
+          "title": "Stunden erfasst",
+          "sub": "Erlös zum Vertrag"
+        },
+        "received": {
+          "tag": "EINGANG",
+          "title": "Zahlung da",
+          "sub": "Zur Rechnung"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "title": "Vom neuen Projekt zum Zahlungseingang",
+        "lead": "Vier Schritte in einem Datensatz.",
+        "s1": {
+          "title": "Projekt anlegen",
+          "copy": "Projekt-ID, Rechnungskunde, Endkunde, Ort, Technologien und Status."
+        },
+        "s2": {
+          "title": "Konditionen festlegen",
+          "copy": "Termine, Arbeitszeit, Wert, Währung, GST, Zyklus und Vertrag."
+        },
+        "s3": {
+          "title": "Team benennen",
+          "copy": "Ansprechpartner des Kunden sowie Projektleiter und Koordinator."
+        },
+        "s4": {
+          "title": "Abrechnen und nachfassen",
+          "copy": "Berechnet, erhalten und offen, mit Excel-Export."
+        }
+      },
+      "see": {
+        "tag": "Was Sie sehen",
+        "title": "Probleme zeigen sich vor dem Monatsende",
+        "lead": "Zahlen und Warnungen auf einem Bildschirm.",
+        "a1": {
+          "title": "Vertrag und Erlös",
+          "copy": "Vertragswert, Erlös aus Zeiterfassung, berechnet und erhalten."
+        },
+        "a2": {
+          "title": "Offene Beträge",
+          "copy": "Offene Summen und Monatstrend je Projekt."
+        },
+        "a3": {
+          "title": "Hinweise",
+          "copy": "Rückstand, fehlende Zeiten und Verträge mit Ende in 30 Tagen."
+        },
+        "a4": {
+          "title": "Jahresvergleich",
+          "copy": "Dieses Jahr gegen das Vorjahr und die Hochrechnung."
+        }
+      },
+      "related": {
+        "hrms": "Anwesenheit, Urlaub und die Menschen im Projekt.",
+        "staffing": "Kandidaten und Einsätze für Kundenarbeit.",
+        "assets": "Die je Projekt zugewiesenen Geräte."
+      },
+      "faq": {
+        "q1": "Können wir Wert und Abrechnung erfassen?",
+        "a1": "Ja. Jedes Projekt enthält Kosten, Abzüge, Währung, GST, Rechnungsdatum und Zyklus sowie den Vertrag.",
+        "q2": "Sehen wir Berechnetes, Erhaltenes und Offenes?",
+        "a2": "Ja, je Geschäftsjahr, mit Excel-Export.",
+        "q3": "Werden wir auf Rückstände hingewiesen?",
+        "a3": "Ja: fehlende Zeiten, Erlösrückstand und Verträge mit Ende in 30 Tagen.",
+        "q4": "Wie schnell können wir mit unseren Projekten starten?",
+        "a4": "Das hängt von der Zahl der Projekte und Kunden ab und davon, wie vollständig Vertrags- und Abrechnungsdaten sind. Der Einführungsplan wird mit Ihnen abgestimmt; Sie können mit den laufenden Projekten beginnen."
+      }
+    },
+    "assets": {
+      "hero": {
+        "eyebrow": "Für die Geräte Ihrer Teams",
+        "titleHead": "Anlagenverwaltung",
+        "titleTail": "Wissen, wer was hat",
+        "subtitle": "Jedes Gerät und wer es hat",
+        "lead": "Ein Verzeichnis der Firmengeräte, Ausgabe an Mitarbeiter und jede Rückgabe mit Zustand.",
+        "p1": "Code, Marke, Modell und Seriennummer je Datensatz",
+        "p2": "Kaufdatum und Garantieende beim Gerät",
+        "p3": "Ausgabe, Rückgabe und Historie für jedes Gerät",
+        "alt": "Illustration: ein Geräteverzeichnis auf einem Laptop mit Karten rundherum (Beispieldaten)",
+        "sample": "Illustration",
+        "screen": "VERZEICHNIS",
+        "register": {
+          "tag": "VERZEICHNIS",
+          "title": "Eigene Arten",
+          "sub": "Laptop, Telefon usw."
+        },
+        "assigned": {
+          "tag": "AUSGEGEBEN",
+          "title": "{n} von 12"
+        },
+        "person": {
+          "tag": "PERSON",
+          "title": "Ausgegeben",
+          "sub": "Mit Datum"
+        },
+        "warranty": {
+          "tag": "GARANTIE",
+          "title": "Enddatum",
+          "sub": "Am Gerät"
+        },
+        "extras": {
+          "tag": "RÜCKGABE",
+          "title": "Zustand notiert",
+          "sub": "Mit Datum"
+        },
+        "purchase": {
+          "tag": "KAUF",
+          "title": "Datum erfasst",
+          "sub": "Ein Datensatz"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "title": "Von der Erfassung bis zur Rückgabe",
+        "lead": "Vier Schritte in einem Datensatz.",
+        "s1": {
+          "title": "Gerät erfassen",
+          "copy": "Name, Art, Firma, Standort, Marke, Modell und Serie. Der Code wird erzeugt."
+        },
+        "s2": {
+          "title": "Zustand notieren",
+          "copy": "Kaufdatum, Garantieende, Anfangszustand und Status."
+        },
+        "s3": {
+          "title": "Ausgeben",
+          "copy": "Mitarbeiter, Ausgabedatum, geplante Rückgabe und Zustand."
+        },
+        "s4": {
+          "title": "Zurücknehmen",
+          "copy": "Rückgabedatum und Zustand, oder Verlust abschließen."
+        }
+      },
+      "see": {
+        "tag": "Was Sie sehen",
+        "title": "Kein Herumfragen mehr nach Laptops",
+        "lead": "Das Verzeichnis beantwortet die Alltagsfragen.",
+        "a1": {
+          "title": "Summen auf einen Blick",
+          "copy": "Wie viele Geräte, verfügbar oder ausgegeben."
+        },
+        "a2": {
+          "title": "Status je Gerät",
+          "copy": "Verfügbar, ausgegeben, verloren oder ausgemustert."
+        },
+        "a3": {
+          "title": "Wer es vorher hatte",
+          "copy": "Jedes Gerät führt eine Historie mit ausführender Person."
+        },
+        "a4": {
+          "title": "Schnelle Suche",
+          "copy": "Nach Code, Name oder Seriennummer."
+        }
+      },
+      "related": {
+        "projects": "Kundenprojekte und ihre Teams.",
+        "hrms": "Die Mitarbeiter mit den Geräten.",
+        "precision": "Maschinen in der Fertigung."
+      },
+      "faq": {
+        "q1": "Welche Geräte können wir erfassen?",
+        "a1": "Sie legen eigene Gerätearten an, etwa Laptops, Telefone oder Headsets. Jedes Gerät erhält einen Code.",
+        "q2": "Sehen wir, wer welches Gerät hat?",
+        "a2": "Ja. Ein ausgegebenes Gerät ist mit der Person samt Abteilung und Funktion verknüpft.",
+        "q3": "Können wir Garantiedaten erfassen?",
+        "a3": "Ja: Kaufdatum und Garantieende.",
+        "q4": "Gilt das auch für Maschinen?",
+        "a4": "Die Anlagenverwaltung ist für Geräte der Mitarbeiter. Maschinen werden im Fertigungs-ERP geführt.",
+        "q5": "Sehen wir, wer ein Gerät vorher hatte?",
+        "a5": "Ja. Jedes Gerät hat eine Historie, Rückgaben werden erfasst, und Verluste können abgeschlossen werden.",
+        "q6": "Wie schnell steht unser Geräteverzeichnis?",
+        "a6": "Das hängt von der Zahl der Geräte und vom Stand Ihrer Liste ab. Arten anlegen, dann jedes Gerät erfassen."
       }
     }
   },
@@ -3704,6 +4147,14 @@
     "ai": {
       "seoTitle": "KI & Business Intelligence",
       "seoDescription": "Synax-AI-Unterstützung und Agenten, mit Betriebsanalysen, Dashboards und Berichten über alle Geschäftsabläufe."
+    },
+    "projects": {
+      "seoTitle": "Projektmanagement",
+      "seoDescription": "Kundenprojekte mit Vertrag, Zeitplan, Abrechnung und Team anlegen und Erlöse, Rechnungen, Zahlungen und Offenes sehen."
+    },
+    "assets": {
+      "seoTitle": "Anlagenverwaltung",
+      "seoDescription": "Ein Verzeichnis der Firmengeräte: an Mitarbeiter ausgeben, Rückgaben erfassen und die Historie sehen."
     }
   },
   "NotFound": {
@@ -3741,7 +4192,7 @@
     },
     "reply": {
       "demo": "Gern. Es ist eine kurze Vorführung mit einem Systemingenieur der Senwell Group, anhand Ihrer eigenen Teile, Mitarbeiter und Prozesse.",
-      "products": "Synax bietet drei Produkte in einem Arbeitsbereich. Manufacturing ERP deckt Kundenaufträge bis zur GST-Rechnung für Präzisionskomponenten und Gummifertigung ab, HRMS Anwesenheit und Lohnabrechnung, und Personalvermittlung & Ressourcenmanagement Kundenanforderungen bis zum Einsatz. KI auf Basis von Google Gemini ist in alle drei integriert. Sagen Sie mir, was Sie tun, und ich nenne Ihnen das passende.",
+      "products": "Synax hat fünf Produkte in einem Arbeitsbereich: Fertigungs-ERP, HRMS, Personalvermittlung, Projektmanagement und Anlagenverwaltung. KI mit Google Gemini ist in ERP, HRMS und Personalvermittlung eingebaut. Sagen Sie mir, was Sie tun, und ich nenne das passende.",
       "pricing": "Synax ist für kleine Fertigungsbetriebe kostenlos (KMU mit weniger als 50 Mitarbeitern). Für größere Teams hängt der Tarif von Modulen und Benutzern ab, das Team teilt Ihnen die Details mit.",
       "tally": "Sie müssen Ihre Buchhaltung nicht umziehen. Steuern Sie den Betrieb in Synax und führen Sie die Bücher in Tally weiter: Die Tally-Brücke überträgt die Belege.",
       "gst": "GST-Rechnungen, IRN und E-Way-Bills kommen aus demselben Ablauf wie Produktion und Versand, über Ihren GST-Suvidha-Anbieter.",

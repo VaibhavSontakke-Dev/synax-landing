@@ -24,8 +24,153 @@
     "erpSupports": "Built for",
     "precisionComponents": "Precision Components Manufacturing",
     "rubberManufacturing": "Rubber Manufacturing",
-    "aiFeatureTitle": "AI built into every product",
-    "aiFeatureText": "Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing"
+    "aiFeatureTitle": "Synax AI",
+    "aiFeatureText": "Powered by Google Gemini, across Manufacturing ERP, HRMS and Staffing",
+    "menu": {
+      "products": "Products",
+      "features": "Key features",
+      "ai": "It only proposes. You approve.",
+      "watch": "Watch overview",
+      "contact": "Contact us",
+      "precision": {
+        "f1": {
+          "title": "Route cards",
+          "text": "Every operation confirmed against its route card."
+        },
+        "f2": {
+          "title": "Machine monitoring",
+          "text": "Live from connected CNC machines; operators confirm the rest."
+        },
+        "f3": {
+          "title": "Customer material",
+          "text": "Job-work stock traced from challan to return."
+        },
+        "f4": {
+          "title": "Quality & certificates",
+          "text": "Stage buy-offs, FAIR and certificate of conformance."
+        },
+        "f5": {
+          "title": "GST & Tally",
+          "text": "E-invoice through your GST provider, e-way bill and Tally bridge."
+        },
+        "f6": {
+          "title": "Rubber compounds",
+          "text": "Mixing on the live scale, cure recipes and mix-lot trace."
+        },
+        "video": "See how an order moves from the machine to the GST invoice."
+      },
+      "hrms": {
+        "f1": {
+          "title": "Employee records",
+          "text": "One record for each person, from joining to exit."
+        },
+        "f2": {
+          "title": "Biometric attendance",
+          "text": "Logs from your devices, or a daily log."
+        },
+        "f3": {
+          "title": "Leave",
+          "text": "Your own leave policy and holiday calendar."
+        },
+        "f4": {
+          "title": "Overtime approval",
+          "text": "Approved in the system, not on paper."
+        },
+        "f5": {
+          "title": "Payroll",
+          "text": "Prepared and approved where attendance is recorded."
+        },
+        "f6": {
+          "title": "Performance",
+          "text": "Department KPIs and performance reviews."
+        },
+        "video": "See how attendance, leave and payroll stay on one record."
+      },
+      "staffing": {
+        "f1": {
+          "title": "Requirements",
+          "text": "What each customer needs, with SOWs."
+        },
+        "f2": {
+          "title": "Candidates",
+          "text": "Candidates and interviews against each requirement."
+        },
+        "f3": {
+          "title": "Offers & onboarding",
+          "text": "Approvals and joining in one flow."
+        },
+        "f4": {
+          "title": "Deployments",
+          "text": "Who is where, and replacements when needed."
+        },
+        "f5": {
+          "title": "Timesheets",
+          "text": "Work logs recorded against the deployment."
+        },
+        "f6": {
+          "title": "Invoices & payments",
+          "text": "Billing that follows the work done."
+        },
+        "video": "See how a requirement becomes a deployment and an invoice."
+      },
+      "projects": {
+        "f1": {
+          "title": "Project setup",
+          "text": "Clients, technologies, location and status."
+        },
+        "f2": {
+          "title": "Contract & schedule",
+          "text": "Dates, working hours, shift and signed contract."
+        },
+        "f3": {
+          "title": "Billing terms",
+          "text": "Value, currency, GST and invoice cycle."
+        },
+        "f4": {
+          "title": "Project billing",
+          "text": "Billed, received and outstanding by year."
+        },
+        "f5": {
+          "title": "Analytics",
+          "text": "Earned from timesheets against contract value."
+        },
+        "f6": {
+          "title": "Signals",
+          "text": "Missing timesheets and contracts ending soon."
+        },
+        "video": "Follow a project from its contract to the money received."
+      },
+      "assets": {
+        "f1": {
+          "title": "Asset register",
+          "text": "Your asset types, each item with its own code."
+        },
+        "f2": {
+          "title": "Asset details",
+          "text": "Make, model, serial number, company and branch."
+        },
+        "f3": {
+          "title": "Warranty",
+          "text": "Purchase date and warranty expiry."
+        },
+        "f4": {
+          "title": "Assignment",
+          "text": "Which employee, from when, and due back when."
+        },
+        "f5": {
+          "title": "Returns",
+          "text": "Return date and condition, or close a lost item."
+        },
+        "f6": {
+          "title": "History",
+          "text": "See what happened to each asset."
+        },
+        "video": "Keep every laptop and phone accounted for."
+      },
+      "explore": "Explore the page",
+      "sound": "Click for sound"
+    },
+    "projectsGroup": "Projects & Assets"
   },
   "Buttons": {
     "scheduleDemo": "Schedule a Free Demo",
@@ -153,6 +298,14 @@
     "ai": {
       "name": "AI & Business Intelligence",
       "menu": "AI assistance, agents, analytics & reports"
+    },
+    "projects": {
+      "name": "Project Management",
+      "menu": "Contracts, team, billing & project analytics"
+    },
+    "assets": {
+      "name": "Asset Management",
+      "menu": "Laptops, phones & other equipment, assigned and tracked"
     }
   },
   "Hero": {
@@ -170,16 +323,12 @@
         "name": "Shop floor & machines",
         "menu": "Part of Manufacturing ERP"
       },
-      "projects": {
-        "name": "Projects & timesheets",
-        "menu": "Part of Staffing"
-      },
       "agents": {
         "name": "AI that proposes",
-        "menu": "In all three products"
+        "menu": "In ERP, HRMS and Staffing"
       }
     },
-    "lead": "Manufacturing ERP, HRMS and Staffing in one workspace, from the machine to the GST invoice."
+    "lead": "Manufacturing ERP, HRMS, Staffing, Projects and Assets in one workspace, from the machine to the GST invoice."
   },
   "Home": {
     "ai": {
@@ -283,7 +432,7 @@
       },
       "m365": {
         "name": "Microsoft 365",
-        "note": "Connect it if your company uses it"
+        "note": "Add-on: Outlook mail, calendar and Teams links"
       },
       "whatsapp": {
         "name": "WhatsApp",
@@ -292,13 +441,17 @@
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
+      },
+      "google": {
+        "name": "Google Workspace",
+        "note": "Add-on: calendar sync and Meet links"
       }
     }
   },
   "Carousel": {
     "tag": "Our products",
     "title": "Start with the one that hurts most",
-    "lead": "Manufacturing ERP for precision components and rubber manufacturing, plus HRMS and Staffing & Resource Management. AI powered by Google Gemini runs inside all three.",
+    "lead": "Manufacturing ERP, HRMS, Staffing & Resource Management, Project Management and Asset Management. AI powered by Google Gemini runs inside ERP, HRMS and Staffing.",
     "jumpAria": "Jump to a product",
     "position": "{current} of {total}",
     "progressAria": "Product carousel position",
@@ -380,6 +533,32 @@
         "b2": "Operational analytics and business dashboards",
         "b3": "Reports across business workflows",
         "b4": "Performance insights for informed decisions"
+      },
+      "projects": {
+        "short": "Projects",
+        "tagline": "Contract, team and billing for every client project.",
+        "statValue": "Contract to money received",
+        "hook": "Where does each project stand?",
+        "tag": "Projects",
+        "statLabel": "Covers",
+        "b1": "Project setup with client, location and technologies",
+        "b2": "Schedule, working hours and signed contract",
+        "b3": "Billing terms: value, currency, GST and cycle",
+        "b4": "Billed, received and outstanding amounts",
+        "b5": "Signals for missing timesheets and ending contracts"
+      },
+      "assets": {
+        "short": "Assets",
+        "tagline": "One register for your company assets.",
+        "statValue": "Register to return",
+        "hook": "Who has that laptop?",
+        "tag": "Assets",
+        "statLabel": "Covers",
+        "b1": "Your own asset types, with a code for each item",
+        "b2": "Make, model and serial number",
+        "b3": "Purchase date and warranty expiry",
+        "b4": "Assign to employees and record returns",
+        "b5": "History of every asset"
       }
     }
   },
@@ -436,7 +615,7 @@
   "Usp": {
     "tag": "Why businesses choose Synax",
     "title": "Your <b>manufacturing</b>, <b>people</b> and <b>staffing</b>, finally in one place",
-    "lead": "Three products that share one record: Manufacturing ERP, HRMS and Staffing & Resource Management, with AI working inside all three.",
+    "lead": "Five products that share one record: Manufacturing ERP, HRMS, Staffing & Resource Management, Project Management and Asset Management.",
     "highlightsAria": "Highlights",
     "highlights": {
       "agents": "Agents only propose",
@@ -445,7 +624,7 @@
       "tally": "Works with Tally",
       "india": "Built in India",
       "audit": "Audit trail on every posting",
-      "products": "Three products, one workspace"
+      "products": "Five products, one workspace"
     },
     "guaranteesAria": "Guarantees",
     "ai": {
@@ -561,7 +740,7 @@
       "floatNote": "No need to start again"
     },
     "aiBand": {
-      "tag": "AI inside all three",
+      "tag": "AI inside your core work",
       "title": "AI that proposes. You approve.",
       "body": "Synax AI is powered by Google Gemini and works inside Manufacturing ERP, HRMS and Staffing & Resource Management, on your own records. Agents only propose: nothing changes until an approver says yes.",
       "cta": "See how Synax AI works",
@@ -881,7 +1060,7 @@
   "Meta": {
     "products": {
       "title": "Products | Synax by Senwell",
-      "description": "Three Synax products: Manufacturing ERP (precision components and rubber manufacturing), HRMS, and Staffing & Resource Management, with AI powered by Google Gemini built into each."
+      "description": "Five Synax products: Manufacturing ERP (precision components and rubber manufacturing), HRMS, Staffing & Resource Management, Project Management and Asset Management."
     },
     "solutions": {
       "title": "Services by Industry & Business Need | Synax by Senwell",
@@ -1098,7 +1277,7 @@
     },
     "what-does-synax-cover": {
       "q": "What does Synax cover?",
-      "a": "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver."
+      "a": "Five products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, Staffing & Resource Management, Project Management and Asset Management. AI, powered by Google Gemini, is built into Manufacturing ERP, HRMS and Staffing, and only proposes, so every action waits for an approver."
     },
     "does-synax-make-us-as9100d-certified": {
       "q": "Does Synax make us AS9100D certified?",
@@ -1678,16 +1857,30 @@
       "h2": "Operational analytics and business dashboards",
       "h3": "Reports across business workflows",
       "h4": "Performance insights for informed decisions"
+    },
+    "projects": {
+      "badge": "Contracts, billing & project analytics",
+      "subtitle": "Contracts, billing & project analytics",
+      "h1": "Contract, schedule, billing terms and team on each project",
+      "h2": "Contract value, billed, received and outstanding",
+      "h3": "Signals for missing timesheets and contracts ending soon"
+    },
+    "assets": {
+      "badge": "Company asset register",
+      "subtitle": "Company asset register",
+      "h1": "One register with asset code, make, model and serial",
+      "h2": "Assign to employees and record returns",
+      "h3": "History, warranty expiry and status on each asset"
     }
   },
   "ProductsPage": {
     "tag": "Market-Ready Platforms",
-    "title": "Three products. One platform.",
+    "title": "Five products. One platform.",
     "lead": "Start with the product your business needs today. They are built to work together, so adding the next one does not mean starting over.",
     "allAria": "All products",
     "explore": "Explore {name}",
     "ai": {
-      "title": "AI built into every product",
+      "title": "AI inside your core work",
       "text": "Synax AI is powered by Google Gemini. It is part of Manufacturing ERP, HRMS and Staffing, not a separate product.",
       "cta": "See how Synax AI works"
     },
@@ -1726,16 +1919,18 @@
       "sample": "Illustration"
     },
     "hero": {
-      "head": "Three products.",
+      "head": "Five products.",
       "tail": "One platform.",
-      "p1": "Manufacturing ERP, HRMS and Staffing & Resource Management",
-      "p2": "One record, shared people and approvals across all three",
-      "p3": "AI built into each, powered by Google Gemini, proposing only"
+      "p1": "Manufacturing ERP, HRMS, Staffing, Project and Asset Management",
+      "p2": "One record, with shared people and approvals",
+      "p3": "AI powered by Google Gemini, proposing only"
     },
     "shortNames": {
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
-      "staffing": "Staffing"
+      "staffing": "Staffing",
+      "projects": "Project Management",
+      "assets": "Asset Management"
     },
     "cards": {
       "precision": {
@@ -1749,6 +1944,14 @@
       "staffing": {
         "line": "Hire, place and bill from one record",
         "extra": "Timesheets and invoices follow the deployment"
+      },
+      "projects": {
+        "line": "From the signed contract to money received",
+        "extra": "Project analytics in the same workspace"
+      },
+      "assets": {
+        "line": "Know who has what, and until when it is covered",
+        "extra": "Assignments, returns and history"
       }
     }
   },
@@ -1796,7 +1999,7 @@
       "title": "Tell us the problem. We will show you the service.",
       "text": "A short walkthrough with a Senwell Group systems engineer, focused on the service that fits your business."
     },
-    "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all three products</link>."
+    "notListed": "Your sector is not listed? Start with the product that matches your problem — see <link>all five products</link>."
   },
   "Scene": {
     "description": "Animated overview: for each service, the modules to switch on first, what to add next, and how many of the eight module areas are core to it. The same information is in the sections below.",
@@ -2023,7 +2226,7 @@
     },
     "pricing": {
       "tag": "Pricing",
-      "cta": "See the three products"
+      "cta": "See the products"
     },
     "faq": {
       "tag": "FAQ",
@@ -2042,8 +2245,8 @@
       "title": "Six reasons teams pick Synax",
       "lead": "One workspace for the plant, the people and the projects, built for how Indian manufacturers and service firms actually work.",
       "workspace": {
-        "title": "One workspace, three products",
-        "copy": "Manufacturing ERP, HRMS and Staffing & Resource Management share the same people, records and approvals, so nothing is re-keyed between systems."
+        "title": "One workspace, five products",
+        "copy": "Manufacturing ERP, HRMS, Staffing & Resource Management, Project Management and Asset Management share one workspace and the same people, so nothing is re-keyed between systems."
       },
       "compliance": {
         "title": "Indian compliance built in",
@@ -2994,7 +3197,8 @@
         "modules": "Modules",
         "industries": "Industries",
         "faq": "FAQ",
-        "problems": "The problem"
+        "problems": "The problem",
+        "more": "More built in"
       },
       "problems": {
         "tag": "What goes wrong today",
@@ -3004,6 +3208,35 @@
       "demoCall": {
         "title": "Bring us your hardest job. We'll trace it with you.",
         "text": "A short walkthrough with a Senwell Group systems engineer."
+      },
+      "more": {
+        "tag": "Also built in",
+        "title": "The daily questions, already answered",
+        "lead": "Reports, maintenance, quality cost and follow-ups come with the same records.",
+        "m1": {
+          "title": "Ready-made reports",
+          "copy": "Sales, purchase, stock, production, quality and dispatch reports, with Excel registers."
+        },
+        "m2": {
+          "title": "Machine maintenance",
+          "copy": "Work orders, preventive maintenance plans, tool life and reliability for your machines."
+        },
+        "m3": {
+          "title": "Cost of poor quality",
+          "copy": "See what rejection and rework cost, by route card, part and customer."
+        },
+        "m4": {
+          "title": "Complaints and 8D",
+          "copy": "Log customer complaints and work each corrective action through 8D."
+        },
+        "m5": {
+          "title": "Job-work ageing alerts",
+          "copy": "An alert when a vendor has been holding your material for too long."
+        },
+        "m6": {
+          "title": "Ask your plant data",
+          "copy": "Synax AI answers from live records and shows where each figure came from."
+        }
       }
     },
     "hrms": {
@@ -3532,7 +3765,7 @@
       },
       "agents": {
         "tag": "Synax agents",
-        "title": "Six jobs the agents watch",
+        "title": "Seven jobs the agents watch",
         "lead": "Each agent looks for a specific problem and brings you a proposed fix.",
         "a1": {
           "title": "Challan reconciliation",
@@ -3557,6 +3790,10 @@
         "a6": {
           "title": "Shop-floor watch",
           "copy": "Brings alarms and downtime that need a person to your attention."
+        },
+        "a7": {
+          "title": "Maintenance watch",
+          "copy": "Watches machine maintenance and brings up what needs attention."
         }
       },
       "ask": {
@@ -3597,6 +3834,212 @@
         "shopfloor": "Alarms, downtime and machine counts.",
         "hrms": "Attendance, payroll and department KPIs.",
         "security": "Roles, audit history and approvals."
+      }
+    },
+    "projects": {
+      "hero": {
+        "eyebrow": "For teams that deliver client projects",
+        "titleHead": "Project Management",
+        "titleTail": "Every project, on track",
+        "subtitle": "Contract, people and money on one record",
+        "lead": "Set up each client project with its contract, schedule, billing terms and team, then see what has been earned, invoiced and received.",
+        "p1": "Contract dates, working hours, value and invoice cycle in one place",
+        "p2": "Billed, received and outstanding amounts for each financial year",
+        "p3": "Early signals for missing timesheets and contracts about to end",
+        "alt": "Illustration: a laptop showing a project timeline, with cards around it for the contract, the team, billing, signals, hours and money received (sample data)",
+        "sample": "Illustration",
+        "screen": "PROJECT TIMELINE",
+        "contract": {
+          "tag": "CONTRACT",
+          "title": "Signed and uploaded",
+          "sub": "Dates, value, currency"
+        },
+        "billing": {
+          "tag": "BILLING",
+          "title": "Invoice {n} of 4"
+        },
+        "team": {
+          "tag": "TEAM",
+          "title": "Team named",
+          "sub": "Manager and coordinator"
+        },
+        "signal": {
+          "tag": "SIGNAL",
+          "title": "Ends in 30 days",
+          "sub": "Renew in time"
+        },
+        "hours": {
+          "tag": "TIMESHEETS",
+          "title": "Hours recorded",
+          "sub": "Earned against contract"
+        },
+        "received": {
+          "tag": "RECEIVED",
+          "title": "Payment in",
+          "sub": "Against the invoice"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "title": "From a new project to money received",
+        "lead": "Four steps, on one project record.",
+        "s1": {
+          "title": "Set up the project",
+          "copy": "Project ID, billing client, end client, location, technologies and status."
+        },
+        "s2": {
+          "title": "Fix the terms",
+          "copy": "Start and end dates, working hours, value, currency, GST and invoice cycle, with the signed contract."
+        },
+        "s3": {
+          "title": "Name the team",
+          "copy": "The client's line and project managers, and your project manager and coordinator."
+        },
+        "s4": {
+          "title": "Bill and follow up",
+          "copy": "See billed, received and outstanding amounts, and export them to Excel."
+        }
+      },
+      "see": {
+        "tag": "What you see",
+        "title": "Problems show up before month end",
+        "lead": "Project analytics puts the numbers and the warnings on one screen.",
+        "a1": {
+          "title": "Contract against earned",
+          "copy": "Contract value, the amount earned from timesheets, and what is invoiced and received."
+        },
+        "a2": {
+          "title": "Money still to come",
+          "copy": "Outstanding amounts and the monthly billing trend for every project."
+        },
+        "a3": {
+          "title": "Signals",
+          "copy": "Earnings behind pace, missing timesheets and contracts ending within 30 days."
+        },
+        "a4": {
+          "title": "Year comparison",
+          "copy": "This year against last year, and where the current run-rate is heading."
+        }
+      },
+      "related": {
+        "hrms": "Attendance, leave and the people on your projects.",
+        "staffing": "Candidates and deployments for client work.",
+        "assets": "The equipment assigned for each project."
+      },
+      "faq": {
+        "q1": "Can we record the contract value and billing terms?",
+        "a1": "Yes. Each project holds its total cost, deductions, currency, GST, invoice date and invoice cycle, with the signed contract uploaded to it.",
+        "q2": "Can we see billed, received and outstanding amounts?",
+        "a2": "Yes. Project billing shows total contract value, billed, received and outstanding for each financial year, with an Excel export.",
+        "q3": "Does it tell us when something is falling behind?",
+        "a3": "Yes. Project analytics flags missing timesheets, earnings behind pace and contracts ending within 30 days.",
+        "q4": "How soon can we start using it for our projects?",
+        "a4": "It depends on how many projects and clients you bring in and how ready your contract and billing details are. A rollout plan is agreed with you during discovery, and you can start with your active projects."
+      }
+    },
+    "assets": {
+      "hero": {
+        "eyebrow": "For the equipment your people work on",
+        "titleHead": "Asset Management",
+        "titleTail": "Know who has what",
+        "subtitle": "Every asset, and who holds it",
+        "lead": "Keep one register of your company assets, assign them to employees, and record each return with its condition.",
+        "p1": "Asset code, make, model and serial number on each record",
+        "p2": "Purchase date and warranty expiry kept with the asset",
+        "p3": "Assignment, return and history for every asset",
+        "alt": "Illustration: a laptop showing an asset register, with a phone and a headset beside it and cards for the register, assignments, the employee, warranty, returns and purchase (sample data)",
+        "sample": "Illustration",
+        "screen": "ASSET REGISTER",
+        "register": {
+          "tag": "REGISTER",
+          "title": "Your asset types",
+          "sub": "Laptops, phones, more"
+        },
+        "assigned": {
+          "tag": "ASSIGNED",
+          "title": "{n} of 12 out"
+        },
+        "person": {
+          "tag": "EMPLOYEE",
+          "title": "Assigned to them",
+          "sub": "With the issue date"
+        },
+        "warranty": {
+          "tag": "WARRANTY",
+          "title": "Expiry date",
+          "sub": "Kept on the asset"
+        },
+        "extras": {
+          "tag": "RETURN",
+          "title": "Condition noted",
+          "sub": "With the return date"
+        },
+        "purchase": {
+          "tag": "PURCHASE",
+          "title": "Date recorded",
+          "sub": "On the same record"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "title": "From registering an asset to getting it back",
+        "lead": "Four steps, on one asset record.",
+        "s1": {
+          "title": "Register the asset",
+          "copy": "Name, type, company, branch, make, model and serial number. The asset code is generated."
+        },
+        "s2": {
+          "title": "Note its condition",
+          "copy": "Purchase date, warranty expiry, initial condition and status."
+        },
+        "s3": {
+          "title": "Assign it",
+          "copy": "Choose the employee, the issue date, the expected return date and the condition."
+        },
+        "s4": {
+          "title": "Take it back",
+          "copy": "Record the return date and condition, or close the assignment of a lost item."
+        }
+      },
+      "see": {
+        "tag": "What you see",
+        "title": "No more asking around for a laptop",
+        "lead": "The register answers the everyday questions.",
+        "a1": {
+          "title": "Totals at a glance",
+          "copy": "How many assets you have, and how many are available or assigned."
+        },
+        "a2": {
+          "title": "Status of each item",
+          "copy": "Available, assigned, lost or retired."
+        },
+        "a3": {
+          "title": "Who had it before",
+          "copy": "Each asset keeps a history of what happened and who did it."
+        },
+        "a4": {
+          "title": "Quick search",
+          "copy": "Find an asset by code, name or serial number."
+        }
+      },
+      "related": {
+        "projects": "Client projects and the teams on them.",
+        "hrms": "The employees who hold the equipment.",
+        "precision": "Machines on the shop floor."
+      },
+      "faq": {
+        "q1": "Which assets can we track?",
+        "a1": "You set up your own asset types, such as laptops, phones or headsets. Each item gets its own asset code.",
+        "q2": "Can we see who has which device?",
+        "a2": "Yes. An assigned asset is linked to the employee, with their department and designation.",
+        "q3": "Can we record warranty dates?",
+        "a3": "Yes. Each asset holds its purchase date and warranty expiry.",
+        "q4": "Is this for plant machinery too?",
+        "a4": "Asset Management is for company assets that employees hold. Machines on the shop floor are handled in Manufacturing ERP.",
+        "q5": "Can we see who had an asset before?",
+        "a5": "Yes. Each asset has its own history, you can record a return, and an assignment for a lost item can be closed.",
+        "q6": "How soon can we start our asset register?",
+        "a6": "It depends on how many assets you have and how ready your list is. Set up your asset types, then register each item with its company, branch and condition."
       }
     }
   },
@@ -3704,6 +4147,14 @@
     "ai": {
       "seoTitle": "AI & Business Intelligence",
       "seoDescription": "Synax AI assistance and agents, with operational analytics, dashboards and reports across business workflows."
+    },
+    "projects": {
+      "seoTitle": "Project Management",
+      "seoDescription": "Set up client projects with contract, schedule, billing terms and team, and see earned, invoiced, received and outstanding amounts."
+    },
+    "assets": {
+      "seoTitle": "Asset Management",
+      "seoDescription": "A register of company assets: assign them to employees, record returns and see each asset's history."
     }
   },
   "NotFound": {
@@ -3741,7 +4192,7 @@
     },
     "reply": {
       "demo": "Happy to set that up. It is a short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes.",
-      "products": "Synax has three products in one workspace. Manufacturing ERP covers customer orders to the GST invoice for precision components and rubber manufacturing, HRMS covers attendance and payroll, and Staffing & Resource Management covers customer requirements to deployment. AI powered by Google Gemini is built into all three. Tell me what you do and I will point you to the right one.",
+      "products": "Synax has five products in one workspace. Manufacturing ERP covers customer orders to the GST invoice for precision components and rubber manufacturing, HRMS covers attendance and payroll, Staffing & Resource Management covers customer requirements to deployment, Project Management covers client projects and their billing, and Asset Management tracks your office and IT equipment. AI powered by Google Gemini is built into ERP, HRMS and Staffing. Tell me what you do and I will point you to the right one.",
       "pricing": "Synax is free for small manufacturers (SMEs under 50 employees). For larger teams the plan depends on the modules and users, so the team will share the details with you.",
       "tally": "No need to move your accounts. Run operations in Synax and keep your books in Tally: the Tally bridge sends the vouchers across.",
       "gst": "GST invoices, the IRN and e-way bills come from the same flow as production and dispatch, using your GST suvidha provider.",

@@ -18,13 +18,13 @@ export const TONE: Record<
     check: "text-emerald-600",
   },
   navy: {
-    tile: "bg-slate-100 text-blue-900 border-slate-300",
-    text: "text-blue-900",
-    hoverText: "group-hover/item:text-blue-900",
+    tile: "bg-slate-100 text-brand border-slate-300",
+    text: "text-brand",
+    hoverText: "group-hover/item:text-brand",
     activeBg: "bg-slate-100/70",
-    chip: "bg-slate-100 text-blue-900 border-slate-300",
+    chip: "bg-slate-100 text-brand border-slate-300",
     bar: "border-t-blue-900",
-    check: "text-blue-900",
+    check: "text-brand",
   },
   orange: {
     tile: "bg-orange-50 text-orange-700 border-orange-200",

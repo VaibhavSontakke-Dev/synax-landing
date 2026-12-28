@@ -69,7 +69,7 @@ interface HeroProduct {
   /** A feature of a product, not a product: drawn a little lighter. */
   feature?: boolean;
   /** The product the headline names while this card is active (none: the feature is in all three). */
-  product?: "precision" | "hrms" | "staffing";
+  product?: "precision" | "hrms" | "staffing" | "projects";
   Icon: typeof Factory;
   /** Same colours the Products menu uses for this product. */
   tile: string;
@@ -146,8 +146,7 @@ const HERO_PRODUCTS: HeroProduct[] = [
   },
   {
     id: "projects",
-    feature: true,
-    product: "staffing",
+    product: "projects",
     Icon: Briefcase,
     tile: "bg-slate-100 text-brand",
     side: "left",

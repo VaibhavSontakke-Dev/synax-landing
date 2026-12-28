@@ -43,7 +43,7 @@ export default function ProductsIndexPage() {
           <div className="absolute bottom-0 left-0 h-1 w-32 bg-orange-300" />
         </div>
         <div className="mx-auto flex w-full max-w-7xl flex-col px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:py-5">
-          <Breadcrumb items={[{ label: tn("products", { count: 3 }) }]} />
+          <Breadcrumb items={[{ label: tn("products", { count: MAIN_PRODUCT_ROUTES.length }) }]} />
           <div className="grid items-center gap-10 lg:my-auto lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-4">
             <div className="max-w-xl">
               <SectionTag lines="start">{t("tag")}</SectionTag>
@@ -75,7 +75,8 @@ export default function ProductsIndexPage() {
       </section>
 
       <section aria-label={t("allAria")} className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
-        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {/* Six columns, two per card, so the last two of the five sit centred under the first three. */}
+        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-6">
           {MAIN_PRODUCT_ROUTES.map((r) => {
             const meta = PRODUCT_DATA[r.key];
             const tone = TONE[r.tone];
@@ -84,7 +85,7 @@ export default function ProductsIndexPage() {
             return (
               <li
                 key={r.key}
-                className={`flex flex-col rounded-2xl border border-t-4 border-slate-200 bg-surface p-6 shadow-sm transition-shadow hover:shadow-md ${tone.bar}`}
+                className={`flex flex-col rounded-2xl lg:col-span-2 lg:[&:nth-child(4)]:col-start-2 border border-t-4 border-slate-200 bg-surface p-6 shadow-sm transition-shadow hover:shadow-md ${tone.bar}`}
               >
                 <div className="flex items-center gap-3">
                   <span className={`flex size-11 shrink-0 items-center justify-center rounded-xl border ${tone.tile}`}>

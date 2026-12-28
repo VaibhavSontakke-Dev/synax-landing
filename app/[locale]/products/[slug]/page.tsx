@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/routing";
 import { AiBiPage } from "../../../erp/_components/product-pages/ai-bi";
 import { HrmsPage } from "../../../erp/_components/product-pages/hrms";
 import { ManufacturingErpPage } from "../../../erp/_components/product-pages/manufacturing-erp";
+import { AssetManagementPage, ProjectManagementPage } from "../../../erp/_components/product-pages/project-asset";
 import { ShopFloorPage } from "../../../erp/_components/product-pages/shop-floor";
 import { StaffingPage } from "../../../erp/_components/product-pages/staffing";
 import { WorkDeliveryPage } from "../../../erp/_components/product-pages/work-delivery";
@@ -14,6 +15,8 @@ import { PRODUCT_ROUTES, routeBySlug, type ProductKey } from "../../../erp/_data
 /** Each product has its own page layout (see erp/_components/product-pages). */
 const PAGES: Partial<Record<ProductKey, () => React.ReactElement>> = {
   precision: ManufacturingErpPage,
+  projects: ProjectManagementPage,
+  assets: AssetManagementPage,
   it: WorkDeliveryPage,
   hrms: HrmsPage,
   staffing: StaffingPage,

@@ -6,6 +6,7 @@ import { CustomerMaterial } from "./customer-material";
 import { ShopFloor } from "./shop-floor";
 import { TallyGst } from "./tally-gst";
 import { ErpModules } from "./modules";
+import { ErpMore } from "./more";
 import { ErpIndustries } from "./industries";
 import { ErpClosing } from "./closing";
 import { ErpDemoCall } from "./demo-call";
@@ -14,7 +15,7 @@ import { ErpDemoCall } from "./demo-call";
  * Manufacturing ERP (/products/manufacturing-erp), one file per section, in page order. To move or drop a section, change it
  * here and in SECTIONS (the links under the hero). The words come from messages/*.json ("ProductPage.precision").
  */
-const SECTIONS = ["problems", "shop-floor", "customer-material", "modules", "accounts", "industries", "faq"] as const;
+const SECTIONS = ["problems", "shop-floor", "customer-material", "modules", "more", "accounts", "industries", "faq"] as const;
 
 export function ManufacturingErpPage() {
   const t = useTranslations("ProductPage.precision");
@@ -26,6 +27,7 @@ export function ManufacturingErpPage() {
       <ShopFloor />
       <CustomerMaterial />
       <ErpModules />
+      <ErpMore />
       <ErpDemoCall />
       <TallyGst />
       <ErpIndustries />

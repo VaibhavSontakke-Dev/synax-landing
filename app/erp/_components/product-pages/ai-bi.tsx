@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { ArrowRight, BarChart3, ClipboardList, FileBarChart, LayoutDashboard, LineChart, Lock, ShieldCheck, Sparkles, Truck, Wallet, Wrench } from "lucide-react";
+import { ArrowRight, BarChart3, ClipboardList, Cog, FileBarChart, LayoutDashboard, LineChart, Lock, ShieldCheck, Sparkles, Truck, Wallet, Wrench } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Block } from "../site-page";
 import { Reveal } from "../reveal";
@@ -14,7 +14,7 @@ import { HeroBand, HeroCopy, ProductTail, faqItems, relatedProduct } from "./sha
 
 const GATE: { accent: "navy" | "orange" }[] = [{ accent: "navy" }, { accent: "navy" }, { accent: "orange" }, { accent: "orange" }];
 
-const AGENTS: { icon: LucideIcon }[] = [{ icon: ClipboardList }, { icon: Sparkles }, { icon: Truck }, { icon: Wallet }, { icon: ShieldCheck }, { icon: Wrench }];
+const AGENTS: { icon: LucideIcon }[] = [{ icon: ClipboardList }, { icon: Sparkles }, { icon: Truck }, { icon: Wallet }, { icon: ShieldCheck }, { icon: Wrench }, { icon: Cog }];
 
 const BI: { icon: LucideIcon }[] = [{ icon: LayoutDashboard }, { icon: LineChart }, { icon: FileBarChart }, { icon: BarChart3 }];
 
@@ -90,7 +90,7 @@ export function AiBiPage() {
 
       {/* Agents */}
       <Block id="agents" tag={t("agents.tag")} title={t("agents.title")} lead={t("agents.lead")} tone="white">
-        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {AGENTS.map((a, i) => {
             const Icon = a.icon;
             return (

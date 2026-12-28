@@ -112,7 +112,7 @@ export const LIVE_FAQ = [
   },
   {
     q: "What does Synax cover?",
-    a: "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver.",
+    a: "Five products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, Staffing & Resource Management, Project Management and Asset Management. AI, powered by Google Gemini, is built into Manufacturing ERP, HRMS and Staffing, and only proposes, so every action waits for an approver.",
   },
   {
     q: "Can we manage candidates, interviews and deployments in one place?",

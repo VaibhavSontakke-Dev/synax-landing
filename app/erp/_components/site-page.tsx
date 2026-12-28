@@ -185,7 +185,8 @@ export function CtaBand({
   title: string;
   text: string;
   product?: string;
-  tourTitle: string;
+  /** Leave out where there is no overview film. */
+  tourTitle?: string;
   /** "light" is the sky-blue band (used on /why-synax); "dark" is the navy band used elsewhere. */
   tone?: "dark" | "light";
 }) {
@@ -211,7 +212,7 @@ export function CtaBand({
         </div>
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
           <DemoButton product={product} onDark={!light} />
-          <TourButton title={tourTitle} onDark={!light} />
+          {tourTitle ? <TourButton title={tourTitle} onDark={!light} /> : null}
         </div>
       </div>
     </section>

@@ -4,14 +4,14 @@ import { useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { LucideIcon } from "lucide-react";
-import { Building2, Check, ChevronLeft, ChevronRight, Factory, Users } from "lucide-react";
+import { Building2, Check, ChevronLeft, ChevronRight, Factory, FolderKanban, Laptop, Users } from "lucide-react";
 import { SectionTag } from "./section-tag";
 import { industryHref } from "../_data/industries";
 import { useDemo } from "./demo-provider";
 import { ERP_SUPPORTS, hrefFor, type ProductKey } from "../_data/products";
 
 /**
- * "Market-Ready Platforms" — the six-product carousel.
+ * "Market-Ready Platforms" — the product cards.
  *
  * Icon colours are the Products menu's (green / navy / orange). Buttons follow the
  * hero's two styles: Demo = solid navy (the primary action), Explore = 2px orange outline. The carousel
@@ -36,11 +36,13 @@ interface Product {
 }
 
 // Listed in carousel order. Names come from "Products.<key>.name"; everything else from "Carousel.items.<key>".
-// The three products (see MAIN_PRODUCTS in _data/products.ts). AI is a feature of all three, shown below the cards.
+// The five products (see MAIN_PRODUCTS in _data/products.ts).
 const PRODUCTS: Product[] = [
   { Icon: Factory, tone: "emerald", key: "precision", demoName: "Manufacturing ERP" },
   { Icon: Building2, tone: "navy", key: "hrms", demoName: "HRMS" },
   { Icon: Users, tone: "orange", key: "staffing", demoName: "Staffing & Resource Management" },
+  { Icon: FolderKanban, tone: "navy", key: "projects", demoName: "Project Management" },
+  { Icon: Laptop, tone: "emerald", key: "assets", demoName: "Asset Management" },
 ];
 
 const BULLETS = ["b1", "b2", "b3", "b4", "b5"] as const;
@@ -49,6 +51,8 @@ const BULLETS = ["b1", "b2", "b3", "b4", "b5"] as const;
 const BUILT_FOR: Record<string, readonly string[]> = {
   hrms: ["plant-workforce-hcm", "it-services-staffing"],
   staffing: ["it-services-staffing"],
+  projects: ["it-services-staffing"],
+  assets: ["plant-workforce-hcm", "it-services-staffing"],
 };
 
 export function Products() {
@@ -61,7 +65,7 @@ export function Products() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
   const [activeIndex, setActiveIndex] = useState(0);
-  /** The card picked with a tab; on wide screens (all three cards visible, nothing to scroll) it is shown with an orange outline. */
+  /** The card picked with a tab; on wide screens (all cards visible, nothing to scroll) it is shown with an orange outline. */
   const [picked, setPicked] = useState<number | null>(null);
   const cardRefs = useRef<(HTMLElement | null)[]>([]);
   const [edges, setEdges] = useState({ canPrev: false, canNext: true });
@@ -87,7 +91,7 @@ export function Products() {
 
   /**
    * A tab click: scrolls the row on phones and tablets (where the cards slide), and on every screen marks the card as picked,
-   * brings it into view if it is off screen, and moves keyboard focus to it. With three products the row does not scroll
+   * brings it into view if it is off screen, and moves keyboard focus to it. Where every card is on screen the row does not scroll
    * on a desktop, so scrolling alone did nothing there.
    */
   const pick = (index: number) => {
@@ -128,7 +132,7 @@ export function Products() {
         </p>
       </div>
 
-      {/* Quick picks: only where the cards slide (from lg all three are on screen). */}
+      {/* Quick picks: only where the cards slide (from lg all are on screen). */}
       <ul data-anim="rise" className="mb-6 flex flex-wrap justify-center gap-2 lg:hidden" aria-label={t("jumpAria")}>
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
@@ -203,7 +207,7 @@ export function Products() {
         onScroll={onScroll}
         onKeyDown={onKeyDown}
         data-anim="rise-lg"
-        className="grid auto-cols-[84%] grid-flow-col snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:auto-cols-[calc((100%-2rem)/3)] lg:snap-none lg:overflow-visible [&::-webkit-scrollbar]:hidden"
+        className="grid auto-cols-[84%] grid-flow-col snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-5 [scrollbar-width:none] sm:auto-cols-[47%] lg:grid-flow-row lg:grid-cols-6 lg:snap-none lg:overflow-visible lg:[&>*]:col-span-2 lg:[&>*:nth-child(4)]:col-start-2 [&::-webkit-scrollbar]:hidden"
       >
         {PRODUCTS.map((p, i) => {
           const tone = TONES[p.tone];
@@ -219,7 +223,7 @@ export function Products() {
               aria-label={t("slide", { current: i + 1, total: PRODUCTS.length, title: tp(`${p.key}.name`) })}
               className={`group flex h-full min-w-0 snap-start flex-col overflow-hidden rounded-3xl border border-slate-200 bg-surface shadow-md transition-[box-shadow,outline-color,transform] duration-300 outline-2 outline-offset-2 hover:-translate-y-1.5 hover:shadow-2xl focus-visible:outline-orange-400 ${picked === i ? "outline-orange-400 shadow-xl" : "outline-transparent"}`}
             >
-              {/* Head: name, the question the product answers, and where its work ends up. One quiet style for all three; only the thin bar differs. */}
+              {/* Head: name, the question the product answers, and where its work ends up. One quiet style for all; only the thin bar differs. */}
               <div className={`border-b border-t-4 border-b-slate-200 bg-slate-50 p-4 ${tone.bar}`}>
                 <div className="flex items-center">
                   <span className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-surface text-brand">

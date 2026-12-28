@@ -5,15 +5,15 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { usePathname } from "@/i18n/navigation";
-import { ArrowRight, ChevronDown, ChevronRight, Menu, Sparkles, X } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-import { ERP_SUPPORTS, MAIN_PRODUCT_ROUTES, PRODUCT_DATA, routeFor, type ProductRoute } from "../_data/products";
+import { ArrowRight, ChevronDown, Menu, Sparkles, X } from "lucide-react";
+import { ERP_SUPPORTS, MAIN_PRODUCT_ROUTES, routeFor, type ProductRoute } from "../_data/products";
 import { MENU_SOLUTIONS as SOLUTIONS, MENU_SOLUTION_GROUPS as SOLUTION_GROUPS } from "../_data/solutions";
-import { SOLUTION_ICON } from "./solution-icons";
 import { useDemo } from "./demo-provider";
 import { TONE } from "./route-tone";
 import { ThemeToggle } from "./theme-toggle";
 import { LanguageSwitcher } from "./language-switcher";
+import { ProductsMenu } from "./products-menu";
+import { SolutionsMenu } from "./solutions-menu";
 
 /**
  * Sticky header, shared by every page (landing, product, industry and content routes).
@@ -41,7 +41,8 @@ const SECTION_LINKS = [
  * Management. AI (powered by Google Gemini) is shown as a feature of all of them, not as a product.
  */
 const ERP_ROUTE = routeFor("precision");
-const PEOPLE_ROUTES = MAIN_PRODUCT_ROUTES.filter((r) => r.key !== "precision");
+const PEOPLE_ROUTES = MAIN_PRODUCT_ROUTES.filter((r) => r.key === "hrms" || r.key === "staffing");
+const WORK_ROUTES = MAIN_PRODUCT_ROUTES.filter((r) => r.key === "projects" || r.key === "assets");
 const MENU_PRODUCT_COUNT = MAIN_PRODUCT_ROUTES.length;
 
 /** The Products and Solutions panels are wide (two columns), so they are centred under their trigger instead of hanging off its left edge. */
@@ -52,51 +53,14 @@ const MENU_PANEL =
 
 const SOLUTIONS_PANEL = MENU_PANEL.replace("-left-12", SOLUTIONS_PANEL_OFFSET);
 
+/** The Products popup is wider than the other menus, so it is centred on the header itself. */
+const PRODUCTS_PANEL = `${SOLUTIONS_PANEL} w-[min(66rem,calc(100vw-2rem))] !p-0 text-left`;
+
+const SERVICES_PANEL = `${SOLUTIONS_PANEL} w-[min(52rem,calc(100vw-2rem))] !p-0 text-left`;
+
 /** Bar link / dropdown trigger: bold navy + a light orange underline that draws in (see globals.css). */
 const ACTIVE_BAR = "synax-nav-active font-bold text-brand";
 const barClass = (active: boolean) => `transition-colors hover:text-brand ${active ? ACTIVE_BAR : ""}`;
-
-function MenuLabel({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return (
-    <div className={`px-3 py-1.5 text-[10px] font-bold tracking-wider text-slate-400 uppercase ${className}`}>
-      {children}
-    </div>
-  );
-}
-
-function MenuItem({
-  href,
-  active,
-  tone,
-  Icon,
-  name,
-  menu,
-}: {
-  href: string;
-  active: boolean;
-  tone: keyof typeof TONE;
-  Icon: LucideIcon;
-  name: string;
-  menu: string;
-}) {
-  const t = TONE[tone];
-  return (
-    <Link
-      href={href}
-      aria-current={active ? "page" : undefined}
-      className={`group/item flex items-center gap-3 rounded-xl p-2.5 transition-colors hover:bg-slate-50 ${active ? `${t.activeBg} ring-1 ring-slate-200` : ""}`}
-    >
-      <span className={`rounded-lg border p-2 ${t.tile}`}>
-        <Icon className="size-4" aria-hidden="true" />
-      </span>
-      <span className="min-w-0 flex-1">
-        <span className={`block text-xs font-bold text-slate-900 ${t.hoverText}`}>{name}</span>
-        <span className="block text-[11px] text-slate-500">{menu}</span>
-      </span>
-      {active ? <span className="synax-nav-here rounded-full border border-orange-200 bg-orange-100 px-1.5 py-0.5 text-[9px] font-bold text-accent-strong uppercase">Here</span> : null}
-    </Link>
-  );
-}
 
 /**
  * Which tint the header takes: the colours of the hero right under it (defined in globals.css, "Header tint").
@@ -193,7 +157,7 @@ export function SiteNav() {
               {t("overview")}
             </Link>
 
-            <div className="group relative py-4">
+            <div className="group flex h-16 items-center">
               <button
                 type="button"
                 aria-haspopup="true"
@@ -203,73 +167,10 @@ export function SiteNav() {
                 {t("products", { count: MENU_PRODUCT_COUNT })}
                 <ChevronDown className="size-3.5 text-slate-400 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
               </button>
-              <div className={`${SOLUTIONS_PANEL} w-[640px]`}>
-                {/* Left: Manufacturing ERP and the manufacturing types it supports. Right: HRMS and Staffing. */}
-                <div className="grid grid-cols-2 gap-x-2">
-                  <div>
-                    <MenuLabel>{t("manufacturingGroup")}</MenuLabel>
-                    <MenuItem
-                      href={productHref(ERP_ROUTE)}
-                      active={isActive(productHref(ERP_ROUTE))}
-                      tone={ERP_ROUTE.tone}
-                      Icon={PRODUCT_DATA[ERP_ROUTE.key].icon}
-                      name={tp(`${ERP_ROUTE.key}.name`)}
-                      menu={tp(`${ERP_ROUTE.key}.menu`)}
-                    />
-                    <div className="mt-1 ml-7 border-l-2 border-emerald-100 pl-3">
-                      <div className="pb-1 text-[10px] font-semibold tracking-wide text-slate-400 uppercase">{t("erpSupports")}</div>
-                      {ERP_SUPPORTS.map((s) => {
-                        const active = isActive(s.href);
-                        return (
-                          <Link
-                            key={s.key}
-                            href={s.href}
-                            aria-current={active ? "page" : undefined}
-                            className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50 hover:text-emerald-700 ${active ? "bg-emerald-50 text-emerald-700" : ""}`}
-                          >
-                            <ChevronRight className="size-3 text-emerald-500" aria-hidden="true" />
-                            {t(s.key)}
-                          </Link>
-                        );
-                      })}
-                    </div>
-                  </div>
-                  <div>
-                    <MenuLabel>{t("peopleGroup")}</MenuLabel>
-                    {PEOPLE_ROUTES.map((r) => (
-                      <MenuItem
-                        key={r.key}
-                        href={productHref(r)}
-                        active={isActive(productHref(r))}
-                        tone={r.tone}
-                        Icon={PRODUCT_DATA[r.key].icon}
-                        name={tp(`${r.key}.name`)}
-                        menu={tp(`${r.key}.menu`)}
-                      />
-                    ))}
-                  </div>
-                </div>
-                {/* AI is a feature of every product, not a product of its own. */}
-                <div className="mt-2 flex items-center gap-3 rounded-xl border border-orange-100 bg-orange-50/60 p-2.5">
-                  <span className="rounded-lg border border-orange-200 bg-white p-2 text-orange-600">
-                    <Sparkles className="size-4" aria-hidden="true" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block text-xs font-bold text-slate-900">{t("aiFeatureTitle")}</span>
-                    <span className="block text-[11px] text-slate-500">{t("aiFeatureText")}</span>
-                  </span>
-                </div>
-                <Link
-                  href="/products"
-                  aria-current={pathname === "/products" ? "page" : undefined}
-                  className={`mt-1 flex items-center justify-between rounded-xl border-t border-slate-100 px-3 pt-3 pb-1.5 text-xs font-bold text-brand hover:underline ${pathname === "/products" ? "underline" : ""}`}
-                >
-                  {t("compareProducts")} <ArrowRight className="size-3.5" aria-hidden="true" />
-                </Link>
-              </div>
+              <ProductsMenu className={PRODUCTS_PANEL} />
             </div>
 
-            <div className="group relative py-4">
+            <div className="group flex h-16 items-center">
               <button
                 type="button"
                 aria-haspopup="true"
@@ -279,38 +180,7 @@ export function SiteNav() {
                 {t("solutions")}
                 <ChevronDown className="size-3.5 text-slate-400 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
               </button>
-              <div className={`${SOLUTIONS_PANEL} w-[640px]`}>
-                <div className="grid grid-cols-2 gap-x-2">
-                  {/* Left: industries. Right: how you manufacture, then business needs. */}
-                  {[SOLUTION_GROUPS.slice(0, 1), SOLUTION_GROUPS.slice(1)].map((col, c) => (
-                    <div key={c}>
-                      {col.map((g, gi) => (
-                        <div key={g.id}>
-                          <MenuLabel className={gi > 0 ? "mt-2" : ""}>{tg(`${g.id}.label`)}</MenuLabel>
-                          {SOLUTIONS.filter((s) => s.group === g.id).map((s) => (
-                            <MenuItem
-                              key={s.key}
-                              href={s.href}
-                              active={solutionActive(s.href)}
-                              tone={s.tone}
-                              Icon={SOLUTION_ICON[s.key]}
-                              name={ts(`${s.key}.title`)}
-                              menu={ts(`${s.key}.short`)}
-                            />
-                          ))}
-                        </div>
-                      ))}
-                    </div>
-                  ))}
-                </div>
-                <Link
-                  href="/solutions"
-                  aria-current={pathname === "/solutions" ? "page" : undefined}
-                  className={`mt-1 flex items-center justify-between rounded-xl border-t border-slate-100 px-3 pt-3 pb-1.5 text-xs font-bold text-brand hover:underline ${pathname === "/solutions" ? "underline" : ""}`}
-                >
-                  {t("seeSolutions")} <ArrowRight className="size-3.5" aria-hidden="true" />
-                </Link>
-              </div>
+              <SolutionsMenu className={SERVICES_PANEL} />
             </div>
 
             {SECTION_LINKS.map((l) => {
@@ -370,6 +240,16 @@ export function SiteNav() {
               {ERP_SUPPORTS.map((s) => (
                 <MobileLink key={s.key} href={s.href} active={isActive(s.href)} onClick={close} className="ml-3 py-1 text-xs font-semibold text-slate-700">
                   {t(s.key)}
+                </MobileLink>
+              ))}
+            </div>
+
+            <div className="space-y-1 border-l-2 border-sky-500 py-1 pl-3">
+              <div className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">{t("projectsGroup")}</div>
+              {WORK_ROUTES.map((r) => (
+                <MobileLink key={r.key} href={productHref(r)} active={isActive(productHref(r))} onClick={close} className="py-1">
+                  <span className={`block text-xs font-semibold ${TONE[r.tone].text}`}>Synax {tp(`${r.key}.name`)}</span>
+                  <span className="block text-[10px] text-slate-500">{tp(`${r.key}.menu`)}</span>
                 </MobileLink>
               ))}
             </div>

@@ -24,8 +24,153 @@
     "erpSupports": "Conçu pour",
     "precisionComponents": "Fabrication de composants de précision",
     "rubberManufacturing": "Fabrication de caoutchouc",
-    "aiFeatureTitle": "IA intégrée à chaque produit",
-    "aiFeatureText": "Propulsée par Google Gemini, dans l’ERP de fabrication, le SIRH et le Staffing"
+    "aiFeatureTitle": "Synax AI",
+    "aiFeatureText": "Propulsée par Google Gemini, dans l’ERP de fabrication, le SIRH et le Staffing",
+    "menu": {
+      "products": "Produits",
+      "features": "Fonctions clés",
+      "ai": "Elle propose seulement. Vous approuvez.",
+      "watch": "Voir la présentation",
+      "contact": "Nous contacter",
+      "precision": {
+        "f1": {
+          "title": "Fiches suiveuses",
+          "text": "Chaque opération confirmée sur sa fiche suiveuse."
+        },
+        "f2": {
+          "title": "Suivi des machines",
+          "text": "En direct des CNC connectées ; les opérateurs confirment le reste."
+        },
+        "f3": {
+          "title": "Matière client",
+          "text": "Stock à façon tracé du bon de livraison au retour."
+        },
+        "f4": {
+          "title": "Qualité et certificats",
+          "text": "Validations d'étape, FAIR et certificat de conformité."
+        },
+        "f5": {
+          "title": "GST et Tally",
+          "text": "Facture électronique via votre prestataire GST, e-way bill et Tally."
+        },
+        "f6": {
+          "title": "Mélanges caoutchouc",
+          "text": "Pesée en direct, recettes de cuisson et traçabilité des lots."
+        },
+        "video": "Voyez une commande aller de la machine à la facture GST."
+      },
+      "hrms": {
+        "f1": {
+          "title": "Dossiers employés",
+          "text": "Un dossier par personne, de l'arrivée au départ."
+        },
+        "f2": {
+          "title": "Présence biométrique",
+          "text": "Relevés de vos appareils ou journal quotidien."
+        },
+        "f3": {
+          "title": "Congés",
+          "text": "Votre politique de congés et votre calendrier."
+        },
+        "f4": {
+          "title": "Heures supplémentaires",
+          "text": "Approuvées dans le système, pas sur papier."
+        },
+        "f5": {
+          "title": "Paie",
+          "text": "Préparée et approuvée là où la présence est saisie."
+        },
+        "f6": {
+          "title": "Performance",
+          "text": "Indicateurs par service et évaluations."
+        },
+        "video": "Voyez présence, congés et paie sur un seul dossier."
+      },
+      "staffing": {
+        "f1": {
+          "title": "Besoins",
+          "text": "Ce que chaque client demande, avec les SOW."
+        },
+        "f2": {
+          "title": "Candidats",
+          "text": "Candidats et entretiens pour chaque besoin."
+        },
+        "f3": {
+          "title": "Offres et intégration",
+          "text": "Approbations et arrivée dans un seul flux."
+        },
+        "f4": {
+          "title": "Missions",
+          "text": "Qui est où, et les remplacements."
+        },
+        "f5": {
+          "title": "Feuilles de temps",
+          "text": "Activité enregistrée sur la mission."
+        },
+        "f6": {
+          "title": "Factures et paiements",
+          "text": "Une facturation qui suit le travail réalisé."
+        },
+        "video": "Voyez un besoin devenir une mission et une facture."
+      },
+      "projects": {
+        "f1": {
+          "title": "Création du projet",
+          "text": "Clients, technologies, lieu et statut."
+        },
+        "f2": {
+          "title": "Contrat et planning",
+          "text": "Dates, horaires, équipe et contrat signé."
+        },
+        "f3": {
+          "title": "Facturation",
+          "text": "Valeur, devise, GST et cycle de facturation."
+        },
+        "f4": {
+          "title": "Suivi de facturation",
+          "text": "Facturé, reçu et dû par année."
+        },
+        "f5": {
+          "title": "Analyses",
+          "text": "Gagné via les feuilles de temps face au contrat."
+        },
+        "f6": {
+          "title": "Alertes",
+          "text": "Feuilles manquantes et contrats bientôt terminés."
+        },
+        "video": "Suivez un projet, du contrat à l'argent reçu."
+      },
+      "assets": {
+        "f1": {
+          "title": "Registre",
+          "text": "Vos types d'actifs, un code par article."
+        },
+        "f2": {
+          "title": "Détails",
+          "text": "Marque, modèle, série, société et site."
+        },
+        "f3": {
+          "title": "Garantie",
+          "text": "Date d'achat et fin de garantie."
+        },
+        "f4": {
+          "title": "Attribution",
+          "text": "Quel employé, depuis quand, retour prévu."
+        },
+        "f5": {
+          "title": "Retours",
+          "text": "Date et état au retour, ou article perdu."
+        },
+        "f6": {
+          "title": "Historique",
+          "text": "Ce qui est arrivé à chaque actif."
+        },
+        "video": "Gardez la trace de chaque ordinateur et téléphone."
+      },
+      "explore": "Voir la page",
+      "sound": "Cliquez pour le son"
+    },
+    "projectsGroup": "Projets et actifs"
   },
   "Buttons": {
     "scheduleDemo": "Planifier une démo",
@@ -153,6 +298,14 @@
     "ai": {
       "name": "IA et Business Intelligence",
       "menu": "Assistance IA, agents, analyses et rapports"
+    },
+    "projects": {
+      "name": "Gestion de projets",
+      "menu": "Contrats, équipe, facturation et analyses"
+    },
+    "assets": {
+      "name": "Gestion des actifs",
+      "menu": "Ordinateurs, téléphones et autres équipements, attribués et suivis"
     }
   },
   "Hero": {
@@ -170,16 +323,12 @@
         "name": "Shop floor & machines",
         "menu": "Part of Manufacturing ERP"
       },
-      "projects": {
-        "name": "Projects & timesheets",
-        "menu": "Part of Staffing"
-      },
       "agents": {
         "name": "AI that proposes",
-        "menu": "In all three products"
+        "menu": "Dans l'ERP, le SIRH et le Recrutement"
       }
     },
-    "lead": "Manufacturing ERP, HRMS and Staffing in one workspace, from the machine to the GST invoice."
+    "lead": "ERP de fabrication, SIRH, Recrutement, Projets et Actifs dans un seul espace, de la machine à la facture GST."
   },
   "Home": {
     "ai": {
@@ -283,7 +432,7 @@
       },
       "m365": {
         "name": "Microsoft 365",
-        "note": "Connect it if your company uses it"
+        "note": "Option : mails Outlook, agenda et liens Teams"
       },
       "whatsapp": {
         "name": "WhatsApp",
@@ -292,13 +441,17 @@
       "ai": {
         "name": "Google Gemini",
         "note": "Powers Synax AI, which only proposes"
+      },
+      "google": {
+        "name": "Google Workspace",
+        "note": "Option : agenda synchronisé et liens Meet"
       }
     }
   },
   "Carousel": {
     "tag": "Our products",
     "title": "Start with the one that hurts most",
-    "lead": "L’ERP de fabrication pour les composants de précision et la fabrication de caoutchouc, ainsi que le SIRH et le Staffing et la gestion des ressources. L’IA, propulsée par Google Gemini, fonctionne dans les trois.",
+    "lead": "ERP de fabrication, SIRH, Recrutement, Gestion de projets et Gestion des actifs. L'IA Google Gemini fonctionne dans l'ERP, le SIRH et le Recrutement.",
     "jumpAria": "Aller à un produit",
     "position": "{current} sur {total}",
     "progressAria": "Position dans le carrousel de produits",
@@ -380,6 +533,32 @@
         "b2": "Analyses opérationnelles et tableaux de bord métier",
         "b3": "Rapports sur l'ensemble des processus métier",
         "b4": "Indicateurs de performance pour des décisions éclairées"
+      },
+      "projects": {
+        "short": "Projets",
+        "tagline": "Contrat, équipe et facturation de chaque projet client.",
+        "statValue": "Du contrat à l'argent reçu",
+        "hook": "Où en est chaque projet ?",
+        "tag": "Projets",
+        "statLabel": "Couvre",
+        "b1": "Création avec client, lieu et technologies",
+        "b2": "Planning, horaires et contrat signé",
+        "b3": "Facturation : valeur, devise, GST et cycle",
+        "b4": "Montants facturés, reçus et dus",
+        "b5": "Alertes : feuilles manquantes et fins de contrat"
+      },
+      "assets": {
+        "short": "Actifs",
+        "tagline": "Un registre pour les actifs de l'entreprise.",
+        "statValue": "De l'enregistrement au retour",
+        "hook": "Qui a cet ordinateur ?",
+        "tag": "Actifs",
+        "statLabel": "Couvre",
+        "b1": "Vos types d'actifs, un code par article",
+        "b2": "Marque, modèle et numéro de série",
+        "b3": "Date d'achat et fin de garantie",
+        "b4": "Attribution aux employés et retours",
+        "b5": "Historique de chaque actif"
       }
     }
   },
@@ -436,7 +615,7 @@
   "Usp": {
     "tag": "Why businesses choose Synax",
     "title": "Your <b>manufacturing</b>, <b>people</b> and <b>staffing</b>, finally in one place",
-    "lead": "Three products that share one record: Manufacturing ERP, HRMS and Staffing & Resource Management, with AI working inside all three.",
+    "lead": "Cinq produits qui partagent un même dossier : ERP de fabrication, SIRH, Recrutement, Gestion de projets et Gestion des actifs.",
     "highlightsAria": "Points forts",
     "highlights": {
       "agents": "Les agents ne font que proposer",
@@ -445,7 +624,7 @@
       "tally": "Compatible avec Tally",
       "india": "Conçu en Inde",
       "audit": "Piste d'audit sur chaque écriture",
-      "products": "Three products, one workspace"
+      "products": "Cinq produits, un espace"
     },
     "guaranteesAria": "Garanties",
     "ai": {
@@ -561,7 +740,7 @@
       "floatNote": "Inutile de recommencer"
     },
     "aiBand": {
-      "tag": "AI inside all three",
+      "tag": "L'IA au cœur de votre travail",
       "title": "AI that proposes. You approve.",
       "body": "Synax AI is powered by Google Gemini and works inside Manufacturing ERP, HRMS and Staffing & Resource Management, on your own records. Agents only propose: nothing changes until an approver says yes.",
       "cta": "See how Synax AI works",
@@ -881,7 +1060,7 @@
   "Meta": {
     "products": {
       "title": "Produits | Synax by Senwell",
-      "description": "Trois produits Synax : ERP de fabrication (composants de précision et fabrication de caoutchouc), HRMS, et recrutement et gestion des ressources, avec une IA propulsée par Google Gemini intégrée à chacun."
+      "description": "Cinq produits Synax : ERP de fabrication, SIRH, Recrutement, Gestion de projets et Gestion des actifs."
     },
     "solutions": {
       "title": "Services par secteur et besoin métier | Synax by Senwell",
@@ -1098,7 +1277,7 @@
     },
     "what-does-synax-cover": {
       "q": "What does Synax cover?",
-      "a": "Three products on one platform: Manufacturing ERP, for precision components and rubber manufacturing, HRMS, and Staffing & Resource Management. AI, powered by Google Gemini, is built into all three and only proposes, so every action waits for an approver."
+      "a": "Cinq produits sur une plateforme : ERP de fabrication, SIRH, Recrutement, Gestion de projets et Gestion des actifs. L'IA Google Gemini est intégrée à l'ERP, au SIRH et au Recrutement et propose seulement : chaque action attend un approbateur."
     },
     "does-synax-make-us-as9100d-certified": {
       "q": "Does Synax make us AS9100D certified?",
@@ -1678,16 +1857,30 @@
       "h2": "Analyses opérationnelles et tableaux de bord métier",
       "h3": "Rapports sur l'ensemble des processus métier",
       "h4": "Indicateurs de performance pour des décisions éclairées"
+    },
+    "projects": {
+      "badge": "Contrats, facturation et analyses",
+      "subtitle": "Contrats, facturation et analyses",
+      "h1": "Contrat, planning, facturation et équipe sur chaque projet",
+      "h2": "Valeur du contrat, facturé, reçu et dû",
+      "h3": "Alertes : feuilles de temps manquantes et fins de contrat"
+    },
+    "assets": {
+      "badge": "Registre des actifs de l'entreprise",
+      "subtitle": "Registre des actifs de l'entreprise",
+      "h1": "Un registre avec code, marque, modèle et numéro de série",
+      "h2": "Attribution aux employés et retours",
+      "h3": "Historique, garantie et statut sur chaque actif"
     }
   },
   "ProductsPage": {
     "tag": "Plateformes prêtes pour le marché",
-    "title": "Trois produits. Une seule plateforme.",
+    "title": "Cinq produits. Une plateforme.",
     "lead": "Commencez par le produit dont votre entreprise a besoin aujourd'hui. Ils sont conçus pour fonctionner ensemble : ajouter le suivant ne signifie pas tout recommencer.",
     "allAria": "Tous les produits",
     "explore": "Découvrir {name}",
     "ai": {
-      "title": "L’IA intégrée à chaque produit",
+      "title": "L’IA au cœur de votre travail",
       "text": "L’IA de Synax est propulsée par Google Gemini. Elle fait partie de l’ERP de fabrication, du HRMS et du Staffing ; ce n’est pas un produit à part.",
       "cta": "Découvrir l'IA de Synax"
     },
@@ -1726,16 +1919,18 @@
       "sample": "Illustration"
     },
     "hero": {
-      "head": "Three products.",
+      "head": "Cinq produits.",
       "tail": "One platform.",
-      "p1": "Manufacturing ERP, HRMS and Staffing & Resource Management",
-      "p2": "One record, shared people and approvals across all three",
-      "p3": "AI built into each, powered by Google Gemini, proposing only"
+      "p1": "ERP de fabrication, SIRH, Recrutement, Projets et Actifs",
+      "p2": "Un seul dossier, personnes et approbations partagées",
+      "p3": "IA Google Gemini, qui propose seulement"
     },
     "shortNames": {
       "precision": "Manufacturing ERP",
       "hrms": "HRMS",
-      "staffing": "Staffing"
+      "staffing": "Staffing",
+      "projects": "Gestion de projets",
+      "assets": "Gestion des actifs"
     },
     "cards": {
       "precision": {
@@ -1749,6 +1944,14 @@
       "staffing": {
         "line": "Recrutez, placez et facturez depuis un seul dossier",
         "extra": "Feuilles de temps et factures suivent la mission"
+      },
+      "projects": {
+        "line": "Du contrat signé à l'argent reçu",
+        "extra": "Analyses des projets dans le même espace"
+      },
+      "assets": {
+        "line": "Qui détient quoi, et jusqu'à quand c'est garanti",
+        "extra": "Attributions, retours et historique"
       }
     }
   },
@@ -1796,7 +1999,7 @@
       "title": "Dites-nous le problème. Nous vous montrerons le service.",
       "text": "Une courte présentation avec un ingénieur systèmes de Senwell Group, centrée sur le service adapté à votre activité."
     },
-    "notListed": "Votre secteur n'est pas listé ? Commencez par le produit qui correspond à votre problème — voir <link>les trois produits</link>."
+    "notListed": "Votre secteur n'est pas listé ? Partez du produit qui répond à votre problème : <link>les cinq produits</link>."
   },
   "Scene": {
     "description": "Aperçu animé : pour chaque service, les modules à activer en premier, ce qu'il faut ajouter ensuite et combien des huit domaines de modules sont essentiels. Les mêmes informations figurent dans les sections ci-dessous.",
@@ -2023,7 +2226,7 @@
     },
     "pricing": {
       "tag": "Tarifs",
-      "cta": "Voir les trois produits"
+      "cta": "Voir les produits"
     },
     "faq": {
       "tag": "FAQ",
@@ -2042,8 +2245,8 @@
       "title": "Six raisons de choisir Synax",
       "lead": "Un seul espace de travail pour l'usine, les équipes et les projets, conçu pour la façon dont travaillent réellement les industriels et sociétés de services indiens.",
       "workspace": {
-        "title": "Un espace de travail, trois produits",
-        "copy": "L'ERP de production, le HRMS et le Staffing partagent les mêmes personnes, données et validations : rien n'est ressaisi d'un système à l'autre."
+        "title": "Un espace, cinq produits",
+        "copy": "L'ERP de fabrication, le SIRH, le Recrutement, la Gestion de projets et la Gestion des actifs partagent un même espace et les mêmes personnes : aucune ressaisie entre systèmes."
       },
       "compliance": {
         "title": "Conformité indienne intégrée",
@@ -2994,7 +3197,8 @@
         "modules": "Modules",
         "industries": "Industries",
         "faq": "FAQ",
-        "problems": "The problem"
+        "problems": "The problem",
+        "more": "Aussi inclus"
       },
       "problems": {
         "tag": "What goes wrong today",
@@ -3004,6 +3208,35 @@
       "demoCall": {
         "title": "Bring us your hardest job. We'll trace it with you.",
         "text": "A short walkthrough with a Senwell Group systems engineer."
+      },
+      "more": {
+        "tag": "Aussi inclus",
+        "title": "Les questions du quotidien, déjà traitées",
+        "lead": "Rapports, maintenance, coût de la qualité et relances utilisent les mêmes dossiers.",
+        "m1": {
+          "title": "Rapports prêts",
+          "copy": "Ventes, achats, stock, production, qualité et expédition, avec registres Excel."
+        },
+        "m2": {
+          "title": "Maintenance machines",
+          "copy": "Ordres de travail, plans préventifs, durée de vie des outils et fiabilité."
+        },
+        "m3": {
+          "title": "Coût de la non-qualité",
+          "copy": "Le coût des rebuts et retouches, par fiche suiveuse, pièce et client."
+        },
+        "m4": {
+          "title": "Réclamations et 8D",
+          "copy": "Enregistrez les réclamations et traitez chaque action en 8D."
+        },
+        "m5": {
+          "title": "Alertes sous-traitance",
+          "copy": "Une alerte quand un fournisseur garde votre matière trop longtemps."
+        },
+        "m6": {
+          "title": "Interrogez vos données",
+          "copy": "Synax AI répond à partir des données réelles et indique leur source."
+        }
       }
     },
     "hrms": {
@@ -3532,7 +3765,7 @@
       },
       "agents": {
         "tag": "Agents Synax",
-        "title": "Six tâches que surveillent les agents",
+        "title": "Sept tâches surveillées par les agents",
         "lead": "Chaque agent cherche un problème précis et vous apporte une correction proposée.",
         "a1": {
           "title": "Rapprochement des challans",
@@ -3557,6 +3790,10 @@
         "a6": {
           "title": "Veille de l'atelier",
           "copy": "Attire votre attention sur les alarmes et les arrêts qui demandent une intervention humaine."
+        },
+        "a7": {
+          "title": "Veille maintenance",
+          "copy": "Surveille la maintenance des machines et signale ce qui demande attention."
         }
       },
       "ask": {
@@ -3597,6 +3834,212 @@
         "shopfloor": "Alarmes, arrêts et comptages des machines.",
         "hrms": "Présence, paie et indicateurs par service.",
         "security": "Rôles, historique d'audit et validations."
+      }
+    },
+    "projects": {
+      "hero": {
+        "eyebrow": "Pour les équipes qui livrent des projets clients",
+        "titleHead": "Gestion de projets",
+        "titleTail": "Chaque projet sous contrôle",
+        "subtitle": "Contrat, personnes et argent sur un seul dossier",
+        "lead": "Créez chaque projet client avec son contrat, son planning, sa facturation et son équipe, puis suivez ce qui est gagné, facturé et reçu.",
+        "p1": "Dates, horaires, valeur et cycle de facturation au même endroit",
+        "p2": "Facturé, reçu et dû pour chaque exercice",
+        "p3": "Alertes précoces : feuilles manquantes et contrats bientôt terminés",
+        "alt": "Illustration : un ordinateur montrant le calendrier d'un projet, entouré de cartes (données d'exemple)",
+        "sample": "Illustration",
+        "screen": "CALENDRIER",
+        "contract": {
+          "tag": "CONTRAT",
+          "title": "Signé et joint",
+          "sub": "Dates, valeur, devise"
+        },
+        "billing": {
+          "tag": "FACTURE",
+          "title": "Facture {n} sur 4"
+        },
+        "team": {
+          "tag": "ÉQUIPE",
+          "title": "Équipe nommée",
+          "sub": "Chef et coordinateur"
+        },
+        "signal": {
+          "tag": "ALERTE",
+          "title": "Fin dans 30 j.",
+          "sub": "Renouvelez à temps"
+        },
+        "hours": {
+          "tag": "HEURES",
+          "title": "Heures saisies",
+          "sub": "Gagné sur contrat"
+        },
+        "received": {
+          "tag": "REÇU",
+          "title": "Paiement reçu",
+          "sub": "Sur la facture"
+        }
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "title": "D'un nouveau projet à l'argent reçu",
+        "lead": "Quatre étapes sur un seul dossier.",
+        "s1": {
+          "title": "Créez le projet",
+          "copy": "Identifiant, client facturé, client final, lieu, technologies et statut."
+        },
+        "s2": {
+          "title": "Fixez les conditions",
+          "copy": "Dates, horaires, valeur, devise, GST, cycle et contrat signé."
+        },
+        "s3": {
+          "title": "Nommez l'équipe",
+          "copy": "Les responsables côté client, et vos chef de projet et coordinateur."
+        },
+        "s4": {
+          "title": "Facturez et suivez",
+          "copy": "Facturé, reçu et dû, avec export Excel."
+        }
+      },
+      "see": {
+        "tag": "Ce que vous voyez",
+        "title": "Les problèmes apparaissent avant la fin du mois",
+        "lead": "Les chiffres et les alertes sur un seul écran.",
+        "a1": {
+          "title": "Contrat et gagné",
+          "copy": "Valeur du contrat, gagné via les feuilles de temps, facturé et reçu."
+        },
+        "a2": {
+          "title": "Argent à venir",
+          "copy": "Montants dus et tendance mensuelle par projet."
+        },
+        "a3": {
+          "title": "Alertes",
+          "copy": "Retard, feuilles manquantes et contrats finissant sous 30 jours."
+        },
+        "a4": {
+          "title": "Comparaison annuelle",
+          "copy": "Cette année face à la précédente, et la trajectoire."
+        }
+      },
+      "related": {
+        "hrms": "Présence, congés et les personnes sur vos projets.",
+        "staffing": "Candidats et missions pour le travail client.",
+        "assets": "Le matériel attribué pour chaque projet."
+      },
+      "faq": {
+        "q1": "Peut-on enregistrer la valeur et la facturation ?",
+        "a1": "Oui. Chaque projet contient son coût, ses déductions, la devise, la GST, la date et le cycle de facturation, avec le contrat signé.",
+        "q2": "Voit-on le facturé, le reçu et le dû ?",
+        "a2": "Oui, par exercice, avec export Excel.",
+        "q3": "Sommes-nous prévenus des retards ?",
+        "a3": "Oui : feuilles manquantes, retard sur les gains et contrats finissant sous 30 jours.",
+        "q4": "Quand pouvons-nous commencer avec nos projets ?",
+        "a4": "Cela dépend du nombre de projets et de clients et de la disponibilité des contrats et conditions de facturation. Un plan de déploiement est convenu avec vous, et vous pouvez commencer par les projets en cours."
+      }
+    },
+    "assets": {
+      "hero": {
+        "eyebrow": "Pour le matériel de vos équipes",
+        "titleHead": "Gestion des actifs",
+        "titleTail": "Sachez qui a quoi",
+        "subtitle": "Chaque actif, et qui le détient",
+        "lead": "Tenez un seul registre des actifs, attribuez-les aux employés et enregistrez chaque retour avec son état.",
+        "p1": "Code, marque, modèle et numéro de série sur chaque fiche",
+        "p2": "Date d'achat et fin de garantie avec l'actif",
+        "p3": "Attribution, retour et historique pour chaque actif",
+        "alt": "Illustration : un registre d'actifs sur un ordinateur, entouré de cartes (données d'exemple)",
+        "sample": "Illustration",
+        "screen": "REGISTRE",
+        "register": {
+          "tag": "REGISTRE",
+          "title": "Vos types",
+          "sub": "PC, mobiles, etc."
+        },
+        "assigned": {
+          "tag": "ATTRIBUÉS",
+          "title": "{n} sur 12"
+        },
+        "person": {
+          "tag": "EMPLOYÉ",
+          "title": "Attribué",
+          "sub": "Avec la date"
+        },
+        "warranty": {
+          "tag": "GARANTIE",
+          "title": "Date de fin",
+          "sub": "Sur l'actif"
+        },
+        "extras": {
+          "tag": "RETOUR",
+          "title": "État noté",
+          "sub": "Avec la date"
+        },
+        "purchase": {
+          "tag": "ACHAT",
+          "title": "Date saisie",
+          "sub": "Même fiche"
+        }
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "title": "De l'enregistrement au retour",
+        "lead": "Quatre étapes sur un seul dossier.",
+        "s1": {
+          "title": "Enregistrez l'actif",
+          "copy": "Nom, type, société, site, marque, modèle et série. Le code est généré."
+        },
+        "s2": {
+          "title": "Notez son état",
+          "copy": "Date d'achat, fin de garantie, état initial et statut."
+        },
+        "s3": {
+          "title": "Attribuez-le",
+          "copy": "Employé, date de remise, retour prévu et état."
+        },
+        "s4": {
+          "title": "Récupérez-le",
+          "copy": "Date et état au retour, ou clôture pour un article perdu."
+        }
+      },
+      "see": {
+        "tag": "Ce que vous voyez",
+        "title": "Plus besoin de chercher un ordinateur",
+        "lead": "Le registre répond aux questions du quotidien.",
+        "a1": {
+          "title": "Totaux en un coup d'œil",
+          "copy": "Combien d'actifs, disponibles ou attribués."
+        },
+        "a2": {
+          "title": "Statut de chaque article",
+          "copy": "Disponible, attribué, perdu ou retiré."
+        },
+        "a3": {
+          "title": "Qui l'avait avant",
+          "copy": "Chaque actif garde l'historique des actions et de leurs auteurs."
+        },
+        "a4": {
+          "title": "Recherche rapide",
+          "copy": "Par code, nom ou numéro de série."
+        }
+      },
+      "related": {
+        "projects": "Les projets clients et leurs équipes.",
+        "hrms": "Les employés qui détiennent le matériel.",
+        "precision": "Les machines de l'atelier."
+      },
+      "faq": {
+        "q1": "Quels actifs peut-on suivre ?",
+        "a1": "Vous créez vos propres types, comme ordinateurs, téléphones ou casques. Chaque article reçoit son code.",
+        "q2": "Voit-on qui a quel appareil ?",
+        "a2": "Oui. L'actif attribué est lié à l'employé, avec son service et sa fonction.",
+        "q3": "Peut-on saisir la garantie ?",
+        "a3": "Oui : date d'achat et fin de garantie.",
+        "q4": "Est-ce aussi pour les machines d'usine ?",
+        "a4": "La gestion des actifs concerne le matériel détenu par les employés. Les machines sont gérées dans l'ERP de fabrication.",
+        "q5": "Voit-on qui avait un actif auparavant ?",
+        "a5": "Oui. Chaque actif a son historique, vous enregistrez les retours et pouvez clôturer un article perdu.",
+        "q6": "Quand pouvons-nous démarrer notre registre ?",
+        "a6": "Cela dépend du nombre d'actifs et de l'état de votre liste. Créez vos types puis enregistrez chaque article."
       }
     }
   },
@@ -3704,6 +4147,14 @@
     "ai": {
       "seoTitle": "IA et Business Intelligence",
       "seoDescription": "Assistance et agents Synax AI, avec analyses opérationnelles, tableaux de bord et rapports sur l'ensemble des flux métier."
+    },
+    "projects": {
+      "seoTitle": "Gestion de projets",
+      "seoDescription": "Créez des projets clients avec contrat, planning, conditions de facturation et équipe, et suivez les montants gagnés, facturés, reçus et dus."
+    },
+    "assets": {
+      "seoTitle": "Gestion des actifs",
+      "seoDescription": "Un registre des actifs de l'entreprise : attribution aux employés, retours et historique de chaque actif."
     }
   },
   "NotFound": {
@@ -3741,7 +4192,7 @@
     },
     "reply": {
       "demo": "Avec plaisir. C'est une courte présentation avec un ingénieur systèmes du groupe Senwell, sur vos propres pièces, personnes et process.",
-      "products": "Synax réunit trois produits dans un seul espace de travail. L'ERP de production couvre des commandes clients à la facture GST pour les composants de précision et la fabrication de caoutchouc, le HRMS couvre la présence et la paie, et le recrutement et la gestion des ressources couvre les besoins clients jusqu'au déploiement. L'IA propulsée par Google Gemini est intégrée aux trois. Dites-moi ce que vous faites et je vous orienterai vers le bon.",
+      "products": "Synax propose cinq produits dans un seul espace : ERP de fabrication, SIRH, Recrutement, Gestion de projets et Gestion des actifs. L'IA Google Gemini est intégrée à l'ERP, au SIRH et au Recrutement. Dites-moi votre activité et je vous orienterai.",
       "pricing": "Synax est gratuit pour les petits industriels (PME de moins de 50 salariés). Pour les équipes plus grandes, l'offre dépend des modules et des utilisateurs : l'équipe vous communiquera les détails.",
       "tally": "Inutile de déplacer votre comptabilité. Pilotez les opérations dans Synax et gardez vos livres dans Tally : la passerelle Tally transmet les écritures.",
       "gst": "Les factures GST, l'IRN et les e-way bills viennent du même flux que la production et l'expédition, via votre fournisseur GST suvidha.",

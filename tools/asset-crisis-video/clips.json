@@ -1,0 +1,29 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.98 },
+    "sal": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.1, "pitch": 1.04 },
+    "adm": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.1 },
+    "hd": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "it": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.08, "pitch": 0.98 },
+    "hr": { "recipe": "hf_beta:0.7+bf_emma:0.3", "accent": "standard", "speed": 1.07 },
+    "acc": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.07 }
+  },
+  "clips": [
+    { "who": "sal", "lines": [{ "text": "My laptop is dead! And I fly to the client at noon.", "pause": 0 }], "speed": 1.14 },
+    { "who": "adm", "lines": [{ "text": "We bought sixty laptops. There must be a spare one somewhere!", "pause": 0 }] },
+    { "who": "hd", "lines": [{ "text": "No laptop, no presentation. No presentation, no order.", "pause": 0.25 }, { "text": "Open the storeroom, and find one. You have one hour!", "pause": 0 }] },
+    { "who": "it", "lines": [{ "text": "Four laptop boxes, sir. And all of them are empty!", "pause": 0 }] },
+    { "who": "adm", "lines": [{ "text": "The sheet says team two has six spares. Team two says they gave them back.", "pause": 0 }] },
+    { "who": "hr", "lines": [{ "text": "One left with an employee in March. Nobody asked for it.", "pause": 0 }] },
+    { "who": "acc", "lines": [{ "text": "And the dead one had a warranty, sir. It ended last week.", "pause": 0 }] },
+    { "who": "hd", "lines": [{ "text": "Empty boxes, an old sheet, and a warranty we missed.", "pause": 0.35 }, { "text": "Sixty laptops. And we cannot find one!", "pause": 0 }] },
+    { "who": "sal", "lines": [{ "text": "Sir, my taxi is here!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "A laptop changes hands more often than you think.", "pause": 0.35 }, { "text": "From the store to a desk. From one team to another.", "pause": 0.35 }, { "text": "Every time, somebody said, I will write it down later.", "pause": 0.35 }, { "text": "And later never came.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The laptops were never lost. Only the record was.", "pause": 0.6 }, { "text": "Synax Asset Management keeps every item, and who holds it, on one register.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Register an asset once, with its make, model and serial number, and it gets its own code.", "pause": 0.45 }, { "text": "The purchase date and the warranty expiry stay with it.", "pause": 0.45 }, { "text": "Assign it to an employee, with the issue date, and the date it should come back.", "pause": 0.45 }, { "text": "When it returns, its condition is noted.", "pause": 0.45 }, { "text": "Every handover stays in its history, with who did it.", "pause": 0.45 }, { "text": "And one search shows what is available, assigned, lost or retired.", "pause": 0 }] },
+    { "who": "adm", "lines": [{ "text": "Three laptops are available. This one is assigned to you, and ready to go!", "pause": 0 }] },
+    { "who": "sal", "lines": [{ "text": "Then I will make my flight!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same morning, with Synax.", "pause": 0.3 }, { "text": "One search, one laptop, and a taxi that did not have to wait.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop asking who has it. Start knowing.", "pause": 0.5 }, { "text": "Synax Asset Management. From the day you buy it, to the day it comes back.", "pause": 0 }] }
+  ]
+}

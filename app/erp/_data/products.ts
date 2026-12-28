@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Activity, Bot, Briefcase, Building2, Factory, ShieldCheck, Users } from "lucide-react";
+import { Activity, Bot, Briefcase, Building2, Factory, FolderKanban, Laptop, ShieldCheck, Users } from "lucide-react";
 
 /**
  * Product + solution content and the route registry.
@@ -10,7 +10,7 @@ import { Activity, Bot, Briefcase, Building2, Factory, ShieldCheck, Users } from
  * there and every link follows. This file has no React state, so server pages can import it.
  */
 
-export type ProductKey = "precision" | "it" | "hrms" | "staffing" | "shopfloor" | "ai" | "aerospace";
+export type ProductKey = "precision" | "it" | "hrms" | "staffing" | "shopfloor" | "ai" | "aerospace" | "projects" | "assets";
 
 export interface ModuleGroup {
   id: string;
@@ -318,6 +318,36 @@ export const PRODUCT_DATA: Record<ProductKey, ProductMeta> = {
     },
     capabilities: [],
   },
+  projects: {
+    id: "projects",
+    title: "Project Management",
+    badge: "Contracts, billing & project analytics",
+    subtitle: "Contracts, billing & project analytics",
+    accentColor: "navy",
+    accentBg: "bg-slate-100",
+    accentText: "text-blue-900",
+    accentBorder: "border-slate-300",
+    icon: FolderKanban,
+    description: "Contracts, billing & project analytics",
+    heroStat: { label: "Product Focus", value: "Project Management" },
+    highlights: ["Contract, schedule, billing terms and team on each project","Contract value, billed, received and outstanding","Signals for missing timesheets and contracts ending soon"],
+    capabilities: [],
+  },
+  assets: {
+    id: "assets",
+    title: "Asset Management",
+    badge: "Company asset register",
+    subtitle: "Company asset register",
+    accentColor: "emerald",
+    accentBg: "bg-slate-100",
+    accentText: "text-blue-900",
+    accentBorder: "border-slate-300",
+    icon: Laptop,
+    description: "Company asset register",
+    heroStat: { label: "Product Focus", value: "Asset Management" },
+    highlights: ["One register with asset code, make, model and serial","Assign to employees and record returns","History, warranty expiry and status on each asset"],
+    capabilities: [],
+  },
   it: {
     id: "it",
     title: "Work & Delivery Management",
@@ -570,6 +600,28 @@ export const PRODUCT_ROUTES: ProductRoute[] = [
       "Source, deploy and manage customer staffing requirements: candidates, interviews, offers, onboarding and deployments.",
   },
   {
+    key: "projects",
+    slug: "project-management",
+    base: "/products",
+    name: "Project Management",
+    menu: "Contracts, team, billing & project analytics",
+    tone: "navy",
+    seoTitle: "Project Management",
+    seoDescription:
+      "Client projects with contract, schedule, billing terms, team and project analytics.",
+  },
+  {
+    key: "assets",
+    slug: "asset-management",
+    base: "/products",
+    name: "Asset Management",
+    menu: "Laptops, phones & other equipment, assigned and tracked",
+    tone: "emerald",
+    seoTitle: "Asset Management",
+    seoDescription:
+      "A register of company assets: assign them to employees, record returns and see each asset's history.",
+  },
+  {
     key: "shopfloor",
     slug: "shop-floor-machine-monitoring",
     base: "/products",
@@ -595,11 +647,11 @@ export const PRODUCT_ROUTES: ProductRoute[] = [
 
 /**
  * The products Synax sells, as listed in the header, footer, home carousel and /products: Manufacturing ERP
- * (for precision components and rubber manufacturing), HRMS, and Staffing & Resource Management. AI (powered by Google
+ * (for precision components and rubber manufacturing), HRMS, Staffing & Resource Management, Project Management and Asset Management. AI (powered by Google
  * Gemini) is a feature of all three, not a product. The other entries of PRODUCT_ROUTES keep their pages so
  * existing links still work, but are not listed as products.
  */
-export const MAIN_PRODUCTS: ProductKey[] = ["precision", "hrms", "staffing"];
+export const MAIN_PRODUCTS: ProductKey[] = ["precision", "hrms", "staffing", "projects", "assets"];
 export const MAIN_PRODUCT_ROUTES: ProductRoute[] = MAIN_PRODUCTS.map((k) => PRODUCT_ROUTES.find((r) => r.key === k)!);
 
 /** The kinds of manufacturing Manufacturing ERP is built for: message key under "Nav" and the solution page it links to. */

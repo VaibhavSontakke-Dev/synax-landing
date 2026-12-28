@@ -50,11 +50,11 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     title: "Synax by Senwell | Manufacturing ERP, HRMS and Staffing Software",
     description:
-      "Manufacturing ERP, HRMS and Staffing & Resource Management in one workspace, from the machine to the GST invoice, with AI that proposes and you approve. Free for SMEs under 50 employees.",
+      "Manufacturing ERP, HRMS, Staffing, Project and Asset Management in one workspace, from the machine to the GST invoice, with AI that proposes and you approve.",
     openGraph: {
       title: "Synax by Senwell | Manufacturing ERP, HRMS and Staffing Software",
       description:
-        "From the machine to the GST invoice in one workspace, with AI that chases your exceptions. Free for SMEs under 50 employees.",
+        "From the machine to the GST invoice in one workspace, with AI that chases your exceptions.",
       type: "website",
       siteName: "Synax by Senwell",
       locale: OG_LOCALE[locale],

@@ -1,0 +1,30 @@
+{
+  "voices": {
+    "nar": { "recipe": "bm_lewis:0.7+hm_omega:0.3", "accent": "standard", "speed": 0.98 },
+    "eng": { "recipe": "hm_psi:0.6+bm_george:0.4", "accent": "soft", "speed": 1.1, "pitch": 1.03 },
+    "grd": { "recipe": "bm_daniel:0.6+hm_psi:0.4", "accent": "standard", "speed": 1.04, "pitch": 0.95 },
+    "cl": { "recipe": "hf_beta:0.7+bf_emma:0.3", "accent": "standard", "speed": 1.06 },
+    "dir": { "recipe": "bm_george:0.65+hm_omega:0.35", "accent": "standard", "speed": 1.06 },
+    "pc": { "recipe": "hf_alpha:0.75+bf_emma:0.25", "accent": "standard", "speed": 1.09 },
+    "pm": { "recipe": "am_michael:0.6+hm_omega:0.4", "accent": "soft", "speed": 1.07 },
+    "fin": { "recipe": "hf_beta:0.5+hf_alpha:0.5", "accent": "standard", "speed": 1.09, "pitch": 1.04 }
+  },
+  "clips": [
+    { "who": "eng", "lines": [{ "text": "Our badges do not work! All twelve of us are standing outside!", "pause": 0 }], "speed": 1.14 },
+    { "who": "grd", "lines": [{ "text": "Your contract ended on Friday. No contract, no entry.", "pause": 0 }] },
+    { "who": "cl", "lines": [{ "text": "The first test train runs tonight. If your team is not inside by noon, I will call another company!", "pause": 0 }] },
+    { "who": "dir", "lines": [{ "text": "It ended? Who was watching that contract? Find it. Now!", "pause": 0 }] },
+    { "who": "pc", "lines": [{ "text": "The contract is in an email, sir. The person who got it left us in May.", "pause": 0 }] },
+    { "who": "pm", "lines": [{ "text": "I knew the date. I thought the sales team was renewing it.", "pause": 0 }] },
+    { "who": "fin", "lines": [{ "text": "And four people gave no timesheets. So two invoices never went out.", "pause": 0 }] },
+    { "who": "dir", "lines": [{ "text": "An end date, four timesheets, two invoices. It was all written somewhere.", "pause": 0.35 }, { "text": "And nobody was warned!", "pause": 0 }] },
+    { "who": "eng", "lines": [{ "text": "Sir, one hour left. And it is pouring!", "pause": 0 }], "speed": 1.16 },
+    { "who": "nar", "lines": [{ "text": "The date was never a secret.", "pause": 0.35 }, { "text": "It was in a contract. In an email. In a folder.", "pause": 0.35 }, { "text": "The days went by, one by one.", "pause": 0.35 }, { "text": "And the calendar did not say a word.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Contracts do not end suddenly. They run out quietly.", "pause": 0.6 }, { "text": "Synax Project Management puts the contract, the people and the money on one record.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Set up each project with its client, its location and its status.", "pause": 0.45 }, { "text": "The dates, the working hours, the value and the invoice cycle stay with the signed contract.", "pause": 0.45 }, { "text": "Your project manager and coordinator are named on it.", "pause": 0.45 }, { "text": "Timesheets show what is earned against the contract.", "pause": 0.45 }, { "text": "You see what is billed, received and outstanding.", "pause": 0.45 }, { "text": "And signals show up early. Missing timesheets, earnings behind pace, or a contract that ends within thirty days.", "pause": 0 }] },
+    { "who": "pc", "lines": [{ "text": "Sir, this contract ends in thirty days. The renewal is ready for you.", "pause": 0 }] },
+    { "who": "dir", "lines": [{ "text": "Signed. Send it to the client today!", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "The same Monday, with Synax.", "pause": 0.3 }, { "text": "Twelve badges, twelve green lights. And that night, the train ran.", "pause": 0 }] },
+    { "who": "nar", "lines": [{ "text": "Stop finding out on the last day. Start knowing in time.", "pause": 0.5 }, { "text": "Synax Project Management. From the contract, to the money received.", "pause": 0 }] }
+  ]
+}

@@ -707,6 +707,35 @@ const workVideoTour: Tour = {
   video: { src: "/videos/work-ninety-percent.mp4", poster: "/videos/work-ninety-percent-poster.webp" },
 };
 
+/**
+ * The Asset Management page's Watch overview (/products/asset-management): "Who Has the Laptop?", a 2.5D dialogue film with sets
+ * of its own (a sales office, the storeroom, a long hall). A laptop dies an hour before a flight, the company owns sixty and
+ * nobody can find one. The storeroom puts itself right with an asset code on each item, and one laptop passes from desk to
+ * desk with its record growing. Kokoro voices (tools/voice-kit), narrator lewis-indian, no subtitles. Source:
+ * tools/asset-crisis-video/. The older cartoon (assetsTour) stays on the Work & Delivery page.
+ */
+const assetFilmTour: Tour = {
+  ...assetsTour,
+  slug: "asset-management",
+  video: { src: "/videos/asset-who-has-it.mp4", poster: "/videos/asset-who-has-it-poster.webp" },
+};
+
+/**
+ * The Project Management page's Watch overview (/products/project-management): "The Contract That Ended on Friday", a 2.5D
+ * dialogue film with sets of its own (a metro depot gate in the rain, a project office, a calendar, a line of six stations).
+ * A team is locked out because its contract ended and nobody was warned. With Synax the project is a train that stops at
+ * each part of its record, and the signal comes thirty days early. Kokoro voices (tools/voice-kit), narrator lewis-indian,
+ * no subtitles. Source: tools/project-crisis-video/.
+ */
+const projectFilmTour: Tour = {
+  slug: "project-management",
+  audioDir: "",
+  scenes: [],
+  captions: [],
+  durations: [],
+  video: { src: "/videos/project-ended-friday.mp4", poster: "/videos/project-ended-friday-poster.webp" },
+};
+
 const manufacturingVideoTour4: Tour = {
   ...manufacturing,
   video: { src: "/videos/manufacturing-crisis-4.mp4", poster: "/videos/manufacturing-crisis-4-poster.webp" },
@@ -726,6 +755,8 @@ export const TOURS: Record<string, Tour> = {
   [`${routeFor("staffing").name} Tour`]: staffingVideoTour,
   [`${routeFor("shopfloor").name} Tour`]: shopFloorVideoTour,
   [`${routeFor("ai").name} Tour`]: aiVideoTour,
+  [`${routeFor("projects").name} Tour`]: projectFilmTour,
+  [`${routeFor("assets").name} Tour`]: assetFilmTour,
   ...Object.fromEntries(INDUSTRY_PAGES.map((p) => [`${p.name} Tour`, industryTour(p)])),
   // after the industry tours, so the film replaces the Aerospace & Defence page's animated tour
   ...Object.fromEntries(INDUSTRY_PAGES.filter((p) => p.slug === "aerospace-defence").map((p) => [`${p.name} Tour`, aerospaceVideoTour(p)])),

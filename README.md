@@ -23,6 +23,90 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Project Management: Watch overview film, "The Contract That Ended on Friday"
+
+The Project Management page (`/products/project-management`) gets a Watch overview button and a 2 min 10 s 2.5D dialogue film, which also plays in its Products popup card: a team is locked out of a metro depot because its contract ended and nobody was warned; with Synax the signal comes thirty days early. Claims from the page only; demo data, no names. `project-asset.tsx` (both products now show the button), `tours.ts` (`projectFilmTour`), `products-menu.tsx` (`FILM`, `THUMB`), `tools/project-crisis-video/` (new source), `public/videos/project-ended-friday.mp4` with its poster and thumbnail, `tools/voice-kit/LICENSES.md`; `project-management-thumb.webp` is no longer used. Rollback: revert the commit.
+
+### Pending (next commit) — Asset Management film in the Products popup
+
+The Asset Management card plays its film muted like the other products, and a click opens the full player. `products-menu.tsx` (`FILM`, `THUMB`), new `public/videos/asset-who-has-it-thumb.webp`; `asset-management-thumb.webp` is no longer used. Rollback: revert the commit.
+
+### Pending (next commit) — Asset Management: Watch overview film, "Who Has the Laptop?"
+
+The Asset Management page (`/products/asset-management`) gets a Watch overview button and a 2 min 8 s 2.5D dialogue film: a laptop dies an hour before a flight, the company owns sixty and nobody can find one; the storeroom puts itself right, and one laptop passes from desk to desk with its record growing. Claims from the page only; demo data, no names. `project-asset.tsx` (button for products with `film`), `tours.ts` (`assetFilmTour`), `tools/asset-crisis-video/` (new source), `public/videos/asset-who-has-it.mp4` and its poster, `tools/voice-kit/LICENSES.md`. Rollback: revert the commit.
+
+### Pending (next commit) — Films play inside the Products popup
+
+Pointing at Manufacturing ERP, HRMS or Staffing plays its film muted in the card; a click on the card opens the full player. `products-menu.tsx`, `messages/*.json` (Nav.menu.sound). Rollback: revert the commit.
+
+### Pending (next commit) — Products popup icons in dark mode
+
+Manufacturing ERP and Project Management icon tiles keep their deeper colour in dark mode (the theme lightens emerald-600 and violet-600, hiding the white icon). `products-menu.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Project and Asset pictures in the Products popup
+
+Drawn thumbnails (sample data, no play button as there is no film). New `public/videos/project-management-thumb.webp`, `asset-management-thumb.webp`; `products-menu.tsx`. Rollback: revert the commit and delete the images.
+
+### Pending (next commit) — HRMS and Staffing film thumbnails
+
+Frames of their own films on the Products popup video cards. New `public/videos/hrms-payday-shift-thumb.webp`, `staffing-monday-golive-thumb.webp`; `products-menu.tsx`. Rollback: revert the commit and delete the images.
+
+### Pending (next commit) — Film thumbnail in the Products popup
+
+The Manufacturing ERP video card now shows a frame of the film itself. New `public/videos/manufacturing-crisis-4-thumb.webp`; `products-menu.tsx`. Rollback: revert the commit and delete the image.
+
+### Pending (next commit) — No free offer in the search description
+
+Removed "Free for SMEs under 50 employees" from the default page description. `app/[locale]/layout.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Home page check
+
+Search description lists five products; the Asset Management card is built for Plant Workforce as well as IT Services. `app/[locale]/layout.tsx`, `home-products.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — New portal features on the site
+
+From the portal as deployed on 25 December 2026: a "More built in" section on Manufacturing ERP (reports, maintenance, cost of poor quality, complaints and 8D, job-work ageing alerts, AI answers from live data), Google Workspace and Microsoft 365 add-ons on the home page, and the seventh Synax agent (maintenance watch) on the AI page. New `manufacturing-erp/more.tsx`; `index.tsx`, `home-integrations.tsx`, `ai-bi.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit and delete `more.tsx`.
+
+### Pending (next commit) — Asset Management follows the HRMS screens
+
+Page, hero drawing, Products popup, home card and product texts now describe the portal's HRMS → Asset Management: own asset types with codes, assign and return with condition, lost assignments, status, history. Project link, accessories and fixed five types removed. `project-asset.tsx`, `products-menu.tsx`, `_data/products.ts`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Asset history and return
+
+The portal's HRMS Asset Management has asset history, return and closing a lost assignment: the Asset page's fourth card, a new FAQ and the sixth Products-popup feature now say so. `project-asset.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Project and Asset page fixes
+
+Own onboarding answer on each page (the shared one is about plants), shorter Project heading, plain team card in the drawing, and the two products listed after Staffing in the demo form. `project-asset.tsx`, `_data/products.ts`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Dark-mode navy names and AI heading
+
+Navy product names (HRMS, Project Management) were faint on dark backgrounds: `route-tone.ts` now uses the theme-aware `text-brand`. The /products AI band no longer says "every product". `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Why Synax and Services say five products
+
+Workspace card and pricing button on Why Synax, the link under the Services coverage table and the /products meta description. `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Home page shows five products
+
+Product cards now include Project Management and Asset Management (3 + 2 centred on wide screens); the hero's Projects card is now the Project Management product; hero, cards, USP, home FAQ and chat answer text say five, with AI claimed only for ERP, HRMS and Staffing. `home-products.tsx`, `home-hero.tsx`, `_data/live.ts`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — New products: Project Management and Asset Management
+
+Pages /products/project-management and /products/asset-management (own hero drawing, four-step flow, what you see, works with, FAQ, demo band), added to the Products popup, phone menu, footer, /products and the sitemap. No overview films and no AI block on them yet. New `product-pages/project-asset.tsx`, `project-asset-visuals.tsx`; `_data/products.ts`, `products-menu.tsx`, `site-nav.tsx`, `shared.tsx`, `site-page.tsx`, the products pages, `messages/{en,fr,de}.json`. Rollback: revert the commit and delete the two new files.
+
+### Pending (next commit) — Header: wide Services popup
+
+Desktop Services menu matches the Products popup: services on the left; for the one pointed at, the problem, the modules to start with and to add, and its page; then See all services, Contact us and demo. Phone menu unchanged. New `solutions-menu.tsx`; `site-nav.tsx`. Rollback: revert the commit and delete `solutions-menu.tsx`.
+
+### Pending (next commit) — Products popup: exact claims and right videos
+
+Machine data is described as coming from connected CNC machines, e-invoicing as through your GST provider; each product's video card now opens that product's film. `products-menu.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Header: wide Products popup
+
+Desktop Products menu is now a popup: the three products, six key features of the one pointed at, an overview video card and a bar of next steps. Phone menu unchanged. New `products-menu.tsx`; `site-nav.tsx`, `messages/{en,fr,de}.json` (`Nav.menu`). Rollback: revert the commit and delete `products-menu.tsx`.
+
 ### Pending (next commit) — Services page: four fixes
 
 No sideways scroll on phones (coverage table wrapper is `relative`), free-plan question removed, and the repeated "service pages" cards and module directory removed. `app/[locale]/solutions/page.tsx`, `messages/{en,fr,de}.json`. Rollback: revert the commit.
