@@ -7,6 +7,8 @@ import { AttendancePage } from "../../../../erp/_components/feature-pages/hrms-a
 import { PayrollPage } from "../../../../erp/_components/feature-pages/hrms-payroll";
 import { SelfServicePage } from "../../../../erp/_components/feature-pages/hrms-self-service";
 import { ExitPage } from "../../../../erp/_components/feature-pages/hrms-exit";
+import { ShiftsPage } from "../../../../erp/_components/feature-pages/hrms-shifts";
+import { ReportsPage } from "../../../../erp/_components/feature-pages/hrms-reports";
 import { JoiningPage } from "../../../../erp/_components/feature-pages/hrms-joining";
 import { RecruitmentPage } from "../../../../erp/_components/feature-pages/hrms-recruitment";
 import { IndustryPagePremium } from "../../../../erp/_components/industry-page-premium";
@@ -27,7 +29,7 @@ export const instant = false;
  */
 const ERP_SLUG = routeFor("precision").slug;
 
-const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage };
+const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage, shifts: ShiftsPage, reports: ReportsPage };
 
 export function generateStaticParams() {
   return [

@@ -23,6 +23,14 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — HR reports feature page
+
+New page /products/hrms/hr-reports with a dashboard hero and a filterable sample report; linked from the Products popup and the HRMS page. `feature-pages/hrms-reports/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Shifts & policies feature page
+
+New page /products/hrms/shifts-policies with a rule-tester hero and an overtime rule; linked from the Products popup and the HRMS page. `feature-pages/hrms-shifts/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
 ### Pending (next commit) — Performance & exit feature page
 
 New page /products/hrms/performance-exit with a clearance-ring hero and a review card; linked from the Products popup and the HRMS page. `feature-pages/hrms-exit/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.

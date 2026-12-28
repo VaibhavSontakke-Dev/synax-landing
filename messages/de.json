@@ -5644,6 +5644,414 @@
         "title": "Kein halber Austritt",
         "text": "Sehen Sie Beurteilung und Laufzettel in Synax HRMS."
       }
+    },
+    "shifts": {
+      "name": "Schichten und Regeln",
+      "seoTitle": "Schichten und HR-Regeln im HRMS",
+      "seoDescription": "Schichten, freie Tage, Anwesenheit, Überstunden, Urlaub, Probezeit und Kündigungsfrist einmal festlegen.",
+      "eyebrow": "HRMS · Schichten und Regeln",
+      "titleHead": "Eine Regel,",
+      "titleTail": "für alle gleich",
+      "lead": "Schichten und Regeln einmal festlegen: Verspätung, halbe Tage und Überstunden werden nicht mehr verhandelt.",
+      "more": "So funktionieren Schichten und Regeln",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "rule": {
+        "shift": "Schicht",
+        "s1": "Früh",
+        "s2": "Normal",
+        "s3": "Nacht",
+        "graceLabel": "Toleranz",
+        "min": "{n} Min.",
+        "punchLabel": "Buchungszeit verschieben",
+        "punched": "Gebucht um",
+        "onTime": "Pünktlich",
+        "onTimeWhy": "Vor Schichtbeginn",
+        "grace": "In der Toleranz",
+        "graceWhy": "Zählt nicht als verspätet",
+        "late": "Verspätet",
+        "lateWhy": "Über der Toleranz",
+        "half": "Halber Tag",
+        "halfWhy": "Mehr als 2 Stunden zu spät",
+        "hint": "Probieren Sie es: Toleranz und Buchung ändern",
+        "sample": "Beispieldaten"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen jedes Inhabers",
+        "lead": "Stecken Regeln in Köpfen, wird jeder Fall diskutiert. Wählen Sie eine Frage.",
+        "q1": "Warum gelte ich als verspätet?",
+        "a1": "Die Regel legt Toleranz sowie Stunden für halbe und volle Tage fest.",
+        "q2": "In welcher Schicht ist die Person?",
+        "a2": "Jede Schicht hat Beginn, Ende, Pause, Toleranz und kann Nachtschicht sein.",
+        "q3": "Was sind diese Überstunden wert?",
+        "a3": "Die Regel legt Mindestminuten und Faktor fest.",
+        "q4": "Kann dieser Urlaub übertragen werden?",
+        "a4": "Jede Art sagt, ob bezahlt, übertragbar oder auszahlbar."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Anwesenheitsregel",
+        "v1": {
+          "r1": "Toleranz",
+          "x1": "10 Minuten",
+          "r2": "Halber Tag",
+          "x2": "4 Stunden",
+          "r3": "Voller Tag",
+          "x3": "8 Stunden",
+          "r4": "Gültig ab",
+          "x4": "1. April"
+        },
+        "h2": "Schichten",
+        "v2": {
+          "r1": "Früh",
+          "x1": "06:00 – 14:00",
+          "r2": "Normal",
+          "x2": "09:00 – 18:00",
+          "r3": "Nacht",
+          "x3": "22:00 – 06:00",
+          "r4": "Pause",
+          "x4": "30 Minuten"
+        },
+        "h3": "Überstundenregel",
+        "v3": {
+          "r1": "Minimum",
+          "x1": "30 Minuten",
+          "r2": "Faktor",
+          "x2": "2×",
+          "r3": "Berechtigt",
+          "x3": "Bediener",
+          "r4": "Gültig ab",
+          "x4": "1. April"
+        },
+        "h4": "Urlaubsarten",
+        "v4": {
+          "r1": "Gelegenheitsurlaub",
+          "x1": "Bezahlt",
+          "r2": "Erholungsurlaub",
+          "x2": "Übertragbar",
+          "r3": "Krank",
+          "x3": "Bezahlt",
+          "r4": "Unbezahlt",
+          "x4": "Ohne Lohn"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: Regel festlegen",
+        "worked": "Mehrarbeit: {n} Min.",
+        "minimum": "Minimum: {n} Min.",
+        "times": "Faktor: {n}×",
+        "counts": "{minutes} Minuten zählen, das sind {paid} bezahlte Minuten.",
+        "none": "Unter dem Minimum: keine Überstunden.",
+        "sample": "Beispieldaten"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Regel zum Eintrag",
+        "title": "Sechs Regeln, einmal festgelegt",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Schichten",
+          "copy": "Zeiten, Pause, Toleranz, Nacht."
+        },
+        "s2": {
+          "title": "Freie Tage",
+          "copy": "Welche Tage frei sind."
+        },
+        "s3": {
+          "title": "Anwesenheit",
+          "copy": "Toleranz, halber und voller Tag."
+        },
+        "s4": {
+          "title": "Überstunden",
+          "copy": "Minimum und Faktor."
+        },
+        "s5": {
+          "title": "Urlaub",
+          "copy": "Arten und Regeln."
+        },
+        "s6": {
+          "title": "Personal",
+          "copy": "Probezeit und Kündigungsfrist."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Alle Regeln an einem Ort",
+        "lead": "Jeder Teil ersetzt einen Aushang.",
+        "m1": {
+          "title": "Schichten",
+          "copy": "Für alle sichtbar.",
+          "c1": "Beginn und Ende",
+          "c2": "Pause",
+          "c3": "Nachtschicht"
+        },
+        "m2": {
+          "title": "Freie Tage",
+          "copy": "Festgelegt statt angenommen.",
+          "c1": "Wochenruhe",
+          "c2": "Feiertage",
+          "c3": "Kalender"
+        },
+        "m3": {
+          "title": "Anwesenheit und Überstunden",
+          "copy": "Die Regeln jedes Tages.",
+          "c1": "Toleranz",
+          "c2": "Halbtag",
+          "c3": "Faktor"
+        },
+        "m4": {
+          "title": "Probezeit und Frist",
+          "copy": "Schriftliche Bedingungen.",
+          "c1": "Probezeit",
+          "c2": "Kündigungsfrist",
+          "c3": "Wirkdatum"
+        },
+        "m5": {
+          "title": "Urlaub",
+          "copy": "Arten und Regeln je Gruppe.",
+          "c1": "Bezahlt",
+          "c2": "Übertrag",
+          "c3": "Auszahlung"
+        },
+        "m6": {
+          "title": "Vereinbarungen",
+          "copy": "Gelesen und akzeptiert.",
+          "c1": "Richtlinien",
+          "c2": "Geheimhaltung",
+          "c3": "Erklärungen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Regeln, die selbst wirken",
+        "lead": "Der Rest des HRMS folgt ihnen.",
+        "n1": {
+          "title": "Anwesenheit und Urlaub",
+          "copy": "Hier gelten sie täglich."
+        },
+        "n2": {
+          "title": "Eintritt und Akten",
+          "copy": "Neue erhalten dieselben Regeln."
+        },
+        "n3": {
+          "title": "Self-Service",
+          "copy": "Jeder sieht die eigenen Daten."
+        }
+      },
+      "cta": {
+        "title": "Schluss mit Regeldebatten",
+        "text": "Sehen Sie Ihre Schichten und Regeln in Synax HRMS."
+      }
+    },
+    "reports": {
+      "name": "HR-Berichte",
+      "seoTitle": "HR-Berichte und Dashboard im HRMS",
+      "seoDescription": "Offene Freigaben, Urlaub, Austritte und Recruiting am Bildschirm, mit CSV-Export der Recruiting-Berichte.",
+      "eyebrow": "HRMS · HR-Berichte",
+      "titleHead": "Sehen, was offen ist,",
+      "titleTail": "bevor es zu spät ist",
+      "lead": "Urlaubsfreigaben, Austritte und Recruiting am Bildschirm, gefiltert nach Firma, Abteilung und Datum.",
+      "more": "So funktionieren die HR-Berichte",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "dash": {
+        "mix": "Genehmigter Urlaub",
+        "hint": "Probieren Sie es: Abteilung wählen",
+        "sample": "Beispieldaten",
+        "f0": "Alle Abteilungen",
+        "f1": "Fertigung",
+        "f2": "Qualität",
+        "f3": "Lager",
+        "m1": "Offene Urlaubsanträge",
+        "m2": "Offene Austritte",
+        "m3": "Offene Abrechnungen",
+        "m4": "Offene Austrittsgespräche",
+        "l1": "Kurzurlaub",
+        "l2": "Krank",
+        "l3": "Erholung"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen jedes Inhabers",
+        "lead": "Antworten kommen erst nach einer Tabelle und sind dann alt. Wählen Sie eine Frage.",
+        "q1": "Was wartet auf Freigabe?",
+        "a1": "Die Compliance-Ansicht zählt offene Urlaube und Fälle.",
+        "q2": "Wie läuft das Recruiting?",
+        "a2": "Der Bericht zeigt genehmigten Bedarf und Fortschritt.",
+        "q3": "Wer hat heute Urlaub?",
+        "a3": "Die Urlaubsübersicht zeigt Abwesende und Verteilung.",
+        "q4": "Welcher Austritt hängt?",
+        "a4": "Fälle älter als 14 Tage stehen gesondert."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "HRMS-Compliance",
+        "v1": {
+          "r1": "Offene Urlaubsanträge",
+          "x1": "7",
+          "r2": "Offene Austritte",
+          "x2": "3",
+          "r3": "Offene Abrechnungen",
+          "x3": "2",
+          "r4": "Offene Gespräche",
+          "x4": "1"
+        },
+        "h2": "Bedarfsbericht",
+        "v2": {
+          "r1": "Angeforderte Stellen",
+          "x1": "8",
+          "r2": "Eingetreten",
+          "x2": "4",
+          "r3": "Noch offen",
+          "x3": "4",
+          "r4": "Export",
+          "x4": "CSV"
+        },
+        "h3": "Urlaubsübersicht",
+        "v3": {
+          "r1": "Heute im Urlaub",
+          "x1": "3",
+          "r2": "Kurzurlaub",
+          "x2": "50 %",
+          "r3": "Krank",
+          "x3": "20 %",
+          "r4": "Erholung",
+          "x4": "30 %"
+        },
+        "h4": "Fälle älter als 14 Tage",
+        "v4": {
+          "r1": "RK · Laufzettel offen",
+          "x1": "21 Tage",
+          "r2": "SP · Abrechnung offen",
+          "x2": "18 Tage",
+          "r3": "AM · Gespräch offen",
+          "x3": "16 Tage",
+          "r4": "VN · Laufzettel offen",
+          "x4": "15 Tage"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: Bericht filtern",
+        "dept": "Abteilung",
+        "openOnly": "Nur offene Stellen",
+        "none": "Keine Treffer.",
+        "sample": "Beispieldaten",
+        "c1": "Abteilung",
+        "c2": "Stellen",
+        "c3": "Eingetreten",
+        "c4": "Offen",
+        "d0": "Alle Abteilungen",
+        "d1": "Fertigung",
+        "d2": "Qualität",
+        "d3": "Lager"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Arbeit zur Antwort",
+        "title": "Sechs Schritte ohne Extra-Tabelle",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Erfasst",
+          "copy": "Recruiting, Urlaub und Austritte laufend."
+        },
+        "s2": {
+          "title": "Wählen",
+          "copy": "Ansicht oder Bericht."
+        },
+        "s3": {
+          "title": "Filtern",
+          "copy": "Firma, Abteilung, Datum."
+        },
+        "s4": {
+          "title": "Lesen",
+          "copy": "Zahlen zeigen Offenes."
+        },
+        "s5": {
+          "title": "Handeln",
+          "copy": "Wartenden Fall öffnen."
+        },
+        "s6": {
+          "title": "Teilen",
+          "copy": "Recruiting-Berichte als CSV."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Antworten in sechs Teilen",
+        "lead": "Jeder Teil ersetzt eine Tabelle.",
+        "m1": {
+          "title": "HRMS-Compliance",
+          "copy": "Offenes in Zahlen.",
+          "c1": "Urlaub",
+          "c2": "Austritte",
+          "c3": "Abrechnungen"
+        },
+        "m2": {
+          "title": "Recruiting-Berichte",
+          "copy": "Bedarf und Fortschritt.",
+          "c1": "Anforderungen",
+          "c2": "Filter",
+          "c3": "CSV-Export"
+        },
+        "m3": {
+          "title": "Urlaubsübersicht",
+          "copy": "Abwesenheit heute.",
+          "c1": "Heute",
+          "c2": "Verteilung",
+          "c3": "Monat"
+        },
+        "m4": {
+          "title": "Alte Fälle",
+          "copy": "Zu lange offene Austritte.",
+          "c1": "Über 14 Tage",
+          "c2": "Status",
+          "c3": "Letzter Tag"
+        },
+        "m5": {
+          "title": "Filter",
+          "copy": "Auf das Wesentliche.",
+          "c1": "Firma",
+          "c2": "Abteilung",
+          "c3": "Datum"
+        },
+        "m6": {
+          "title": "HR-Analysen",
+          "copy": "Dashboard je Firma und Abteilung.",
+          "c1": "Firma",
+          "c2": "Abteilung",
+          "c3": "Zeitraum"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Zahlen aus der täglichen Arbeit",
+        "lead": "Wo die Daten entstehen.",
+        "n1": {
+          "title": "Recruiting",
+          "copy": "Ursprung der Zahlen."
+        },
+        "n2": {
+          "title": "Anwesenheit und Urlaub",
+          "copy": "Hier wird genehmigt."
+        },
+        "n3": {
+          "title": "Leistung und Austritt",
+          "copy": "Hier werden Fälle geschlossen."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr auf Tabellen warten",
+        "text": "Sehen Sie, welche HR-Berichte Ihre Fragen beantworten."
+      }
     }
   }
 }

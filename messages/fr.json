@@ -5644,6 +5644,414 @@
         "title": "Aucun départ à moitié fait",
         "text": "Voyez vos évaluations et quitus dans Synax HRMS."
       }
+    },
+    "shifts": {
+      "name": "Horaires et règles",
+      "seoTitle": "Gestion des horaires et règles RH dans le SIRH",
+      "seoDescription": "Horaires, repos, présence, heures supplémentaires, congés, essai et préavis définis une fois.",
+      "eyebrow": "HRMS · Horaires et règles",
+      "titleHead": "Une règle,",
+      "titleTail": "la même pour tous",
+      "lead": "Définissez horaires et règles une fois : retard, demi-journée et heures supplémentaires ne se discutent plus.",
+      "more": "Voir horaires et règles",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "rule": {
+        "shift": "Équipe",
+        "s1": "Matin",
+        "s2": "Journée",
+        "s3": "Nuit",
+        "graceLabel": "Tolérance",
+        "min": "{n} min",
+        "punchLabel": "Déplacez l'heure de pointage",
+        "punched": "Pointage à",
+        "onTime": "À l'heure",
+        "onTimeWhy": "Avant le début du poste",
+        "grace": "Dans la tolérance",
+        "graceWhy": "Non compté en retard",
+        "late": "Retard",
+        "lateWhy": "Au-delà de la tolérance",
+        "half": "Demi-journée",
+        "halfWhy": "Plus de 2 heures de retard",
+        "hint": "Essayez : changez la tolérance et le pointage",
+        "sample": "Données d'exemple"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "Quand les règles sont dans les têtes, chaque cas se discute. Choisissez une question.",
+        "q1": "Pourquoi suis-je noté en retard ?",
+        "a1": "La règle de présence fixe la tolérance et les heures de demi-journée et journée.",
+        "q2": "Dans quelle équipe est cette personne ?",
+        "a2": "Chaque horaire a début, fin, pause, tolérance et peut être de nuit.",
+        "q3": "Que valent ces heures ?",
+        "a3": "La règle fixe le minimum de minutes et le coefficient.",
+        "q4": "Ce congé se reporte-t-il ?",
+        "a4": "Chaque type dit s'il est payé, reporté ou monétisé."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Règle de présence",
+        "v1": {
+          "r1": "Tolérance",
+          "x1": "10 minutes",
+          "r2": "Demi-journée",
+          "x2": "4 heures",
+          "r3": "Journée",
+          "x3": "8 heures",
+          "r4": "À partir du",
+          "x4": "1er avril"
+        },
+        "h2": "Horaires",
+        "v2": {
+          "r1": "Matin",
+          "x1": "06:00 – 14:00",
+          "r2": "Journée",
+          "x2": "09:00 – 18:00",
+          "r3": "Nuit",
+          "x3": "22:00 – 06:00",
+          "r4": "Pause",
+          "x4": "30 minutes"
+        },
+        "h3": "Règle d'heures sup.",
+        "v3": {
+          "r1": "Minimum",
+          "x1": "30 minutes",
+          "r2": "Coefficient",
+          "x2": "2×",
+          "r3": "Éligibles",
+          "x3": "Opérateurs",
+          "r4": "À partir du",
+          "x4": "1er avril"
+        },
+        "h4": "Types de congé",
+        "v4": {
+          "r1": "Congé occasionnel",
+          "x1": "Payé",
+          "r2": "Congé acquis",
+          "x2": "Reportable",
+          "r3": "Maladie",
+          "x3": "Payé",
+          "r4": "Sans solde",
+          "x4": "Non payé"
+        }
+      },
+      "try": {
+        "title": "Essayez : fixez la règle",
+        "worked": "Travail en plus : {n} min",
+        "minimum": "Minimum : {n} min",
+        "times": "Coefficient : {n}×",
+        "counts": "{minutes} minutes comptent, soit {paid} minutes payées.",
+        "none": "Sous le minimum : aucune heure supplémentaire.",
+        "sample": "Données d'exemple"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "De la règle à la donnée",
+        "title": "Six règles, définies une fois",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Horaires",
+          "copy": "Heures, pause, tolérance et nuit."
+        },
+        "s2": {
+          "title": "Repos",
+          "copy": "Les jours de repos."
+        },
+        "s3": {
+          "title": "Présence",
+          "copy": "Tolérance, demi-journée, journée."
+        },
+        "s4": {
+          "title": "Heures sup.",
+          "copy": "Minimum et coefficient."
+        },
+        "s5": {
+          "title": "Congés",
+          "copy": "Types et règles."
+        },
+        "s6": {
+          "title": "Personnes",
+          "copy": "Essai et préavis."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Toutes les règles au même endroit",
+        "lead": "Chaque partie remplace une affiche.",
+        "m1": {
+          "title": "Horaires",
+          "copy": "Visibles par tous.",
+          "c1": "Début et fin",
+          "c2": "Pause",
+          "c3": "Nuit"
+        },
+        "m2": {
+          "title": "Repos",
+          "copy": "Définis, pas supposés.",
+          "c1": "Repos hebdo",
+          "c2": "Fériés",
+          "c3": "Calendrier"
+        },
+        "m3": {
+          "title": "Présence et heures",
+          "copy": "Les règles de chaque jour.",
+          "c1": "Tolérance",
+          "c2": "Demi-journée",
+          "c3": "Coefficient"
+        },
+        "m4": {
+          "title": "Essai et préavis",
+          "copy": "Des conditions écrites.",
+          "c1": "Essai",
+          "c2": "Préavis",
+          "c3": "Dates d'effet"
+        },
+        "m5": {
+          "title": "Congés",
+          "copy": "Types et règles par groupe.",
+          "c1": "Payé ou non",
+          "c2": "Report",
+          "c3": "Monétisation"
+        },
+        "m6": {
+          "title": "Accords",
+          "copy": "Lus et acceptés.",
+          "c1": "Règles RH",
+          "c2": "Confidentialité",
+          "c3": "Déclarations"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Des règles qui s'appliquent seules",
+        "lead": "Le reste du SIRH les suit.",
+        "n1": {
+          "title": "Présence et congés",
+          "copy": "Là où elles s'appliquent."
+        },
+        "n2": {
+          "title": "Arrivée et dossiers",
+          "copy": "Les mêmes règles pour les nouveaux."
+        },
+        "n3": {
+          "title": "Libre-service",
+          "copy": "Chacun voit ses données."
+        }
+      },
+      "cta": {
+        "title": "Fini les débats sur les règles",
+        "text": "Voyez vos horaires et règles dans Synax HRMS."
+      }
+    },
+    "reports": {
+      "name": "Rapports RH",
+      "seoTitle": "Rapports et tableau de bord RH dans le SIRH",
+      "seoDescription": "Approbations en attente, congés, départs et recrutement à l'écran, avec export CSV des rapports de recrutement.",
+      "eyebrow": "HRMS · Rapports RH",
+      "titleHead": "Voyez ce qui attend,",
+      "titleTail": "avant qu'il soit tard",
+      "lead": "Congés à approuver, départs et recrutement à l'écran, filtrés par société, service et date.",
+      "more": "Voir les rapports RH",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "dash": {
+        "mix": "Répartition des congés",
+        "hint": "Essayez : choisissez un service",
+        "sample": "Données d'exemple",
+        "f0": "Tous les services",
+        "f1": "Production",
+        "f2": "Qualité",
+        "f3": "Magasin",
+        "m1": "Congés à approuver",
+        "m2": "Départs en cours",
+        "m3": "Soldes en attente",
+        "m4": "Entretiens en attente",
+        "l1": "Occasionnel",
+        "l2": "Maladie",
+        "l3": "Acquis"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "La réponse arrive après qu'un fichier est préparé, déjà périmé. Choisissez une question.",
+        "q1": "Qu'est-ce qui attend une approbation ?",
+        "a1": "L'écran conformité compte les congés à approuver et les dossiers ouverts.",
+        "q2": "Où en est le recrutement ?",
+        "a2": "Le rapport des demandes montre la demande approuvée et l'avancement.",
+        "q3": "Qui est en congé aujourd'hui ?",
+        "a3": "Le tableau des congés montre les absents et la répartition.",
+        "q4": "Quel départ est bloqué ?",
+        "a4": "Les dossiers de plus de 14 jours sont listés à part."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Conformité RH",
+        "v1": {
+          "r1": "Congés à approuver",
+          "x1": "7",
+          "r2": "Départs en cours",
+          "x2": "3",
+          "r3": "Soldes en attente",
+          "x3": "2",
+          "r4": "Entretiens en attente",
+          "x4": "1"
+        },
+        "h2": "Rapport des demandes",
+        "v2": {
+          "r1": "Postes demandés",
+          "x1": "8",
+          "r2": "Arrivés",
+          "x2": "4",
+          "r3": "Encore ouverts",
+          "x3": "4",
+          "r4": "Export",
+          "x4": "CSV"
+        },
+        "h3": "Tableau des congés",
+        "v3": {
+          "r1": "En congé aujourd'hui",
+          "x1": "3",
+          "r2": "Occasionnel",
+          "x2": "50 %",
+          "r3": "Maladie",
+          "x3": "20 %",
+          "r4": "Acquis",
+          "x4": "30 %"
+        },
+        "h4": "Dossiers de plus de 14 jours",
+        "v4": {
+          "r1": "RK · Quitus en attente",
+          "x1": "21 jours",
+          "r2": "SP · Solde en attente",
+          "x2": "18 jours",
+          "r3": "AM · Entretien en attente",
+          "x3": "16 jours",
+          "r4": "VN · Quitus en attente",
+          "x4": "15 jours"
+        }
+      },
+      "try": {
+        "title": "Essayez : filtrez le rapport",
+        "dept": "Service",
+        "openOnly": "Postes ouverts seulement",
+        "none": "Aucune demande.",
+        "sample": "Données d'exemple",
+        "c1": "Service",
+        "c2": "Postes",
+        "c3": "Arrivés",
+        "c4": "Ouverts",
+        "d0": "Tous les services",
+        "d1": "Production",
+        "d2": "Qualité",
+        "d3": "Magasin"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "Du travail à la réponse",
+        "title": "Six étapes, sans fichier en plus",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Saisi",
+          "copy": "Recrutement, congés et départs au fil de l'eau."
+        },
+        "s2": {
+          "title": "Choisir",
+          "copy": "L'écran ou le rapport voulu."
+        },
+        "s3": {
+          "title": "Filtrer",
+          "copy": "Société, service et dates."
+        },
+        "s4": {
+          "title": "Lire",
+          "copy": "Les compteurs montrent l'attente."
+        },
+        "s5": {
+          "title": "Agir",
+          "copy": "Ouvrir le dossier en attente."
+        },
+        "s6": {
+          "title": "Partager",
+          "copy": "Exporter en CSV les rapports de recrutement."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Des réponses en six parties",
+        "lead": "Chaque partie remplace un fichier préparé à la main.",
+        "m1": {
+          "title": "Conformité RH",
+          "copy": "Ce qui attend, en chiffres.",
+          "c1": "Congés",
+          "c2": "Départs",
+          "c3": "Soldes"
+        },
+        "m2": {
+          "title": "Rapports de recrutement",
+          "copy": "Demande et avancement.",
+          "c1": "Demandes",
+          "c2": "Filtres",
+          "c3": "Export CSV"
+        },
+        "m3": {
+          "title": "Tableau des congés",
+          "copy": "Les absences du jour.",
+          "c1": "Aujourd'hui",
+          "c2": "Répartition",
+          "c3": "Mois"
+        },
+        "m4": {
+          "title": "Dossiers anciens",
+          "copy": "Les départs trop lents.",
+          "c1": "Plus de 14 jours",
+          "c2": "Statut",
+          "c3": "Dernier jour"
+        },
+        "m5": {
+          "title": "Filtres",
+          "copy": "Aller à l'essentiel.",
+          "c1": "Société",
+          "c2": "Service",
+          "c3": "Dates"
+        },
+        "m6": {
+          "title": "Analyses RH",
+          "copy": "Un tableau par société et service.",
+          "c1": "Société",
+          "c2": "Service",
+          "c3": "Période"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Les chiffres viennent du quotidien",
+        "lead": "Là où les données naissent.",
+        "n1": {
+          "title": "Recrutement",
+          "copy": "Origine des chiffres d'embauche."
+        },
+        "n2": {
+          "title": "Présence et congés",
+          "copy": "Où les congés sont approuvés."
+        },
+        "n3": {
+          "title": "Performance et départ",
+          "copy": "Où les départs se ferment."
+        }
+      },
+      "cta": {
+        "title": "N'attendez plus le fichier",
+        "text": "Voyez quels rapports répondraient à vos questions dans Synax HRMS."
+      }
     }
   }
 }

@@ -5644,6 +5644,414 @@
         "title": "Let no one leave half-done",
         "text": "See how your reviews and clearance would run in Synax HRMS."
       }
+    },
+    "shifts": {
+      "name": "Shifts & policies",
+      "seoTitle": "Shift and HR Policy Management in HRMS",
+      "seoDescription": "Shifts, weekly offs, attendance, overtime, leave, probation and notice period policies set once.",
+      "eyebrow": "HRMS · Shifts & policies",
+      "titleHead": "One rule,",
+      "titleTail": "the same for everyone",
+      "lead": "Set shift timings and policies once, so late, half day and overtime are not argued case by case.",
+      "more": "See how shifts and policies work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "rule": {
+        "shift": "Shift",
+        "s1": "Morning",
+        "s2": "General",
+        "s3": "Night",
+        "graceLabel": "Grace time",
+        "min": "{n} min",
+        "punchLabel": "Move the punch-in time",
+        "punched": "Punched in at",
+        "onTime": "On time",
+        "onTimeWhy": "Before the shift starts",
+        "grace": "Within grace",
+        "graceWhy": "Not counted as late",
+        "late": "Late",
+        "lateWhy": "Past the grace time",
+        "half": "Half day",
+        "halfWhy": "More than 2 hours late",
+        "hint": "Try it: change the grace and move the punch",
+        "sample": "Sample data"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "When rules live in people's heads, every case becomes a discussion. Pick a question.",
+        "q1": "Why was I marked late?",
+        "a1": "The attendance policy sets the late grace and the half-day and full-day hours.",
+        "q2": "Which shift is this person on?",
+        "a2": "Each shift has its start, end, break and grace, and can be a night shift.",
+        "q3": "How much is this overtime worth?",
+        "a3": "The overtime policy sets the minimum minutes and the multiplier.",
+        "q4": "Can this leave be carried forward?",
+        "a4": "Each leave type says if it is paid, carried forward or encashed."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Attendance policy",
+        "v1": {
+          "r1": "Late grace",
+          "x1": "10 minutes",
+          "r2": "Half day",
+          "x2": "4 hours",
+          "r3": "Full day",
+          "x3": "8 hours",
+          "r4": "Effective from",
+          "x4": "1 April"
+        },
+        "h2": "Shifts",
+        "v2": {
+          "r1": "Morning",
+          "x1": "06:00 – 14:00",
+          "r2": "General",
+          "x2": "09:00 – 18:00",
+          "r3": "Night",
+          "x3": "22:00 – 06:00",
+          "r4": "Break",
+          "x4": "30 minutes"
+        },
+        "h3": "Overtime policy",
+        "v3": {
+          "r1": "Minimum overtime",
+          "x1": "30 minutes",
+          "r2": "Multiplier",
+          "x2": "2×",
+          "r3": "Eligible",
+          "x3": "Operators",
+          "r4": "Effective from",
+          "x4": "1 April"
+        },
+        "h4": "Leave types",
+        "v4": {
+          "r1": "Casual leave",
+          "x1": "Paid",
+          "r2": "Earned leave",
+          "x2": "Carry forward",
+          "r3": "Sick leave",
+          "x3": "Paid",
+          "r4": "Loss of pay",
+          "x4": "Unpaid"
+        }
+      },
+      "try": {
+        "title": "Try it: set the overtime rule",
+        "worked": "Worked extra: {n} min",
+        "minimum": "Minimum to count: {n} min",
+        "times": "Multiplier: {n}×",
+        "counts": "{minutes} minutes count, worth {paid} minutes of pay time.",
+        "none": "Below the minimum, so no overtime is counted.",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From rule to record",
+        "title": "Six rules, set once",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Shifts",
+          "copy": "Timings, break, grace and night shift."
+        },
+        "s2": {
+          "title": "Weekly off",
+          "copy": "Which days are off."
+        },
+        "s3": {
+          "title": "Attendance",
+          "copy": "Late grace, half day and full day."
+        },
+        "s4": {
+          "title": "Overtime",
+          "copy": "Minimum time and multiplier."
+        },
+        "s5": {
+          "title": "Leave",
+          "copy": "Leave types and leave policy."
+        },
+        "s6": {
+          "title": "People",
+          "copy": "Probation and notice period rules."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Every working rule in one place",
+        "lead": "Each part replaces a notice on the wall.",
+        "m1": {
+          "title": "Shifts",
+          "copy": "Timings everyone can see.",
+          "c1": "Start and end",
+          "c2": "Break",
+          "c3": "Night shift"
+        },
+        "m2": {
+          "title": "Weekly offs",
+          "copy": "Off days defined, not assumed.",
+          "c1": "Weekly off policy",
+          "c2": "Holidays",
+          "c3": "Calendar"
+        },
+        "m3": {
+          "title": "Attendance & overtime",
+          "copy": "The rules behind each day.",
+          "c1": "Late grace",
+          "c2": "Half-day hours",
+          "c3": "OT multiplier"
+        },
+        "m4": {
+          "title": "Probation & notice",
+          "copy": "Fair and written terms.",
+          "c1": "Probation policy",
+          "c2": "Notice period",
+          "c3": "Effective dates"
+        },
+        "m5": {
+          "title": "Leave",
+          "copy": "Types and rules for each group.",
+          "c1": "Paid or unpaid",
+          "c2": "Carry forward",
+          "c3": "Encashment"
+        },
+        "m6": {
+          "title": "Agreements",
+          "copy": "Policies read and accepted.",
+          "c1": "HR policies",
+          "c2": "NDA",
+          "c3": "Declarations"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Rules that work by themselves",
+        "lead": "The rest of HRMS follows them.",
+        "n1": {
+          "title": "Attendance & leave",
+          "copy": "Where the rules apply each day."
+        },
+        "n2": {
+          "title": "Joining & records",
+          "copy": "New joiners get the same rules."
+        },
+        "n3": {
+          "title": "Self-service",
+          "copy": "People see their own records."
+        }
+      },
+      "cta": {
+        "title": "Stop arguing about the rules",
+        "text": "See how your shifts and policies would be set up in Synax HRMS."
+      }
+    },
+    "reports": {
+      "name": "HR reports",
+      "seoTitle": "HR Reports and Dashboard in HRMS",
+      "seoDescription": "Pending approvals, leave, exits and hiring progress on screen, with a CSV export for recruitment reports.",
+      "eyebrow": "HRMS · HR reports",
+      "titleHead": "See what is pending,",
+      "titleTail": "before it is late",
+      "lead": "Leave approvals, exits and hiring progress on screen, filtered by company, department and date.",
+      "more": "See how HR reports work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "dash": {
+        "mix": "Approved leave mix",
+        "hint": "Try it: pick a department",
+        "sample": "Sample data",
+        "f0": "All departments",
+        "f1": "Production",
+        "f2": "Quality",
+        "f3": "Stores",
+        "m1": "Pending leave approvals",
+        "m2": "Open offboarding cases",
+        "m3": "Settlements pending",
+        "m4": "Exit interviews pending",
+        "l1": "Casual",
+        "l2": "Sick",
+        "l3": "Earned"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Answers come after someone builds a sheet, and by then they are old. Pick a question.",
+        "q1": "What is waiting for approval?",
+        "a1": "The compliance screen counts pending leave approvals and open cases.",
+        "q2": "How is hiring going?",
+        "a2": "The manpower request report shows approved demand and hiring progress.",
+        "q3": "Who is on leave today?",
+        "a3": "The leave dashboard shows who is on leave and the approved leave mix.",
+        "q4": "Which exit is stuck?",
+        "a4": "Offboarding cases older than 14 days are listed separately."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "HRMS compliance",
+        "v1": {
+          "r1": "Pending leave approvals",
+          "x1": "7",
+          "r2": "Open offboarding cases",
+          "x2": "3",
+          "r3": "Settlements pending",
+          "x3": "2",
+          "r4": "Exit interviews pending",
+          "x4": "1"
+        },
+        "h2": "Manpower request report",
+        "v2": {
+          "r1": "Seats requested",
+          "x1": "8",
+          "r2": "Joined",
+          "x2": "4",
+          "r3": "Still open",
+          "x3": "4",
+          "r4": "Export",
+          "x4": "CSV"
+        },
+        "h3": "Leave dashboard",
+        "v3": {
+          "r1": "On leave today",
+          "x1": "3",
+          "r2": "Casual leave",
+          "x2": "50%",
+          "r3": "Sick leave",
+          "x3": "20%",
+          "r4": "Earned leave",
+          "x4": "30%"
+        },
+        "h4": "Cases older than 14 days",
+        "v4": {
+          "r1": "RK · Clearance pending",
+          "x1": "21 days",
+          "r2": "SP · Settlement pending",
+          "x2": "18 days",
+          "r3": "AM · Interview pending",
+          "x3": "16 days",
+          "r4": "VN · Clearance pending",
+          "x4": "15 days"
+        }
+      },
+      "try": {
+        "title": "Try it: filter the hiring report",
+        "dept": "Department",
+        "openOnly": "Open seats only",
+        "none": "No requests match.",
+        "sample": "Sample data",
+        "c1": "Department",
+        "c2": "Seats",
+        "c3": "Joined",
+        "c4": "Open",
+        "d0": "All departments",
+        "d1": "Production",
+        "d2": "Quality",
+        "d3": "Stores"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From daily work to a clear answer",
+        "title": "Six steps, no extra sheet",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Work recorded",
+          "copy": "Hiring, leave and exits are entered as they happen."
+        },
+        "s2": {
+          "title": "Choose",
+          "copy": "Pick the screen or report you need."
+        },
+        "s3": {
+          "title": "Filter",
+          "copy": "Company, department and dates."
+        },
+        "s4": {
+          "title": "Read",
+          "copy": "Counts show what is pending."
+        },
+        "s5": {
+          "title": "Act",
+          "copy": "Open the case that is waiting."
+        },
+        "s6": {
+          "title": "Share",
+          "copy": "Export recruitment reports to CSV."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Answers in six parts",
+        "lead": "Each part replaces a sheet someone had to prepare.",
+        "m1": {
+          "title": "HRMS compliance",
+          "copy": "What is pending, in counts.",
+          "c1": "Leave approvals",
+          "c2": "Offboarding",
+          "c3": "Settlements"
+        },
+        "m2": {
+          "title": "Recruitment reports",
+          "copy": "Demand and hiring progress.",
+          "c1": "Manpower request",
+          "c2": "Filters",
+          "c3": "CSV export"
+        },
+        "m3": {
+          "title": "Leave dashboard",
+          "copy": "Today's absence at a glance.",
+          "c1": "On leave today",
+          "c2": "Leave mix",
+          "c3": "Month"
+        },
+        "m4": {
+          "title": "Stale cases",
+          "copy": "Exits that have waited too long.",
+          "c1": "Older than 14 days",
+          "c2": "Status",
+          "c3": "Last working date"
+        },
+        "m5": {
+          "title": "Filters",
+          "copy": "Narrow to what matters.",
+          "c1": "Company",
+          "c2": "Department",
+          "c3": "Dates"
+        },
+        "m6": {
+          "title": "HR analytics",
+          "copy": "A dashboard by company and department.",
+          "c1": "Company",
+          "c2": "Department",
+          "c3": "Date range"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Numbers come from daily work",
+        "lead": "See where the records are made.",
+        "n1": {
+          "title": "Recruitment",
+          "copy": "Where hiring figures start."
+        },
+        "n2": {
+          "title": "Attendance & leave",
+          "copy": "Where leave is approved."
+        },
+        "n3": {
+          "title": "Performance & exit",
+          "copy": "Where exit cases are closed."
+        }
+      },
+      "cta": {
+        "title": "Stop waiting for the sheet",
+        "text": "See which HR reports would answer your questions in Synax HRMS."
+      }
     }
   }
 }

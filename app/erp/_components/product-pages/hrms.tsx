@@ -164,6 +164,14 @@ export function HrmsPage() {
             </li>
           ))}
         </ol>
+        <p className="mt-5 text-center">
+          <Link href={`${hrefFor("hrms")}/shifts-policies`} className="text-sm font-semibold text-brand hover:underline">
+            {tfp("shifts.more")} →
+          </Link>
+          <Link href={`${hrefFor("hrms")}/hr-reports`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tfp("reports.more")} →
+          </Link>
+        </p>
       </Block>
 
       {/* Plant and office */}

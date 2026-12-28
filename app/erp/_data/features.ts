@@ -11,6 +11,8 @@ export const FEATURE_PAGES = [
   { product: "hrms", sub: "attendance-leave", key: "attendance", slot: 2, stage: 3 },
   { product: "hrms", sub: "payroll", key: "payroll", slot: 4, stage: 4 },
   { product: "hrms", sub: "performance-exit", key: "exit", slot: 5, stage: 5 },
+  { product: "hrms", sub: "shifts-policies", key: "shifts", slot: 6, stage: -1 },
+  { product: "hrms", sub: "hr-reports", key: "reports", slot: 7, stage: -1 },
   { product: "hrms", sub: "self-service", key: "selfService", slot: 3, stage: -1 },
 ] as const;
 
