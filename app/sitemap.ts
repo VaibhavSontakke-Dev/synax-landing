@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { localizedPath } from "@/i18n/seo";
 import { SITE_URL } from "@/i18n/site";
+import { FEATURE_PAGES, featureHref } from "./erp/_data/features";
 import { INDUSTRY_PAGES, industryHref } from "./erp/_data/industries";
 import { PRODUCT_ROUTES } from "./erp/_data/products";
 
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...STATIC_PATHS,
     ...PRODUCT_ROUTES.map((r) => `/products/${r.slug}`),
     ...INDUSTRY_PAGES.map((i) => industryHref(i.slug)),
+    ...FEATURE_PAGES.map(featureHref),
   ];
   const abs = (path: string, locale: (typeof routing.locales)[number]) => `${SITE_URL}${localizedPath(path, locale)}`;
 

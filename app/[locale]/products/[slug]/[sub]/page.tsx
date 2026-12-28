@@ -3,22 +3,53 @@ import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import { localizedAlternates } from "@/i18n/seo";
 import type { Locale } from "@/i18n/routing";
+import { AttendancePage } from "../../../../erp/_components/feature-pages/hrms-attendance";
+import { PayrollPage } from "../../../../erp/_components/feature-pages/hrms-payroll";
+import { SelfServicePage } from "../../../../erp/_components/feature-pages/hrms-self-service";
+import { ExitPage } from "../../../../erp/_components/feature-pages/hrms-exit";
+import { JoiningPage } from "../../../../erp/_components/feature-pages/hrms-joining";
+import { RecruitmentPage } from "../../../../erp/_components/feature-pages/hrms-recruitment";
 import { IndustryPagePremium } from "../../../../erp/_components/industry-page-premium";
+import { FEATURE_PAGES, featureByPath, featureHref } from "../../../../erp/_data/features";
 import { ERP_SUB_PAGES, industryBySubSlug, industryHref } from "../../../../erp/_data/industries";
 import { routeFor } from "../../../../erp/_data/products";
 
 /**
+ * Every address here is built ahead of time, so a click may wait for the finished page instead of showing a placeholder
+ * first. This also switches off Next's development warning about reading the address outside <Suspense>.
+ */
+export const instant = false;
+
+/**
  * The kinds of manufacturing Manufacturing ERP is built for, under the product: /products/manufacturing-erp/<sub>.
- * Same page as the former /solutions/<slug> one (that address redirects here). Only Manufacturing ERP has sub-pages.
+ * Same page as the former /solutions/<slug> one (that address redirects here). The same address shape serves the
+ * pages about single features (_data/features.ts).
  */
 const ERP_SLUG = routeFor("precision").slug;
 
+const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage };
+
 export function generateStaticParams() {
-  return Object.values(ERP_SUB_PAGES).map((sub) => ({ slug: ERP_SLUG, sub }));
+  return [
+    ...Object.values(ERP_SUB_PAGES).map((sub) => ({ slug: ERP_SLUG, sub })),
+    ...FEATURE_PAGES.map((f) => ({ slug: routeFor(f.product).slug, sub: f.sub })),
+  ];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; sub: string }> }): Promise<Metadata> {
   const { slug, sub } = await params;
+  const feature = featureByPath(slug, sub);
+  if (feature) {
+    const tf = await getTranslations("FeaturePage");
+    const title = tf(`${feature.key}.seoTitle`);
+    const description = tf(`${feature.key}.seoDescription`);
+    return {
+      title: `${title} | Synax by Senwell`,
+      description,
+      alternates: localizedAlternates(featureHref(feature), (await getLocale()) as Locale),
+      openGraph: { title: `${title} | Synax`, description, type: "website" },
+    };
+  }
   const page = slug === ERP_SLUG ? industryBySubSlug(sub) : undefined;
   if (!page) return {};
   const locale = (await getLocale()) as Locale;
@@ -35,6 +66,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ErpSubPage({ params }: { params: Promise<{ slug: string; sub: string }> }) {
   const { slug, sub } = await params;
+  const feature = featureByPath(slug, sub);
+  if (feature) {
+    const Page = FEATURES[feature.key];
+    return <Page />;
+  }
   const page = slug === ERP_SLUG ? industryBySubSlug(sub) : undefined;
   if (!page) notFound();
   return <IndustryPagePremium page={page} />;

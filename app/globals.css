@@ -1034,6 +1034,8 @@ body {
   --color-teal-700: #5eead4;
   --color-cyan-50: #0b2630;
   --color-cyan-700: #67e8f9;
+  --color-violet-50: #201a3d;
+  --color-violet-200: #3f3570;
   --color-violet-600: #c4b5fd;
   --color-blue-100: #172554;
 
@@ -1098,6 +1100,8 @@ body {
   --color-teal-700: oklch(51.1% 0.096 186.391);
   --color-cyan-50: oklch(98.4% 0.019 200.873);
   --color-cyan-700: oklch(52% 0.105 223.128);
+  --color-violet-50: oklch(96.9% 0.016 293.756);
+  --color-violet-200: oklch(89.4% 0.057 293.283);
   --color-violet-600: oklch(54.1% 0.281 293.009);
   --color-blue-100: oklch(93.2% 0.032 255.585);
   --color-erp-surface: #ffffff;

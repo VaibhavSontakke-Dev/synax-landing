@@ -34,57 +34,79 @@
       "contact": "Contact us",
       "precision": {
         "f1": {
-          "title": "Route cards",
-          "text": "Every operation confirmed against its route card."
+          "title": "Sales, purchase & stores",
+          "text": "Quotation, customer PO, vendor PO and GRN."
         },
         "f2": {
+          "title": "Route cards",
+          "text": "Each job followed from shop floor to invoice."
+        },
+        "f3": {
           "title": "Machine monitoring",
           "text": "Live from connected CNC machines; operators confirm the rest."
         },
-        "f3": {
-          "title": "Customer material",
-          "text": "Job-work stock traced from challan to return."
-        },
         "f4": {
-          "title": "Quality & certificates",
-          "text": "Stage buy-offs, FAIR and certificate of conformance."
+          "title": "Customer material",
+          "text": "Ledger and job-work trace, challan to return."
         },
         "f5": {
+          "title": "Quality & audit",
+          "text": "Inspection, FAIR, certificate and NCR / CAPA."
+        },
+        "f6": {
           "title": "GST & Tally",
           "text": "E-invoice through your GST provider, e-way bill and Tally bridge."
         },
-        "f6": {
+        "f7": {
           "title": "Rubber compounds",
           "text": "Mixing on the live scale, cure recipes and mix-lot trace."
+        },
+        "f8": {
+          "title": "Maintenance & reports",
+          "text": "Machine upkeep, downtime and ready reports."
         },
         "video": "See how an order moves from the machine to the GST invoice."
       },
       "hrms": {
         "f1": {
-          "title": "Employee records",
-          "text": "One record for each person, from joining to exit."
+          "title": "Recruitment",
+          "text": "Requests, interviews, referrals and offers."
         },
         "f2": {
-          "title": "Biometric attendance",
-          "text": "Logs from your devices, or a daily log."
+          "title": "Joining & records",
+          "text": "Checklists, probation and every document."
         },
         "f3": {
-          "title": "Leave",
-          "text": "Your own leave policy and holiday calendar."
+          "title": "Attendance & leave",
+          "text": "Biometric or daily log; overtime approved."
         },
         "f4": {
-          "title": "Overtime approval",
-          "text": "Approved in the system, not on paper."
+          "title": "Self-service",
+          "text": "Employees raise their own leave and requests."
         },
         "f5": {
           "title": "Payroll",
           "text": "Prepared and approved where attendance is recorded."
         },
         "f6": {
-          "title": "Performance",
-          "text": "Department KPIs and performance reviews."
+          "title": "Performance & exit",
+          "text": "Reviews, clearances and final settlement."
         },
-        "video": "See how attendance, leave and payroll stay on one record."
+        "video": "See how attendance, leave and payroll stay on one record.",
+        "also": "Also in HRMS",
+        "a1": "Document centre",
+        "a2": "Letter templates",
+        "a3": "Break pass",
+        "a4": "Daily work board",
+        "plant": "For plant workforces",
+        "f7": {
+          "title": "Shifts & policies",
+          "text": "Shifts, weekly offs, attendance and overtime rules."
+        },
+        "f8": {
+          "title": "HR reports",
+          "text": "Dashboard and reports you can act on."
+        }
       },
       "staffing": {
         "f1": {
@@ -1202,7 +1224,22 @@
     "deployments": "Deployments",
     "replacements": "Replacements",
     "development-costs": "Development costs",
-    "invoices-payments": "Invoices & payments"
+    "invoices-payments": "Invoices & payments",
+    "customer-material-ledger": "Customer material ledger",
+    "job-work-traceability": "Job-work traceability",
+    "location-inventory": "Location inventory",
+    "visitor-gate-pass": "Visitor gate pass",
+    "shop-floor-production-entry": "Shop-floor production entry",
+    "route-cards-to-invoice": "Route cards to invoice",
+    "manpower-requests": "Manpower requests",
+    "offer-management": "Offer management",
+    "pre-joining-verification": "Pre-joining verification",
+    "joining-checklists": "Joining checklists",
+    "probation-management": "Probation management",
+    "document-center": "Document center",
+    "change-requests": "Change requests",
+    "hr-analytics-reports": "HR analytics & reports",
+    "post-exit-access": "Post-exit access"
   },
   "Workflow": {
     "plan": {
@@ -3079,6 +3116,17 @@
         "n3": {
           "title": "Read-only customer portal",
           "copy": "Your customer can see their own material without being able to change it."
+        },
+        "art": {
+          "alt": "Illustration: one customer's material received, issued, consumed, returned and scrapped, with the balance still with you",
+          "id": "Material ID MID-2087",
+          "balance": "Still with you (pcs)",
+          "s1": "Received",
+          "s2": "Issued",
+          "s3": "Consumed",
+          "s4": "Returned",
+          "s5": "Scrap",
+          "sample": "Illustration"
         }
       },
       "accounts": {
@@ -3097,7 +3145,24 @@
           "title": "E-invoice and e-way bill",
           "copy": "Connect your GST suvidha provider (ClearTax or Masters India). The IRN is generated when an invoice is approved."
         },
-        "aerospace": "Working with aerospace or defence customers? See the <link>Aerospace & Defence page</link>."
+        "aerospace": "Working with aerospace or defence customers? See the <link>Aerospace & Defence page</link>.",
+        "art": {
+          "alt": "Illustration: an invoice raised in Synax from order and dispatch, its sales voucher in Tally, and its IRN and e-way bill",
+          "synax": "In Synax",
+          "order": "Order",
+          "dispatch": "Dispatch",
+          "invoice": "TAX INVOICE",
+          "taxable": "Taxable value",
+          "total": "Total",
+          "tally": "In Tally",
+          "voucher": "SALES VOUCHER",
+          "party": "Customer",
+          "sales": "Sales",
+          "einv": "GST portal",
+          "irn": "IRN generated",
+          "eway": "E-way bill generated",
+          "sample": "Illustration"
+        }
       },
       "related": {
         "shopfloor": "Live machines, job cards and downtime.",
@@ -3129,7 +3194,18 @@
         "tag": "Shop floor and machines",
         "title": "Stop walking the floor to ask how many are done",
         "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
-        "connectTag": "Connect your machines"
+        "connectTag": "Connect your machines",
+        "art": {
+          "alt": "Illustration: a machine load chart, an operator scanning a route card at a machine, and a board showing machines running, idle and stopped",
+          "plan": "Load chart",
+          "run": "At the machine",
+          "watch": "Machines now",
+          "running": "Running",
+          "idle": "Idle",
+          "stopped": "Stopped",
+          "card": "ROUTE CARD",
+          "sample": "Illustration"
+        }
       },
       "modules": {
         "tag": "What is inside",
@@ -3148,7 +3224,8 @@
         "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
         "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
         "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally.",
-        "show": "See the modules"
+        "show": "See the modules",
+        "hrms": "Attendance and payroll come with <link>Synax HRMS</link>."
       },
       "industries": {
         "tag": "Built for your industry",
@@ -3188,7 +3265,13 @@
           "tag": "GST INVOICE",
           "title": "INV-2201",
           "status": "IRN done"
-        }
+        },
+        "titleHead": "Manufacturing ERP",
+        "titleTail": "Every part accounted for",
+        "lead": "Know where every order stands, from the customer PO to dispatch. Built for precision machine shops and rubber moulders.",
+        "p1": "Customer orders and supplied material traced to dispatch",
+        "p2": "Production confirmed against route cards, not kept in registers",
+        "p3": "Inspection, certificate and GST invoice from the same record"
       },
       "jump": {
         "customer-material": "Customer material",
@@ -3198,12 +3281,27 @@
         "industries": "Industries",
         "faq": "FAQ",
         "problems": "The problem",
-        "more": "More built in"
+        "more": "More built in",
+        "quality": "Quality"
       },
       "problems": {
         "tag": "What goes wrong today",
         "title": "The audit is on Monday. Where is the file?",
-        "lead": "If any of these sound like your week, you're not alone."
+        "lead": "If any of these sound like your week, you're not alone.",
+        "pick": "This happens to us",
+        "picked": "Yes, this is us",
+        "countNone": "Tap the ones that happen in your factory.",
+        "count": "You picked {n} of 4. Let us show you those first.",
+        "art": {
+          "alt": "Illustration: a person preparing for Monday's audit, surrounded by a material spreadsheet, hand tallies, a weighing scale and dispatch paperwork",
+          "day": "MONDAY",
+          "audit": "AUDIT",
+          "l1": "Customer material",
+          "l2": "Counts by hand",
+          "l3": "Mix weights",
+          "l4": "Dispatch papers",
+          "sample": "Illustration"
+        }
       },
       "demoCall": {
         "title": "Bring us your hardest job. We'll trace it with you.",
@@ -3212,9 +3310,9 @@
       "more": {
         "tag": "Also built in",
         "title": "The daily questions, already answered",
-        "lead": "Reports, maintenance, quality cost and follow-ups come with the same records.",
+        "lead": "Reports, shop-floor checks, maintenance, quality cost and follow-ups come with the same records.",
         "m1": {
-          "title": "Ready-made reports",
+          "title": "Reports hub",
           "copy": "Sales, purchase, stock, production, quality and dispatch reports, with Excel registers."
         },
         "m2": {
@@ -3236,12 +3334,66 @@
         "m6": {
           "title": "Ask your plant data",
           "copy": "Synax AI answers from live records and shows where each figure came from."
+        },
+        "m7": {
+          "title": "Checks before a job starts",
+          "copy": "A job can be blocked if the operator is not qualified or the machine is down. Andon calls and first-off checks are recorded too."
+        },
+        "m8": {
+          "title": "Skill matrix and stamps",
+          "copy": "See who is qualified for which operation, and whose stamp is on each record."
+        },
+        "m9": {
+          "title": "AS9100D clause map",
+          "copy": "See which screen holds the records for each AS9100D clause, ready for your next audit."
+        }
+      },
+      "quality": {
+        "tag": "Quality and audit",
+        "title": "The audit is on Monday. Your file is already there.",
+        "lead": "Every check is recorded against the part as the work is done, so nobody rebuilds the file the night before.",
+        "s1": {
+          "title": "Inward inspection",
+          "copy": "Material is accepted or rejected before it reaches the shop floor."
+        },
+        "s2": {
+          "title": "In-process checks",
+          "copy": "First-off and in-process results are recorded at the machine."
+        },
+        "s3": {
+          "title": "Final inspection and FAIR",
+          "copy": "Measured results and first article reports stay with the job."
+        },
+        "s4": {
+          "title": "Certificate of conformance",
+          "copy": "The certificate comes from the same record as the dispatch."
+        },
+        "s5": {
+          "title": "NCR and CAPA",
+          "copy": "A rejection is raised, decided and followed up until it is closed."
+        },
+        "art": {
+          "alt": "Illustration: a part passing inward inspection, in-process checks, final inspection and certificate to dispatch, with rejected parts going to NCR and CAPA",
+          "file": "Part file · RC-2291",
+          "r1": "Inward inspection",
+          "r2": "In-process checks",
+          "r3": "Final inspection and FAIR",
+          "r4": "Certificate of conformance",
+          "r5": "NCR and CAPA",
+          "d1": "Material batch accepted",
+          "d2": "First-off passed at the machine",
+          "d3": "Results and first article recorded",
+          "d4": "Issued with the dispatch",
+          "d5": "Raised, fixed and closed",
+          "sample": "Illustration",
+          "dispatch": "Dispatch",
+          "rejected": "Rejected"
         }
       }
     },
     "hrms": {
       "eyebrow": "For the people who keep your business running",
-      "subtitle": "Attendance, leave and payroll in one place",
+      "subtitle": "From hiring to payroll, in one place",
       "lead": "Run employee records, attendance, leave, overtime approval and payroll with approvals in the same workspace as operations. Attendance can come straight from biometric devices.",
       "imgAlt": "A team seated around a long meeting-room table with laptops",
       "monthTitle": "A month of attendance",
@@ -3275,19 +3427,19 @@
         "stage": "Stage {n}",
         "s1": {
           "title": "Recruitment",
-          "copy": "Manage interviews, your talent pool and employee referrals in one place, and track each referral from application to joining."
+          "copy": "Raise a manpower request, run the interview rounds and release the offer, with referrals tracked along the way."
         },
         "s2": {
-          "title": "Employee records",
-          "copy": "Keep each employee's department, designation, joining date, experience and CTC in one list, and export it to Excel."
+          "title": "Joining",
+          "copy": "Verify details before day one, work through the joining checklist and track probation to confirmation."
         },
         "s3": {
-          "title": "Attendance and leave",
-          "copy": "See missing punches, late arrivals and early exits every day. Leave follows your own policy and holiday calendar."
+          "title": "Employee records",
+          "copy": "One record for each employee, with documents, approved changes and reports that export to Excel."
         },
         "s4": {
-          "title": "Overtime approval",
-          "copy": "Employees request overtime and an approver signs it off before it reaches payroll, with a record of who approved it and when."
+          "title": "Attendance, leave and overtime",
+          "copy": "See missing punches and late arrivals every day. Leave follows your policy, and overtime is approved before it reaches payroll."
         },
         "s5": {
           "title": "Payroll",
@@ -3295,7 +3447,7 @@
         },
         "s6": {
           "title": "Performance and exit",
-          "copy": "Run performance reviews and track department KPIs. When someone leaves, manage clearances, final settlement and the exit interview."
+          "copy": "Run performance reviews and track department KPIs. When someone leaves, manage clearances, final settlement, the exit interview and their system access."
         }
       },
       "month": {
@@ -3334,7 +3486,7 @@
         "a3": "It depends on your organization's size, the modules you start with and how ready your employee records are. You go live module by module, on a plan agreed with you."
       },
       "hero": {
-        "alt": "Illustration: a biometric attendance terminal showing a punch-in, with a fingerprint reader and an ID card, and cards around it for biometric sync, a month of attendance, payroll approval, overtime, leave and the audit trail (sample data)",
+        "alt": "Illustration: a biometric attendance terminal showing a punch-in, with a fingerprint reader and an ID card, and cards around it for biometric sync, a month of attendance, payroll approval, joining, employee self-service and the audit trail (sample data)",
         "sample": "Illustration",
         "badge": "EMPLOYEE RECORD",
         "biometric": {
@@ -3350,16 +3502,6 @@
           "tag": "ATTENDANCE",
           "title": "A month at a glance"
         },
-        "overtime": {
-          "tag": "OVERTIME",
-          "title": "Overtime approved",
-          "sub": "By the right approver"
-        },
-        "leave": {
-          "tag": "LEAVE",
-          "title": "Leave and WFH",
-          "sub": "One flow, with approvals"
-        },
         "audit": {
           "tag": "AUDIT TRAIL",
           "title": "Who changed what",
@@ -3367,13 +3509,44 @@
         },
         "titleHead": "HRMS",
         "titleTail": "Payday without the panic",
-        "lead": "Know who came in, who is on leave and whose overtime is approved, before you run payroll.",
+        "lead": "Bring people on board, see who came in and let them raise their own requests, all before you run payroll.",
         "p1": "Every employee's story in one place, from joining to leaving",
         "p2": "No more chasing attendance sheets: biometric devices feed them in",
         "p3": "Payroll is checked and approved before anyone is paid",
         "terminal": {
           "punch": "PUNCH IN",
           "present": "PRESENT"
+        },
+        "joining": {
+          "tag": "JOINING",
+          "title": "Checklist done",
+          "sub": "Then probation"
+        },
+        "self": {
+          "tag": "SELF-SERVICE",
+          "title": "Leave and documents",
+          "sub": "Raised by employees"
+        }
+      },
+      "self": {
+        "tag": "Employee self-service",
+        "title": "Your people stop queuing at the HR desk",
+        "lead": "Each employee sees their own records and raises their own requests.",
+        "s1": {
+          "title": "Attendance and leave",
+          "copy": "Check their attendance, apply for leave and see the holiday calendar."
+        },
+        "s2": {
+          "title": "Documents and policies",
+          "copy": "Keep their documents in one place and accept policies and agreements online."
+        },
+        "s3": {
+          "title": "Profile and requests",
+          "copy": "View their profile, ask for a change and follow the status of each request."
+        },
+        "s4": {
+          "title": "Assets and resignation",
+          "copy": "See the assets issued to them and submit a resignation the same way."
         }
       }
     },
@@ -4272,6 +4445,1205 @@
     "cta": {
       "title": "See Synax on your own process",
       "text": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
+    }
+  },
+  "FeaturePage": {
+    "recruitment": {
+      "name": "Recruitment",
+      "seoTitle": "Recruitment Software in HRMS",
+      "seoDescription": "From manpower request to joining: track open seats, candidates, interviews and offers in one place.",
+      "eyebrow": "HRMS · Recruitment",
+      "titleHead": "Every open seat,",
+      "titleTail": "accounted for",
+      "lead": "From the request for a person to their first day, see who is where and what is still waiting.",
+      "board": {
+        "open": "{n, plural, one {# seat open} other {# seats open}}",
+        "filled": "{n} of {total} filled",
+        "sample": "Sample data",
+        "c1": "Applied",
+        "c2": "Interview",
+        "c3": "Selected",
+        "c4": "Offer",
+        "c5": "Joined"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Hiring usually lives in mail, phone calls and one person's memory. Pick a question.",
+        "q1": "How many seats are still open?",
+        "a1": "Each manpower request shows what was asked, how many joined and how many are still open.",
+        "q2": "Where is that good candidate from last month?",
+        "a2": "Search the talent pool by skill, name, email or mobile.",
+        "q3": "What did the interviewers say?",
+        "a3": "Every round, its feedback, the HR recommendation and the final decision stay with the candidate.",
+        "q4": "Has the offer gone out?",
+        "a4": "Each offer shows its status, annual CTC and joining date."
+      },
+      "views": {
+        "sample": "Sample data",
+        "joined": "{n} of {total} joined",
+        "search": "VMC operator",
+        "h1": "Manpower requests",
+        "h2": "Talent pool",
+        "h3": "Interview record",
+        "h4": "Offer and joining",
+        "role1": "CNC operator",
+        "by1": "Asked by Production",
+        "role2": "Quality inspector",
+        "by2": "Asked by Quality",
+        "role3": "Store assistant",
+        "by3": "Asked by Stores",
+        "cv1": "VMC operator",
+        "cvd1": "Skill: VMC machining",
+        "cv2": "VMC setter",
+        "cvd2": "Skill: machine setting",
+        "cv3": "CNC operator",
+        "cvd3": "Skill: CNC turning",
+        "round1": "Round 1: technical",
+        "note1": "Reads drawings well",
+        "round2": "Round 2: shop floor",
+        "note2": "Set up the job correctly",
+        "round3": "HR recommendation",
+        "note3": "Recommended",
+        "round4": "Final decision",
+        "note4": "Selected",
+        "offer1": "Offer drafted",
+        "offer2": "Offer accepted",
+        "offer3": "Pre-joining details submitted",
+        "offer4": "Pre-joining verification",
+        "offer5": "Joining date"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "Six steps from need to joining",
+        "title": "From need to joining",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Manpower request",
+          "copy": "A department says how many people it needs and by when."
+        },
+        "s2": {
+          "title": "Job position",
+          "copy": "HR sets the position, department and designation."
+        },
+        "s3": {
+          "title": "Candidates",
+          "copy": "Gather candidates from applications, referrals and the talent pool."
+        },
+        "s4": {
+          "title": "Interviews",
+          "copy": "Set the rounds, record feedback and evaluate each candidate."
+        },
+        "s5": {
+          "title": "Offer",
+          "copy": "Prepare the offer with its CTC and joining date, and see when it is accepted."
+        },
+        "s6": {
+          "title": "Pre-joining check",
+          "copy": "Verify details and documents before the first day."
+        }
+      },
+      "cta": {
+        "title": "Hire without losing track",
+        "text": "See how your own hiring would run in Synax HRMS."
+      },
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Everything hiring needs, in six parts",
+        "lead": "Each part records what you would otherwise keep in sheets and mail.",
+        "m1": {
+          "title": "Manpower requests",
+          "copy": "Departments ask for people in the system, not in a corridor.",
+          "c1": "Requester",
+          "c2": "Seats",
+          "c3": "Expected joining"
+        },
+        "m2": {
+          "title": "Job positions",
+          "copy": "One definition of the role that everyone works from.",
+          "c1": "Position code",
+          "c2": "Department",
+          "c3": "Designation"
+        },
+        "m3": {
+          "title": "Candidates",
+          "copy": "Applications, referrals and a searchable talent pool.",
+          "c1": "Experience",
+          "c2": "Notice period",
+          "c3": "Key skills"
+        },
+        "m4": {
+          "title": "Interviews & evaluation",
+          "copy": "Rounds are set once and every answer is written down.",
+          "c1": "Rounds",
+          "c2": "Feedback",
+          "c3": "Final decision"
+        },
+        "m5": {
+          "title": "Offers",
+          "copy": "Know what was offered, to whom and whether it has gone.",
+          "c1": "Annual CTC",
+          "c2": "Joining date",
+          "c3": "Status"
+        },
+        "m6": {
+          "title": "Pre-joining check",
+          "copy": "Details are checked before the person walks in.",
+          "c1": "Completion",
+          "c2": "Submitted",
+          "c3": "Verification"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "The candidate becomes an employee",
+        "lead": "Hiring hands over to the rest of Synax.",
+        "n1": {
+          "title": "Joining",
+          "copy": "Checklists, probation and confirmation for the new person."
+        },
+        "n2": {
+          "title": "Employee self-service",
+          "copy": "They see their own attendance, leave and documents."
+        },
+        "n3": {
+          "title": "Staffing & Resource Management",
+          "copy": "Hiring for your customers? Requirements, deployments and billing."
+        }
+      },
+      "sim": {
+        "seats": "{n, plural, one {# seat} other {# seats}}",
+        "hint": "Try it: click a candidate to move them to the next stage.",
+        "move": "Move {who} to {stage}",
+        "status": "{who} is at {stage}",
+        "full": "All seats filled",
+        "reset": "Start again",
+        "r1": "CNC operator",
+        "r2": "Quality inspector",
+        "r3": "Store assistant",
+        "s1": "The application is in. Nothing is lost in a mailbox.",
+        "s2": "Rounds are set and each interviewer records feedback.",
+        "s3": "The final decision is written down with the HR recommendation.",
+        "s4": "The offer is prepared with its CTC and joining date.",
+        "s5": "The seat is filled and joining tasks can begin."
+      },
+      "compare": {
+        "today": "Hiring today",
+        "synax": "With Synax",
+        "label": "Compare hiring today with hiring in Synax",
+        "hint": "Drag the handle",
+        "sample": "Sample data",
+        "b1": "Fwd: Fwd: Resume_final(2).pdf",
+        "b2": "Missed call from a candidate, 6:40 pm",
+        "b3": "Who is interviewing RK??",
+        "b4": "hiring_list_new_v7.xlsx",
+        "b5": "Production: where is my operator?",
+        "b6": "Offer letter. Ask sir first.",
+        "h1": "Request",
+        "v1": "CNC operator · 3 seats",
+        "d1": "1 joined, 2 open",
+        "h2": "Candidates",
+        "v2": "6 candidates",
+        "d2": "Notice period and role applied for",
+        "h3": "Interviews",
+        "v3": "Feedback recorded",
+        "d3": "Every round, one place",
+        "h4": "Offer",
+        "v4": "NK accepted",
+        "d4": "Joining date set"
+      },
+      "more": "See how recruitment works"
+    },
+    "attendance": {
+      "name": "Attendance & leave",
+      "seoTitle": "Attendance and Leave Software in HRMS",
+      "seoDescription": "Biometric attendance, leave as per your policy and approved overtime, recorded every day.",
+      "eyebrow": "HRMS · Attendance & leave",
+      "titleHead": "No more fights",
+      "titleTail": "over the muster",
+      "lead": "Punches, leave and overtime are recorded and approved every day, so month end is already done.",
+      "more": "See how attendance works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Attendance usually lives in a register, a phone and a supervisor's memory. Pick a question.",
+        "q1": "Who is in today?",
+        "a1": "The daily log shows who is present, not marked, late or missing a punch.",
+        "q2": "Who approved this overtime?",
+        "a2": "Each request keeps the hours asked, the hours approved, who approved and when.",
+        "q3": "Who is on leave today?",
+        "a3": "Leave requests and approvals are recorded, and the leave dashboard shows who is on leave today.",
+        "q4": "Is the month ready to close?",
+        "a4": "Attendance, leave and overtime are approved first, so the month closes on clean records."
+      },
+      "views": {
+        "sample": "Sample data",
+        "approved": "Approved",
+        "h1": "Today at a glance",
+        "h2": "Overtime approvals",
+        "h3": "On leave today",
+        "h4": "Before month end",
+        "k1": "Present",
+        "k2": "Not marked",
+        "k3": "Late in",
+        "k4": "Missing punch",
+        "ot1": "RK · 2 h",
+        "otd1": "Shift A · approved by the supervisor",
+        "ot2": "SP · 3 h",
+        "otd2": "Shift B · approved by the manager",
+        "ot3": "AM · 1.5 h",
+        "otd3": "Shift A · approved by the supervisor",
+        "ready1": "Missing punches corrected",
+        "ready2": "Leave approved",
+        "ready3": "Overtime approved",
+        "ready4": "Records ready to close",
+        "lv1": "Casual leave",
+        "lv2": "Sick leave",
+        "lv3": "Earned leave"
+      },
+      "try": {
+        "title": "Try it: you are the approver",
+        "asked": "{n} h overtime asked",
+        "approve": "Approve",
+        "reject": "Reject",
+        "yes": "Approved and recorded",
+        "no": "Rejected",
+        "total": "{n} h approved this month",
+        "waiting": "Requests waiting: {n}",
+        "reset": "Start again",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From shift to month end",
+        "title": "The working day, in six steps",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Shifts and policy",
+          "copy": "Set shift timings, grace time and leave rules once."
+        },
+        "s2": {
+          "title": "Punch in",
+          "copy": "Biometric devices or the daily log record the day."
+        },
+        "s3": {
+          "title": "Exceptions",
+          "copy": "Late, early and missing punches stand out."
+        },
+        "s4": {
+          "title": "Leave",
+          "copy": "Leave requests are recorded with their type and reason, and approvers decide."
+        },
+        "s5": {
+          "title": "Overtime",
+          "copy": "Extra hours are approved before they are counted."
+        },
+        "s6": {
+          "title": "Month closed",
+          "copy": "Approved records are ready for your accounts team."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Everything about the working day, in six parts",
+        "lead": "Each part records what you would otherwise keep in registers.",
+        "m1": {
+          "title": "Daily attendance",
+          "copy": "Device punches and the HR log side by side.",
+          "c1": "Biometric punches",
+          "c2": "In and out",
+          "c3": "Hours"
+        },
+        "m2": {
+          "title": "Shifts",
+          "copy": "Each shift with its own timings.",
+          "c1": "Start and end",
+          "c2": "Break",
+          "c3": "Grace"
+        },
+        "m3": {
+          "title": "Attendance policy",
+          "copy": "One rule for late coming and half days.",
+          "c1": "Late grace",
+          "c2": "Half-day hours",
+          "c3": "Full-day hours"
+        },
+        "m4": {
+          "title": "Leave",
+          "copy": "Requests and approvals under your own leave policy.",
+          "c1": "Leave type",
+          "c2": "Dates",
+          "c3": "Approval"
+        },
+        "m5": {
+          "title": "Overtime approval",
+          "copy": "No extra hour without a yes.",
+          "c1": "Requested",
+          "c2": "Approved",
+          "c3": "Approved by"
+        },
+        "m6": {
+          "title": "Break pass and reports",
+          "copy": "Time away from the floor, and the reports to act on.",
+          "c1": "Break pass",
+          "c2": "Daily report",
+          "c3": "Leave dashboard"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "A clean month, everywhere it is needed",
+        "lead": "Attendance feeds the rest of Synax.",
+        "n1": {
+          "title": "Month end",
+          "copy": "See how attendance, leave and overtime come together."
+        },
+        "n2": {
+          "title": "Employee self-service",
+          "copy": "Holiday calendar, documents and requests for each employee."
+        },
+        "n3": {
+          "title": "Manufacturing ERP",
+          "copy": "Plant attendance meets production."
+        }
+      },
+      "cta": {
+        "title": "Close the month without arguments",
+        "text": "See how your shifts and leave rules would run in Synax HRMS."
+      },
+      "day": {
+        "hint": "Drag to move through the day",
+        "present": "Present",
+        "late": "Late",
+        "leave": "On leave",
+        "notin": "Not in",
+        "left": "Left",
+        "overtime": "Overtime",
+        "sample": "Sample data",
+        "m1": "Before the shift: the devices are ready",
+        "m2": "Punch-ins arrive as people walk in",
+        "m3": "Late arrivals are flagged at once",
+        "m4": "After shift end, only approved overtime counts"
+      }
+    },
+    "payroll": {
+      "name": "Payroll",
+      "seoTitle": "Payroll Software with Approvals in HRMS",
+      "seoDescription": "Salary templates, approved attendance and overtime, payroll approvals and protected access.",
+      "eyebrow": "HRMS · Payroll",
+      "titleHead": "Payday,",
+      "titleTail": "without the doubts",
+      "lead": "Start from approved attendance, approve the run, and keep salaries behind a verification code.",
+      "more": "See how payroll works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "vault": {
+        "sheet": "Salary run · this month",
+        "open": "Open",
+        "locked": "Month locked",
+        "needCode": "Verification code needed",
+        "a1": "Prepared",
+        "a2": "Checked",
+        "a3": "Approved",
+        "a4": "Released",
+        "unlock": "Unlock with code",
+        "approve": "Give approval {n} of 4",
+        "again": "Run it again",
+        "hint": "Try it: unlock the sheet and approve the month",
+        "sample": "Sample data"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Salary questions usually mean opening three sheets and calling two people. Pick a question.",
+        "q1": "Why is this salary different?",
+        "a1": "The month's attendance, leave and overtime are approved records, so the reason can be shown.",
+        "q2": "Who approved this month's payroll?",
+        "a2": "Payroll runs with approvals, and each approval stays on record.",
+        "q3": "Who can see salaries?",
+        "a3": "Payroll needs a verification code and locks again after 15 minutes without activity.",
+        "q4": "Are salary structures consistent?",
+        "a4": "CTC templates keep the same structure for people in the same kind of role."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Behind RK's month",
+        "h2": "Approval record",
+        "h3": "Payroll access",
+        "h4": "CTC templates",
+        "rec1": "Days present",
+        "val1": "24",
+        "rec2": "Approved leave",
+        "val2": "2",
+        "rec3": "Overtime approved",
+        "val3": "6 h",
+        "rec4": "Missing punches left",
+        "val4": "0",
+        "by1": "Prepared",
+        "at1": "HR · 1st of the month",
+        "by2": "Checked",
+        "at2": "Accounts · 1st",
+        "by3": "Approved",
+        "at3": "Manager · 2nd",
+        "by4": "Released",
+        "at4": "Owner · 2nd",
+        "safe1": "Verification code to open payroll",
+        "safe2": "Locks after 15 minutes without activity",
+        "safe3": "Only permitted roles get in",
+        "safe4": "Closed again when you leave",
+        "tpl1": "Operator template",
+        "tpld1": "One structure for shop floor operators",
+        "tpl2": "Staff template",
+        "tpld2": "One structure for office staff",
+        "tpl3": "Manager template",
+        "tpld3": "One structure for managers"
+      },
+      "try": {
+        "title": "Try it: clear the month before you run payroll",
+        "cleared": "Cleared",
+        "ran": "Payroll sent for approval.",
+        "ready": "Everything is cleared. Run the payroll.",
+        "left": "{n} still to clear",
+        "run": "Run payroll",
+        "reset": "Start again",
+        "sample": "Sample data",
+        "i1": "Missing punches",
+        "w1": "2 waiting to be corrected",
+        "i2": "Leave requests",
+        "w2": "3 waiting for a decision",
+        "i3": "Overtime",
+        "w3": "5 hours waiting for approval",
+        "i4": "New joiners",
+        "w4": "1 salary template to set"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From salary template to locked month",
+        "title": "Six steps to payday",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Salary template",
+          "copy": "Set the CTC structure once and use it again."
+        },
+        "s2": {
+          "title": "Attendance and leave",
+          "copy": "The month's days are approved first."
+        },
+        "s3": {
+          "title": "Overtime",
+          "copy": "Extra hours count only after approval."
+        },
+        "s4": {
+          "title": "Prepare",
+          "copy": "HR prepares the run from the approved month."
+        },
+        "s5": {
+          "title": "Approve",
+          "copy": "The right people approve before anyone is paid."
+        },
+        "s6": {
+          "title": "Lock",
+          "copy": "Access closes behind a verification code."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Payroll you can defend, in six parts",
+        "lead": "Each part removes a reason to argue about salary.",
+        "m1": {
+          "title": "CTC templates",
+          "copy": "Salary structures you set once.",
+          "c1": "Template",
+          "c2": "Components",
+          "c3": "Role"
+        },
+        "m2": {
+          "title": "Approved attendance",
+          "copy": "The month starts from checked records.",
+          "c1": "Present",
+          "c2": "Leave",
+          "c3": "Missing punches"
+        },
+        "m3": {
+          "title": "Approved overtime",
+          "copy": "Extra pay has a name behind it.",
+          "c1": "Requested",
+          "c2": "Approved",
+          "c3": "Approved by"
+        },
+        "m4": {
+          "title": "Payroll approvals",
+          "copy": "Nobody is paid on one person's say.",
+          "c1": "Prepared",
+          "c2": "Approved",
+          "c3": "Record"
+        },
+        "m5": {
+          "title": "Protected access",
+          "copy": "Salaries stay private.",
+          "c1": "Verification code",
+          "c2": "Auto lock",
+          "c3": "Permitted roles"
+        },
+        "m6": {
+          "title": "Employee records",
+          "copy": "CTC and experience in one list.",
+          "c1": "Designation",
+          "c2": "CTC",
+          "c3": "Excel export"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Payroll sits on good records",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Attendance & leave",
+          "copy": "Where the month's days and overtime are approved."
+        },
+        "n2": {
+          "title": "Employee self-service",
+          "copy": "People see their own records and raise requests."
+        },
+        "n3": {
+          "title": "Employee lifecycle",
+          "copy": "From joining to final settlement."
+        }
+      },
+      "cta": {
+        "title": "Run payday without the panic",
+        "text": "See how your salary structure and approvals would run in Synax HRMS."
+      }
+    },
+    "selfService": {
+      "name": "Self-service",
+      "seoTitle": "Employee Self-Service in HRMS",
+      "seoDescription": "Employees see their own attendance, leave, documents, assets and requests.",
+      "eyebrow": "HRMS · Self-service",
+      "titleHead": "Fewer questions",
+      "titleTail": "at the HR desk",
+      "lead": "Each employee sees their own records and raises their own requests, so HR stops answering the same questions.",
+      "more": "See how self-service works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "desk": {
+        "phone": "My Synax",
+        "tap": "Tap a tile to see the answer",
+        "desk": "HR desk",
+        "waiting": "{n} waiting",
+        "clear": "Desk is clear",
+        "self": "Self-service",
+        "hint": "Try it: tap the phone and watch the desk clear",
+        "sample": "Sample data",
+        "app1": "My leaves",
+        "app2": "My attendance",
+        "app3": "My documents",
+        "app4": "My assets",
+        "q1": "How many leaves did I take?",
+        "q2": "Was my punch recorded?",
+        "q3": "Can you send my document?",
+        "q4": "Which laptop is in my name?",
+        "r1": "2 leaves this month",
+        "r2": "In at 09:05 today",
+        "r3": "Offer letter is here",
+        "r4": "Laptop issued to you"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner hears",
+        "lead": "HR time goes in small questions that employees could answer themselves. Pick one.",
+        "q1": "Why is HR always busy with small things?",
+        "a1": "Employees look up their own leave, attendance and holidays instead of asking.",
+        "q2": "Where is my document?",
+        "a2": "Each employee has their own documents in one place.",
+        "q3": "What happened to my change request?",
+        "a3": "A request is raised in the system and shows its status.",
+        "q4": "Did everyone accept the policy?",
+        "a4": "Policies and agreements are accepted online."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "My leaves and attendance",
+        "v1": {
+          "r1": "Leave this month",
+          "x1": "2",
+          "r2": "Today punch in",
+          "x2": "09:05",
+          "r3": "Next holiday",
+          "x3": "26 Jan",
+          "r4": "Leave request",
+          "x4": "Approved"
+        },
+        "h2": "My documents",
+        "v2": {
+          "r1": "Offer letter",
+          "x1": "View",
+          "r2": "ID proof",
+          "x2": "View",
+          "r3": "Address proof",
+          "x3": "View",
+          "r4": "Certificate",
+          "x4": "View"
+        },
+        "h3": "My requests",
+        "v3": {
+          "r1": "Address change",
+          "x1": "Approved",
+          "r2": "Bank detail change",
+          "x2": "Pending",
+          "r3": "Mobile number change",
+          "x3": "Approved",
+          "r4": "Emergency contact",
+          "x4": "Approved"
+        },
+        "h4": "Policies and agreements",
+        "v4": {
+          "r1": "Leave policy",
+          "x1": "Accepted",
+          "r2": "Code of conduct",
+          "x2": "Accepted",
+          "r3": "NDA",
+          "x3": "Accepted",
+          "r4": "Declaration",
+          "x4": "Pending"
+        }
+      },
+      "try": {
+        "title": "Try it: raise a request and follow it",
+        "next": "Move to next status",
+        "reset": "Start again",
+        "sample": "Sample data",
+        "k1": "Change address",
+        "k2": "Change bank details",
+        "k3": "Change mobile number",
+        "s1": "Raised",
+        "s2": "With HR",
+        "s3": "Approved",
+        "m0": "Pick a request to begin.",
+        "m1": "Raised. The employee can see it.",
+        "m2": "HR is checking it.",
+        "m3": "Approved and on record."
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From login to done",
+        "title": "Six things an employee does alone",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Sign in",
+          "copy": "Each employee has their own login."
+        },
+        "s2": {
+          "title": "Check",
+          "copy": "Attendance, leave and holidays at a glance."
+        },
+        "s3": {
+          "title": "Ask",
+          "copy": "Leave and changes are raised as requests."
+        },
+        "s4": {
+          "title": "Follow",
+          "copy": "Each request shows its status."
+        },
+        "s5": {
+          "title": "Accept",
+          "copy": "Policies and agreements are accepted online."
+        },
+        "s6": {
+          "title": "Exit",
+          "copy": "Resignation is submitted the same way."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One login, six parts of working life",
+        "lead": "Each part is one less reason to walk to the HR desk.",
+        "m1": {
+          "title": "My profile",
+          "copy": "Their own details, with changes by request.",
+          "c1": "Profile",
+          "c2": "Change request",
+          "c3": "Status"
+        },
+        "m2": {
+          "title": "My attendance",
+          "copy": "Their own days, without asking a supervisor.",
+          "c1": "In and out",
+          "c2": "Late",
+          "c3": "Missing punch"
+        },
+        "m3": {
+          "title": "My leaves",
+          "copy": "Leave and holidays in view.",
+          "c1": "Leave type",
+          "c2": "Dates",
+          "c3": "Status"
+        },
+        "m4": {
+          "title": "My requests",
+          "copy": "Everything asked for, in one list.",
+          "c1": "Raised",
+          "c2": "Pending",
+          "c3": "Approved"
+        },
+        "m5": {
+          "title": "Documents and policies",
+          "copy": "Their papers and what they accepted.",
+          "c1": "My documents",
+          "c2": "Policies",
+          "c3": "Agreements"
+        },
+        "m6": {
+          "title": "Assets and resignation",
+          "copy": "What was issued, and leaving properly.",
+          "c1": "My assets",
+          "c2": "Resignation",
+          "c3": "Status"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Self-service works with the rest",
+        "lead": "The same records HR works on.",
+        "n1": {
+          "title": "Attendance & leave",
+          "copy": "Where requests are approved."
+        },
+        "n2": {
+          "title": "Recruitment",
+          "copy": "Where their journey started."
+        },
+        "n3": {
+          "title": "Employee lifecycle",
+          "copy": "From joining to exit."
+        }
+      },
+      "cta": {
+        "title": "Give HR its day back",
+        "text": "See what your employees would see in Synax HRMS."
+      }
+    },
+    "joining": {
+      "name": "Joining & records",
+      "seoTitle": "Employee Joining and Records in HRMS",
+      "seoDescription": "Joining checklists, documents, probation and employee changes in one employee record.",
+      "eyebrow": "HRMS · Joining & records",
+      "titleHead": "A new joiner,",
+      "titleTail": "nothing missing",
+      "lead": "Checklists, documents and probation are followed up in the system, and each person's records stay together.",
+      "more": "See how joining works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "file": {
+        "desk": "Papers to collect",
+        "tab": "Employee file",
+        "who": "RK · New joiner",
+        "role": "CNC operator",
+        "left": "{n} still to collect",
+        "ready": "Ready for day one",
+        "hint": "Try it: tap a paper to file it",
+        "sample": "Sample data",
+        "d1": "ID proof",
+        "d2": "Address proof",
+        "d3": "Education certificate",
+        "d4": "Experience letter",
+        "d5": "Signed NDA",
+        "d6": "Declaration"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Joining papers usually sit in mail, a cupboard and someone's phone. Pick a question.",
+        "q1": "Is the new person ready to start?",
+        "a1": "Joining checklists show the tasks, and which of them are mandatory.",
+        "q2": "Where are their documents?",
+        "a2": "The document center keeps documents for each employee and candidate.",
+        "q3": "Whose probation is ending?",
+        "a3": "Probation shows who is active, due for review or overdue.",
+        "q4": "Who changed this role or department?",
+        "a4": "Employee changes are recorded with type, effective date, requester and status."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Joining checklist",
+        "v1": {
+          "r1": "ID card issued",
+          "x1": "Done",
+          "r2": "Documents collected",
+          "x2": "Done",
+          "r3": "Policy accepted",
+          "x3": "Pending",
+          "r4": "Asset issued",
+          "x4": "Pending"
+        },
+        "h2": "Document center",
+        "v2": {
+          "r1": "RK · Employee",
+          "x1": "6 documents",
+          "r2": "SP · Employee",
+          "x2": "5 documents",
+          "r3": "AM · Candidate",
+          "x3": "3 documents",
+          "r4": "VN · Employee",
+          "x4": "7 documents"
+        },
+        "h3": "Probation",
+        "v3": {
+          "r1": "Active",
+          "x1": "8",
+          "r2": "Review due",
+          "x2": "2",
+          "r3": "Overdue",
+          "x3": "1",
+          "r4": "Next to end",
+          "x4": "RK · 12 days"
+        },
+        "h4": "Employee changes",
+        "v4": {
+          "r1": "Department transfer",
+          "x1": "Approved",
+          "r2": "Designation change",
+          "x2": "Pending",
+          "r3": "Manager change",
+          "x3": "Approved",
+          "r4": "Location change",
+          "x4": "Approved"
+        }
+      },
+      "try": {
+        "title": "Try it: move time forward",
+        "month": "Month {n}",
+        "ends": "Ends month {n}",
+        "active": "On probation",
+        "due": "Review due",
+        "overdue": "Overdue",
+        "done": "Reviewed",
+        "review": "Mark reviewed",
+        "reset": "Start again",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From offer to a complete record",
+        "title": "Six steps of joining",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Set the rules",
+          "copy": "Define document types, requirements and checklists once."
+        },
+        "s2": {
+          "title": "Pre-joining",
+          "copy": "Details are submitted and verified before day one."
+        },
+        "s3": {
+          "title": "Day one",
+          "copy": "Joining tasks start for the new person."
+        },
+        "s4": {
+          "title": "Agreements",
+          "copy": "NDA, declarations and HR policies are accepted."
+        },
+        "s5": {
+          "title": "Probation",
+          "copy": "Reviews that are due or overdue stand out."
+        },
+        "s6": {
+          "title": "Changes",
+          "copy": "Later changes are recorded with their effective date."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One record from the first day",
+        "lead": "Each part replaces a paper folder or a sheet.",
+        "m1": {
+          "title": "Joining checklists",
+          "copy": "The same steps for every new person.",
+          "c1": "Tasks",
+          "c2": "Mandatory",
+          "c3": "Status"
+        },
+        "m2": {
+          "title": "Documents",
+          "copy": "Required papers, collected and kept.",
+          "c1": "Document types",
+          "c2": "Requirements",
+          "c3": "Document center"
+        },
+        "m3": {
+          "title": "Employee records",
+          "copy": "One record that everyone works from.",
+          "c1": "Profile",
+          "c2": "Department",
+          "c3": "Designation"
+        },
+        "m4": {
+          "title": "Probation",
+          "copy": "No review forgotten.",
+          "c1": "Active",
+          "c2": "Review due",
+          "c3": "Overdue"
+        },
+        "m5": {
+          "title": "Employee changes",
+          "copy": "A history of what changed and when.",
+          "c1": "Change type",
+          "c2": "Effective date",
+          "c3": "Requester"
+        },
+        "m6": {
+          "title": "Agreements",
+          "copy": "Accepted online, not lost in a drawer.",
+          "c1": "NDA",
+          "c2": "Declarations",
+          "c3": "HR policies"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "The record follows the person",
+        "lead": "Joining hands over to daily work.",
+        "n1": {
+          "title": "Recruitment",
+          "copy": "Where the joiner came from."
+        },
+        "n2": {
+          "title": "Attendance & leave",
+          "copy": "Their working days start."
+        },
+        "n3": {
+          "title": "Self-service",
+          "copy": "They see their own records."
+        }
+      },
+      "cta": {
+        "title": "Start every joiner the right way",
+        "text": "See how your joining checklist would run in Synax HRMS."
+      }
+    },
+    "exit": {
+      "name": "Performance & exit",
+      "seoTitle": "Performance Reviews and Employee Exit in HRMS",
+      "seoDescription": "Review cycles, resignations, exit clearance, exit interviews and full and final settlement.",
+      "eyebrow": "HRMS · Performance & exit",
+      "titleHead": "Fair reviews,",
+      "titleTail": "clean exits",
+      "lead": "Scores are written down, and no one leaves with a laptop, a dues question or an open login.",
+      "more": "See how exit works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "ring": {
+        "who": "RK",
+        "day": "Last working day: 30th",
+        "ready": "Ready for final settlement",
+        "pending": "{n} clearances pending",
+        "cleared": "Cleared",
+        "hint": "Try it: tap a desk to clear it",
+        "sample": "Sample data",
+        "d1": "IT",
+        "d2": "Stores",
+        "d3": "Accounts",
+        "d4": "HR",
+        "w1": "Laptop to return",
+        "w2": "Tools to return",
+        "w3": "Dues to check",
+        "w4": "Exit interview"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Reviews live in memory and exits in phone calls. Pick a question.",
+        "q1": "Why did they get this rating?",
+        "a1": "Each review keeps the cycle, the score out of five and the manager's notes.",
+        "q2": "Has everything been returned?",
+        "a2": "Exit clearance is followed up by responsibility and status.",
+        "q3": "Is the final settlement done?",
+        "a3": "Settlements show what is pending review and what is approved or paid.",
+        "q4": "Can the person still get in?",
+        "a4": "Post-exit access is handled as assigned tasks."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Performance review",
+        "v1": {
+          "r1": "Cycle",
+          "x1": "Apr–Sep",
+          "r2": "Score",
+          "x2": "4 of 5",
+          "r3": "Variable pay",
+          "x3": "80%",
+          "r4": "Manager notes",
+          "x4": "Recorded"
+        },
+        "h2": "Exit clearance",
+        "v2": {
+          "r1": "IT",
+          "x1": "Cleared",
+          "r2": "Stores",
+          "x2": "Cleared",
+          "r3": "Accounts",
+          "x3": "Pending",
+          "r4": "HR",
+          "x4": "Pending"
+        },
+        "h3": "Full and final settlement",
+        "v3": {
+          "r1": "Total settlements",
+          "x1": "4",
+          "r2": "Pending review",
+          "x2": "1",
+          "r3": "Approved or paid",
+          "x3": "3",
+          "r4": "Exit interviews pending",
+          "x4": "1"
+        },
+        "h4": "Post-exit access",
+        "v4": {
+          "r1": "Email",
+          "x1": "Task done",
+          "r2": "ERP login",
+          "x2": "Task done",
+          "r3": "Shared drive",
+          "x3": "Pending",
+          "r4": "Gate pass",
+          "x4": "Pending"
+        }
+      },
+      "try": {
+        "title": "Try it: you are the manager",
+        "score": "Score",
+        "give": "Give {n} of 5",
+        "pay": "Variable pay: {n}%",
+        "saved": "Review ready: {score} of 5 with {pay}% variable pay.",
+        "empty": "Tap a star to score.",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From review to last day",
+        "title": "Six steps, nothing left open",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Review cycle",
+          "copy": "Set the cycle and period, then score each employee."
+        },
+        "s2": {
+          "title": "Resignation",
+          "copy": "The request, notice period and last day are recorded."
+        },
+        "s3": {
+          "title": "Clearance",
+          "copy": "Each responsible person clears their part."
+        },
+        "s4": {
+          "title": "Exit interview",
+          "copy": "It is scheduled with an interviewer."
+        },
+        "s5": {
+          "title": "Settlement",
+          "copy": "Full and final is reviewed and approved."
+        },
+        "s6": {
+          "title": "Access",
+          "copy": "Post-exit access tasks are assigned."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Reviews and exits in six parts",
+        "lead": "Each part closes a loose end.",
+        "m1": {
+          "title": "Performance reviews",
+          "copy": "A score with a reason.",
+          "c1": "Cycle",
+          "c2": "Score 1–5",
+          "c3": "Variable pay %"
+        },
+        "m2": {
+          "title": "Resignations",
+          "copy": "Every request and its dates.",
+          "c1": "Notice period",
+          "c2": "Last working day",
+          "c3": "Withdrawals"
+        },
+        "m3": {
+          "title": "Exit clearance",
+          "copy": "Who has cleared what.",
+          "c1": "Responsibility",
+          "c2": "Status",
+          "c3": "Authorised by"
+        },
+        "m4": {
+          "title": "Exit interviews",
+          "copy": "Why people leave, written down.",
+          "c1": "Interview date",
+          "c2": "Interviewer",
+          "c3": "Status"
+        },
+        "m5": {
+          "title": "Full & final settlement",
+          "copy": "Dues settled and visible.",
+          "c1": "Pending review",
+          "c2": "Approved",
+          "c3": "Paid"
+        },
+        "m6": {
+          "title": "Post-exit access",
+          "copy": "Access closed as a task.",
+          "c1": "Assigned tasks",
+          "c2": "Owner",
+          "c3": "Status"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "The full employee journey",
+        "lead": "See the other ends of the same record.",
+        "n1": {
+          "title": "Joining & records",
+          "copy": "Where the record begins."
+        },
+        "n2": {
+          "title": "Self-service",
+          "copy": "Resignation can start there."
+        },
+        "n3": {
+          "title": "Recruitment",
+          "copy": "Fill the open seat."
+        }
+      },
+      "cta": {
+        "title": "Let no one leave half-done",
+        "text": "See how your reviews and clearance would run in Synax HRMS."
+      }
     }
   }
 }

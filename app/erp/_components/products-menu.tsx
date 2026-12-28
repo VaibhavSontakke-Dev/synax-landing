@@ -4,11 +4,13 @@ import { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import {
-  ArrowRight, Banknote, BarChart3, FolderKanban, History, Laptop, ListChecks, TriangleAlert, Undo2, Boxes, Briefcase, CalendarCheck, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
-  Gauge, IdCard, MessageSquare, Play, Receipt, Route, ShieldCheck, Sparkles, Target, UserCheck, UserPlus, UserSearch, Users,
+  ArrowRight, Banknote, BarChart3, FolderKanban, History, Laptop, ListChecks, TriangleAlert, Undo2, Boxes, Briefcase, CalendarCheck, CalendarClock, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
+  Gauge, IdCard, MessageSquare, Play, Receipt, Route, ShieldCheck, ShoppingCart, Sparkles, Target, Wrench, UserCheck, UserPlus, UserSearch, Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
+import { FEATURE_PAGES, featureHref } from "../_data/features";
+import { industryHref } from "../_data/industries";
 import { ERP_SUPPORTS, MAIN_PRODUCT_ROUTES, routeFor, type ProductRoute } from "../_data/products";
 import { useDemo } from "./demo-provider";
 
@@ -38,10 +40,10 @@ const FILM: Partial<Record<MainKey, string>> = {
   assets: "/videos/asset-who-has-it.mp4",
 };
 
-/** Icons of the six features of each product, in the order of Nav.menu.<product>.f1–f6. */
+/** Icons of each product's features, in the order of Nav.menu.<product>.f1, f2, … (six, or eight for Manufacturing ERP and HRMS). */
 const FEATURE_ICONS: Record<MainKey, LucideIcon[]> = {
-  precision: [Route, Gauge, Boxes, ShieldCheck, Receipt, FlaskConical],
-  hrms: [IdCard, Fingerprint, CalendarCheck, Clock, Banknote, Target],
+  precision: [ShoppingCart, Route, Gauge, Boxes, ShieldCheck, Receipt, FlaskConical, Wrench],
+  hrms: [UserPlus, IdCard, Fingerprint, UserCheck, Banknote, Target, CalendarClock, BarChart3],
   staffing: [ClipboardList, UserSearch, UserPlus, UserCheck, Clock, Receipt],
   projects: [ClipboardList, CalendarCheck, Receipt, Banknote, BarChart3, TriangleAlert],
   assets: [Laptop, IdCard, ShieldCheck, UserCheck, Undo2, History],
@@ -137,29 +139,69 @@ export function ProductsMenu({ className }: { className: string }) {
         <div>
           <p className={HEADING}>{tm("features")}</p>
           <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-4">
-            {FEATURE_ICONS[key].map((F, i) => (
-              <li key={`${key}-${i}`} className="flex gap-2.5">
-                <F className="mt-0.5 size-[18px] shrink-0 text-brand" aria-hidden="true" />
-                <span>
-                  <span className="block text-[13px] font-bold text-slate-900">{tm(`${key}.f${i + 1}.title`)}</span>
-                  <span className="mt-0.5 block text-xs leading-snug font-medium text-slate-500">{tm(`${key}.f${i + 1}.text`)}</span>
-                </span>
-              </li>
-            ))}
+            {FEATURE_ICONS[key].map((F, i) => {
+              // A feature with its own page (_data/features.ts) is a link to it.
+              const page = FEATURE_PAGES.find((p) => p.product === key && p.slot === i);
+              const body = (
+                <>
+                  <F className="mt-0.5 size-[18px] shrink-0 text-brand" aria-hidden="true" />
+                  <span>
+                    <span className="flex items-center gap-1 text-[13px] font-bold text-slate-900">
+                      {tm(`${key}.f${i + 1}.title`)}
+                      {page ? <ArrowRight className="size-3.5 text-accent-strong" aria-hidden="true" /> : null}
+                    </span>
+                    <span className="mt-0.5 block text-xs leading-snug font-medium text-slate-500">{tm(`${key}.f${i + 1}.text`)}</span>
+                  </span>
+                </>
+              );
+              return (
+                <li key={`${key}-${i}`}>
+                  {page ? (
+                    <Link href={featureHref(page)} className={`-m-1.5 flex gap-2.5 rounded-lg p-1.5 hover:bg-slate-50 ${FOCUS}`}>
+                      {body}
+                    </Link>
+                  ) : (
+                    <div className="flex gap-2.5">{body}</div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
           {key === "precision" ? (
-            <p className="mt-4 flex flex-wrap items-center gap-2 text-xs text-slate-500">
-              {t("erpSupports")}:
-              {ERP_SUPPORTS.map((s) => (
+            <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3">
+              <p className="flex items-center gap-1.5 text-[11px] font-bold tracking-wider text-emerald-700 uppercase">
+                <Factory className="size-4" aria-hidden="true" /> {t("erpSupports")}
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {ERP_SUPPORTS.map((s) => (
+                  <Link
+                    key={s.key}
+                    href={s.href}
+                    className={`flex items-center gap-1.5 rounded-full bg-[#047857] px-3.5 py-1.5 text-xs font-bold text-white shadow-sm transition-colors hover:bg-[#065f46] ${FOCUS}`}
+                  >
+                    {t(s.key)} <ArrowRight className="size-3.5" aria-hidden="true" />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ) : null}
+          {key === "hrms" ? (
+            <div className="mt-4 rounded-xl border border-sky-200 bg-sky-50 p-3">
+              <p className="text-[11px] font-bold tracking-wider text-brand uppercase">{tm("hrms.also")}</p>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                {(["a1", "a2", "a3", "a4"] as const).map((a) => (
+                  <span key={a} className="rounded-full border border-sky-200 bg-surface px-3 py-1 text-xs font-semibold text-slate-700">
+                    {tm(`hrms.${a}`)}
+                  </span>
+                ))}
                 <Link
-                  key={s.key}
-                  href={s.href}
-                  className={`rounded-full border border-emerald-200 px-3 py-1 font-semibold text-slate-700 hover:bg-emerald-50 ${FOCUS}`}
+                  href={industryHref("plant-workforce-hcm")}
+                  className={`ml-auto flex items-center gap-1.5 rounded-full bg-brand-solid px-3.5 py-1.5 text-xs font-bold text-white shadow-sm hover:bg-brand-solid-hover ${FOCUS}`}
                 >
-                  {t(s.key)}
+                  {tm("hrms.plant")} <ArrowRight className="size-3.5" aria-hidden="true" />
                 </Link>
-              ))}
-            </p>
+              </div>
+            </div>
           ) : null}
         </div>
 

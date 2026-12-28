@@ -8,7 +8,7 @@ import { HERO_CX, HeroCard, HeroFrame, HeroLiveCard, HeroSample, useHeroTick } f
  * kit and the rules): a centrepiece with six cards around it, drawn in SVG, every word a message
  * ("ProductPage.hrms.hero" and "ProductPage.staffing.hero"), all figures sample data.
  *   - HrmsHeroVisual     a working biometric attendance terminal (punch screen, fingerprint scan, ID card) with biometric sync, attendance,
- *                        payroll approval, overtime, leave and the audit trail around it.
+ *                        payroll approval, joining, self-service and the audit trail around it.
  *   - StaffingHeroVisual a laptop running a candidate's video interview, the hiring stage moving under it, with the requirement, candidates, interviews, offer,
  *                        deployment and timesheets around it.
  */
@@ -123,8 +123,8 @@ export function HrmsHeroVisual() {
             ))}
           </g>
         </HeroCard>
-        <HeroCard x={512} y={174} tag={t("overtime.tag")} tagW={58} title={t("overtime.title")} sub={t("overtime.sub")} accent delay="-4.2s" />
-        <HeroCard x={44} y={340} tag={t("leave.tag")} tagW={40} title={t("leave.title")} sub={t("leave.sub")} delay="-2.2s" />
+        <HeroCard x={512} y={174} tag={t("joining.tag")} tagW={58} title={t("joining.title")} sub={t("joining.sub")} accent delay="-4.2s" />
+        <HeroCard x={44} y={340} tag={t("self.tag")} tagW={82} title={t("self.title")} sub={t("self.sub")} delay="-2.2s" />
         <HeroCard x={476} y={340} tag={t("audit.tag")} tagW={76} title={t("audit.title")} sub={t("audit.sub")} delay="-5s" />
       </g>
       <HeroSample text={t("sample")} />

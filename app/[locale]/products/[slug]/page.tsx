@@ -12,6 +12,12 @@ import { StaffingPage } from "../../../erp/_components/product-pages/staffing";
 import { WorkDeliveryPage } from "../../../erp/_components/product-pages/work-delivery";
 import { PRODUCT_ROUTES, routeBySlug, type ProductKey } from "../../../erp/_data/products";
 
+/**
+ * Every address here is built ahead of time, so a click may wait for the finished page instead of showing a placeholder
+ * first. This also switches off Next's development warning about reading the address outside <Suspense>.
+ */
+export const instant = false;
+
 /** Each product has its own page layout (see erp/_components/product-pages). */
 const PAGES: Partial<Record<ProductKey, () => React.ReactElement>> = {
   precision: ManufacturingErpPage,

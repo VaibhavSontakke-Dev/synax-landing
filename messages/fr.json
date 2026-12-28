@@ -34,57 +34,79 @@
       "contact": "Nous contacter",
       "precision": {
         "f1": {
-          "title": "Fiches suiveuses",
-          "text": "Chaque opération confirmée sur sa fiche suiveuse."
+          "title": "Ventes, achats et magasin",
+          "text": "Devis, commande client, commande fournisseur et réception."
         },
         "f2": {
+          "title": "Gammes",
+          "text": "Chaque travail suivi de l'atelier à la facture."
+        },
+        "f3": {
           "title": "Suivi des machines",
           "text": "En direct des CNC connectées ; les opérateurs confirment le reste."
         },
-        "f3": {
-          "title": "Matière client",
-          "text": "Stock à façon tracé du bon de livraison au retour."
-        },
         "f4": {
-          "title": "Qualité et certificats",
-          "text": "Validations d'étape, FAIR et certificat de conformité."
+          "title": "Matière client",
+          "text": "Grand livre et façon, du bon à la restitution."
         },
         "f5": {
+          "title": "Qualité et audit",
+          "text": "Contrôle, FAIR, certificat et NCR / CAPA."
+        },
+        "f6": {
           "title": "GST et Tally",
           "text": "Facture électronique via votre prestataire GST, e-way bill et Tally."
         },
-        "f6": {
+        "f7": {
           "title": "Mélanges caoutchouc",
           "text": "Pesée en direct, recettes de cuisson et traçabilité des lots."
+        },
+        "f8": {
+          "title": "Maintenance et rapports",
+          "text": "Entretien machines, arrêts et rapports prêts."
         },
         "video": "Voyez une commande aller de la machine à la facture GST."
       },
       "hrms": {
         "f1": {
-          "title": "Dossiers employés",
-          "text": "Un dossier par personne, de l'arrivée au départ."
+          "title": "Recrutement",
+          "text": "Demandes, entretiens, cooptations et offres."
         },
         "f2": {
-          "title": "Présence biométrique",
-          "text": "Relevés de vos appareils ou journal quotidien."
+          "title": "Intégration et dossiers",
+          "text": "Listes, période d'essai et documents."
         },
         "f3": {
-          "title": "Congés",
-          "text": "Votre politique de congés et votre calendrier."
+          "title": "Présence et congés",
+          "text": "Biométrie ou journal ; heures sup. approuvées."
         },
         "f4": {
-          "title": "Heures supplémentaires",
-          "text": "Approuvées dans le système, pas sur papier."
+          "title": "Libre-service",
+          "text": "Chacun dépose ses congés et demandes."
         },
         "f5": {
           "title": "Paie",
           "text": "Préparée et approuvée là où la présence est saisie."
         },
         "f6": {
-          "title": "Performance",
-          "text": "Indicateurs par service et évaluations."
+          "title": "Performance et départ",
+          "text": "Évaluations, départ et solde de tout compte."
         },
-        "video": "Voyez présence, congés et paie sur un seul dossier."
+        "video": "Voyez présence, congés et paie sur un seul dossier.",
+        "also": "Aussi dans HRMS",
+        "a1": "Centre de documents",
+        "a2": "Modèles de lettres",
+        "a3": "Bons de pause",
+        "a4": "Tableau de travail",
+        "plant": "Pour les usines",
+        "f7": {
+          "title": "Horaires et règles",
+          "text": "Équipes, repos, règles de présence et d'heures sup."
+        },
+        "f8": {
+          "title": "Rapports RH",
+          "text": "Tableau de bord et rapports utiles à l'action."
+        }
       },
       "staffing": {
         "f1": {
@@ -1202,7 +1224,22 @@
     "deployments": "Deployments",
     "replacements": "Replacements",
     "development-costs": "Development costs",
-    "invoices-payments": "Invoices & payments"
+    "invoices-payments": "Invoices & payments",
+    "customer-material-ledger": "Grand livre matière client",
+    "job-work-traceability": "Traçabilité du travail à façon",
+    "location-inventory": "Stock par emplacement",
+    "visitor-gate-pass": "Laissez-passer visiteurs",
+    "shop-floor-production-entry": "Saisie de production en atelier",
+    "route-cards-to-invoice": "Gammes à facturer",
+    "manpower-requests": "Demandes d'effectifs",
+    "offer-management": "Gestion des offres",
+    "pre-joining-verification": "Vérification avant l'embauche",
+    "joining-checklists": "Listes d'intégration",
+    "probation-management": "Suivi de la période d'essai",
+    "document-center": "Centre de documents",
+    "change-requests": "Demandes de modification",
+    "hr-analytics-reports": "Analyses et rapports RH",
+    "post-exit-access": "Accès après départ"
   },
   "Workflow": {
     "plan": {
@@ -3079,6 +3116,17 @@
         "n3": {
           "title": "Portail client en lecture seule",
           "copy": "Votre client voit sa propre matière sans pouvoir la modifier."
+        },
+        "art": {
+          "alt": "Illustration : la matière d'un client reçue, sortie, consommée, retournée et mise au rebut, avec le solde restant chez vous",
+          "id": "Matière MID-2087",
+          "balance": "Encore chez vous (pcs)",
+          "s1": "Reçu",
+          "s2": "Sorti",
+          "s3": "Consommé",
+          "s4": "Retourné",
+          "s5": "Rebut",
+          "sample": "Illustration"
         }
       },
       "accounts": {
@@ -3097,7 +3145,24 @@
           "title": "E-facture et e-way bill",
           "copy": "Connectez votre fournisseur GST suvidha (ClearTax ou Masters India). L'IRN est généré lorsqu'une facture est validée."
         },
-        "aerospace": "Vous travaillez avec des clients de l'aéronautique ou de la défense ? Consultez la <link>page Aéronautique et défense</link>."
+        "aerospace": "Vous travaillez avec des clients de l'aéronautique ou de la défense ? Consultez la <link>page Aéronautique et défense</link>.",
+        "art": {
+          "alt": "Illustration : une facture émise dans Synax à partir de la commande et de l'expédition, son écriture dans Tally, puis son IRN et son e-way bill",
+          "synax": "Dans Synax",
+          "order": "Commande",
+          "dispatch": "Expédition",
+          "invoice": "FACTURE",
+          "taxable": "Montant HT",
+          "total": "Total",
+          "tally": "Dans Tally",
+          "voucher": "ÉCRITURE DE VENTE",
+          "party": "Client",
+          "sales": "Ventes",
+          "einv": "Portail GST",
+          "irn": "IRN généré",
+          "eway": "E-way bill généré",
+          "sample": "Illustration"
+        }
       },
       "related": {
         "shopfloor": "Machines en direct, fiches de travail et arrêts.",
@@ -3129,7 +3194,18 @@
         "tag": "Shop floor and machines",
         "title": "Stop walking the floor to ask how many are done",
         "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
-        "connectTag": "Connect your machines"
+        "connectTag": "Connect your machines",
+        "art": {
+          "alt": "Illustration : un plan de charge, un opérateur qui scanne une gamme devant une machine et un tableau des machines en marche, au repos et arrêtées",
+          "plan": "Plan de charge",
+          "run": "À la machine",
+          "watch": "Les machines",
+          "running": "En marche",
+          "idle": "Au repos",
+          "stopped": "Arrêtée",
+          "card": "GAMME",
+          "sample": "Illustration"
+        }
       },
       "modules": {
         "tag": "What is inside",
@@ -3148,7 +3224,8 @@
         "g4d": "Release jobs on route cards, watch machine counts live, and mix and mould rubber with a full log.",
         "g5d": "Inspect, record failures and their fixes, and issue the certificates your customers ask for.",
         "g6d": "Pack, invoice with the e-invoice and e-way bill, and pass the entries on to Tally.",
-        "show": "Voir les modules"
+        "show": "Voir les modules",
+        "hrms": "La présence et la paie sont assurées par <link>Synax HRMS</link>."
       },
       "industries": {
         "tag": "Built for your industry",
@@ -3188,7 +3265,13 @@
           "tag": "GST INVOICE",
           "title": "INV-2201",
           "status": "IRN done"
-        }
+        },
+        "titleHead": "ERP industriel",
+        "titleTail": "Chaque pièce est suivie",
+        "lead": "Sachez où en est chaque commande, du bon de commande client à l'expédition. Conçu pour les ateliers d'usinage de précision et les mouleurs de caoutchouc.",
+        "p1": "Commandes clients et matière fournie tracées jusqu'à l'expédition",
+        "p2": "Production confirmée sur les gammes, et non dans des registres",
+        "p3": "Contrôle, certificat et facture GST à partir du même enregistrement"
       },
       "jump": {
         "customer-material": "Customer material",
@@ -3198,12 +3281,27 @@
         "industries": "Industries",
         "faq": "FAQ",
         "problems": "The problem",
-        "more": "Aussi inclus"
+        "more": "Aussi inclus",
+        "quality": "Qualité"
       },
       "problems": {
         "tag": "What goes wrong today",
         "title": "The audit is on Monday. Where is the file?",
-        "lead": "If any of these sound like your week, you're not alone."
+        "lead": "If any of these sound like your week, you're not alone.",
+        "pick": "Cela nous arrive",
+        "picked": "Oui, c'est nous",
+        "countNone": "Touchez ceux qui arrivent dans votre usine.",
+        "count": "{n} sur 4 vous parlent. Nous vous les montrerons en premier.",
+        "art": {
+          "alt": "Illustration : une personne prépare l'audit de lundi, entourée d'un tableur matière, de comptages à la main, d'une balance et des papiers d'expédition",
+          "day": "LUNDI",
+          "audit": "AUDIT",
+          "l1": "Matière client",
+          "l2": "Comptage manuel",
+          "l3": "Pesées",
+          "l4": "Papiers d'envoi",
+          "sample": "Illustration"
+        }
       },
       "demoCall": {
         "title": "Bring us your hardest job. We'll trace it with you.",
@@ -3212,9 +3310,9 @@
       "more": {
         "tag": "Aussi inclus",
         "title": "Les questions du quotidien, déjà traitées",
-        "lead": "Rapports, maintenance, coût de la qualité et relances utilisent les mêmes dossiers.",
+        "lead": "Rapports, contrôles atelier, maintenance, coût qualité et relances viennent des mêmes enregistrements.",
         "m1": {
-          "title": "Rapports prêts",
+          "title": "Centre de rapports",
           "copy": "Ventes, achats, stock, production, qualité et expédition, avec registres Excel."
         },
         "m2": {
@@ -3236,12 +3334,66 @@
         "m6": {
           "title": "Interrogez vos données",
           "copy": "Synax AI répond à partir des données réelles et indique leur source."
+        },
+        "m7": {
+          "title": "Contrôles avant de lancer un travail",
+          "copy": "Un travail peut être bloqué si l'opérateur n'est pas qualifié ou si la machine est à l'arrêt. Les appels andon et les contrôles de première pièce sont aussi enregistrés."
+        },
+        "m8": {
+          "title": "Matrice de compétences et tampons",
+          "copy": "Voyez qui est qualifié pour quelle opération, et quel tampon figure sur chaque enregistrement."
+        },
+        "m9": {
+          "title": "Correspondance AS9100D",
+          "copy": "Voyez quel écran contient les enregistrements de chaque clause AS9100D, pour votre prochain audit."
+        }
+      },
+      "quality": {
+        "tag": "Qualité et audit",
+        "title": "L'audit est lundi. Votre dossier est déjà prêt.",
+        "lead": "Chaque contrôle est enregistré sur la pièce au fil du travail : personne ne reconstitue le dossier la veille.",
+        "s1": {
+          "title": "Contrôle à réception",
+          "copy": "La matière est acceptée ou refusée avant d'arriver à l'atelier."
+        },
+        "s2": {
+          "title": "Contrôles en cours",
+          "copy": "Les résultats de première pièce et en cours sont saisis à la machine."
+        },
+        "s3": {
+          "title": "Contrôle final et FAIR",
+          "copy": "Les mesures et rapports de premier article restent avec le travail."
+        },
+        "s4": {
+          "title": "Certificat de conformité",
+          "copy": "Le certificat vient du même enregistrement que l'expédition."
+        },
+        "s5": {
+          "title": "NCR et CAPA",
+          "copy": "Un rebut est signalé, tranché et suivi jusqu'à sa clôture."
+        },
+        "art": {
+          "alt": "Illustration : une pièce passant la réception, les contrôles en cours, le contrôle final et le certificat jusqu'à l'expédition, les rebuts allant en NCR et CAPA",
+          "file": "Dossier pièce · RC-2291",
+          "r1": "Contrôle à réception",
+          "r2": "Contrôles en cours",
+          "r3": "Contrôle final et FAIR",
+          "r4": "Certificat de conformité",
+          "r5": "NCR et CAPA",
+          "d1": "Lot matière accepté",
+          "d2": "Première pièce validée",
+          "d3": "Résultats et premier article saisis",
+          "d4": "Émis avec l'expédition",
+          "d5": "Ouvert, corrigé et clos",
+          "sample": "Illustration",
+          "dispatch": "Expédition",
+          "rejected": "Rejeté"
         }
       }
     },
     "hrms": {
       "eyebrow": "For the people who keep your business running",
-      "subtitle": "Présences, congés et paie au même endroit",
+      "subtitle": "Du recrutement à la paie, au même endroit",
       "lead": "Gérez les dossiers des salariés, la présence, les congés, la validation des heures supplémentaires et la paie avec validations dans le même espace que les opérations. La présence peut venir directement des appareils biométriques.",
       "imgAlt": "Une équipe assise autour d'une longue table de réunion avec des ordinateurs portables",
       "monthTitle": "Un mois de présence",
@@ -3274,28 +3426,28 @@
         "lead": "Your people shouldn't have to tell you the same thing twice. Every stage reads from one record.",
         "stage": "Étape {n}",
         "s1": {
-          "title": "Recruitment",
-          "copy": "Manage interviews, your talent pool and employee referrals in one place, and track each referral from application to joining."
+          "title": "Recrutement",
+          "copy": "Lancez une demande d'effectifs, menez les entretiens et envoyez l'offre, avec le suivi des cooptations."
         },
         "s2": {
-          "title": "Employee records",
-          "copy": "Keep each employee's department, designation, joining date, experience and CTC in one list, and export it to Excel."
+          "title": "Intégration",
+          "copy": "Vérifiez les informations avant le premier jour, suivez la liste d'intégration et la période d'essai."
         },
         "s3": {
-          "title": "Attendance and leave",
-          "copy": "See missing punches, late arrivals and early exits every day. Leave follows your own policy and holiday calendar."
+          "title": "Dossiers des employés",
+          "copy": "Un dossier par employé, avec ses documents, les changements approuvés et des rapports exportables vers Excel."
         },
         "s4": {
-          "title": "Overtime approval",
-          "copy": "Employees request overtime and an approver signs it off before it reaches payroll, with a record of who approved it and when."
+          "title": "Présence, congés et heures supplémentaires",
+          "copy": "Voyez chaque jour les pointages manquants et les retards. Les congés suivent vos règles et les heures supplémentaires sont approuvées avant la paie."
         },
         "s5": {
           "title": "Payroll",
           "copy": "Run payroll from salary (CTC) templates with approvals. Payroll access needs a verification code and locks after 15 minutes without activity."
         },
         "s6": {
-          "title": "Performance and exit",
-          "copy": "Run performance reviews and track department KPIs. When someone leaves, manage clearances, final settlement and the exit interview."
+          "title": "Performance et départ",
+          "copy": "Menez les évaluations et suivez les indicateurs par service. Au départ, gérez le solde de tout compte, l'entretien de sortie et les accès."
         }
       },
       "month": {
@@ -3334,7 +3486,7 @@
         "a3": "It depends on your organization's size, the modules you start with and how ready your employee records are. You go live module by module, on a plan agreed with you."
       },
       "hero": {
-        "alt": "Illustration: a biometric attendance terminal showing a punch-in, with a fingerprint reader and an ID card, and cards around it for biometric sync, a month of attendance, payroll approval, overtime, leave and the audit trail (sample data)",
+        "alt": "Illustration : un terminal de pointage biométrique entouré de cartes pour la synchronisation, la présence, l'approbation de la paie, l'intégration, le libre-service et le journal d'audit (données d'exemple)",
         "sample": "Illustration",
         "badge": "EMPLOYEE RECORD",
         "biometric": {
@@ -3350,16 +3502,6 @@
           "tag": "ATTENDANCE",
           "title": "A month at a glance"
         },
-        "overtime": {
-          "tag": "OVERTIME",
-          "title": "Overtime approved",
-          "sub": "By the right approver"
-        },
-        "leave": {
-          "tag": "LEAVE",
-          "title": "Leave and WFH",
-          "sub": "One flow, with approvals"
-        },
         "audit": {
           "tag": "AUDIT TRAIL",
           "title": "Who changed what",
@@ -3367,13 +3509,44 @@
         },
         "titleHead": "HRMS",
         "titleTail": "Payday without the panic",
-        "lead": "Know who came in, who is on leave and whose overtime is approved, before you run payroll.",
+        "lead": "Intégrez vos recrues, voyez qui est arrivé et laissez chacun déposer ses demandes, avant de lancer la paie.",
         "p1": "Every employee's story in one place, from joining to leaving",
         "p2": "No more chasing attendance sheets: biometric devices feed them in",
         "p3": "Payroll is checked and approved before anyone is paid",
         "terminal": {
           "punch": "PUNCH IN",
           "present": "PRESENT"
+        },
+        "joining": {
+          "tag": "INTÉGRATION",
+          "title": "Liste terminée",
+          "sub": "Puis l'essai"
+        },
+        "self": {
+          "tag": "LIBRE-SERVICE",
+          "title": "Congés et documents",
+          "sub": "Par les employés"
+        }
+      },
+      "self": {
+        "tag": "Libre-service employé",
+        "title": "Fini la file d'attente au bureau RH",
+        "lead": "Chaque employé consulte ses données et dépose lui-même ses demandes.",
+        "s1": {
+          "title": "Présence et congés",
+          "copy": "Consulter sa présence, demander un congé et voir le calendrier des jours fériés."
+        },
+        "s2": {
+          "title": "Documents et règlements",
+          "copy": "Retrouver ses documents et accepter en ligne les règlements et accords."
+        },
+        "s3": {
+          "title": "Profil et demandes",
+          "copy": "Voir son profil, demander une modification et suivre chaque demande."
+        },
+        "s4": {
+          "title": "Équipements et démission",
+          "copy": "Voir les équipements remis et déposer une démission de la même façon."
         }
       }
     },
@@ -4272,6 +4445,1205 @@
     "cta": {
       "title": "See Synax on your own process",
       "text": "A short walkthrough with a Senwell Group systems engineer, using your own parts, people and processes."
+    }
+  },
+  "FeaturePage": {
+    "recruitment": {
+      "name": "Recrutement",
+      "seoTitle": "Logiciel de recrutement dans le SIRH",
+      "seoDescription": "De la demande d'effectifs à l'arrivée : postes ouverts, candidats, entretiens et offres au même endroit.",
+      "eyebrow": "HRMS · Recrutement",
+      "titleHead": "Chaque poste ouvert,",
+      "titleTail": "sous contrôle",
+      "lead": "De la demande au premier jour, voyez où en est chacun et ce qui attend encore.",
+      "board": {
+        "open": "{n, plural, one {# poste ouvert} other {# postes ouverts}}",
+        "filled": "{n} sur {total} pourvus",
+        "sample": "Données d'exemple",
+        "c1": "Candidature",
+        "c2": "Entretien",
+        "c3": "Retenu",
+        "c4": "Offre",
+        "c5": "Arrivé"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "Le recrutement vit dans les mails, les appels et la mémoire d'une personne. Choisissez une question.",
+        "q1": "Combien de postes restent ouverts ?",
+        "a1": "Chaque demande montre le besoin, les arrivées et les postes encore ouverts.",
+        "q2": "Où est ce bon candidat du mois dernier ?",
+        "a2": "Cherchez dans le vivier par compétence, nom, e-mail ou mobile.",
+        "q3": "Qu'ont dit les évaluateurs ?",
+        "a3": "Chaque tour, les retours, l'avis RH et la décision restent avec le candidat.",
+        "q4": "L'offre est-elle partie ?",
+        "a4": "Chaque offre montre son statut, la rémunération annuelle et la date d'arrivée."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "joined": "{n} sur {total} arrivés",
+        "search": "Opérateur VMC",
+        "h1": "Demandes d'effectifs",
+        "h2": "Vivier",
+        "h3": "Suivi des entretiens",
+        "h4": "Offre et arrivée",
+        "role1": "Opérateur CNC",
+        "by1": "Demandé par la production",
+        "role2": "Contrôleur qualité",
+        "by2": "Demandé par la qualité",
+        "role3": "Magasinier",
+        "by3": "Demandé par le magasin",
+        "cv1": "Opérateur VMC",
+        "cvd1": "Compétence : usinage VMC",
+        "cv2": "Régleur VMC",
+        "cvd2": "Compétence : réglage machine",
+        "cv3": "Opérateur CNC",
+        "cvd3": "Compétence : tournage CNC",
+        "round1": "Tour 1 : technique",
+        "note1": "Lit bien les plans",
+        "round2": "Tour 2 : atelier",
+        "note2": "Réglage correct",
+        "round3": "Avis RH",
+        "note3": "Recommandé",
+        "round4": "Décision finale",
+        "note4": "Retenu",
+        "offer1": "Offre en brouillon",
+        "offer2": "Offre acceptée",
+        "offer3": "Informations avant arrivée envoyées",
+        "offer4": "Vérification avant arrivée",
+        "offer5": "Date d'arrivée"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "Six étapes du besoin à l'arrivée",
+        "title": "Du besoin à l'arrivée",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Demande d'effectifs",
+          "copy": "Un service indique combien de personnes et pour quand."
+        },
+        "s2": {
+          "title": "Poste",
+          "copy": "Les RH définissent le poste, le service et la fonction."
+        },
+        "s3": {
+          "title": "Candidats",
+          "copy": "Réunissez les candidats des candidatures, des recommandations et du vivier."
+        },
+        "s4": {
+          "title": "Entretiens",
+          "copy": "Définir les tours, noter les retours et évaluer."
+        },
+        "s5": {
+          "title": "Offre",
+          "copy": "Préparez l'offre avec rémunération et date d'arrivée, et voyez quand elle est acceptée."
+        },
+        "s6": {
+          "title": "Vérification",
+          "copy": "Contrôler informations et documents avant le premier jour."
+        }
+      },
+      "cta": {
+        "title": "Recrutez sans rien perdre de vue",
+        "text": "Voyez comment votre recrutement se déroulerait dans Synax HRMS."
+      },
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Tout le recrutement, en six parties",
+        "lead": "Chaque partie enregistre ce qui resterait dans des tableurs et des mails.",
+        "m1": {
+          "title": "Demandes d'effectifs",
+          "copy": "Les services demandent dans le système, pas dans un couloir.",
+          "c1": "Demandeur",
+          "c2": "Postes",
+          "c3": "Arrivée prévue"
+        },
+        "m2": {
+          "title": "Postes",
+          "copy": "Une seule définition du rôle pour tous.",
+          "c1": "Code du poste",
+          "c2": "Service",
+          "c3": "Fonction"
+        },
+        "m3": {
+          "title": "Candidats",
+          "copy": "Candidatures, recommandations et un vivier consultable.",
+          "c1": "Expérience",
+          "c2": "Préavis",
+          "c3": "Compétences"
+        },
+        "m4": {
+          "title": "Entretiens et évaluation",
+          "copy": "Les tours sont définis et chaque avis est noté.",
+          "c1": "Tours",
+          "c2": "Retours",
+          "c3": "Décision"
+        },
+        "m5": {
+          "title": "Offres",
+          "copy": "Savoir ce qui a été proposé, à qui et si c'est parti.",
+          "c1": "Rémunération annuelle",
+          "c2": "Date d'arrivée",
+          "c3": "Statut"
+        },
+        "m6": {
+          "title": "Vérification",
+          "copy": "Les informations sont contrôlées avant l'arrivée.",
+          "c1": "Avancement",
+          "c2": "Envoyé",
+          "c3": "Vérification"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Le candidat devient employé",
+        "lead": "Le recrutement passe le relais au reste de Synax.",
+        "n1": {
+          "title": "Intégration",
+          "copy": "Listes, période d'essai et confirmation."
+        },
+        "n2": {
+          "title": "Libre-service employé",
+          "copy": "Présence, congés et documents consultés par chacun."
+        },
+        "n3": {
+          "title": "Staffing et ressources",
+          "copy": "Vous recrutez pour vos clients ? Besoins, missions et facturation."
+        }
+      },
+      "sim": {
+        "seats": "{n, plural, one {# poste} other {# postes}}",
+        "hint": "Essayez : cliquez sur un candidat pour le faire avancer.",
+        "move": "Faire passer {who} à {stage}",
+        "status": "{who} : {stage}",
+        "full": "Tous les postes pourvus",
+        "reset": "Recommencer",
+        "r1": "Opérateur CNC",
+        "r2": "Contrôleur qualité",
+        "r3": "Magasinier",
+        "s1": "La candidature est enregistrée, rien ne se perd.",
+        "s2": "Les tours sont définis et chaque avis est noté.",
+        "s3": "La décision est consignée avec l'avis RH.",
+        "s4": "L'offre est préparée avec sa rémunération et sa date d'arrivée.",
+        "s5": "Le poste est pourvu, l'intégration peut commencer."
+      },
+      "compare": {
+        "today": "Recrutement actuel",
+        "synax": "Avec Synax",
+        "label": "Comparer le recrutement actuel avec Synax",
+        "hint": "Glissez la poignée",
+        "sample": "Données d'exemple",
+        "b1": "Tr : Tr : CV_final(2).pdf",
+        "b2": "Appel manqué d'un candidat, 18 h 40",
+        "b3": "Qui reçoit RK en entretien ??",
+        "b4": "liste_recrutement_v7.xlsx",
+        "b5": "Production : où est mon opérateur ?",
+        "b6": "Lettre d'offre. Demander d'abord.",
+        "h1": "Demande",
+        "v1": "Opérateur CNC · 3 postes",
+        "d1": "1 arrivé, 2 ouverts",
+        "h2": "Candidats",
+        "v2": "6 candidats",
+        "d2": "Préavis et poste visé",
+        "h3": "Entretiens",
+        "v3": "Avis enregistrés",
+        "d3": "Tous les tours au même endroit",
+        "h4": "Offre",
+        "v4": "Acceptée par NK",
+        "d4": "Date d'arrivée fixée"
+      },
+      "more": "Voir le recrutement en détail"
+    },
+    "attendance": {
+      "name": "Présence et congés",
+      "seoTitle": "Logiciel de présence et congés dans le SIRH",
+      "seoDescription": "Pointage biométrique, congés selon vos règles et heures supplémentaires approuvées, saisis chaque jour.",
+      "eyebrow": "HRMS · Présence et congés",
+      "titleHead": "Fini les disputes",
+      "titleTail": "sur les pointages",
+      "lead": "Pointages, congés et heures supplémentaires sont saisis et approuvés chaque jour : la fin de mois est déjà faite.",
+      "more": "Voir la présence en détail",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "La présence vit dans un registre, un téléphone et la mémoire d'un chef. Choisissez une question.",
+        "q1": "Qui est là aujourd'hui ?",
+        "a1": "Le journal du jour montre présents, non pointés, retards et pointages manquants.",
+        "q2": "Qui a approuvé ces heures sup. ?",
+        "a2": "Chaque demande garde les heures demandées, approuvées, par qui et quand.",
+        "q3": "Qui est en congé aujourd'hui ?",
+        "a3": "Demandes et approbations sont enregistrées, et le tableau des congés montre qui est absent aujourd'hui.",
+        "q4": "Le mois est-il prêt à être clôturé ?",
+        "a4": "Tout est approuvé d'abord : le mois se clôture sur des données propres."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "approved": "Approuvé",
+        "h1": "La journée en bref",
+        "h2": "Approbation des heures sup.",
+        "h3": "En congé aujourd'hui",
+        "h4": "Avant la fin du mois",
+        "k1": "Présents",
+        "k2": "Non pointés",
+        "k3": "En retard",
+        "k4": "Pointage manquant",
+        "ot1": "RK · 2 h",
+        "otd1": "Équipe A · approuvé par le chef",
+        "ot2": "SP · 3 h",
+        "otd2": "Équipe B · approuvé par le responsable",
+        "ot3": "AM · 1,5 h",
+        "otd3": "Équipe A · approuvé par le chef",
+        "ready1": "Pointages manquants corrigés",
+        "ready2": "Congés approuvés",
+        "ready3": "Heures sup. approuvées",
+        "ready4": "Données prêtes à clôturer",
+        "lv1": "Congé occasionnel",
+        "lv2": "Congé maladie",
+        "lv3": "Congé acquis"
+      },
+      "try": {
+        "title": "Essayez : vous approuvez",
+        "asked": "{n} h supplémentaires demandées",
+        "approve": "Approuver",
+        "reject": "Refuser",
+        "yes": "Approuvé et enregistré",
+        "no": "Refusé",
+        "total": "{n} h approuvées ce mois",
+        "waiting": "Demandes en attente : {n}",
+        "reset": "Recommencer",
+        "sample": "Données d'exemple"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "De l'horaire à la fin du mois",
+        "title": "La journée de travail en six étapes",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Horaires et règles",
+          "copy": "Fixez horaires, tolérance et règles de congé une fois."
+        },
+        "s2": {
+          "title": "Pointage",
+          "copy": "Appareils biométriques ou journal du jour."
+        },
+        "s3": {
+          "title": "Anomalies",
+          "copy": "Retards, départs tôt et oublis ressortent."
+        },
+        "s4": {
+          "title": "Congés",
+          "copy": "Les demandes de congé sont enregistrées avec type et motif, puis décidées."
+        },
+        "s5": {
+          "title": "Heures sup.",
+          "copy": "Approuvées avant d'être comptées."
+        },
+        "s6": {
+          "title": "Mois clôturé",
+          "copy": "Les données approuvées sont prêtes pour la comptabilité."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Toute la journée de travail en six parties",
+        "lead": "Chaque partie remplace un registre.",
+        "m1": {
+          "title": "Présence du jour",
+          "copy": "Pointages des appareils et journal RH côte à côte.",
+          "c1": "Pointages",
+          "c2": "Entrée et sortie",
+          "c3": "Heures"
+        },
+        "m2": {
+          "title": "Horaires",
+          "copy": "Chaque équipe avec ses horaires.",
+          "c1": "Début et fin",
+          "c2": "Pause",
+          "c3": "Tolérance"
+        },
+        "m3": {
+          "title": "Règles de présence",
+          "copy": "Une règle pour les retards et demi-journées.",
+          "c1": "Tolérance",
+          "c2": "Heures demi-journée",
+          "c3": "Heures journée"
+        },
+        "m4": {
+          "title": "Congés",
+          "copy": "Demandes et approbations selon vos règles de congé.",
+          "c1": "Type",
+          "c2": "Dates",
+          "c3": "Approbation"
+        },
+        "m5": {
+          "title": "Heures supplémentaires",
+          "copy": "Aucune heure sans accord.",
+          "c1": "Demandées",
+          "c2": "Approuvées",
+          "c3": "Approuvé par"
+        },
+        "m6": {
+          "title": "Bons de pause et rapports",
+          "copy": "Le temps hors atelier et les rapports utiles.",
+          "c1": "Bon de pause",
+          "c2": "Rapport du jour",
+          "c3": "Tableau des congés"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Un mois propre, partout où il faut",
+        "lead": "La présence alimente le reste de Synax.",
+        "n1": {
+          "title": "Fin de mois",
+          "copy": "Présence, congés et heures supplémentaires réunis."
+        },
+        "n2": {
+          "title": "Libre-service employé",
+          "copy": "Jours fériés, documents et demandes pour chaque employé."
+        },
+        "n3": {
+          "title": "ERP de fabrication",
+          "copy": "La présence rejoint la production."
+        }
+      },
+      "cta": {
+        "title": "Clôturez le mois sans discussion",
+        "text": "Voyez comment vos horaires et congés fonctionneraient dans Synax HRMS."
+      },
+      "day": {
+        "hint": "Glissez pour parcourir la journée",
+        "present": "Présent",
+        "late": "Retard",
+        "leave": "En congé",
+        "notin": "Absent",
+        "left": "Parti",
+        "overtime": "Heures sup.",
+        "sample": "Données d'exemple",
+        "m1": "Avant le poste : les appareils sont prêts",
+        "m2": "Les pointages arrivent à l'entrée",
+        "m3": "Les retards sont signalés aussitôt",
+        "m4": "Après le poste, seules les heures approuvées comptent"
+      }
+    },
+    "payroll": {
+      "name": "Paie",
+      "seoTitle": "Logiciel de paie avec approbations dans le SIRH",
+      "seoDescription": "Modèles de salaire, présence et heures approuvées, approbation de la paie et accès protégé.",
+      "eyebrow": "HRMS · Paie",
+      "titleHead": "La paie,",
+      "titleTail": "sans les doutes",
+      "lead": "Partez d'une présence approuvée, validez la paie et gardez les salaires derrière un code de vérification.",
+      "more": "Voir la paie en détail",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "vault": {
+        "sheet": "Paie du mois",
+        "open": "Ouverte",
+        "locked": "Mois verrouillé",
+        "needCode": "Code de vérification requis",
+        "a1": "Préparée",
+        "a2": "Vérifiée",
+        "a3": "Approuvée",
+        "a4": "Validée",
+        "unlock": "Déverrouiller avec le code",
+        "approve": "Donner l'approbation {n} sur 4",
+        "again": "Recommencer",
+        "hint": "Essayez : ouvrez la feuille et validez le mois",
+        "sample": "Données d'exemple"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "Une question de salaire, c'est trois fichiers et deux appels. Choisissez une question.",
+        "q1": "Pourquoi ce salaire est-il différent ?",
+        "a1": "Présence, congés et heures sont des données approuvées : la raison se montre.",
+        "q2": "Qui a validé la paie du mois ?",
+        "a2": "La paie passe par des approbations, chacune conservée.",
+        "q3": "Qui peut voir les salaires ?",
+        "a3": "La paie demande un code et se verrouille après 15 minutes sans activité.",
+        "q4": "Les structures sont-elles cohérentes ?",
+        "a4": "Les modèles de rémunération gardent la même structure par type de poste."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Le mois de RK",
+        "h2": "Historique des approbations",
+        "h3": "Accès à la paie",
+        "h4": "Modèles de rémunération",
+        "rec1": "Jours présents",
+        "val1": "24",
+        "rec2": "Congés approuvés",
+        "val2": "2",
+        "rec3": "Heures sup. approuvées",
+        "val3": "6 h",
+        "rec4": "Pointages manquants",
+        "val4": "0",
+        "by1": "Préparée",
+        "at1": "RH · le 1er",
+        "by2": "Vérifiée",
+        "at2": "Comptabilité · le 1er",
+        "by3": "Approuvée",
+        "at3": "Responsable · le 2",
+        "by4": "Validée",
+        "at4": "Dirigeant · le 2",
+        "safe1": "Code de vérification pour ouvrir la paie",
+        "safe2": "Verrouillage après 15 minutes d'inactivité",
+        "safe3": "Seuls les rôles autorisés entrent",
+        "safe4": "Refermée quand vous partez",
+        "tpl1": "Modèle opérateur",
+        "tpld1": "Une structure pour l'atelier",
+        "tpl2": "Modèle employé",
+        "tpld2": "Une structure pour les bureaux",
+        "tpl3": "Modèle responsable",
+        "tpld3": "Une structure pour les responsables"
+      },
+      "try": {
+        "title": "Essayez : apurez le mois avant la paie",
+        "cleared": "Réglé",
+        "ran": "Paie envoyée pour approbation.",
+        "ready": "Tout est réglé. Lancez la paie.",
+        "left": "{n} à régler",
+        "run": "Lancer la paie",
+        "reset": "Recommencer",
+        "sample": "Données d'exemple",
+        "i1": "Pointages manquants",
+        "w1": "2 à corriger",
+        "i2": "Demandes de congé",
+        "w2": "3 sans décision",
+        "i3": "Heures sup.",
+        "w3": "5 heures à approuver",
+        "i4": "Nouveaux",
+        "w4": "1 modèle à définir"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "Du modèle au mois verrouillé",
+        "title": "Six étapes jusqu'à la paie",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Modèle de salaire",
+          "copy": "Définir la structure une fois."
+        },
+        "s2": {
+          "title": "Présence et congés",
+          "copy": "Les jours du mois sont approuvés d'abord."
+        },
+        "s3": {
+          "title": "Heures sup.",
+          "copy": "Comptées après accord."
+        },
+        "s4": {
+          "title": "Préparer",
+          "copy": "Les RH préparent la paie."
+        },
+        "s5": {
+          "title": "Approuver",
+          "copy": "Les bonnes personnes valident."
+        },
+        "s6": {
+          "title": "Verrouiller",
+          "copy": "L'accès se ferme derrière un code."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Une paie défendable en six parties",
+        "lead": "Chaque partie évite une dispute sur le salaire.",
+        "m1": {
+          "title": "Modèles de rémunération",
+          "copy": "Des structures définies une fois.",
+          "c1": "Modèle",
+          "c2": "Éléments",
+          "c3": "Rôle"
+        },
+        "m2": {
+          "title": "Présence approuvée",
+          "copy": "Le mois part de données vérifiées.",
+          "c1": "Présent",
+          "c2": "Congé",
+          "c3": "Oublis"
+        },
+        "m3": {
+          "title": "Heures approuvées",
+          "copy": "Chaque heure a un approbateur.",
+          "c1": "Demandées",
+          "c2": "Approuvées",
+          "c3": "Approuvé par"
+        },
+        "m4": {
+          "title": "Approbations",
+          "copy": "Personne n'est payé sur une seule parole.",
+          "c1": "Préparée",
+          "c2": "Approuvée",
+          "c3": "Trace"
+        },
+        "m5": {
+          "title": "Accès protégé",
+          "copy": "Les salaires restent privés.",
+          "c1": "Code",
+          "c2": "Verrouillage",
+          "c3": "Rôles"
+        },
+        "m6": {
+          "title": "Dossiers employés",
+          "copy": "Rémunération et expérience dans une liste.",
+          "c1": "Fonction",
+          "c2": "Rémunération",
+          "c3": "Export Excel"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "La paie repose sur de bonnes données",
+        "lead": "Ce qui l'alimente et ce qui suit.",
+        "n1": {
+          "title": "Présence et congés",
+          "copy": "Là où les jours et heures sont approuvés."
+        },
+        "n2": {
+          "title": "Libre-service employé",
+          "copy": "Chacun consulte ses données."
+        },
+        "n3": {
+          "title": "Cycle de l'employé",
+          "copy": "De l'arrivée au solde de tout compte."
+        }
+      },
+      "cta": {
+        "title": "La paie sans stress",
+        "text": "Voyez comment vos salaires et approbations fonctionneraient dans Synax HRMS."
+      }
+    },
+    "selfService": {
+      "name": "Libre-service",
+      "seoTitle": "Libre-service employé dans le SIRH",
+      "seoDescription": "Chaque employé consulte présence, congés, documents, matériel et demandes.",
+      "eyebrow": "HRMS · Libre-service",
+      "titleHead": "Moins de questions",
+      "titleTail": "au bureau RH",
+      "lead": "Chacun consulte ses données et fait ses demandes : les RH ne répètent plus les mêmes réponses.",
+      "more": "Voir le libre-service en détail",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "desk": {
+        "phone": "Mon Synax",
+        "tap": "Touchez une tuile",
+        "desk": "Bureau RH",
+        "waiting": "{n} en attente",
+        "clear": "Bureau libre",
+        "self": "Libre-service",
+        "hint": "Essayez : touchez le téléphone",
+        "sample": "Données d'exemple",
+        "app1": "Mes congés",
+        "app2": "Ma présence",
+        "app3": "Mes documents",
+        "app4": "Mon matériel",
+        "q1": "Combien de congés ai-je pris ?",
+        "q2": "Mon pointage est-il enregistré ?",
+        "q3": "Pouvez-vous m'envoyer mon document ?",
+        "q4": "Quel portable est à mon nom ?",
+        "r1": "2 congés ce mois",
+        "r2": "Arrivée à 09:05",
+        "r3": "La lettre d'offre est ici",
+        "r4": "Portable à votre nom"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions que tout dirigeant entend",
+        "lead": "Le temps des RH part en petites questions. Choisissez-en une.",
+        "q1": "Pourquoi les RH sont-ils toujours débordés ?",
+        "a1": "Les employés consultent eux-mêmes congés, présence et jours fériés.",
+        "q2": "Où est mon document ?",
+        "a2": "Chaque employé a ses documents au même endroit.",
+        "q3": "Où en est ma demande ?",
+        "a3": "La demande est saisie dans le système et montre son statut.",
+        "q4": "Tout le monde a-t-il accepté la règle ?",
+        "a4": "Règles et accords sont acceptés en ligne."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Mes congés et ma présence",
+        "v1": {
+          "r1": "Congés ce mois",
+          "x1": "2",
+          "r2": "Arrivée",
+          "x2": "09:05",
+          "r3": "Prochain férié",
+          "x3": "26 janv.",
+          "r4": "Demande de congé",
+          "x4": "Approuvée"
+        },
+        "h2": "Mes documents",
+        "v2": {
+          "r1": "Lettre d'offre",
+          "x1": "Voir",
+          "r2": "Pièce d'identité",
+          "x2": "Voir",
+          "r3": "Justificatif de domicile",
+          "x3": "Voir",
+          "r4": "Certificat",
+          "x4": "Voir"
+        },
+        "h3": "Mes demandes",
+        "v3": {
+          "r1": "Adresse",
+          "x1": "Approuvée",
+          "r2": "Banque",
+          "x2": "En attente",
+          "r3": "Mobile",
+          "x3": "Approuvée",
+          "r4": "Contact d'urgence",
+          "x4": "Approuvée"
+        },
+        "h4": "Règles et accords",
+        "v4": {
+          "r1": "Règle de congé",
+          "x1": "Acceptée",
+          "r2": "Code de conduite",
+          "x2": "Accepté",
+          "r3": "Accord de confidentialité",
+          "x3": "Accepté",
+          "r4": "Déclaration",
+          "x4": "En attente"
+        }
+      },
+      "try": {
+        "title": "Essayez : faites une demande et suivez-la",
+        "next": "Statut suivant",
+        "reset": "Recommencer",
+        "sample": "Données d'exemple",
+        "k1": "Changer d'adresse",
+        "k2": "Changer de banque",
+        "k3": "Changer de mobile",
+        "s1": "Envoyée",
+        "s2": "Chez les RH",
+        "s3": "Approuvée",
+        "m0": "Choisissez une demande.",
+        "m1": "Envoyée. L'employé la voit.",
+        "m2": "Les RH vérifient.",
+        "m3": "Approuvée et enregistrée."
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "De la connexion au résultat",
+        "title": "Six choses qu'un employé fait seul",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Se connecter",
+          "copy": "Chacun a son accès."
+        },
+        "s2": {
+          "title": "Consulter",
+          "copy": "Présence, congés et fériés."
+        },
+        "s3": {
+          "title": "Demander",
+          "copy": "Congés et changements en demandes."
+        },
+        "s4": {
+          "title": "Suivre",
+          "copy": "Chaque demande montre son statut."
+        },
+        "s5": {
+          "title": "Accepter",
+          "copy": "Règles et accords en ligne."
+        },
+        "s6": {
+          "title": "Partir",
+          "copy": "La démission se fait de même."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Un accès, six volets de la vie au travail",
+        "lead": "Chaque volet évite un passage au bureau RH.",
+        "m1": {
+          "title": "Mon profil",
+          "copy": "Ses informations, modifiées sur demande.",
+          "c1": "Profil",
+          "c2": "Demande",
+          "c3": "Statut"
+        },
+        "m2": {
+          "title": "Ma présence",
+          "copy": "Ses journées, sans demander au chef.",
+          "c1": "Entrée et sortie",
+          "c2": "Retard",
+          "c3": "Oubli"
+        },
+        "m3": {
+          "title": "Mes congés",
+          "copy": "Congés et jours fériés en vue.",
+          "c1": "Type",
+          "c2": "Dates",
+          "c3": "Statut"
+        },
+        "m4": {
+          "title": "Mes demandes",
+          "copy": "Tout ce qui a été demandé.",
+          "c1": "Envoyée",
+          "c2": "En attente",
+          "c3": "Approuvée"
+        },
+        "m5": {
+          "title": "Documents et règles",
+          "copy": "Ses papiers et ses accords.",
+          "c1": "Documents",
+          "c2": "Règles",
+          "c3": "Accords"
+        },
+        "m6": {
+          "title": "Matériel et démission",
+          "copy": "Ce qui est remis et le départ.",
+          "c1": "Matériel",
+          "c2": "Démission",
+          "c3": "Statut"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Le libre-service et le reste",
+        "lead": "Les mêmes données que les RH.",
+        "n1": {
+          "title": "Présence et congés",
+          "copy": "Là où les demandes sont approuvées."
+        },
+        "n2": {
+          "title": "Recrutement",
+          "copy": "Là où le parcours a commencé."
+        },
+        "n3": {
+          "title": "Cycle de l'employé",
+          "copy": "De l'arrivée au départ."
+        }
+      },
+      "cta": {
+        "title": "Rendez du temps aux RH",
+        "text": "Voyez ce que verraient vos employés dans Synax HRMS."
+      }
+    },
+    "joining": {
+      "name": "Arrivée et dossiers",
+      "seoTitle": "Arrivée et dossiers employés dans le SIRH",
+      "seoDescription": "Listes d'arrivée, documents, période d'essai et changements dans un seul dossier.",
+      "eyebrow": "HRMS · Arrivée et dossiers",
+      "titleHead": "Un nouvel arrivant,",
+      "titleTail": "rien ne manque",
+      "lead": "Listes, documents et période d'essai sont suivis dans le système, et le dossier de chacun reste réuni.",
+      "more": "Voir l'arrivée en détail",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "file": {
+        "desk": "Pièces à collecter",
+        "tab": "Dossier employé",
+        "who": "RK · Nouvel arrivant",
+        "role": "Opérateur CNC",
+        "left": "{n} à collecter",
+        "ready": "Prêt pour le premier jour",
+        "hint": "Essayez : touchez une pièce",
+        "sample": "Données d'exemple",
+        "d1": "Pièce d'identité",
+        "d2": "Justificatif de domicile",
+        "d3": "Diplôme",
+        "d4": "Attestation de travail",
+        "d5": "Accord signé",
+        "d6": "Déclaration"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "Les pièces d'arrivée sont dans des mails, une armoire et un téléphone. Choisissez une question.",
+        "q1": "Le nouvel arrivant est-il prêt ?",
+        "a1": "Les listes d'arrivée montrent les tâches et celles qui sont obligatoires.",
+        "q2": "Où sont ses documents ?",
+        "a2": "Le centre de documents garde les pièces de chaque employé et candidat.",
+        "q3": "Quelle période d'essai se termine ?",
+        "a3": "La période d'essai montre : en cours, à revoir ou en retard.",
+        "q4": "Qui a changé ce poste ?",
+        "a4": "Les changements sont enregistrés avec type, date d'effet, demandeur et statut."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Liste d'arrivée",
+        "v1": {
+          "r1": "Badge remis",
+          "x1": "Fait",
+          "r2": "Documents collectés",
+          "x2": "Fait",
+          "r3": "Règle acceptée",
+          "x3": "En attente",
+          "r4": "Matériel remis",
+          "x4": "En attente"
+        },
+        "h2": "Centre de documents",
+        "v2": {
+          "r1": "RK · Employé",
+          "x1": "6 documents",
+          "r2": "SP · Employé",
+          "x2": "5 documents",
+          "r3": "AM · Candidat",
+          "x3": "3 documents",
+          "r4": "VN · Employé",
+          "x4": "7 documents"
+        },
+        "h3": "Période d'essai",
+        "v3": {
+          "r1": "En cours",
+          "x1": "8",
+          "r2": "À revoir",
+          "x2": "2",
+          "r3": "En retard",
+          "x3": "1",
+          "r4": "Prochaine fin",
+          "x4": "RK · 12 jours"
+        },
+        "h4": "Changements",
+        "v4": {
+          "r1": "Changement de service",
+          "x1": "Approuvé",
+          "r2": "Changement de fonction",
+          "x2": "En attente",
+          "r3": "Changement de responsable",
+          "x3": "Approuvé",
+          "r4": "Changement de site",
+          "x4": "Approuvé"
+        }
+      },
+      "try": {
+        "title": "Essayez : avancez dans le temps",
+        "month": "Mois {n}",
+        "ends": "Fin au mois {n}",
+        "active": "En essai",
+        "due": "À revoir",
+        "overdue": "En retard",
+        "done": "Revu",
+        "review": "Marquer comme revu",
+        "reset": "Recommencer",
+        "sample": "Données d'exemple"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "De l'offre au dossier complet",
+        "title": "Six étapes d'arrivée",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Définir",
+          "copy": "Types de documents, exigences et listes une fois."
+        },
+        "s2": {
+          "title": "Avant l'arrivée",
+          "copy": "Les informations sont envoyées et vérifiées."
+        },
+        "s3": {
+          "title": "Premier jour",
+          "copy": "Les tâches d'arrivée démarrent."
+        },
+        "s4": {
+          "title": "Accords",
+          "copy": "Confidentialité, déclarations et règles acceptées."
+        },
+        "s5": {
+          "title": "Essai",
+          "copy": "Les revues à faire ou en retard ressortent."
+        },
+        "s6": {
+          "title": "Changements",
+          "copy": "Chaque changement garde sa date d'effet."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Un dossier dès le premier jour",
+        "lead": "Chaque partie remplace un classeur.",
+        "m1": {
+          "title": "Listes d'arrivée",
+          "copy": "Les mêmes étapes pour chacun.",
+          "c1": "Tâches",
+          "c2": "Obligatoires",
+          "c3": "Statut"
+        },
+        "m2": {
+          "title": "Documents",
+          "copy": "Pièces requises, collectées et gardées.",
+          "c1": "Types",
+          "c2": "Exigences",
+          "c3": "Centre"
+        },
+        "m3": {
+          "title": "Dossiers employés",
+          "copy": "Un dossier commun.",
+          "c1": "Profil",
+          "c2": "Service",
+          "c3": "Fonction"
+        },
+        "m4": {
+          "title": "Période d'essai",
+          "copy": "Aucune revue oubliée.",
+          "c1": "En cours",
+          "c2": "À revoir",
+          "c3": "En retard"
+        },
+        "m5": {
+          "title": "Changements",
+          "copy": "L'historique de ce qui a changé.",
+          "c1": "Type",
+          "c2": "Date d'effet",
+          "c3": "Demandeur"
+        },
+        "m6": {
+          "title": "Accords",
+          "copy": "Acceptés en ligne.",
+          "c1": "Confidentialité",
+          "c2": "Déclarations",
+          "c3": "Règles RH"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Le dossier suit la personne",
+        "lead": "L'arrivée passe au quotidien.",
+        "n1": {
+          "title": "Recrutement",
+          "copy": "D'où vient l'arrivant."
+        },
+        "n2": {
+          "title": "Présence et congés",
+          "copy": "Les journées commencent."
+        },
+        "n3": {
+          "title": "Libre-service",
+          "copy": "Il consulte ses données."
+        }
+      },
+      "cta": {
+        "title": "Accueillez chacun comme il faut",
+        "text": "Voyez comment votre liste d'arrivée fonctionnerait dans Synax HRMS."
+      }
+    },
+    "exit": {
+      "name": "Performance et départ",
+      "seoTitle": "Évaluations et départs dans le SIRH",
+      "seoDescription": "Cycles d'évaluation, démissions, quitus, entretiens de départ et solde de tout compte.",
+      "eyebrow": "HRMS · Performance et départ",
+      "titleHead": "Évaluations justes,",
+      "titleTail": "départs propres",
+      "lead": "Les notes sont écrites et personne ne part avec un portable, une dette en suspens ou un accès ouvert.",
+      "more": "Voir le départ en détail",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Comment ça marche",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "ring": {
+        "who": "RK",
+        "day": "Dernier jour : le 30",
+        "ready": "Prêt pour le solde",
+        "pending": "{n} quitus en attente",
+        "cleared": "Validé",
+        "hint": "Essayez : touchez un bureau",
+        "sample": "Données d'exemple",
+        "d1": "Informatique",
+        "d2": "Magasin",
+        "d3": "Comptabilité",
+        "d4": "RH",
+        "w1": "Portable à rendre",
+        "w2": "Outils à rendre",
+        "w3": "Sommes à vérifier",
+        "w4": "Entretien de départ"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions de tout dirigeant",
+        "lead": "Les évaluations sont dans les mémoires, les départs au téléphone. Choisissez une question.",
+        "q1": "Pourquoi cette note ?",
+        "a1": "Chaque évaluation garde le cycle, la note sur cinq et les remarques.",
+        "q2": "Tout a-t-il été rendu ?",
+        "a2": "Le quitus est suivi par responsabilité et statut.",
+        "q3": "Le solde est-il réglé ?",
+        "a3": "Les soldes montrent ce qui attend et ce qui est approuvé ou payé.",
+        "q4": "La personne a-t-elle encore accès ?",
+        "a4": "Les accès après départ sont des tâches attribuées."
+      },
+      "views": {
+        "sample": "Données d'exemple",
+        "h1": "Évaluation",
+        "v1": {
+          "r1": "Cycle",
+          "x1": "Avr–Sep",
+          "r2": "Note",
+          "x2": "4 sur 5",
+          "r3": "Part variable",
+          "x3": "80 %",
+          "r4": "Remarques",
+          "x4": "Notées"
+        },
+        "h2": "Quitus de départ",
+        "v2": {
+          "r1": "Informatique",
+          "x1": "Validé",
+          "r2": "Magasin",
+          "x2": "Validé",
+          "r3": "Comptabilité",
+          "x3": "En attente",
+          "r4": "RH",
+          "x4": "En attente"
+        },
+        "h3": "Solde de tout compte",
+        "v3": {
+          "r1": "Total",
+          "x1": "4",
+          "r2": "À revoir",
+          "x2": "1",
+          "r3": "Approuvés ou payés",
+          "x3": "3",
+          "r4": "Entretiens en attente",
+          "x4": "1"
+        },
+        "h4": "Accès après départ",
+        "v4": {
+          "r1": "E-mail",
+          "x1": "Fait",
+          "r2": "Accès ERP",
+          "x2": "Fait",
+          "r3": "Dossier partagé",
+          "x3": "En attente",
+          "r4": "Badge",
+          "x4": "En attente"
+        }
+      },
+      "try": {
+        "title": "Essayez : vous êtes le responsable",
+        "score": "Note",
+        "give": "Donner {n} sur 5",
+        "pay": "Part variable : {n} %",
+        "saved": "Évaluation prête : {score} sur 5, part variable {pay} %.",
+        "empty": "Touchez une étoile.",
+        "sample": "Données d'exemple"
+      },
+      "flow": {
+        "tag": "Comment ça marche",
+        "label": "De l'évaluation au dernier jour",
+        "title": "Six étapes, rien en suspens",
+        "lead": "Pointez une étape pour voir ce qui s'y passe.",
+        "s1": {
+          "title": "Cycle",
+          "copy": "Fixer la période puis noter."
+        },
+        "s2": {
+          "title": "Démission",
+          "copy": "Demande, préavis et dernier jour enregistrés."
+        },
+        "s3": {
+          "title": "Quitus",
+          "copy": "Chaque responsable valide sa part."
+        },
+        "s4": {
+          "title": "Entretien",
+          "copy": "Planifié avec un interlocuteur."
+        },
+        "s5": {
+          "title": "Solde",
+          "copy": "Revu puis approuvé."
+        },
+        "s6": {
+          "title": "Accès",
+          "copy": "Tâches d'accès attribuées."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Évaluations et départs en six parties",
+        "lead": "Chaque partie ferme un point ouvert.",
+        "m1": {
+          "title": "Évaluations",
+          "copy": "Une note et sa raison.",
+          "c1": "Cycle",
+          "c2": "Note 1–5",
+          "c3": "Part variable"
+        },
+        "m2": {
+          "title": "Démissions",
+          "copy": "Chaque demande et ses dates.",
+          "c1": "Préavis",
+          "c2": "Dernier jour",
+          "c3": "Retraits"
+        },
+        "m3": {
+          "title": "Quitus",
+          "copy": "Qui a validé quoi.",
+          "c1": "Responsabilité",
+          "c2": "Statut",
+          "c3": "Validé par"
+        },
+        "m4": {
+          "title": "Entretiens de départ",
+          "copy": "Les raisons écrites.",
+          "c1": "Date",
+          "c2": "Interlocuteur",
+          "c3": "Statut"
+        },
+        "m5": {
+          "title": "Solde de tout compte",
+          "copy": "Sommes réglées et visibles.",
+          "c1": "À revoir",
+          "c2": "Approuvé",
+          "c3": "Payé"
+        },
+        "m6": {
+          "title": "Accès après départ",
+          "copy": "Fermés comme des tâches.",
+          "c1": "Tâches",
+          "c2": "Responsable",
+          "c3": "Statut"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Le parcours complet",
+        "lead": "Les autres bouts du même dossier.",
+        "n1": {
+          "title": "Arrivée et dossiers",
+          "copy": "Là où tout commence."
+        },
+        "n2": {
+          "title": "Libre-service",
+          "copy": "La démission peut y débuter."
+        },
+        "n3": {
+          "title": "Recrutement",
+          "copy": "Pourvoir le poste."
+        }
+      },
+      "cta": {
+        "title": "Aucun départ à moitié fait",
+        "text": "Voyez vos évaluations et quitus dans Synax HRMS."
+      }
     }
   }
 }

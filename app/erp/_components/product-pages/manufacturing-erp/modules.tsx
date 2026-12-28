@@ -1,4 +1,6 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { hrefFor } from "../../../_data/products";
 import { Activity, Boxes, FileCheck2, FileText, Settings2, Truck } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { slug } from "@/i18n/slug";
@@ -8,11 +10,11 @@ import { ModChips } from "../shared";
 /** The module directory by area: module names are looked up in "Modules" by their English name; the area names are "ProductPage.precision.modules.g<n>". */
 const MODULE_GROUPS: string[][] = [
   ["RFQ & quotations", "Customer PO & amendments", "Contract review", "Monthly sales plan", "Order fulfilment"],
-  ["Purchase requisition", "Vendor PO & receipt tolerance", "Gate entry, GRN & store inward", "Stock ledger & goods issue", "Weighing station", "MRP run"],
+  ["Purchase requisition", "Vendor PO & receipt tolerance", "Gate entry, GRN & store inward", "Stock ledger & goods issue", "Weighing station", "MRP run", "Customer material ledger", "Job-work traceability", "Location inventory", "Visitor gate pass"],
   ["Part master & BOM suite", "Operation master & routing", "Master price card", "Tool inventory", "Part revisions & supersessions", "Item & part approvals", "Ingredients & formulas", "Moulds & cure recipes"],
-  ["Route card production order", "Load chart & schedules", "Machine monitoring & jobs", "Downtime, alarms & shift OEE", "Maintenance & NC programs", "Stage buy-offs", "Mixing & weighing", "Compound lab release", "Moulding & post-cure log"],
+  ["Route card production order", "Shop-floor production entry", "Load chart & schedules", "Machine monitoring & jobs", "Downtime, alarms & shift OEE", "Maintenance & NC programs", "Stage buy-offs", "Mixing & weighing", "Compound lab release", "Moulding & post-cure log"],
   ["Receiving & final inspection", "FAIR register", "Certificate of conformance", "NCR / CAPA", "PPAP", "Calibration", "Quality genealogy", "Supplier quality", "Quality planning", "Rubber traceability"],
-  ["Packing & customer invoice", "Delivery challans", "Dispatch release & gate exit", "E-invoice (IRN) & e-way bill", "Customer returns & credit notes", "Vendor payables & debit notes", "ITC-04 data pack", "Tally bridge"],
+  ["Packing & customer invoice", "Route cards to invoice", "Delivery challans", "Dispatch release & gate exit", "E-invoice (IRN) & e-way bill", "Customer returns & credit notes", "Vendor payables & debit notes", "ITC-04 data pack", "Tally bridge"],
 ];
 
 /** The one module whose message id is not the slug of its English name. */
@@ -53,6 +55,16 @@ export function ErpModules() {
           );
         })}
       </ul>
+      {/* Attendance and payroll belong to HRMS, so they are a link here and not manufacturing modules */}
+      <p className="mt-6 text-center text-sm text-slate-600">
+        {t.rich("modules.hrms", {
+          link: (chunks) => (
+            <Link href={hrefFor("hrms")} className="font-semibold text-brand hover:underline">
+              {chunks}
+            </Link>
+          ),
+        })}
+      </p>
     </Block>
   );
 }

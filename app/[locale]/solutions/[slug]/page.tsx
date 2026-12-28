@@ -7,6 +7,12 @@ import { IndustryPageView } from "../../../erp/_components/industry-page";
 import { IndustryPagePremium, PREMIUM_INDUSTRIES } from "../../../erp/_components/industry-page-premium";
 import { INDUSTRY_PAGES, industryBySlug as findIndustry, isProductHosted } from "../../../erp/_data/industries";
 
+/**
+ * Every address here is built ahead of time, so a click may wait for the finished page instead of showing a placeholder
+ * first. This also switches off Next's development warning about reading the address outside <Suspense>.
+ */
+export const instant = false;
+
 /** Only the pages that still belong to Solutions. */
 const industryBySlug = (slug: string) => (isProductHosted(slug) ? undefined : findIndustry(slug));
 

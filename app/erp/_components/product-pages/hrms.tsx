@@ -1,10 +1,11 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { slug } from "@/i18n/slug";
-import { BarChart3, CalendarCheck, Check, CircleCheck, Factory, Fingerprint, LogOut, UserPlus, UserRoundCheck, Wallet, Building2 } from "lucide-react";
+import { BarChart3, Building2, CalendarCheck, CalendarDays, Check, Factory, FileText, Fingerprint, IdCard, LogOut, UserCog, UserPlus, UserRoundCheck, Wallet } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import { FEATURE_PAGES, featureHref } from "../../_data/features";
 import { industryHref } from "../../_data/industries";
-import { routeFor } from "../../_data/products";
+import { hrefFor, routeFor } from "../../_data/products";
 import { Block } from "../site-page";
 import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
@@ -18,24 +19,23 @@ import { HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./sha
  */
 
 
-// The modules are the portal's HRMS menu (checked 2 December 2026). Employee self-service, work-from-home and the budget
-// planner are not part of it, so they are not listed here.
+// The modules are the portal's HRMS menu (checked 28 December 2026).
 const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
   {
     icon: UserPlus,
-    modules: ["Interviews & talent pool", "Employee referrals"],
+    modules: ["Manpower requests", "Interviews & talent pool", "Employee referrals", "Offer management"],
   },
   {
     icon: UserRoundCheck,
-    modules: ["Employee records"],
+    modules: ["Pre-joining verification", "Joining checklists", "Probation management"],
+  },
+  {
+    icon: IdCard,
+    modules: ["Employee records", "Document center", "Change requests", "HR analytics & reports"],
   },
   {
     icon: CalendarCheck,
-    modules: ["Attendance & leave", "Biometric device sync", "Break pass management"],
-  },
-  {
-    icon: CircleCheck,
-    modules: ["Attendance & OT approval"],
+    modules: ["Attendance & leave", "Biometric device sync", "Attendance & OT approval", "Break pass management"],
   },
   {
     icon: Wallet,
@@ -43,9 +43,12 @@ const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
   },
   {
     icon: LogOut,
-    modules: ["Performance reviews", "Department KPIs", "Offboarding"],
+    modules: ["Performance reviews", "Department KPIs", "Offboarding", "Post-exit access"],
   },
 ];
+
+/** What an employee does for themselves (the portal's Self Service menu); words are "ProductPage.hrms.self.s<n>". */
+const SELF_SERVICE: LucideIcon[] = [CalendarDays, FileText, UserCog, LogOut];
 
 const MONTHLY = ["m1", "m2", "m3", "m4"] as const;
 
@@ -53,6 +56,7 @@ export function HrmsPage() {
   const t = useTranslations("ProductPage.hrms");
   const tm = useTranslations("Modules");
   const tf = useTranslations("ProductPage.hrms.faq");
+  const tfp = useTranslations("FeaturePage");
   return (
     <main>
       {/* Hero: centred copy, a panoramic team photo, and a month of attendance overlapping its bottom edge */}
@@ -113,11 +117,36 @@ export function HrmsPage() {
                   </div>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">{t(`lifecycle.s${i + 1}.copy`)}</p>
                   <ModChips items={s.modules.map((m) => tm(slug(m)))} className="mt-4" />
+                  {FEATURE_PAGES.filter((f) => f.product === "hrms" && f.stage === i).map((f) => (
+                    <Link key={f.key} href={featureHref(f)} className="mt-4 text-sm font-semibold text-brand hover:underline">
+                      {tfp(`${f.key}.more`)} →
+                    </Link>
+                  ))}
                 </div>
               </Reveal>
             );
           })}
         </ol>
+      </Block>
+
+      {/* Employee self-service */}
+      <Block id="self-service" tag={t("self.tag")} title={t("self.title")} lead={t("self.lead")} tone="white">
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {SELF_SERVICE.map((Icon, i) => (
+            <li key={i} className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
+              <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
+                <Icon className="size-5" aria-hidden="true" />
+              </span>
+              <h3 className="mt-3 text-base font-bold text-slate-900">{t(`self.s${i + 1}.title`)}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t(`self.s${i + 1}.copy`)}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-5 text-center">
+          <Link href={`${hrefFor("hrms")}/self-service`} className="text-sm font-semibold text-brand hover:underline">
+            {tfp("selfService.more")} →
+          </Link>
+        </p>
       </Block>
 
       {/* Monthly cycle */}
@@ -126,7 +155,6 @@ export function HrmsPage() {
         tag={t("month.tag")}
         title={t("month.title")}
         lead={t("month.lead")}
-        tone="white"
       >
         <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {MONTHLY.map((m, i) => (
@@ -144,6 +172,7 @@ export function HrmsPage() {
         tag={t("plantOffice.tag")}
         title={t("plantOffice.title")}
         lead={t("plantOffice.lead")}
+        tone="white"
       >
         <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
           <div className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">

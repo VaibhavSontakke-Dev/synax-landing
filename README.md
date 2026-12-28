@@ -23,6 +23,170 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Performance & exit feature page
+
+New page /products/hrms/performance-exit with a clearance-ring hero and a review card; linked from the Products popup and the HRMS page. `feature-pages/hrms-exit/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Self-service hero phone redrawn
+
+The hero phone is drawn as a real handset and sits on the right, with the HR desk on the left. `hrms-self-service/phone-desk.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Joining & records feature page
+
+New page /products/hrms/joining-records with a joiner's-file hero and a probation clock; linked from the Products popup and the HRMS page. `feature-pages/hrms-joining/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Self-service feature page
+
+New page /products/hrms/self-service with a phone and HR desk hero; linked from the Products popup and the HRMS page. Built from the portal's menu names: the screens need an employee-linked login to verify. `feature-pages/hrms-self-service/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Attendance wording matched to the portal
+
+Removed leave balances, the week grid, employee leave applications and payroll handover claims; biometric kept at the owner's request. `messages/*.json` (`FeaturePage.attendance`), `hrms-attendance/problem-views.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Recruitment wording matched to the portal
+
+No more "one list" or "released and sent"; talent pool described as searchable by skill, name, email or mobile. `messages/*.json` (`FeaturePage.recruitment`). Rollback: revert the commit.
+
+### Pending (next commit) — Payroll feature page
+
+New page /products/hrms/payroll with a locked salary sheet hero; linked from the Products popup and the HRMS page. Confirm the payroll screens with the developer before go-live. `feature-pages/hrms-payroll/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Feature heroes fit one screen
+
+Tighter spacing, and above phone width the picture scales down if it would fall below the fold; Payroll sits side by side from 640px. `feature-pages/shared/fit-screen.tsx`, `spotlight-hero.tsx`, `working-day.tsx`, `before-after.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Each feature page has its own hero
+
+Attendance & leave now shows a working day with a draggable clock; Recruitment keeps the before-and-after picture. `feature-pages/shared/feature-page.tsx`, `hrms-attendance/working-day.tsx`, `hrms-recruitment/before-after.tsx` (moved), `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Attendance & leave feature page
+
+New page /products/hrms/attendance-leave on a shared feature-page template (`feature-pages/shared/`), which Recruitment now uses too. Linked from the Products popup and the HRMS page. `hrms-attendance/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Before-and-after hero for the Recruitment page
+
+Light hero with a draggable "Hiring today / With Synax" picture; the clickable hiring board moved to "How it works". `hrms-recruitment/before-after.tsx`, `flow.tsx`, `shared/spotlight-hero.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Interactive hero for the Recruitment page
+
+A navy hero with a hiring board the visitor can work (pick a job, click candidates forward); the steps moved to their own section. `feature-pages/shared/spotlight-hero.tsx`, `hrms-recruitment/hiring-simulator.tsx`, `flow.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Recruitment page in modules
+
+Hero with a six-step strip, jump bar, and separate section files (problems, what is inside, what comes next). Reusable pieces in `feature-pages/shared/`. `feature-pages/hrms-recruitment/*`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Recruitment feature page
+
+New page /products/hrms/recruitment (hiring board, four owner questions with sample screens, six steps), linked from the Products popup and the HRMS page. `feature-pages/hrms-recruitment/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `sitemap.ts`, `products-menu.tsx`, `product-pages/hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Two more HRMS features in the Products popup
+
+Shifts and policies, and HR reports; the "HR reports" chip became "Daily work board". `products-menu.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Two more Manufacturing features in the Products popup
+
+Sales, purchase and stores (first) and maintenance and reports (last). `products-menu.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Extras box for HRMS in the Products popup
+
+Fills the space under the HRMS features with four more items and a link to the plant workforce page. `products-menu.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Products popup follows the updated pages
+
+Manufacturing ERP and HRMS features in the header popup now include quality and audit, job-work trace, recruitment, joining and self-service. `products-menu.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS hero matches the new sections
+
+Hero subtitle, line and picture cards now cover joining and self-service; the "Leave and WFH" card is gone. `product-pages/people-hero-visuals.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — HRMS page: joining, offers and self-service
+
+Lifecycle now has a Joining stage (overtime merged into attendance), wider recruitment, records and exit, and a new employee self-service section. `product-pages/hrms.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Next.js security update to 16.4.6
+
+`next` and `eslint-config-next` 16.4.3 → 16.4.6 (`package.json`, `package-lock.json`). Stop the dev server, run `npm install`, start it again. Rollback: revert the commit and run `npm install`.
+
+### Pending (next commit) — Product and industry page warning
+
+`instant = false` on the product, ERP sub-page and solution routes, which are all prerendered. Files: the three `page.tsx` under `app/[locale]/products/[slug]` and `solutions/[slug]`. Rollback: revert the commit.
+
+### Pending (next commit) — Quality steps readable in dark mode
+
+The highlighted step had a pale background in dark mode; added dark values for the two violet tints. `app/globals.css`. Rollback: revert the commit.
+
+### Pending (next commit) — Six more modules and an HRMS line
+
+"What is inside" on the Manufacturing ERP page lists six more portal screens and links attendance and payroll to HRMS. `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Quality picture is now a flow
+
+Checks to dispatch, with the rejected path to NCR and CAPA. `manufacturing-erp/quality-art.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Quality and audit section
+
+New section between customer material and modules: a part's file beside five checks. `manufacturing-erp/quality.tsx`, `quality-board.tsx`, `quality-art.tsx` (new), `index.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Three more cards: start checks, skill matrix, AS9100D map
+
+"Also built in" on the Manufacturing ERP page goes from six to nine cards, from screens seen in the portal. `manufacturing-erp/more.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Hero tabs without a label
+
+The "Looking for" label is removed; the two industry tabs stay above the buttons. `manufacturing-erp/hero.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Hero tabs moved above the buttons
+
+"Looking for" tabs sit above the demo and overview buttons; the small line above the headline is back. `manufacturing-erp/hero.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Hero tabs say "Looking for"
+
+The Manufacturing ERP hero label changes from "Built for" to "Looking for". `manufacturing-erp/hero.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Built for links in the Manufacturing ERP hero
+
+The line above the headline is now "Built for" with links to the industry pages, listed in `ERP_SUPPORTS` (`_data/products.ts`). `manufacturing-erp/hero.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Smaller section pictures
+
+The four Manufacturing ERP section pictures are 480px wide at most on desktop, text gets the rest. `manufacturing-erp/*-art.tsx`, `*-board.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Tally and GST section: picture left, parts right
+
+One invoice drawn going to Tally, IRN and e-way bill, beside the three parts. `manufacturing-erp/tally-gst-art.tsx`, `tally-gst-board.tsx` (new), `tally-gst.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Customer material section: steps beside a live picture
+
+The five steps on the left, a drawing with a falling balance on the right. `manufacturing-erp/customer-material-art.tsx`, `customer-material-board.tsx` (new), `customer-material.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Shop floor section: picture left, steps right
+
+A live drawing (load chart, operator, machine board) beside Plan, Run, Watch. `manufacturing-erp/shop-floor-art.tsx`, `shop-floor-board.tsx` (new), `shop-floor.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
+### Pending (next commit) — Problems section: list beside a live picture
+
+Problems on the left, picture on the right; each problem lights up its station. `manufacturing-erp/problem-board.tsx` (new, replaces `problem-cards.tsx`), `problem-art.tsx`, `problems.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Picture for "What goes wrong today"
+
+A drawn scene of the desk before an audit, above the four problem cards. `manufacturing-erp/problem-art.tsx` (new), `problems.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new file.
+
+### Pending (next commit) — Manufacturing ERP page more interactive
+
+Larger hero headline with underline, a highlight that walks the part passport, tickable problem cards with a demo button, hover lift on cards. `manufacturing-erp/hero.tsx`, `passport.tsx` (new), `problems.tsx`, `problem-cards.tsx` (new), `more.tsx`, `messages/*.json`. Rollback: revert the commit and delete the two new files.
+
+### Pending (next commit) — Faint green labels in dark mode
+
+Step badges under customer material and the Products popup "Built for" heading were dark text on a dark tint. `manufacturing-erp/customer-material.tsx`, `products-menu.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP hero matches the other pages
+
+Two-colour headline, one-line promise and three ticked points, as on HRMS. `manufacturing-erp/hero.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Built for stands out in the Products popup
+
+The Manufacturing ERP "Built for" links are now solid green buttons in a tinted box. `products-menu.tsx`. Rollback: revert the commit.
+
 ### Pending (next commit) — Project Management: Watch overview film, "The Contract That Ended on Friday"
 
 The Project Management page (`/products/project-management`) gets a Watch overview button and a 2 min 10 s 2.5D dialogue film, which also plays in its Products popup card: a team is locked out of a metro depot because its contract ended and nobody was warned; with Synax the signal comes thirty days early. Claims from the page only; demo data, no names. `project-asset.tsx` (both products now show the button), `tours.ts` (`projectFilmTour`), `products-menu.tsx` (`FILM`, `THUMB`), `tools/project-crisis-video/` (new source), `public/videos/project-ended-friday.mp4` with its poster and thumbnail, `tools/voice-kit/LICENSES.md`; `project-management-thumb.webp` is no longer used. Rollback: revert the commit.

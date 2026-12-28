@@ -1,64 +1,72 @@
 import { useTranslations } from "next-intl";
-import { FileCheck2, FileText, Layers, PackageCheck, Receipt, ScanLine, Wrench } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import { ErpHeroVisual } from "../erp-hero-visual";
-import { HeroBand, HeroCopy } from "../shared";
-
-const PASSPORT: { icon: LucideIcon }[] = [{ icon: FileText }, { icon: PackageCheck }, { icon: Layers }, { icon: Wrench }, { icon: ScanLine }, { icon: FileCheck2 }, { icon: Receipt }];
+import { SectionTag } from "../../section-tag";
+import { DemoButton, TourButton } from "../../demo-buttons";
+import { ERP_SUPPORTS, routeFor } from "../../../_data/products";
+import { HeroBand } from "../shared";
+import { ErpPassport } from "./passport";
 
 /** Hero: copy left, our own picture right, the seven-step part passport below. */
 export function ErpHero() {
   const t = useTranslations("ProductPage.precision");
+  const tn = useTranslations("Nav");
   return (
     <HeroBand productKey="precision">
       <div className="grid items-center gap-10 lg:items-start lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:gap-y-[clamp(1rem,3vh,2rem)]">
-        <HeroCopy
-          productKey="precision"
-          eyebrow={t("eyebrow")}
-          subtitle={t("subtitle")}
-          lead={t("lead")}
-          // "Schedule a Free Demo", and "Watch overview" playing film 4 ("The Customer Audit"). Films 1, 2 and 3 stay in tours.ts and
-          // public/videos, without a button.
-          soleTour={4}
-          demoProduct="Manufacturing ERP"
-        />
+        {/* Copy: eyebrow, headline in two lines, a one-line promise, three points and both buttons (same design as the HRMS page) */}
+        <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
+          <SectionTag lines="start">{t("eyebrow")}</SectionTag>
+          <h1 id="product-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-4xl lg:text-[2.6rem]">
+            {t("hero.titleHead")}
+            <span className="block text-accent-strong">
+              <span className="relative inline-block">
+                {t("hero.titleTail")}
+                {/* The same hand-drawn underline as the home page headline */}
+                <svg className="absolute -bottom-1.5 left-0 h-2.5 w-full text-orange-400" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M2 7 C40 1 80 9 120 4 S180 3 198 6" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                </svg>
+              </span>
+            </span>
+          </h1>
+          <p className="mt-2 text-[15px] font-semibold text-slate-700">{t("subtitle")}</p>
+          <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700">{t("hero.lead")}</p>
+          <ul className="mt-3 space-y-1.5 text-left">
+            {(["p1", "p2", "p3"] as const).map((k) => (
+              <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800">
+                <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-orange-100 text-accent-strong">
+                  <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
+                </span>
+                {t(`hero.${k}`)}
+              </li>
+            ))}
+          </ul>
+          {/* The industry pages, from ERP_SUPPORTS in _data/products.ts (the Products popup uses the same list) */}
+          <nav aria-label={tn("erpSupports")} className="mt-3 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+            {ERP_SUPPORTS.map((x) => (
+              <Link
+                key={x.key}
+                href={x.href}
+                className="inline-flex items-center gap-1 rounded-full bg-[#047857] px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-[#065f46] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+              >
+                {tn(x.key)}
+                <ArrowRight className="size-3" aria-hidden="true" />
+              </Link>
+            ))}
+          </nav>
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:flex-nowrap sm:gap-3 lg:justify-start">
+            <DemoButton product="Manufacturing ERP" />
+            {/* Film 4 ("The Customer Audit"). Films 1, 2 and 3 stay in tours.ts and public/videos, without a button. */}
+            <TourButton title={`${routeFor("precision").name} Tour 4`} />
+          </div>
+        </div>
         {/* Our own picture: a CNC machining centre with the record of one customer order around it (erp-hero-visual.tsx) */}
         <div className="mx-auto aspect-[680/470] w-full max-w-xl lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
           <ErpHeroVisual />
         </div>
       </div>
-      <div className="mt-12 rounded-3xl border border-slate-200 bg-surface p-4 shadow-sm sm:p-6 lg:mt-[clamp(1.25rem,4vh,3rem)] lg:py-[clamp(0.75rem,2.2vh,1.5rem)]">
-        <div className="mb-5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-          <p className="font-bold text-slate-900">{t("passportHead")}</p>
-          <p>{t("passportTrace")}</p>
-        </div>
-        <div className="relative">
-          <span
-            aria-hidden="true"
-            className="synax-prod-dash-x absolute top-[22px] right-[7.14%] left-[7.14%] hidden h-0.5 text-brand/40 lg:block"
-          />
-          <ol className="relative grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
-            {PASSPORT.map((p, i) => {
-              const Icon = p.icon;
-              const last = i === PASSPORT.length - 1;
-              return (
-                <li key={i} className="text-center">
-                  <span
-                    className={`relative mx-auto flex size-11 items-center justify-center rounded-full border-2 bg-surface ${last ? "border-orange-300 text-brand" : "border-brand-line text-brand"}`}
-                  >
-                    <Icon className="size-5" aria-hidden="true" />
-                    <span className={`absolute -top-1.5 -right-1.5 flex size-5 items-center justify-center rounded-full text-[11px] font-semibold ${last ? "bg-orange-300 text-orange-950" : "bg-brand-solid text-white"}`}>
-                      {i + 1}
-                    </span>
-                  </span>
-                  <p className="mt-2.5 text-[13px] font-bold text-slate-900">{t(`passport.p${i + 1}.title`)}</p>
-                  <p className="mt-0.5 text-xs text-slate-600">{t(`passport.p${i + 1}.note`)}</p>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
-      </div>
+      <ErpPassport />
     </HeroBand>
   );
 }
