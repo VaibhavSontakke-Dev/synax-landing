@@ -23,6 +23,10 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Fix Vercel type error
+
+`industry-icons.ts` was missing icons for `projects` and `assets`. Rollback: revert the commit.
+
 ### Pending (next commit) — HRMS: buyer questions
 
 A jump bar and four buyer questions after the hero. `product-pages/hrms.tsx`, `messages/*.json`. Rollback: revert the commit.

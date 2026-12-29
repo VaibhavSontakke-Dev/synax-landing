@@ -12,6 +12,8 @@ export const INDUSTRY_ICON: Record<IndustryPage["icon"], LucideIcon> = {
   shopfloor: PRODUCT_DATA.shopfloor.icon,
   ai: PRODUCT_DATA.ai.icon,
   aerospace: PRODUCT_DATA.aerospace.icon,
+  projects: PRODUCT_DATA.projects.icon,
+  assets: PRODUCT_DATA.assets.icon,
   layers: Layers,
   energy: Fuel,
 };
