@@ -9,6 +9,20 @@ import { SelfServicePage } from "../../../../erp/_components/feature-pages/hrms-
 import { ExitPage } from "../../../../erp/_components/feature-pages/hrms-exit";
 import { ShiftsPage } from "../../../../erp/_components/feature-pages/hrms-shifts";
 import { ReportsPage } from "../../../../erp/_components/feature-pages/hrms-reports";
+import { SalesPage } from "../../../../erp/_components/feature-pages/erp-sales";
+import { RouteCardsPage } from "../../../../erp/_components/feature-pages/erp-route-cards";
+import { MachinesPage } from "../../../../erp/_components/feature-pages/erp-machines";
+import { CustomerMaterialPage } from "../../../../erp/_components/feature-pages/erp-customer-material";
+import { QualityPage } from "../../../../erp/_components/feature-pages/erp-quality";
+import { GstTallyPage } from "../../../../erp/_components/feature-pages/erp-gst-tally";
+import { RubberPage } from "../../../../erp/_components/feature-pages/erp-rubber";
+import { MaintenancePage } from "../../../../erp/_components/feature-pages/erp-maintenance";
+import { RequirementsPage } from "../../../../erp/_components/feature-pages/staffing-requirements";
+import { CandidatesPage } from "../../../../erp/_components/feature-pages/staffing-candidates";
+import { OffersPage } from "../../../../erp/_components/feature-pages/staffing-offers";
+import { DeploymentsPage } from "../../../../erp/_components/feature-pages/staffing-deployments";
+import { TimesheetsPage } from "../../../../erp/_components/feature-pages/staffing-timesheets";
+import { InvoicesPage } from "../../../../erp/_components/feature-pages/staffing-invoices";
 import { JoiningPage } from "../../../../erp/_components/feature-pages/hrms-joining";
 import { RecruitmentPage } from "../../../../erp/_components/feature-pages/hrms-recruitment";
 import { IndustryPagePremium } from "../../../../erp/_components/industry-page-premium";
@@ -29,7 +43,7 @@ export const instant = false;
  */
 const ERP_SLUG = routeFor("precision").slug;
 
-const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage, shifts: ShiftsPage, reports: ReportsPage };
+const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage, shifts: ShiftsPage, reports: ReportsPage, sales: SalesPage, routeCards: RouteCardsPage, machines: MachinesPage, customerMaterial: CustomerMaterialPage, quality: QualityPage, gstTally: GstTallyPage, rubber: RubberPage, maintenance: MaintenancePage, requirements: RequirementsPage, candidates: CandidatesPage, offers: OffersPage, deployments: DeploymentsPage, timesheets: TimesheetsPage, invoices: InvoicesPage };
 
 export function generateStaticParams() {
   return [

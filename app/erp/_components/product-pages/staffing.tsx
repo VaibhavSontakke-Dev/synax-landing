@@ -1,9 +1,10 @@
+import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { LayoutDashboard, RefreshCw, Timer, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { industryHref } from "../../_data/industries";
 import { Check } from "lucide-react";
-import { routeFor } from "../../_data/products";
+import { hrefFor, routeFor } from "../../_data/products";
 import { Block } from "../site-page";
 import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
@@ -25,6 +26,7 @@ export function StaffingPage() {
   const t = useTranslations("ProductPage.staffing");
   const tf = useTranslations("ProductPage.staffing.faq");
   const ts = useTranslations("Solutions");
+  const tp = useTranslations("FeaturePage");
   return (
     <main>
       {/* Hero: copy on the left, our own picture on the right */}
@@ -82,6 +84,26 @@ export function StaffingPage() {
             </li>
           ))}
         </ol>
+        <p className="mx-auto mt-6 max-w-4xl">
+          <Link href={`${hrefFor("staffing")}/requirements`} className="text-sm font-semibold text-brand hover:underline">
+            {tp("requirements.more")} →
+          </Link>
+          <Link href={`${hrefFor("staffing")}/candidates`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tp("candidates.more")} →
+          </Link>
+          <Link href={`${hrefFor("staffing")}/offers-onboarding`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tp("offers.more")} →
+          </Link>
+          <Link href={`${hrefFor("staffing")}/deployments`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tp("deployments.more")} →
+          </Link>
+          <Link href={`${hrefFor("staffing")}/timesheets`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tp("timesheets.more")} →
+          </Link>
+          <Link href={`${hrefFor("staffing")}/invoices-payments`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+            {tp("invoices.more")} →
+          </Link>
+        </p>
       </Block>
 
       {/* After day one */}

@@ -17,7 +17,7 @@ export function AttendancePage() {
       ))}
       tryIt={<OvertimeApprover />}
       moduleIcons={[Fingerprint, Timer, ScrollText, CalendarDays, CalendarCheck, Coffee]}
-      nextHrefs={[`${hrefFor("hrms")}#month`, `${hrefFor("hrms")}#self-service`, hrefFor("precision")]}
+      nextHrefs={[`${hrefFor("hrms")}/payroll`, `${hrefFor("hrms")}#self-service`, hrefFor("precision")]}
     />
   );
 }

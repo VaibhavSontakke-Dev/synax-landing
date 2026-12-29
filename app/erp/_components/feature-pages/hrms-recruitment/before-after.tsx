@@ -63,7 +63,7 @@ export function BeforeAfter({ namespace, icons }: { /** "FeaturePage.<key>" */ n
           {[1, 2, 3, 4].map((n) => (
             <li key={n} className="rounded-xl border border-sky-200 bg-surface p-3 text-left shadow-sm sm:p-4">
               <span className="flex items-center gap-2 text-[11px] font-bold tracking-wide text-brand uppercase">
-                <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white">
+                <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white dark:text-[#0b1220]">
                   <Check className="size-3" strokeWidth={3} aria-hidden="true" />
                 </span>
                 {t(`h${n}`)}
@@ -86,7 +86,7 @@ export function BeforeAfter({ namespace, icons }: { /** "FeaturePage.<key>" */ n
           className="peer absolute inset-0 z-10 size-full cursor-ew-resize touch-pan-y opacity-0"
         />
         <div className="pointer-events-none absolute inset-y-0 w-1 -translate-x-1/2 bg-accent-strong peer-focus-visible:w-2" style={{ left: `${pos}%` }} aria-hidden="true">
-          <span className="absolute top-1/2 left-1/2 flex size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-accent-strong text-white shadow-lg ring-4 ring-orange-200">
+          <span className="absolute top-1/2 left-1/2 flex size-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-accent-strong text-white dark:text-[#0b1220] shadow-lg ring-4 ring-orange-200">
             <ChevronsLeftRight className="size-5" />
           </span>
         </div>

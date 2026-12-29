@@ -43,7 +43,7 @@ export function JoiningFile() {
                     type="button"
                     onClick={() => toggle(n)}
                     aria-pressed={done}
-                    className={`flex min-h-16 w-full cursor-pointer flex-col items-start justify-center gap-1 rounded-xl border p-2.5 text-left text-xs font-semibold transition-all duration-300 focus-visible:outline-2 focus-visible:outline-orange-500 ${done ? "scale-95 border-dashed border-slate-300 bg-slate-50 text-slate-400" : "border-orange-200 bg-orange-50 text-slate-900 shadow-sm hover:-translate-y-0.5"}`}
+                    className={`flex min-h-16 w-full cursor-pointer flex-col items-start justify-center gap-1 rounded-xl border p-2.5 text-left text-xs font-semibold transition-all duration-300 focus-visible:outline-2 focus-visible:outline-orange-500 ${done ? "scale-95 border-dashed border-slate-300 bg-slate-50 text-slate-500" : "border-orange-200 bg-orange-50 text-slate-900 shadow-sm hover:-translate-y-0.5"}`}
                   >
                     {done ? <Check className="size-4 text-emerald-600" strokeWidth={3} aria-hidden="true" /> : <FileText className="size-4 text-accent-strong" aria-hidden="true" />}
                     {t(`d${n}`)}
@@ -81,7 +81,7 @@ export function JoiningFile() {
                 </li>
               )}
             </ul>
-            <p className={`mt-2 flex items-center justify-center gap-2 rounded-xl bg-emerald-600 py-1.5 text-sm font-bold text-white ${complete ? "" : "invisible"}`} aria-live="polite">
+            <p className={`mt-2 flex items-center justify-center gap-2 rounded-xl bg-emerald-600 py-1.5 text-sm font-bold text-white dark:text-[#0b1220] ${complete ? "" : "invisible"}`} aria-live="polite">
               <BadgeCheck className="size-4" aria-hidden="true" /> {t("ready")}
             </p>
           </div>

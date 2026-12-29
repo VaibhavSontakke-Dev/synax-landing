@@ -41,7 +41,7 @@ export function ClearanceCircle() {
         </svg>
 
         {/* The leaver */}
-        <div className={`absolute top-1/2 left-1/2 flex size-44 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full text-center transition-colors duration-500 ${clear ? "bg-emerald-600 text-white" : "bg-sky-50 text-slate-900"}`}>
+        <div className={`absolute top-1/2 left-1/2 flex size-44 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full text-center transition-colors duration-500 ${clear ? "bg-emerald-600 text-white dark:text-[#0b1220]" : "bg-sky-50 text-slate-900"}`}>
           <p className="text-2xl font-extrabold">{t("who")}</p>
           <p className="text-xs font-semibold opacity-80">{t("day")}</p>
           <p className="mt-1.5 px-4 text-xs font-bold" aria-live="polite">

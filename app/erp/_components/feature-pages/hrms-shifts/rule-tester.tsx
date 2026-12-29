@@ -33,9 +33,9 @@ export function RuleTester() {
 
   const verdict = after <= 0 ? "onTime" : after <= grace ? "grace" : after <= HALF_DAY_AFTER ? "late" : "half";
   const look = {
-    onTime: "bg-emerald-600 text-white",
+    onTime: "bg-emerald-600 text-white dark:text-[#0b1220]",
     grace: "bg-sky-100 text-brand",
-    late: "bg-accent-strong text-white",
+    late: "bg-accent-strong text-white dark:text-[#0b1220]",
     half: "bg-red-600 text-white",
   }[verdict];
   const chip = "cursor-pointer rounded-lg border px-3 py-2 text-xs font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";

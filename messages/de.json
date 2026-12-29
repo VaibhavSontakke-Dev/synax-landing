@@ -4663,7 +4663,7 @@
     "attendance": {
       "name": "Anwesenheit und Urlaub",
       "seoTitle": "Software für Anwesenheit und Urlaub im HRMS",
-      "seoDescription": "Biometrische Zeiterfassung, Urlaub nach Ihren Regeln und genehmigte Überstunden, täglich erfasst.",
+      "seoDescription": "Biometrische Zeiterfassung, Urlaub nach Ihren Regeln und genehmigte Überstunden, vor der Abrechnung.",
       "eyebrow": "HRMS · Anwesenheit und Urlaub",
       "titleHead": "Kein Streit mehr",
       "titleTail": "um Stunden",
@@ -4685,8 +4685,8 @@
         "a2": "Jeder Antrag hält beantragte und genehmigte Stunden, Person und Zeit fest.",
         "q3": "Wer hat heute Urlaub?",
         "a3": "Anträge und Genehmigungen werden erfasst, die Urlaubsübersicht zeigt, wer heute fehlt.",
-        "q4": "Ist der Monat bereit zum Abschluss?",
-        "a4": "Erst wird alles genehmigt, der Monat schließt mit sauberen Daten."
+        "q4": "Ist der Monat bereit zur Abrechnung?",
+        "a4": "Erst wird alles genehmigt, die Abrechnung startet mit sauberen Daten."
       },
       "views": {
         "sample": "Beispieldaten",
@@ -4694,7 +4694,7 @@
         "h1": "Heute auf einen Blick",
         "h2": "Überstundenfreigabe",
         "h3": "Heute im Urlaub",
-        "h4": "Vor dem Monatsende",
+        "h4": "Vor der Abrechnung",
         "k1": "Anwesend",
         "k2": "Nicht gebucht",
         "k3": "Zu spät",
@@ -4708,7 +4708,7 @@
         "ready1": "Fehlende Buchungen korrigiert",
         "ready2": "Urlaub genehmigt",
         "ready3": "Überstunden genehmigt",
-        "ready4": "Daten bereit zum Abschluss",
+        "ready4": "Daten bereit zur Abrechnung",
         "lv1": "Gelegenheitsurlaub",
         "lv2": "Krankheitstag",
         "lv3": "Erholungsurlaub"
@@ -4718,16 +4718,16 @@
         "asked": "{n} Std. Überstunden beantragt",
         "approve": "Genehmigen",
         "reject": "Ablehnen",
-        "yes": "Genehmigt und erfasst",
+        "yes": "Genehmigt, geht in die Abrechnung",
         "no": "Abgelehnt",
-        "total": "{n} Std. diesen Monat genehmigt",
+        "total": "{n} Std. für die Abrechnung genehmigt",
         "waiting": "Offene Anträge: {n}",
         "reset": "Neu beginnen",
         "sample": "Beispieldaten"
       },
       "flow": {
         "tag": "So funktioniert es",
-        "label": "Von der Schicht zum Monatsende",
+        "label": "Von der Schicht zur Abrechnung",
         "title": "Der Arbeitstag in sechs Schritten",
         "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
         "s1": {
@@ -4751,8 +4751,8 @@
           "copy": "Erst genehmigt, dann gezählt."
         },
         "s6": {
-          "title": "Monat abgeschlossen",
-          "copy": "Genehmigte Daten liegen für die Buchhaltung bereit."
+          "title": "Bereit",
+          "copy": "Genehmigte Daten gehen in die Abrechnung."
         }
       },
       "inside": {
@@ -4807,8 +4807,8 @@
         "title": "Ein sauberer Monat, überall wo nötig",
         "lead": "Die Anwesenheit speist den Rest von Synax.",
         "n1": {
-          "title": "Monatsende",
-          "copy": "Anwesenheit, Urlaub und Überstunden an einem Ort ansehen."
+          "title": "Abrechnung",
+          "copy": "So gelangen genehmigte Daten in die Abrechnung."
         },
         "n2": {
           "title": "Mitarbeiter-Self-Service",
@@ -4856,16 +4856,16 @@
       "vault": {
         "sheet": "Gehaltslauf · dieser Monat",
         "open": "Offen",
-        "locked": "Monat gesperrt",
+        "locked": "Bezahlt",
         "needCode": "Prüfcode erforderlich",
         "a1": "Erstellt",
-        "a2": "Geprüft",
+        "a2": "Zur Freigabe gesendet",
         "a3": "Genehmigt",
-        "a4": "Freigegeben",
+        "a4": "Bezahlt",
         "unlock": "Mit Code öffnen",
-        "approve": "Freigabe {n} von 4 erteilen",
+        "approve": "Nächster Schritt {n} von 4",
         "again": "Nochmal",
-        "hint": "Probieren Sie es: öffnen und den Monat freigeben",
+        "hint": "Probieren Sie es: Blatt öffnen und den Monat bis zur Zahlung führen",
         "sample": "Beispieldaten"
       },
       "problems": {
@@ -4897,16 +4897,16 @@
         "val4": "0",
         "by1": "Erstellt",
         "at1": "HR · am 1.",
-        "by2": "Geprüft",
-        "at2": "Buchhaltung · am 1.",
+        "by2": "Zur Freigabe gesendet",
+        "at2": "HR · am 1.",
         "by3": "Genehmigt",
         "at3": "Leitung · am 2.",
-        "by4": "Freigegeben",
-        "at4": "Inhaber · am 2.",
+        "by4": "Bezahlt",
+        "at4": "Buchhaltung · am 2.",
         "safe1": "Prüfcode zum Öffnen",
         "safe2": "Sperre nach 15 Minuten ohne Aktivität",
         "safe3": "Nur berechtigte Rollen",
-        "safe4": "Beim Verlassen wieder geschlossen",
+        "safe4": "Sensible Aktionen verlangen einen neuen Code",
         "tpl1": "Vorlage Bediener",
         "tpld1": "Eine Struktur für die Werkstatt",
         "tpl2": "Vorlage Büro",
@@ -4934,7 +4934,7 @@
       },
       "flow": {
         "tag": "So funktioniert es",
-        "label": "Von der Vorlage zum gesperrten Monat",
+        "label": "Von der Gehaltsvorlage zum gezahlten Gehalt",
         "title": "Sechs Schritte zum Zahltag",
         "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
         "s1": {
@@ -4955,11 +4955,11 @@
         },
         "s5": {
           "title": "Freigeben",
-          "copy": "Die Richtigen geben frei."
+          "copy": "Das Gehalt wartet auf die Freigabe, bevor es gezahlt wird."
         },
         "s6": {
-          "title": "Sperren",
-          "copy": "Zugriff nur mit Code."
+          "title": "Zahlen",
+          "copy": "Die Zahlung wird erfasst, die Abrechnung bleibt per Code geschützt."
         }
       },
       "inside": {
@@ -4989,7 +4989,7 @@
         },
         "m4": {
           "title": "Freigaben",
-          "copy": "Niemand wird auf Zuruf bezahlt.",
+          "copy": "Das Gehalt wartet auf die Freigabe, bevor es zählt.",
           "c1": "Erstellt",
           "c2": "Genehmigt",
           "c3": "Verlauf"
@@ -5002,11 +5002,11 @@
           "c3": "Rollen"
         },
         "m6": {
-          "title": "Personalakten",
-          "copy": "Gehalt und Erfahrung in einer Liste.",
-          "c1": "Bezeichnung",
-          "c2": "Gehalt",
-          "c3": "Excel-Export"
+          "title": "Gehaltsregister",
+          "copy": "Der Gehaltsmonat aller an einem Ort.",
+          "c1": "CTC",
+          "c2": "Bezahlte Tage",
+          "c3": "Nettolohn"
         }
       },
       "next": {
@@ -6051,6 +6051,2851 @@
       "cta": {
         "title": "Nicht mehr auf Tabellen warten",
         "text": "Sehen Sie, welche HR-Berichte Ihre Fragen beantworten."
+      }
+    },
+    "sales": {
+      "name": "Verkauf, Einkauf und Lager",
+      "seoTitle": "Verkauf, Einkauf und Lager im Fertigungs-ERP",
+      "seoDescription": "Anfrage, Kundenauftrag, Vertragsprüfung, Bestellung, Wareneingang und Materialbuch in einem Ablauf.",
+      "eyebrow": "Fertigungs-ERP · Verkauf, Einkauf und Lager",
+      "titleHead": "Wissen, was bestellt ist,",
+      "titleTail": "und was angekommen ist",
+      "lead": "Von der Anfrage bis zum Material im Lager folgt jedes Dokument dem vorherigen.",
+      "more": "So laufen Verkauf, Einkauf und Lager",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "lanes": {
+        "sell": "Was Sie verkaufen",
+        "buy": "Was Sie einkaufen",
+        "job": "Lager",
+        "ready": "Auftrag geprüft, Material auf Lager. Der Job kann starten.",
+        "hint": "Probieren Sie es: Dokument antippen",
+        "sample": "Beispieldaten",
+        "d1": "Anfrage",
+        "d2": "Angebot",
+        "d3": "Kundenauftrag",
+        "d4": "Vertragsprüfung",
+        "d5": "Bedarfsanforderung",
+        "d6": "Bestellung",
+        "d7": "Lagereingang",
+        "d8": "Wareneingang",
+        "n1": "Die Anfrage mit Angebotsfrist.",
+        "n2": "Ihr Angebot zur Anfrage.",
+        "n3": "Der Auftrag mit Termin und Abrechnung.",
+        "n4": "Prüfung vor Arbeitsbeginn.",
+        "n5": "Eine Abteilung fordert Material an.",
+        "n6": "Die freigegebene Bestellung.",
+        "n7": "Material trifft ein und wird erfasst.",
+        "n8": "Der Eingang steht im Materialbuch."
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen jedes Inhabers",
+        "lead": "Aufträge in Mails, Einkäufe im Heft, Bestand im Kopf. Wählen Sie eine Frage.",
+        "q1": "Welche Aufträge sind überfällig?",
+        "a1": "Das Register zeigt überfällige, fällige und nicht berechnete.",
+        "q2": "Ist die Lieferung da?",
+        "a2": "Wareneingang zeigt, was je Bestellung ankam.",
+        "q3": "Hat das Material bestanden?",
+        "a3": "Die Prüfung erfasst angenommene und abgelehnte Mengen.",
+        "q4": "Was schulden wir dem Lieferanten?",
+        "a4": "Verbindlichkeiten zeigen erhalten, unberechnet, offen, fällig."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Kundenaufträge",
+        "v1": {
+          "r1": "Alle",
+          "x1": "15",
+          "r2": "Nicht berechnet",
+          "x2": "11",
+          "r3": "Teilweise",
+          "x3": "2",
+          "r4": "Überfällig",
+          "x4": "8"
+        },
+        "h2": "Wareneingangsbuch",
+        "v2": {
+          "r1": "Beleg",
+          "x1": "GRN-0012",
+          "r2": "Zu Bestellung",
+          "x2": "PO-RM-0005",
+          "r3": "Rechnung",
+          "x3": "INV-4471",
+          "r4": "Status",
+          "x4": "Erhalten"
+        },
+        "h3": "Eingangsprüfung",
+        "v3": {
+          "r1": "Erhalten",
+          "x1": "80",
+          "r2": "Angenommen",
+          "x2": "75",
+          "r3": "Abgelehnt",
+          "x3": "5",
+          "r4": "Prüfer",
+          "x4": "Erfasst"
+        },
+        "h4": "Verbindlichkeiten",
+        "v4": {
+          "r1": "Erhalten",
+          "x1": "₹ 1,80,000",
+          "r2": "Nicht berechnet",
+          "x2": "₹ 40,000",
+          "r3": "Offen",
+          "x3": "₹ 1,40,000",
+          "r4": "Fällig",
+          "x4": "₹ 65,000"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: {n} Stück annehmen",
+        "received": "Erhalten: {n}",
+        "accepted": "Geprüft gut: {n}",
+        "pending": "Noch offen",
+        "rejected": "Abgelehnt",
+        "stock": "Ins Lager",
+        "sample": "Beispieldaten"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Anfrage zum Bestand",
+        "title": "Sechs Schritte, ein Faden",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Anfrage",
+          "copy": "Erfasst und angeboten."
+        },
+        "s2": {
+          "title": "Auftrag",
+          "copy": "Mit Termin eingetragen."
+        },
+        "s3": {
+          "title": "Prüfung",
+          "copy": "Vor der Zusage."
+        },
+        "s4": {
+          "title": "Einkauf",
+          "copy": "Anforderung, Freigabe, Bestellung."
+        },
+        "s5": {
+          "title": "Eingang",
+          "copy": "Lager, Prüfung, Beleg."
+        },
+        "s6": {
+          "title": "Ausgabe",
+          "copy": "Materialanforderungen aus der Halle."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Vom Auftrag zum Lager in sechs Teilen",
+        "lead": "Jeder Teil ersetzt ein Buch.",
+        "m1": {
+          "title": "Anfragen und Angebote",
+          "copy": "Jede Anfrage mit Angebot.",
+          "c1": "Frist",
+          "c2": "Priorität",
+          "c3": "Status"
+        },
+        "m2": {
+          "title": "Kundenaufträge",
+          "copy": "Stand jedes Auftrags.",
+          "c1": "Termin",
+          "c2": "Abrechnung",
+          "c3": "Prüfung"
+        },
+        "m3": {
+          "title": "Einkauf",
+          "copy": "Anfordern, freigeben, bestellen.",
+          "c1": "Anforderung",
+          "c2": "Bestellung",
+          "c3": "Freigabe"
+        },
+        "m4": {
+          "title": "Wareneingang",
+          "copy": "Nichts ohne Beleg.",
+          "c1": "Eingang",
+          "c2": "Prüfung",
+          "c3": "Beleg"
+        },
+        "m5": {
+          "title": "Lager",
+          "copy": "Verlässlicher Bestand.",
+          "c1": "Materialbuch",
+          "c2": "Ausgaben",
+          "c3": "Inventur"
+        },
+        "m6": {
+          "title": "Verbindlichkeiten",
+          "copy": "Was Sie schulden.",
+          "c1": "Unberechnet",
+          "c2": "Offen",
+          "c3": "Fällig"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Der Auftrag geht in die Halle",
+        "lead": "Der Rest des ERP.",
+        "n1": {
+          "title": "Fertigung",
+          "copy": "Laufkarten und Maschinen."
+        },
+        "n2": {
+          "title": "Kundenmaterial",
+          "copy": "Buch und Rückgaben."
+        },
+        "n3": {
+          "title": "GST und Tally",
+          "copy": "Rechnung und Konten."
+        }
+      },
+      "cta": {
+        "title": "Den Auftrag führen, nicht das Papier",
+        "text": "Sehen Sie Ihre Aufträge in Synax Fertigungs-ERP."
+      }
+    },
+    "routeCards": {
+      "name": "Laufkarten",
+      "seoTitle": "Laufkarten im Fertigungs-ERP",
+      "seoDescription": "Aufträge per Laufkarte freigeben, Maschinenlast planen und jeden Job bis zur Rechnung verfolgen.",
+      "eyebrow": "Fertigungs-ERP · Laufkarten",
+      "titleHead": "Kein Job startet blind,",
+      "titleTail": "keiner geht verloren",
+      "lead": "Die Laufkarte wird freigegeben, wenn der Auftrag vollständig ist, und begleitet jeden Arbeitsgang.",
+      "more": "So funktionieren Laufkarten",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "card": {
+        "title": "Laufkarte R-0012",
+        "sub": "Kundenauftrag 4471 · Menge 50",
+        "released": "Freigegeben",
+        "hold": "Gesperrt",
+        "hint": "Probieren Sie es: Prüfung abhaken",
+        "sample": "Beispieldaten",
+        "c1": "Auftragsbestätigung",
+        "c2": "Unterschrift des Kunden",
+        "c3": "Papierakte geprüft",
+        "o1": "Sägen",
+        "o2": "Drehen",
+        "o3": "Fräsen",
+        "o4": "Prüfen",
+        "m1": "Säge S-01",
+        "m2": "CNC T-02",
+        "m3": "BAZ M-03",
+        "m4": "QS-Platz"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen in der Halle",
+        "lead": "Eine Papierkarte fehlt und jemand sucht den Job. Wählen Sie eine Frage.",
+        "q1": "Warum läuft der Job noch nicht?",
+        "a1": "Die Liste zeigt, was vor der Laufkarte fehlt.",
+        "q2": "Wie viele sind fertig?",
+        "a2": "Der Bediener bestätigt die Menge, bei Abweichung mit Grund.",
+        "q3": "Welche Maschine ist überlastet?",
+        "a3": "Die Belastung zeigt geplante Zeit je Maschine und Tag.",
+        "q4": "Wo ist der Job jetzt?",
+        "a4": "Jede Laufkarte führt Arbeitsgänge und Fortschritt."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Auftrag noch nicht frei",
+        "v1": {
+          "r1": "Bestätigung",
+          "x1": "Unvollständig",
+          "r2": "Unterschrift",
+          "x2": "Fehlt",
+          "r3": "Papierakte",
+          "x3": "Nicht geprüft",
+          "r4": "Laufkarte",
+          "x4": "Noch nicht"
+        },
+        "h2": "Rückmeldung",
+        "v2": {
+          "r1": "Maschinenzähler",
+          "x1": "50",
+          "r2": "Gutteile bestätigt",
+          "x2": "48",
+          "r3": "Abweichung",
+          "x3": "2",
+          "r4": "Grund",
+          "x4": "Erfasst"
+        },
+        "h3": "Belastung heute",
+        "v3": {
+          "r1": "CNC T-02",
+          "x1": "72%",
+          "r2": "BAZ M-03",
+          "x2": "88%",
+          "r3": "BAZ M-04",
+          "x3": "112%",
+          "r4": "Säge S-01",
+          "x4": "40%"
+        },
+        "h4": "Laufkarte R-0012",
+        "v4": {
+          "r1": "10 Sägen",
+          "x1": "Fertig",
+          "r2": "20 Drehen",
+          "x2": "Fertig",
+          "r3": "30 Fräsen",
+          "x3": "24 / 50",
+          "r4": "40 Prüfen",
+          "x4": "Wartet"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: eine Maschine für {n} Minuten Schicht belegen",
+        "planned": "Geplante Arbeit: {n} Minuten",
+        "room": "Noch Platz",
+        "full": "Fast voll",
+        "over": "Überbucht: Job verschieben",
+        "sample": "Beispieldaten"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Auftrag bis zum Versand",
+        "title": "Eine Karte, sechs Schritte",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Auftrag",
+          "copy": "Der Kundenauftrag wird erfasst."
+        },
+        "s2": {
+          "title": "Freigabe",
+          "copy": "Prüfungen bestanden, Karte erstellt."
+        },
+        "s3": {
+          "title": "Planung",
+          "copy": "Der Job kommt auf eine Maschine."
+        },
+        "s4": {
+          "title": "Fertigung",
+          "copy": "Der Bediener arbeitet und meldet."
+        },
+        "s5": {
+          "title": "Prüfung",
+          "copy": "Teile werden geprüft."
+        },
+        "s6": {
+          "title": "Versand",
+          "copy": "Mit allen Papieren."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Alles auf der Karte",
+        "lead": "Sechs Teile ersetzen die Papierkarte.",
+        "m1": {
+          "title": "Laufkarten",
+          "copy": "Eine je Job.",
+          "c1": "Auftrag",
+          "c2": "Menge",
+          "c3": "Arbeitsgänge"
+        },
+        "m2": {
+          "title": "Freigabeprüfungen",
+          "copy": "Unvollständiges wartet.",
+          "c1": "Bestätigung",
+          "c2": "Unterschrift",
+          "c3": "Akte"
+        },
+        "m3": {
+          "title": "Belastung",
+          "copy": "Kapazität vor der Zusage.",
+          "c1": "Je Maschine",
+          "c2": "Je Tag",
+          "c3": "Überbucht"
+        },
+        "m4": {
+          "title": "Bedienerkarte",
+          "copy": "Wer was gemacht hat.",
+          "c1": "Bediener",
+          "c2": "Maschine",
+          "c3": "Menge"
+        },
+        "m5": {
+          "title": "Maschinenzähler",
+          "copy": "Vorschlag der Maschine.",
+          "c1": "Zyklen",
+          "c2": "Bestätigen",
+          "c3": "Grund"
+        },
+        "m6": {
+          "title": "Qualität",
+          "copy": "Der Job trägt seine Prüfungen.",
+          "c1": "Prüfung",
+          "c2": "FAIR",
+          "c3": "Zertifikat"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Karte",
+        "lead": "Was sie speist und was folgt.",
+        "n1": {
+          "title": "Maschinenüberwachung",
+          "copy": "Zähler in Echtzeit."
+        },
+        "n2": {
+          "title": "Qualität und Audit",
+          "copy": "Von der Prüfung zum Zertifikat."
+        },
+        "n3": {
+          "title": "Verkauf, Einkauf und Lager",
+          "copy": "Auftrag und Material."
+        }
+      },
+      "cta": {
+        "title": "Jeder Job auf einer auffindbaren Karte",
+        "text": "Sehen Sie Ihre Jobs in Synax Fertigungs-ERP."
+      }
+    },
+    "machines": {
+      "name": "Maschinenüberwachung",
+      "seoTitle": "Maschinenüberwachung und OEE im Fertigungs-ERP",
+      "seoDescription": "Vernetzte Maschinen, Stillstände mit Gründen und OEE je Schicht im ERP.",
+      "eyebrow": "Fertigungs-ERP · Maschinenüberwachung",
+      "titleHead": "Sehen, welche Maschine stand,",
+      "titleTail": "und warum",
+      "lead": "Vernetzte Maschinen melden ins ERP, jeder Stillstand bekommt einen Grund, jede Schicht ihre OEE.",
+      "more": "So funktioniert die Maschinenüberwachung",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "line": {
+        "title": "Heute, Frühschicht",
+        "r": "Läuft",
+        "i": "Leerlauf",
+        "s": "Steht",
+        "stop": "{machine} stand {n} Minuten. Warum?",
+        "w1": "Werkzeugwechsel",
+        "w2": "Kein Material",
+        "w3": "Störung",
+        "hint": "Probieren Sie es: rot antippen, Grund wählen",
+        "sample": "Beispieldaten"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen am Schichtende",
+        "lead": "Das Ziel wurde verfehlt und niemand weiß, wo die Stunden blieben. Wählen Sie eine Frage.",
+        "q1": "Läuft die Maschine gerade?",
+        "a1": "Die Übersicht zeigt vernetzte Maschinen ohne Gang in die Halle.",
+        "q2": "Wo blieben die Stunden?",
+        "a2": "Jeder Stillstand steht mit Dauer und Grund in der Liste.",
+        "q3": "Wie war die Schicht?",
+        "a3": "Der Bericht zeigt Verfügbarkeit, Leistung, Qualität und OEE.",
+        "q4": "Und ohne Anschluss?",
+        "a4": "Bediener bestätigen die Mengen in der Halle."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Maschinen jetzt",
+        "v1": {
+          "r1": "CNC T-02",
+          "x1": "Läuft",
+          "r2": "BAZ M-03",
+          "x2": "Steht",
+          "r3": "BAZ M-04",
+          "x3": "Läuft",
+          "r4": "Säge S-01",
+          "x4": "Leerlauf"
+        },
+        "h2": "Stillstände heute",
+        "v2": {
+          "r1": "BAZ M-03 · 96 Min",
+          "x1": "Kein Material",
+          "r2": "BAZ M-04 · 86 Min",
+          "x2": "Störung",
+          "r3": "CNC T-02 · 29 Min",
+          "x3": "Werkzeugwechsel",
+          "r4": "BAZ M-03 · 48 Min",
+          "x4": "Leerlauf"
+        },
+        "h3": "Schichtbericht",
+        "v3": {
+          "r1": "Verfügbarkeit",
+          "x1": "88%",
+          "r2": "Leistung",
+          "x2": "82%",
+          "r3": "Qualität",
+          "x3": "96%",
+          "r4": "OEE",
+          "x4": "69%"
+        },
+        "h4": "Rückmeldung",
+        "v4": {
+          "r1": "Laufkarte",
+          "x1": "R-0012",
+          "r2": "Teile bestätigt",
+          "x2": "48",
+          "r3": "Maschine",
+          "x3": "Säge S-01",
+          "r4": "Erfasst von",
+          "x4": "Bediener"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie Ihre eigene Schicht",
+        "stopped": "Stillstand: {n} Min",
+        "made": "Gefertigt: {n}",
+        "bad": "Ausschuss: {n}",
+        "a": "Verfügbarkeit",
+        "p": "Leistung",
+        "q": "Qualität",
+        "oee": "OEE",
+        "sample": "Beispieldaten",
+        "shift": "Schichtdauer (Minuten)",
+        "cycle": "Zeit je Teil (Minuten)"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Maschine zum Bericht",
+        "title": "Sechs Schritte, einmal eingerichtet",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Gateway",
+          "copy": "Ein PC in der Halle liest die Maschinen."
+        },
+        "s2": {
+          "title": "Verbinden",
+          "copy": "Leseart je Maschine wählen."
+        },
+        "s3": {
+          "title": "Gründe",
+          "copy": "Eigene Stillstandsgründe anlegen."
+        },
+        "s4": {
+          "title": "Beobachten",
+          "copy": "Maschinen vom Schreibtisch sehen."
+        },
+        "s5": {
+          "title": "Begründen",
+          "copy": "Jeder Stillstand erhält seinen Grund."
+        },
+        "s6": {
+          "title": "Auswerten",
+          "copy": "OEE je Schicht und Maschine."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Die Halle auf Ihrem Bildschirm",
+        "lead": "Ohne separates MES oder Integrator.",
+        "m1": {
+          "title": "Gateway",
+          "copy": "Start in drei Schritten.",
+          "c1": "Gateway",
+          "c2": "Maschinen",
+          "c3": "Gründe"
+        },
+        "m2": {
+          "title": "Live-Übersicht",
+          "copy": "Was gerade läuft.",
+          "c1": "Status",
+          "c2": "Teile",
+          "c3": "Aktualisiert"
+        },
+        "m3": {
+          "title": "Stillstände und Alarme",
+          "copy": "Jeder Stopp erfasst.",
+          "c1": "Dauer",
+          "c2": "Grund",
+          "c3": "Erfasst von"
+        },
+        "m4": {
+          "title": "Schicht-OEE",
+          "copy": "Ein Bericht je Schicht.",
+          "c1": "Verfügbarkeit",
+          "c2": "Leistung",
+          "c3": "Qualität"
+        },
+        "m5": {
+          "title": "Taktzeit",
+          "copy": "Wo Sekunden bleiben.",
+          "c1": "Zyklus",
+          "c2": "Spindel",
+          "c3": "Mittel"
+        },
+        "m6": {
+          "title": "Hallenterminal",
+          "copy": "Für Bediener.",
+          "c1": "Gekoppelt",
+          "c2": "Job",
+          "c3": "Menge"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Maschine",
+        "lead": "Was sie speist und was folgt.",
+        "n1": {
+          "title": "Laufkarten",
+          "copy": "Der Job auf der Maschine."
+        },
+        "n2": {
+          "title": "Qualität und Audit",
+          "copy": "Das Gefertigte prüfen."
+        },
+        "n3": {
+          "title": "Wartung und Berichte",
+          "copy": "Maschinen gesund halten."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr raten, wo die Stunden blieben",
+        "text": "Sehen Sie Ihre Maschinen in Synax Fertigungs-ERP."
+      }
+    },
+    "customerMaterial": {
+      "name": "Kundenmaterial",
+      "seoTitle": "Kundenmaterial und Lohnfertigung im Fertigungs-ERP",
+      "seoDescription": "Beistellmaterial vom Eingangsschein bis zu Fertigteilen, Ausschuss, Schrott und Restbestand verfolgen.",
+      "eyebrow": "Fertigungs-ERP · Kundenmaterial",
+      "titleHead": "Jedes gelieferte Teil,",
+      "titleTail": "nachgewiesen",
+      "lead": "Wissen, was aus dem Material jedes Kunden wurde: Fertigteile, Ausschuss, Schrott oder noch bei Ihnen.",
+      "more": "So wird Kundenmaterial verfolgt",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "grid": {
+        "title": "Ein Lieferschein: 100 Teile Ihres Kunden",
+        "alt": "100 Quadrate, eines je Teil, nach Verbleib gefärbt",
+        "hint": "Probieren Sie es: Tag wählen oder Farbe antippen",
+        "sample": "Beispieldaten",
+        "s1": "Tag 1",
+        "s2": "Tag 12",
+        "s3": "Tag 30",
+        "s4": "Tag 55",
+        "s5": "Tag 70",
+        "b1": "Noch bei uns",
+        "b2": "In der Halle",
+        "b3": "Als Ware zurück",
+        "b4": "Abgelehnt",
+        "b5": "Schrott"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen Ihres Kunden",
+        "lead": "Das Material gehört ihnen, die Liste ist eine Tabelle und die Zahlen passen nie ganz. Wählen Sie eine Frage.",
+        "q1": "Wie viel von unserem Material haben Sie?",
+        "a1": "Kunde wählen: erhalten, zurückgegeben und Rest.",
+        "q2": "Aus welchem Schein stammt das Teil?",
+        "a2": "Die Rückverfolgung begleitet jede Position.",
+        "q3": "Was war Ausschuss oder Schrott?",
+        "a3": "Beides bleibt dem Kunden zugeordnet.",
+        "q4": "Welche Scheine werden alt?",
+        "a4": "Offene Scheine über 90 Tage werden gesondert gezählt."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Kundensaldo",
+        "v1": {
+          "r1": "Erhalten",
+          "x1": "100",
+          "r2": "Als Ware zurück",
+          "x2": "52",
+          "r3": "Ausschuss und Schrott",
+          "x3": "8",
+          "r4": "Noch bei uns",
+          "x4": "40"
+        },
+        "h2": "Schein 1234",
+        "v2": {
+          "r1": "Auftrag",
+          "x1": "PO-4471",
+          "r2": "Angenommen",
+          "x2": "95",
+          "r3": "In Arbeit",
+          "x3": "25",
+          "r4": "Berechnet",
+          "x4": "52"
+        },
+        "h3": "Ausschuss und Schrott",
+        "v3": {
+          "r1": "Im Eingang abgelehnt",
+          "x1": "5",
+          "r2": "In Fertigung abgelehnt",
+          "x2": "3",
+          "r3": "Schrott",
+          "x3": "2",
+          "r4": "Kunde",
+          "x4": "Erfasst"
+        },
+        "h4": "Offene Scheine",
+        "v4": {
+          "r1": "CH-1201 · 34 Tage",
+          "x1": "Offen",
+          "r2": "CH-1188 · 62 Tage",
+          "x2": "Offen",
+          "r3": "CH-1150 · 104 Tage",
+          "x3": "Über 90",
+          "r4": "CH-1102",
+          "x4": "Geschlossen"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: Schein über {n} Teile",
+        "back": "Zurückgegeben: {n}",
+        "days": "Tage seit Eingang: {n}",
+        "pending": "{n} offen",
+        "closed": "Vollständig zurück: Schein geschlossen",
+        "open": "Offen, innerhalb 90 Tagen",
+        "late": "Über 90 Tage offen: jetzt nachfassen",
+        "sample": "Beispieldaten"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Schein bis zur Rücksendung",
+        "title": "Sechs Schritte, eine Spur",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Eingang",
+          "copy": "Material wird am Tor erfasst."
+        },
+        "s2": {
+          "title": "Lager",
+          "copy": "Getrennt als Kundenmaterial geführt."
+        },
+        "s3": {
+          "title": "Ausgabe",
+          "copy": "Auf die Laufkarte ausgegeben."
+        },
+        "s4": {
+          "title": "Fertigung",
+          "copy": "Teile werden gefertigt und geprüft."
+        },
+        "s5": {
+          "title": "Rückgabe",
+          "copy": "Ware, Ausschuss oder Schrott mit Beleg."
+        },
+        "s6": {
+          "title": "Saldo",
+          "copy": "Der Rest ist bekannt und bereit für ITC-04."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Ihr Material, eigener Nachweis",
+        "lead": "Sechs Teile ersetzen die Nebentabelle.",
+        "m1": {
+          "title": "Beistellregister",
+          "copy": "Getrennt von Ihren Einkäufen.",
+          "c1": "Referenz",
+          "c2": "Torbeleg",
+          "c3": "Menge"
+        },
+        "m2": {
+          "title": "Materialsaldo",
+          "copy": "ITC-04-Datenpaket: gesendetes, zurückgegebenes und gehaltenes Material.",
+          "c1": "Erhalten",
+          "c2": "Zurück",
+          "c3": "ITC-04-Paket"
+        },
+        "m3": {
+          "title": "Rückverfolgung",
+          "copy": "Jede Scheinposition.",
+          "c1": "Angenommen",
+          "c2": "In Arbeit",
+          "c3": "Berechnet"
+        },
+        "m4": {
+          "title": "Lieferscheine",
+          "copy": "Ausgang mit Papieren.",
+          "c1": "Register",
+          "c2": "Offen",
+          "c3": "Rückgaben"
+        },
+        "m5": {
+          "title": "Kundenrücksendungen",
+          "copy": "Wenn Ware zurückkommt.",
+          "c1": "Annahme",
+          "c2": "NCR",
+          "c3": "Gutschrift"
+        },
+        "m6": {
+          "title": "Alterswarnungen",
+          "copy": "Nichts bleibt beim Lieferanten liegen.",
+          "c1": "Tage",
+          "c2": "Schwere",
+          "c3": "Erledigen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Vor und nach dem Material",
+        "lead": "Was es speist und was folgt.",
+        "n1": {
+          "title": "Verkauf, Einkauf und Lager",
+          "copy": "Auftrag und Lager."
+        },
+        "n2": {
+          "title": "Laufkarten",
+          "copy": "Wo das Material verbaut wird."
+        },
+        "n3": {
+          "title": "GST und Tally",
+          "copy": "Zurückgesendetes berechnen."
+        }
+      },
+      "cta": {
+        "title": "Dem Kunden in Sekunden antworten",
+        "text": "Sehen Sie das Material Ihrer Kunden in Synax Fertigungs-ERP."
+      }
+    },
+    "quality": {
+      "name": "Qualität und Audit",
+      "seoTitle": "Qualität, FAIR und Rückverfolgung im Fertigungs-ERP",
+      "seoDescription": "Prüfung, FAIR, Konformitätszertifikat, NCR, CAPA, Kalibrierung und Rückverfolgung in beide Richtungen.",
+      "eyebrow": "Fertigungs-ERP · Qualität und Audit",
+      "titleHead": "Wenn der Auditor fragt,",
+      "titleTail": "genügt eine Suche",
+      "lead": "Jedes Teil von der Schmelze bis zur Rechnung verfolgen, mit Prüfung, FAIR und Zertifikat.",
+      "more": "So funktionieren Qualität und Audit",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "chain": {
+        "hint": "Probieren Sie es: Schmelze, Eingang, Laufkarte, Zertifikat oder Rechnung antippen",
+        "sample": "Beispieldaten",
+        "ask1": "Welche Teile stammen aus Schmelze H-4471?",
+        "ask2": "Wohin ging Eingang RI-0032?",
+        "ask3": "Was geschah auf Laufkarte R-0012?",
+        "ask6": "Alles hinter Zertifikat COC-0912",
+        "ask7": "Was steckt in Rechnung INV-2201?",
+        "l1": "Schmelze",
+        "l2": "Materialeingang",
+        "l3": "Laufkarte",
+        "l4": "Prüfung",
+        "l5": "FAIR",
+        "l6": "Zertifikat",
+        "l7": "Rechnung",
+        "v1": "H-4471",
+        "v2": "RI-0032",
+        "v3": "R-0012",
+        "v4": "Bestanden",
+        "v5": "FAIR-05",
+        "v6": "COC-0912",
+        "v7": "INV-2201"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen jedes Audits",
+        "lead": "Die Antwort gibt es, in drei Ordnern und im Kopf von jemandem. Wählen Sie eine Frage.",
+        "q1": "Woher kam dieses Material?",
+        "a1": "Laufkarte, Schmelze, Charge, Zertifikat oder Rechnung suchen und in beide Richtungen verfolgen.",
+        "q2": "Ist das Erstmuster freigegeben?",
+        "a2": "Das FAIR-Register zeigt jeden Bericht mit Status.",
+        "q3": "Was geschah mit dem Fehler?",
+        "a3": "Jede NCR wird erfasst und kann eine CAPA erhalten.",
+        "q4": "Ist das Messmittel kalibriert?",
+        "a4": "Das Register führt jeden Fälligkeitstermin."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Ab Zertifikat verfolgt",
+        "v1": {
+          "r1": "Zertifikat",
+          "x1": "COC-0912",
+          "r2": "Laufkarte",
+          "x2": "R-0012",
+          "r3": "Eingang",
+          "x3": "RI-0032",
+          "r4": "Schmelze",
+          "x4": "H-4471"
+        },
+        "h2": "FAIR-Register",
+        "v2": {
+          "r1": "FAIR-05",
+          "x1": "Geschlossen",
+          "r2": "FAIR-04",
+          "x2": "In Planung",
+          "r3": "FAIR-03",
+          "x3": "Wartet auf Freigabe",
+          "r4": "Export",
+          "x4": "Excel"
+        },
+        "h3": "NCR",
+        "v3": {
+          "r1": "NCR-0021",
+          "x1": "Geschlossen",
+          "r2": "Schwere",
+          "x2": "Hoch",
+          "r3": "Gefunden",
+          "x3": "In Fertigung",
+          "r4": "CAPA",
+          "x4": "Verknüpft"
+        },
+        "h4": "Kalibrierung",
+        "v4": {
+          "r1": "Lehre G-01",
+          "x1": "Kalibriert",
+          "r2": "Lehre G-02",
+          "x2": "Kalibriert",
+          "r3": "Lehre G-03",
+          "x3": "Überfällig",
+          "r4": "G-01 fällig",
+          "x4": "12. März"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: ein Job braucht Lehre G-01",
+        "due": "Kalibrierung fällig in {n} Tagen",
+        "over": "Kalibrierung seit {n} Tagen überfällig",
+        "start": "Der Job kann starten",
+        "blocked": "Das Startgate sperrt den Job bis zur Kalibrierung",
+        "sample": "Beispieldaten"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Tor zum Zertifikat",
+        "title": "Sechs Prüfungen, ein Nachweis",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Eingang",
+          "copy": "Material wird geprüft."
+        },
+        "s2": {
+          "title": "Start",
+          "copy": "Gates prüfen vor Arbeitsbeginn."
+        },
+        "s3": {
+          "title": "Fertigung",
+          "copy": "Arbeitsgänge werden abgezeichnet."
+        },
+        "s4": {
+          "title": "Prüfung",
+          "copy": "Endprüfung und FAIR."
+        },
+        "s5": {
+          "title": "Zertifikat",
+          "copy": "Das Konformitätszertifikat wird erstellt."
+        },
+        "s6": {
+          "title": "Korrektur",
+          "copy": "NCR und CAPA schließen die Lücke."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Qualität im Arbeitsablauf",
+        "lead": "Mit AS9100D-Klauselreferenz, verknüpft mit den ERP-Seiten.",
+        "m1": {
+          "title": "Eingangsprüfung",
+          "copy": "Nichts Schlechtes kommt herein.",
+          "c1": "Angenommen",
+          "c2": "Abgelehnt",
+          "c3": "Prüfer"
+        },
+        "m2": {
+          "title": "FAIR-Register",
+          "copy": "Erstmuster dokumentiert.",
+          "c1": "Neuer FAIR",
+          "c2": "Freigabe",
+          "c3": "Excel"
+        },
+        "m3": {
+          "title": "Konformitätszertifikat",
+          "copy": "Aus dem Nachweis erstellt.",
+          "c1": "Endprüfung",
+          "c2": "COC",
+          "c3": "Versand"
+        },
+        "m4": {
+          "title": "NCR, CAPA, Reklamationen",
+          "copy": "Fehler bis zum Ende verfolgt.",
+          "c1": "NCR",
+          "c2": "CAPA",
+          "c3": "8D"
+        },
+        "m5": {
+          "title": "Kalibrierung",
+          "copy": "Verlässliche Messmittel.",
+          "c1": "Fällig",
+          "c2": "Status",
+          "c3": "Startgate"
+        },
+        "m6": {
+          "title": "Rückverfolgung",
+          "copy": "In beide Richtungen.",
+          "c1": "Schmelze",
+          "c2": "Charge",
+          "c3": "Rechnung"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Qualität folgt dem Job",
+        "lead": "Die Daten dahinter.",
+        "n1": {
+          "title": "Laufkarten",
+          "copy": "Arbeitsgänge und Abnahme."
+        },
+        "n2": {
+          "title": "Kundenmaterial",
+          "copy": "Wessen Material es war."
+        },
+        "n3": {
+          "title": "Qualität auf der ERP-Seite",
+          "copy": "Der ganze Qualitätsablauf."
+        }
+      },
+      "cta": {
+        "title": "Gelassen ins nächste Audit",
+        "text": "Sehen Sie Ihre Teile rückverfolgt in Synax Fertigungs-ERP."
+      }
+    },
+    "gstTally": {
+      "name": "GST und Tally",
+      "seoTitle": "GST-E-Rechnung und Tally-Brücke im Fertigungs-ERP",
+      "seoDescription": "Rechnungsfreigabe, IRN und QR-Code, E-Way-Bill und Buchung in TallyPrime aus dem ERP.",
+      "eyebrow": "Fertigungs-ERP · GST und Tally",
+      "titleHead": "Einmal erfassen,",
+      "titleTail": "nie doppelt tippen",
+      "lead": "Rechnung freigeben, IRN und E-Way-Bill erhalten und nach Tally übertragen.",
+      "more": "So funktionieren GST und Tally",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "journey": {
+        "sample": "Beispieldaten",
+        "s1": "Freigeben",
+        "s2": "IRN & QR",
+        "s3": "E-Way-Bill",
+        "s4": "Nach Tally",
+        "invoice": "Rechnung",
+        "draft": "Entwurf",
+        "approved": "Freigegeben",
+        "part": "Frästeil · 100 St.",
+        "gst": "GST 18%",
+        "total": "Summe",
+        "eway": "E-Way-Bill",
+        "books": "Ihre Bücher in Tally",
+        "voucher": "Beleg",
+        "sales": "Verkauf",
+        "party": "Personenkonto",
+        "customer": "Ihr Kunde",
+        "posted": "In Tally gebucht",
+        "waiting": "Noch nicht gebucht",
+        "hint": "Probieren Sie es: Schritt antippen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen am Monatsende",
+        "lead": "Dieselbe Rechnung wird im ERP, im GST-Portal und in Tally getippt, und selten stimmt alles. Wählen Sie eine Frage.",
+        "q1": "Welche Rechnungen warten?",
+        "a1": "Die Übersicht zeigt offene Freigaben und Überfälliges.",
+        "q2": "Hat die Rechnung ihre IRN?",
+        "a2": "Jede Rechnung zeigt den Status, das PDF trägt IRN und QR.",
+        "q3": "Ist sie in Tally angekommen?",
+        "a3": "Die Warteschlange zeigt Status und Verlauf.",
+        "q4": "Gibt es einen E-Way-Bill?",
+        "a4": "Erzeugen oder die Nummer erfassen."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Kundenrechnungen",
+        "v1": {
+          "r1": "Freizugeben",
+          "x1": "3",
+          "r2": "Im Ziel",
+          "x2": "12",
+          "r3": "Überfällig",
+          "x3": "2",
+          "r4": "Wareneingang offen",
+          "x4": "5"
+        },
+        "h2": "E-Rechnung",
+        "v2": {
+          "r1": "Rechnung",
+          "x1": "INV-2201",
+          "r2": "Status",
+          "x2": "Erzeugt",
+          "r3": "IRN",
+          "x3": "9f2c41a7…",
+          "r4": "QR-Code",
+          "x4": "Auf dem PDF"
+        },
+        "h3": "Buchungsliste",
+        "v3": {
+          "r1": "INV-2201",
+          "x1": "Gebucht",
+          "r2": "INV-2202",
+          "x2": "Wartet",
+          "r3": "DN-0041",
+          "x3": "Gebucht",
+          "r4": "PI-0318",
+          "x4": "Konto wählen"
+        },
+        "h4": "E-Way-Bill",
+        "v4": {
+          "r1": "Rechnung",
+          "x1": "INV-2201",
+          "r2": "E-Way-Bill",
+          "x2": "3214 5678 9012",
+          "r3": "Datum",
+          "x3": "Erfasst",
+          "r4": "Beim Versand",
+          "x4": "Geprüft"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Rechnung und Brücke ändern",
+        "gstin": "Käufer hat eine GSTIN",
+        "inr": "Rechnung in Rupien",
+        "bridge": "Tally-Brücke läuft",
+        "inScope": "E-Rechnungspflichtig: IRN kann erzeugt werden",
+        "outScope": "Nicht im Geltungsbereich: keine IRN nötig",
+        "posts": "Freigegebene Rechnung wird in Tally gebucht",
+        "queued": "Der Beleg wartet in der Liste"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Rechnung zum Buch",
+        "title": "Sechs Schritte, eine Erfassung",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Rechnung",
+          "copy": "Aus dem Versand erstellt."
+        },
+        "s2": {
+          "title": "Freigabe",
+          "copy": "Geprüft vor Versand."
+        },
+        "s3": {
+          "title": "IRN",
+          "copy": "Über Ihren GST-Anbieter."
+        },
+        "s4": {
+          "title": "E-Way-Bill",
+          "copy": "Erzeugt oder erfasst."
+        },
+        "s5": {
+          "title": "Versand",
+          "copy": "Eine Prüfung kann ihn verlangen."
+        },
+        "s6": {
+          "title": "Tally",
+          "copy": "Die Brücke bucht den Beleg."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Faktura und Buchhaltung verbunden",
+        "lead": "Sechs Teile ohne Doppelerfassung.",
+        "m1": {
+          "title": "Kundenrechnungen",
+          "copy": "Freigeben, senden, verfolgen.",
+          "c1": "Freigabe",
+          "c2": "Überfällig",
+          "c3": "Vorlagen"
+        },
+        "m2": {
+          "title": "GST-E-Rechnung",
+          "copy": "IRN und QR auf dem PDF.",
+          "c1": "Erzeugen",
+          "c2": "Stornieren",
+          "c3": "Verlauf"
+        },
+        "m3": {
+          "title": "E-Way-Bill",
+          "copy": "Für Warenbewegungen.",
+          "c1": "Erzeugen",
+          "c2": "Erfassen",
+          "c3": "Versandprüfung"
+        },
+        "m4": {
+          "title": "Belastungs- und Gutschriften",
+          "copy": "Saubere Korrekturen.",
+          "c1": "Retouren",
+          "c2": "Belege",
+          "c3": "Konto"
+        },
+        "m5": {
+          "title": "Tally-Brücke",
+          "copy": "Bucht in TallyPrime.",
+          "c1": "Firmen",
+          "c2": "Personenkonten",
+          "c3": "Belegarten"
+        },
+        "m6": {
+          "title": "Buchungsliste",
+          "copy": "Nichts geht verloren.",
+          "c1": "Status",
+          "c2": "Verlauf",
+          "c3": "Wartend"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Rechnung",
+        "lead": "Was sie speist.",
+        "n1": {
+          "title": "Verkauf, Einkauf und Lager",
+          "copy": "Der Auftrag zur Rechnung."
+        },
+        "n2": {
+          "title": "Kundenmaterial",
+          "copy": "Was zurückging."
+        },
+        "n3": {
+          "title": "Konten auf der ERP-Seite",
+          "copy": "Das ganze Finanzbild."
+        }
+      },
+      "cta": {
+        "title": "Monatsabschluss ohne Abtippen",
+        "text": "Sehen Sie Ihre Rechnungen von Synax zum GST-Anbieter und nach Tally laufen."
+      }
+    },
+    "rubber": {
+      "name": "Gummimischungen",
+      "seoTitle": "Gummimischen und Rückverfolgung im Fertigungs-ERP",
+      "seoDescription": "Rezepturen, Verwiegung an angeschlossener Waage mit Toleranzen, Vulkanisationsdaten und Chargenverfolgung.",
+      "eyebrow": "Fertigungs-ERP · Gummimischungen",
+      "titleHead": "Jede Charge richtig gewogen,",
+      "titleTail": "und nachweisbar",
+      "lead": "Die Waage zeigt, wann das Gewicht in der Toleranz liegt, und jede Charge erhält ein rückverfolgbares Los.",
+      "more": "So funktionieren Gummimischungen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "screen": {
+        "sample": "Beispieldaten",
+        "title": "Verwiegung des Mischauftrags",
+        "order": "Beispielmischung · {n} kg",
+        "onScale": "Auf der Waage",
+        "tolerance": "Toleranz ± {n} kg",
+        "add": "Material auf der Waage",
+        "below": "Unter dem Minimum. Nachfüllen.",
+        "inside": "In der Toleranz. Zutat bestätigen.",
+        "above": "Über dem Maximum. Material entnehmen.",
+        "confirm": "Zutat bestätigen",
+        "lot": "Mischlos erstellt",
+        "lotNote": "Jedes Gewicht und Zutatenlos ist erfasst.",
+        "again": "Weitere Charge wiegen",
+        "hint": "Probieren Sie es: in die Toleranz schieben, dann bestätigen",
+        "i1": "NBR-Polymer",
+        "i2": "Ruß",
+        "i3": "Prozessöl",
+        "i4": "Schwefel und Additive"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen nach einer schlechten Charge",
+        "lead": "Das Rezept steht im Heft und die Gewichte sagt der Mischer. Wählen Sie eine Frage.",
+        "q1": "Was steckt in dieser Mischung?",
+        "a1": "Die Rezeptur listet Zutaten, Gewicht und Anteil je Version.",
+        "q2": "Wurde richtig gewogen?",
+        "a2": "Der Wiegebericht zeigt Soll, Ist und Abweichung.",
+        "q3": "Wie wurde vulkanisiert?",
+        "a3": "Das Protokoll erfasst Form, Presse, Ofen, Rezept und Zeit.",
+        "q4": "Welche Teile nutzten die Charge?",
+        "a4": "Vom Mischlos zu Laufkarten und zurück zu Zutatenlosen."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Rezeptur, Version 2",
+        "v1": {
+          "r1": "NBR-Polymer",
+          "x1": "60%",
+          "r2": "Ruß",
+          "x2": "28%",
+          "r3": "Prozessöl",
+          "x3": "8%",
+          "r4": "Schwefel und Additive",
+          "x4": "4%"
+        },
+        "h2": "Wiegebericht",
+        "v2": {
+          "r1": "Polymer · 30.00",
+          "x1": "30.04 kg",
+          "r2": "Ruß · 14.00",
+          "x2": "13.98 kg",
+          "r3": "Öl · 4.00",
+          "x3": "4.01 kg",
+          "r4": "Gewogen gesamt",
+          "x4": "50.03 kg"
+        },
+        "h3": "Prozessprotokoll",
+        "v3": {
+          "r1": "Form",
+          "x1": "MD-014",
+          "r2": "Vulkanisationsrezept",
+          "x2": "CR-02",
+          "r3": "Istzeit",
+          "x3": "360 s",
+          "r4": "Gefertigt",
+          "x4": "480 St."
+        },
+        "h4": "Rückverfolgung",
+        "v4": {
+          "r1": "Mischlos",
+          "x1": "ML-0021",
+          "r2": "Zutatenlose",
+          "x2": "4",
+          "r3": "Laufkarten",
+          "x3": "R-0012, R-0014",
+          "r4": "Prüflos",
+          "x4": "Bestanden"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Chargengröße ändern",
+        "quantity": "Chargenmenge: {n} kg"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Rezeptur zum Teil",
+        "title": "Sechs Schritte, ein Los",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Rezeptur",
+          "copy": "Freigegebene Zutaten und Anteile."
+        },
+        "s2": {
+          "title": "Auftrag",
+          "copy": "Der Auftrag friert die Version ein."
+        },
+        "s3": {
+          "title": "Wiegen",
+          "copy": "Jede Zutat auf der Waage."
+        },
+        "s4": {
+          "title": "Prüfen",
+          "copy": "Laborergebnis; bestanden gibt frei."
+        },
+        "s5": {
+          "title": "Vulkanisieren",
+          "copy": "Form, Presse, Rezept, Zeit."
+        },
+        "s6": {
+          "title": "Verfolgen",
+          "copy": "Vom Los zum Teil und zurück."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Der Mischraum, dokumentiert",
+        "lead": "Sechs Teile ersetzen das Mischerheft.",
+        "m1": {
+          "title": "Gummirezepturen",
+          "copy": "Codes nach ASTM D2000 und NF L 17-107.",
+          "c1": "Zutaten",
+          "c2": "Anteil",
+          "c3": "Version"
+        },
+        "m2": {
+          "title": "Mischaufträge",
+          "copy": "Mischen planen.",
+          "c1": "Menge",
+          "c2": "Termin",
+          "c3": "Status"
+        },
+        "m3": {
+          "title": "Verwiegung",
+          "copy": "Nur stabile Werte.",
+          "c1": "Soll",
+          "c2": "Toleranz",
+          "c3": "Wieger"
+        },
+        "m4": {
+          "title": "Lagerlose",
+          "copy": "Frühester Verfall zuerst.",
+          "c1": "Losnummer",
+          "c2": "Verfall",
+          "c3": "Lagerbuchung"
+        },
+        "m5": {
+          "title": "Prozessprotokoll",
+          "copy": "An der Presse.",
+          "c1": "Form",
+          "c2": "Rezept",
+          "c3": "Ausschuss"
+        },
+        "m6": {
+          "title": "Rückverfolgung",
+          "copy": "In beide Richtungen.",
+          "c1": "Mischlos",
+          "c2": "Zutaten",
+          "c3": "Laufkarten"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Charge",
+        "lead": "Was sie speist und was folgt.",
+        "n1": {
+          "title": "Qualität und Audit",
+          "copy": "Prüfung und Zertifikate."
+        },
+        "n2": {
+          "title": "Verkauf, Einkauf und Lager",
+          "copy": "Gekaufte Zutaten."
+        },
+        "n3": {
+          "title": "Gummifertigung",
+          "copy": "Das ganze Gummibild."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr raten, was in der Charge ist",
+        "text": "Sehen Sie Ihre Mischungen in Synax Fertigungs-ERP gewogen und verfolgt."
+      }
+    },
+    "maintenance": {
+      "name": "Wartung und Berichte",
+      "seoTitle": "Maschinenwartung und Berichte im Fertigungs-ERP",
+      "seoDescription": "Aufträge, vorbeugende Wartung, Werkzeugstandzeit, MTTR, MTBF und fertige Berichte mit Excel.",
+      "eyebrow": "Fertigungs-ERP · Wartung und Berichte",
+      "titleHead": "Reparieren, prüfen,",
+      "titleTail": "und daraus lernen",
+      "lead": "Jede Störung wird ein Arbeitsauftrag, und die Berichte liegen schon bereit.",
+      "more": "So funktionieren Wartung und Berichte",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "order": {
+        "sample": "Beispieldaten",
+        "s1": "Offen",
+        "s2": "In Arbeit",
+        "s3": "Wartet auf Prüfung",
+        "s4": "Geschlossen",
+        "b1": "Arbeit starten",
+        "b2": "Speichern und abschließen",
+        "b3": "Prüfen und schließen",
+        "b4": "Weitere Störung melden",
+        "reject": "Ablehnen (nacharbeiten)",
+        "problem": "Spindel überhitzt",
+        "type": "Störung · Hoch",
+        "c1": "Arbeit und Ursache",
+        "c2": "Ersatzteile vom Lager",
+        "c3": "Arbeitsminuten",
+        "down": "Maschine steht",
+        "up": "Wieder in Produktion",
+        "hint": "Probieren Sie es: Auftrag bis zum Neustart führen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen nach einer Störung",
+        "lead": "Die Reparatur läuft per Telefon und niemand erinnert sich im nächsten Monat. Wählen Sie eine Frage.",
+        "q1": "Welche Maschinen stehen?",
+        "a1": "Die Aufträge zeigen Offenes und was nicht produzieren kann.",
+        "q2": "Ist Wartung fällig?",
+        "a2": "Pläne lösen nach Tagen, Teilen oder Laufstunden aus.",
+        "q3": "Welche Maschine fällt am häufigsten aus?",
+        "a3": "Die Zuverlässigkeit zeigt Verfügbarkeit, MTTR, MTBF und Hauptursache.",
+        "q4": "Wo ist der Bericht?",
+        "a4": "Der Report Hub bündelt Verkauf, Bestand, Fertigung, Qualität und Maschinen, mit Excel."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Wartungsaufträge",
+        "v1": {
+          "r1": "BAZ M-03 · Störung",
+          "x1": "In Arbeit",
+          "r2": "CNC T-02 · Vorbeugend",
+          "x2": "Offen",
+          "r3": "BAZ M-04 · Korrektiv",
+          "x3": "Wartet auf Prüfung",
+          "r4": "Säge S-01 · Vorbeugend",
+          "x4": "Geschlossen"
+        },
+        "h2": "Wartungspläne",
+        "v2": {
+          "r1": "Spindelprüfung",
+          "x1": "Alle 30 Tage",
+          "r2": "Werkzeugprüfung",
+          "x2": "Alle 5000 Teile",
+          "r3": "Kühlmittel",
+          "x3": "Alle 500 Stunden",
+          "r4": "Nächster Auftrag",
+          "x4": "Bei Fälligkeit"
+        },
+        "h3": "Zuverlässigkeit, 30 Tage",
+        "v3": {
+          "r1": "Verfügbarkeit",
+          "x1": "98.3%",
+          "r2": "MTTR",
+          "x2": "240 Min",
+          "r3": "MTBF",
+          "x3": "236 h",
+          "r4": "Hauptursache",
+          "x4": "Lager"
+        },
+        "h4": "Report Hub",
+        "v4": {
+          "r1": "Kundenauftragsbuch",
+          "x1": "Starten",
+          "r2": "Bestellpositionen",
+          "x2": "Starten",
+          "r3": "Bestandsübersicht",
+          "x3": "Starten",
+          "r4": "Rückmeldungen",
+          "x4": "Excel"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: 30 Tage an einer Maschine",
+        "count": "Störungen: {n}",
+        "hours": "Reparaturzeit gesamt: {n} h",
+        "mttr": "MTTR",
+        "mtbf": "MTBF",
+        "avail": "Verfügbarkeit"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Störung zur Lehre",
+        "title": "Sechs Schritte, eine Historie",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Melden",
+          "copy": "Maschine und Fehler angeben."
+        },
+        "s2": {
+          "title": "Starten",
+          "copy": "Der Techniker beginnt."
+        },
+        "s3": {
+          "title": "Ersatzteile",
+          "copy": "Lager bucht sie auf den Auftrag."
+        },
+        "s4": {
+          "title": "Abschließen",
+          "copy": "Arbeit und Ursache erfassen."
+        },
+        "s5": {
+          "title": "Prüfen",
+          "copy": "Schließen oder nacharbeiten lassen."
+        },
+        "s6": {
+          "title": "Auswerten",
+          "copy": "Zuverlässigkeit je Maschine."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Instandhaltung und Antworten",
+        "lead": "Sechs Teile ersetzen das Wartungsheft.",
+        "m1": {
+          "title": "Arbeitsaufträge",
+          "copy": "Störung und Korrektur.",
+          "c1": "Priorität",
+          "c2": "Stillstand",
+          "c3": "Prüfung"
+        },
+        "m2": {
+          "title": "Wartungspläne",
+          "copy": "Bevor es bricht.",
+          "c1": "Tage",
+          "c2": "Teile",
+          "c3": "Stunden"
+        },
+        "m3": {
+          "title": "Checklisten und Teile",
+          "copy": "Nachweis der Arbeit.",
+          "c1": "Prüfpunkte",
+          "c2": "Ersatzteile",
+          "c3": "Arbeit"
+        },
+        "m4": {
+          "title": "Werkzeugstandzeit",
+          "copy": "Rechtzeitig wechseln.",
+          "c1": "Grenze",
+          "c2": "Verbraucht",
+          "c3": "Warnung"
+        },
+        "m5": {
+          "title": "Zuverlässigkeit",
+          "copy": "Welche Maschine Hilfe braucht.",
+          "c1": "MTTR",
+          "c2": "MTBF",
+          "c3": "Verfügbarkeit"
+        },
+        "m6": {
+          "title": "Report Hub",
+          "copy": "Fertige Berichte.",
+          "c1": "Excel",
+          "c2": "Diagramme",
+          "c3": "Favoriten"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Maschine",
+        "lead": "Was sie speist und was folgt.",
+        "n1": {
+          "title": "Maschinenüberwachung",
+          "copy": "Stillstände und Laufzeit."
+        },
+        "n2": {
+          "title": "Qualität und Audit",
+          "copy": "Qualität nach der Reparatur."
+        },
+        "n3": {
+          "title": "Mehr auf der ERP-Seite",
+          "copy": "Fehlerkosten und Synax AI."
+        }
+      },
+      "cta": {
+        "title": "Denselben Fehler nicht zweimal reparieren",
+        "text": "Sehen Sie Ihre Maschinen und Berichte in Synax Fertigungs-ERP."
+      }
+    },
+    "requirements": {
+      "name": "Kundenbedarf",
+      "seoTitle": "Software für die Bedarfsverwaltung in der Personaldienstleistung",
+      "seoDescription": "Bedarf je Kunde erfassen, freigeben, Kandidaten zuordnen und Dokumente und Verlauf festhalten.",
+      "eyebrow": "Personalvermittlung · Bedarf",
+      "titleHead": "Jede Kundenanfrage,",
+      "titleTail": "freigegeben und verfolgt",
+      "lead": "Ein Datensatz von Vertrieb über Freigabe bis Lieferung, damit niemand auf Zuruf rekrutiert.",
+      "more": "So wird ein Kundenbedarf bearbeitet",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "relay": {
+        "sample": "Beispieldaten",
+        "who1": "Vertrieb",
+        "who2": "Freigeber",
+        "who3": "Delivery-Manager",
+        "title": "Java-Entwickler für einen Beispielkunden",
+        "facts": "3 Stellen · 4 bis 6 Jahre · Pune",
+        "draft": "Entwurf",
+        "submitted": "Eingereicht",
+        "review": "In Prüfung",
+        "approved": "Freigegeben",
+        "rejected": "Abgelehnt",
+        "closed": "Geschlossen",
+        "move": "Weiter zu {status}",
+        "approve": "Freigeben",
+        "reject": "Ablehnen",
+        "again": "Neu beginnen",
+        "hint": "Probieren Sie es: Bedarf weiterreichen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen vor der Suche",
+        "lead": "Der Bedarf kommt per Telefon oder Mail und jedes Team hört etwas anderes. Wählen Sie eine Frage.",
+        "q1": "Was braucht der Kunde genau?",
+        "a1": "Ein Datensatz hält Stellen, Erfahrung, Budget, Ort und Skills.",
+        "q2": "Wer hat zugestimmt?",
+        "a2": "Freigabestatus und Verlauf bleiben am Bedarf.",
+        "q3": "Wer ist vorgesehen?",
+        "a3": "Zugeordnete Kandidaten mit Erfahrung und Status.",
+        "q4": "Was wurde vereinbart?",
+        "a4": "Die SOW hält Wert, Termine und Konditionen fest."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Bedarf",
+        "v1": {
+          "r1": "Stellen",
+          "x1": "3",
+          "r2": "Erfahrung",
+          "x2": "4 bis 6 Jahre",
+          "r3": "Monatsbudget",
+          "x3": "Beispielsatz",
+          "r4": "Skills",
+          "x4": "Java, Spring"
+        },
+        "h2": "Freigaben und Verlauf",
+        "v2": {
+          "r1": "Angelegt",
+          "x1": "Vertrieb",
+          "r2": "Eingereicht",
+          "x2": "Vertrieb",
+          "r3": "In Prüfung",
+          "x3": "Freigeber",
+          "r4": "Freigegeben",
+          "x4": "Freigeber"
+        },
+        "h3": "Zugeordnete Kandidaten",
+        "v3": {
+          "r1": "Kandidat A · 5 J.",
+          "x1": "Vorausgewählt",
+          "r2": "Kandidat B · 4 J.",
+          "x2": "Sichtung",
+          "r3": "Kandidat C · 6 J.",
+          "x3": "Interview geplant",
+          "r4": "Kandidat D · 4 J.",
+          "x4": "Gesucht"
+        },
+        "h4": "Leistungsbeschreibung (SOW)",
+        "v4": {
+          "r1": "Wertart",
+          "x1": "Monatlich",
+          "r2": "Beginn",
+          "x2": "1. Januar",
+          "r3": "Ende",
+          "x3": "31. Dezember",
+          "r4": "Konditionen",
+          "x4": "Erfasst"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: Wer darf was?",
+        "role1": "Vertrieb",
+        "role2": "Freigeber",
+        "role3": "Delivery-Manager",
+        "role4": "Admin",
+        "allowed": "Erlaubt",
+        "blocked": "Nicht erlaubt"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Anfrage zur besetzten Stelle",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Erfassen",
+          "copy": "Der Vertrieb notiert den Bedarf."
+        },
+        "s2": {
+          "title": "Einreichen",
+          "copy": "Er geht zur Prüfung."
+        },
+        "s3": {
+          "title": "Prüfen",
+          "copy": "Der Freigeber schaut ihn an."
+        },
+        "s4": {
+          "title": "Entscheiden",
+          "copy": "Freigeben oder ablehnen."
+        },
+        "s5": {
+          "title": "Zuordnen",
+          "copy": "Kandidaten werden verknüpft."
+        },
+        "s6": {
+          "title": "Schließen",
+          "copy": "Delivery schließt den Bedarf."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Ein Bedarf, alles daran",
+        "lead": "Sechs Teile ersetzen den Mailverlauf.",
+        "m1": {
+          "title": "Bedarfsdatensatz",
+          "copy": "Was benötigt wird.",
+          "c1": "Stellen",
+          "c2": "Erfahrung",
+          "c3": "Budget"
+        },
+        "m2": {
+          "title": "Freigabeablauf",
+          "copy": "Ein klares Ja oder Nein.",
+          "c1": "Eingereicht",
+          "c2": "In Prüfung",
+          "c3": "Freigegeben"
+        },
+        "m3": {
+          "title": "Aktionen nach Rolle",
+          "copy": "Die richtige Person handelt.",
+          "c1": "Vertrieb",
+          "c2": "Freigeber",
+          "c3": "Delivery"
+        },
+        "m4": {
+          "title": "Zugeordnete Kandidaten",
+          "copy": "Wer ansteht.",
+          "c1": "Code",
+          "c2": "Erfahrung",
+          "c3": "Status"
+        },
+        "m5": {
+          "title": "Dokumente und Verlauf",
+          "copy": "Nachweis und Historie.",
+          "c1": "Anhänge",
+          "c2": "Änderungen",
+          "c3": "Wer"
+        },
+        "m6": {
+          "title": "SOW",
+          "copy": "Die Vereinbarung.",
+          "c1": "Wert",
+          "c2": "Termine",
+          "c3": "Konditionen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Nach der Freigabe",
+        "lead": "Sehen Sie, wie Menschen gefunden und eingesetzt werden.",
+        "n1": {
+          "title": "Einstellungsschritte",
+          "copy": "Kandidaten, Interviews und Angebote."
+        },
+        "n2": {
+          "title": "Nach dem Start",
+          "copy": "Einsätze, Zeiten und Rechnungen."
+        },
+        "n3": {
+          "title": "HRMS",
+          "copy": "Für eigene Mitarbeiter."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr auf Zuruf rekrutieren",
+        "text": "Sehen Sie Ihre Kundenbedarfe in Synax."
+      }
+    },
+    "candidates": {
+      "name": "Kandidaten",
+      "seoTitle": "Kandidaten-Pipeline und Interview-Feedback für Personaldienstleister",
+      "seoDescription": "Jeden Kandidaten vom Sourcing bis zur Einstellung verfolgen, mit Interviews, Bewertungen und Empfehlungen.",
+      "eyebrow": "Personalvermittlung · Kandidaten",
+      "titleHead": "Jeder Kandidat,",
+      "titleTail": "und wo er gerade steht",
+      "lead": "Eine Pipeline vom ersten Profil bis zur Einstellung, jedes Interview dokumentiert.",
+      "more": "So werden Kandidaten verfolgt",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "lanes": {
+        "sample": "Beispieldaten",
+        "sourced": "Gesucht",
+        "sourcedNote": "Neue Profile im Eingang",
+        "screening": "Sichtung",
+        "screeningNote": "Prüfung durch den Recruiter",
+        "shortlisted": "Vorausgewählt",
+        "shortlistedNote": "Dem offenen Bedarf zugeordnet",
+        "scheduled": "Interview geplant",
+        "scheduledNote": "Termine bestätigt",
+        "interviewed": "Interviewt",
+        "interviewedNote": "Feedback in Prüfung",
+        "offered": "Angebot",
+        "offeredNote": "Angebot in Verhandlung",
+        "hired": "Eingestellt",
+        "hiredNote": "Erfolgreich eingearbeitet",
+        "rejected": "Abgelehnt",
+        "rejectedNote": "Ohne Einstellung geschlossen",
+        "c1": "Kandidat A",
+        "c2": "Kandidat B",
+        "c3": "Kandidat C",
+        "move": "Weiter zu {stage}",
+        "reject": "Ablehnen",
+        "again": "Neu beginnen",
+        "hint": "Probieren Sie es: Kandidat wählen und weiterschieben"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen jeder Teamleitung",
+        "lead": "Profile liegen in Postfächern und jeder führt eine eigene Liste. Wählen Sie eine Frage.",
+        "q1": "Wen haben wir für die Stelle?",
+        "a1": "Kandidaten mit Code, Hauptskill und Erfahrung.",
+        "q2": "Wo steht jeder?",
+        "a2": "Die Pipeline zeigt jeden in seiner Stufe.",
+        "q3": "Wie lief das Interview?",
+        "a3": "Runde, Interviewer, Bewertung und Empfehlung bleiben erhalten.",
+        "q4": "Was kostet es und wann geht es los?",
+        "a4": "Aktuelles und erwartetes Gehalt und Kündigungsfrist stehen im Profil."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Kandidaten",
+        "v1": {
+          "r1": "Kandidat A · Java",
+          "x1": "5 J.",
+          "r2": "Kandidat B · Java",
+          "x2": "4 J.",
+          "r3": "Kandidat C · Test",
+          "x3": "6 J.",
+          "r4": "Kandidat D · DevOps",
+          "x4": "3 J."
+        },
+        "h2": "Pipeline",
+        "v2": {
+          "r1": "Sichtung",
+          "x1": "8",
+          "r2": "Vorausgewählt",
+          "x2": "5",
+          "r3": "Interview geplant",
+          "x3": "3",
+          "r4": "Angebot",
+          "x4": "1"
+        },
+        "h3": "Interview-Feedback",
+        "v3": {
+          "r1": "Runde",
+          "x1": "Technik",
+          "r2": "Bewertung",
+          "x2": "4 von 5",
+          "r3": "Empfehlung",
+          "x3": "Auswählen",
+          "r4": "Notizen",
+          "x4": "Erfasst"
+        },
+        "h4": "Profil",
+        "v4": {
+          "r1": "Aktuelles Gehalt",
+          "x1": "Beispielwert",
+          "r2": "Erwartetes Gehalt",
+          "x2": "Beispielwert",
+          "r3": "Kündigungsfrist",
+          "x3": "30 Tage",
+          "r4": "Ort",
+          "x4": "Pune"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Interview bewerten",
+        "rating": "Bewertung (1 bis 5)",
+        "stars": "{n} Sterne",
+        "recommendation": "Empfehlung",
+        "select": "Auswählen",
+        "hold": "Zurückstellen",
+        "reject": "Ablehnen",
+        "saved": "Feedback gespeichert: {rating} von 5 · {choice}"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Profil zur Einstellung",
+        "title": "Sechs Schritte, eine Historie",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Anlegen",
+          "copy": "Profil, Skills, Lebenslauf."
+        },
+        "s2": {
+          "title": "Sichten",
+          "copy": "Der Recruiter prüft."
+        },
+        "s3": {
+          "title": "Vorauswahl",
+          "copy": "Dem Bedarf zuordnen."
+        },
+        "s4": {
+          "title": "Planen",
+          "copy": "Runde, Termin, online oder vor Ort."
+        },
+        "s5": {
+          "title": "Feedback",
+          "copy": "Bewertung und Empfehlung."
+        },
+        "s6": {
+          "title": "Angebot",
+          "copy": "Dann als eingestellt markieren."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Ein Profil, die ganze Geschichte",
+        "lead": "Sechs Teile ersetzen die private Liste.",
+        "m1": {
+          "title": "Kandidatendatensatz",
+          "copy": "Wer es ist.",
+          "c1": "Hauptskill",
+          "c2": "Erfahrung",
+          "c3": "Lebenslauf"
+        },
+        "m2": {
+          "title": "Pipeline",
+          "copy": "Wo er steht.",
+          "c1": "Stufen",
+          "c2": "Weiter",
+          "c3": "Ablehnen"
+        },
+        "m3": {
+          "title": "Bezug zum Bedarf",
+          "copy": "Wofür.",
+          "c1": "Bedarf",
+          "c2": "Status",
+          "c3": "Bemerkungen"
+        },
+        "m4": {
+          "title": "Interviewplanung",
+          "copy": "Wann und wie.",
+          "c1": "Runde",
+          "c2": "Termin",
+          "c3": "Online oder vor Ort"
+        },
+        "m5": {
+          "title": "Interview-Feedback",
+          "copy": "Das Ergebnis.",
+          "c1": "Bewertung",
+          "c2": "Empfehlung",
+          "c3": "Notizen"
+        },
+        "m6": {
+          "title": "Aktionen nach Rolle",
+          "copy": "Die richtige Person handelt.",
+          "c1": "Recruiter",
+          "c2": "Interviewer",
+          "c3": "HR"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Vor und nach der Einstellung",
+        "lead": "Woher Kandidaten kommen und wohin sie gehen.",
+        "n1": {
+          "title": "Kundenbedarf",
+          "copy": "Was der Kunde wollte."
+        },
+        "n2": {
+          "title": "Einstellungsschritte",
+          "copy": "Der Weg bis zum Start."
+        },
+        "n3": {
+          "title": "Nach dem Start",
+          "copy": "Einsätze, Zeiten und Rechnungen."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr Status hinterherlaufen",
+        "text": "Sehen Sie Ihre Kandidaten-Pipeline in Synax."
+      }
+    },
+    "offers": {
+      "name": "Angebote und Onboarding",
+      "seoTitle": "Angebots- und Onboarding-Software für Personaldienstleister",
+      "seoDescription": "Angebote mit Vertrag und Status, Prüfungen vor der Einstellung und Checkliste für Dokumente, Hintergrund und Ausstattung.",
+      "eyebrow": "Personalvermittlung · Angebote und Onboarding",
+      "titleHead": "Kein Angebot aus Versehen,",
+      "titleTail": "kein halber Start",
+      "lead": "Das System prüft Interviewergebnis und Zusage und verfolgt dann die Checkliste.",
+      "more": "So funktionieren Angebote und Start",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "desk": {
+        "sample": "Beispieldaten",
+        "offer": "Angebot · Kandidat A",
+        "facts": "Java-Entwickler · Start 1. Februar",
+        "draft": "Entwurf",
+        "sent": "Gesendet",
+        "accepted": "Angenommen",
+        "declined": "Abgesagt",
+        "candidate": "Kandidat:",
+        "interviewed": "Interviewt",
+        "offered": "Angebot",
+        "hired": "Eingestellt",
+        "rejected": "Abgelehnt",
+        "onboarding": "Onboarding",
+        "progress": "In Arbeit",
+        "completed": "Abgeschlossen",
+        "k1": "Dokumentenprüfung",
+        "k2": "Hintergrundprüfung",
+        "k3": "Ausstattung",
+        "done": "Erledigt",
+        "pending": "Offen",
+        "hint": "Probieren Sie es: Angebot ändern, Prüfungen abhaken"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen rund um den Start",
+        "lead": "Angebote gehen per Mail raus und Startaufgaben fallen zu spät auf. Wählen Sie eine Frage.",
+        "q1": "Welche Angebote sind offen?",
+        "a1": "Jedes Angebot zeigt seinen Status zum Kandidaten.",
+        "q2": "Was wartet auf Freigabe?",
+        "a2": "Die Liste zeigt Anfrage, Rolle und Anfragenden.",
+        "q3": "Kann die Person starten?",
+        "a3": "Die Checkliste zeigt Erledigtes und Offenes.",
+        "q4": "Was bieten wir gegen das Kundenbudget?",
+        "a4": "Das Formular zeigt Gehalt, Monatsbudget des Kunden und Vertrag."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Angebote",
+        "v1": {
+          "r1": "Kandidat A",
+          "x1": "Gesendet",
+          "r2": "Kandidat B",
+          "x2": "Angenommen",
+          "r3": "Kandidat C",
+          "x3": "Entwurf",
+          "r4": "Kandidat D",
+          "x4": "Abgesagt"
+        },
+        "h2": "Freigabeliste",
+        "v2": {
+          "r1": "Modul",
+          "x1": "Bedarf",
+          "r2": "Angefragt von",
+          "x2": "Vertrieb",
+          "r3": "Zugewiesene Rolle",
+          "x3": "Freigeber",
+          "r4": "Status",
+          "x4": "Offen"
+        },
+        "h3": "Onboarding-Checkliste",
+        "v3": {
+          "r1": "Dokumente",
+          "x1": "Erledigt",
+          "r2": "Hintergrund",
+          "x2": "Erledigt",
+          "r3": "Ausstattung",
+          "x3": "Offen",
+          "r4": "Status",
+          "x4": "In Arbeit"
+        },
+        "h4": "Angebot",
+        "v4": {
+          "r1": "Gehalt",
+          "x1": "Beispielwert",
+          "r2": "Kundenbudget pro Monat",
+          "x2": "Beispielwert",
+          "r3": "Startdatum",
+          "x3": "1. Februar",
+          "r4": "Vertrag",
+          "x4": "Hochgeladen"
+        }
+      },
+      "try": {
+        "title": "Probieren Sie es: Was erlaubt das System?",
+        "feedback": "Interview-Empfehlung",
+        "offerStatus": "Angebotsstatus",
+        "select": "Auswählen",
+        "hold": "Zurückstellen",
+        "reject": "Ablehnen",
+        "draft": "Entwurf",
+        "sent": "Gesendet",
+        "accepted": "Angenommen",
+        "declined": "Abgesagt",
+        "offeredYes": "Der Kandidat kann auf Angebot gesetzt werden.",
+        "offeredNo": "Noch kein Angebot: Feedback muss Auswählen sein.",
+        "hiredYes": "Der Kandidat kann eingestellt werden.",
+        "hiredNo": "Noch nicht eingestellt: Das Angebot muss angenommen sein."
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von ausgewählt zu startklar",
+        "title": "Sechs Schritte, nichts übersprungen",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Auswählen",
+          "copy": "Das Interview sagt ja."
+        },
+        "s2": {
+          "title": "Entwurf",
+          "copy": "Position, Gehalt, Start."
+        },
+        "s3": {
+          "title": "Senden",
+          "copy": "Kandidat steht auf Angebot."
+        },
+        "s4": {
+          "title": "Zusage",
+          "copy": "Kandidat steht auf Eingestellt."
+        },
+        "s5": {
+          "title": "Prüfen",
+          "copy": "Dokumente und Hintergrund."
+        },
+        "s6": {
+          "title": "Ausstatten",
+          "copy": "Ausstattung zugeteilt, fertig."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Vom Angebot zum ersten Tag",
+        "lead": "Sechs Teile ersetzen die Nachfassmails.",
+        "m1": {
+          "title": "Angebotsdatensatz",
+          "copy": "Was geboten wird.",
+          "c1": "Position",
+          "c2": "Gehalt",
+          "c3": "Start"
+        },
+        "m2": {
+          "title": "Angebotsvertrag",
+          "copy": "Das unterschriebene Dokument.",
+          "c1": "Hochladen",
+          "c2": "Ersetzen",
+          "c3": "Ansehen"
+        },
+        "m3": {
+          "title": "Angebotsstatus",
+          "copy": "Wo es steht.",
+          "c1": "Entwurf",
+          "c2": "Gesendet",
+          "c3": "Zu- oder Absage"
+        },
+        "m4": {
+          "title": "Einstellungsprüfungen",
+          "copy": "Nichts überspringen.",
+          "c1": "Feedback: Auswählen",
+          "c2": "Angebot: Angenommen",
+          "c3": "Kandidatenstatus"
+        },
+        "m5": {
+          "title": "Onboarding-Checkliste",
+          "copy": "Startklar.",
+          "c1": "Dokumente",
+          "c2": "Hintergrund",
+          "c3": "Ausstattung"
+        },
+        "m6": {
+          "title": "Freigabeliste",
+          "copy": "Was ein Ja braucht.",
+          "c1": "Modul",
+          "c2": "Rolle",
+          "c3": "Freigeben oder ablehnen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Vor und nach dem Start",
+        "lead": "Was davor war und was folgt.",
+        "n1": {
+          "title": "Kandidaten",
+          "copy": "Pipeline und Interviews."
+        },
+        "n2": {
+          "title": "Kundenbedarf",
+          "copy": "Was der Kunde wollte."
+        },
+        "n3": {
+          "title": "Nach dem Start",
+          "copy": "Einsätze, Zeiten und Rechnungen."
+        }
+      },
+      "cta": {
+        "title": "Fehlendes nicht erst am Starttag merken",
+        "text": "Sehen Sie Ihre Angebote und Ihr Onboarding in Synax."
+      }
+    },
+    "deployments": {
+      "name": "Einsätze",
+      "seoTitle": "Software für Einsätze, Auslastung und Ersatz",
+      "seoDescription": "Sehen Sie, wer bei welchem Kunden arbeitet, mit Auslastung, Terminen, Sätzen, Marge und Ersatzanfragen.",
+      "eyebrow": "Personalvermittlung · Einsätze",
+      "titleHead": "Wer ist wo,",
+      "titleTail": "und was bringt es",
+      "lead": "Jede Person beim Kunden, wie viel Zeit gebucht ist und wer ersetzt werden muss.",
+      "more": "So werden Einsätze verwaltet",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "board": {
+        "sample": "Beispieldaten",
+        "site1": "Kunde A",
+        "site2": "Kunde B",
+        "p1": "Entwickler 1",
+        "p2": "Tester 1",
+        "p3": "Entwickler 2",
+        "p4": "DevOps 1",
+        "active": "Aktiv",
+        "replacement": "Ersatz: {status}",
+        "open": "Offen",
+        "progress": "In Arbeit",
+        "closed": "Geschlossen",
+        "b1": "Ersatz anfragen",
+        "b2": "Bearbeitung starten",
+        "b3": "Anfrage schließen",
+        "b4": "Zurücksetzen",
+        "hint": "Probieren Sie es: Person wählen und Ersatz anfragen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen der Delivery-Leitung",
+        "lead": "Einsätze stehen in einer Tabelle, die schon beim Speichern veraltet ist. Wählen Sie eine Frage.",
+        "q1": "Wer arbeitet wo?",
+        "a1": "Jeder Einsatz zeigt Person, Kunde und Projekt.",
+        "q2": "Wie lange gebucht?",
+        "a2": "Start, Ende, Auslastung und Status stehen im Datensatz.",
+        "q3": "Wer muss ersetzt werden?",
+        "a3": "Anfragen haben Priorität, Termin, Status und Grund.",
+        "q4": "Verdienen wir damit?",
+        "a4": "Der Margenbericht zeigt Satz, Kosten und Marge je Person."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Einsätze",
+        "v1": {
+          "r1": "Entwickler 1",
+          "x1": "Kunde A",
+          "r2": "Tester 1",
+          "x2": "Kunde A",
+          "r3": "Entwickler 2",
+          "x3": "Kunde B",
+          "r4": "DevOps 1",
+          "x4": "Kunde B"
+        },
+        "h2": "Einsatz",
+        "v2": {
+          "r1": "Start",
+          "x1": "1. Februar",
+          "r2": "Ende",
+          "x2": "31. Januar",
+          "r3": "Auslastung",
+          "x3": "100%",
+          "r4": "Status",
+          "x4": "Aktiv"
+        },
+        "h3": "Ersatzanfrage",
+        "v3": {
+          "r1": "Priorität",
+          "x1": "Hoch",
+          "r2": "Benötigt bis",
+          "x2": "15. März",
+          "r3": "Status",
+          "x3": "Offen",
+          "r4": "Grund",
+          "x4": "Erfasst"
+        },
+        "h4": "Margenbericht",
+        "v4": {
+          "r1": "Entwickler 1",
+          "x1": "₹40,000",
+          "r2": "Tester 1",
+          "x2": "₹18,000",
+          "r3": "Entwickler 2",
+          "x3": "₹35,000",
+          "r4": "DevOps 1",
+          "x4": "₹28,000"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Marge je Person und Monat",
+        "bill": "Verrechnungssatz: {n}",
+        "cost": "Kostensatz: {n}",
+        "good": "Marge pro Monat",
+        "bad": "Keine Marge: Sätze prüfen"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von eingestellt zu Umsatz",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Kunde",
+          "copy": "Kunden wählen."
+        },
+        "s2": {
+          "title": "Projekt",
+          "copy": "Dann das Projekt."
+        },
+        "s3": {
+          "title": "Person",
+          "copy": "Nur im Interview ausgewählte."
+        },
+        "s4": {
+          "title": "Buchen",
+          "copy": "Termine und Auslastung."
+        },
+        "s5": {
+          "title": "Bepreisen",
+          "copy": "Satz und Kosten."
+        },
+        "s6": {
+          "title": "Ersetzen",
+          "copy": "Bei Bedarf anfragen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Jeder Einsatz, klar",
+        "lead": "Sechs Teile ersetzen die Tabelle.",
+        "m1": {
+          "title": "Einsatzdatensatz",
+          "copy": "Wer ist wo.",
+          "c1": "Kunde",
+          "c2": "Projekt",
+          "c3": "Person"
+        },
+        "m2": {
+          "title": "Nur Ausgewählte",
+          "copy": "Keine ungeprüften Einsätze.",
+          "c1": "Interview",
+          "c2": "Kunde",
+          "c3": "Projekt"
+        },
+        "m3": {
+          "title": "Auslastung",
+          "copy": "Gebuchte Zeit.",
+          "c1": "25 bis 100%",
+          "c2": "Start",
+          "c3": "Ende"
+        },
+        "m4": {
+          "title": "Status",
+          "copy": "Wo es steht.",
+          "c1": "Aktiv",
+          "c2": "Pausiert",
+          "c3": "Beendet"
+        },
+        "m5": {
+          "title": "Ersatz",
+          "copy": "Rechtzeitig abdecken.",
+          "c1": "Priorität",
+          "c2": "Benötigt bis",
+          "c3": "Grund"
+        },
+        "m6": {
+          "title": "Margenbericht",
+          "copy": "Ertrag je Person.",
+          "c1": "Satz",
+          "c2": "Kosten",
+          "c3": "Marge"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um den Einsatz",
+        "lead": "Wie Menschen ankommen und was folgt.",
+        "n1": {
+          "title": "Angebote und Onboarding",
+          "copy": "Wie sie gestartet sind."
+        },
+        "n2": {
+          "title": "Kandidaten",
+          "copy": "Woher Ersatz kommt."
+        },
+        "n3": {
+          "title": "Nach dem Start",
+          "copy": "Zeiten, Rechnungen, Zahlungen."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr raten, wer frei ist",
+        "text": "Sehen Sie Ihre Einsätze in Synax."
+      }
+    },
+    "timesheets": {
+      "name": "Stundenzettel",
+      "seoTitle": "Arbeitsprotokolle und Stundenzettel für Personaldienstleister",
+      "seoDescription": "Tägliche Erfassung oder Excel-Import, Wochenzettel mit Status und abrechenbare Stunden.",
+      "eyebrow": "Personalvermittlung · Stundenzettel",
+      "titleHead": "Jede Arbeitsstunde,",
+      "titleTail": "bereit zur Abrechnung",
+      "lead": "Tagesprotokolle und Wochenzettel am Einsatz, ohne per Mail hinterherzulaufen.",
+      "more": "So funktionieren Stundenzettel",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "entry": {
+        "sample": "Beispieldaten",
+        "new": "Neuer Wocheneintrag",
+        "hours": "Stunden: {n}",
+        "draft": "Entwurf",
+        "submitted": "Eingereicht",
+        "approved": "Freigegeben",
+        "rejected": "Abgelehnt",
+        "submit": "Einreichen",
+        "week": "Woche {n}",
+        "invoiced": "Berechnet",
+        "ready": "abrechenbar",
+        "hint": "Probieren Sie es: Woche erfassen und einreichen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen zum Monatsende",
+        "lead": "Stunden kommen spät und in vielen Formaten, die Rechnung wartet. Wählen Sie eine Frage.",
+        "q1": "Wer hat woran gearbeitet?",
+        "a1": "Protokolle erfassen Stunden, Überstunden und Tätigkeit.",
+        "q2": "Ist die Woche abgegeben?",
+        "a2": "Jeder Wochenzettel zeigt seinen Status.",
+        "q3": "Was können wir berechnen?",
+        "a3": "Eingereichte oder freigegebene, noch nicht berechnete Stunden stehen zur Rechnung bereit.",
+        "q4": "Der Kunde schickt Excel?",
+        "a4": "Protokolle aus Excel oder CSV importieren."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Arbeitsprotokolle",
+        "v1": {
+          "r1": "Montag · Entwicklung",
+          "x1": "8 h",
+          "r2": "Dienstag · Entwicklung",
+          "x2": "9 h",
+          "r3": "Mittwoch · Test",
+          "x3": "8 h",
+          "r4": "Donnerstag · Meeting",
+          "x4": "2 h"
+        },
+        "h2": "Stundenzettel",
+        "v2": {
+          "r1": "Entwickler 1",
+          "x1": "Freigegeben",
+          "r2": "Tester 1",
+          "x2": "Eingereicht",
+          "r3": "Entwickler 2",
+          "x3": "Entwurf",
+          "r4": "DevOps 1",
+          "x4": "Abgelehnt"
+        },
+        "h3": "Abrechenbar",
+        "v3": {
+          "r1": "Entwickler 1 · Wo. 2",
+          "x1": "40 h",
+          "r2": "Entwickler 1 · Wo. 3",
+          "x2": "36 h",
+          "r3": "Tester 1 · Wo. 3",
+          "x3": "40 h",
+          "r4": "Summe",
+          "x4": "116 h"
+        },
+        "h4": "Excel-/CSV-Import",
+        "v4": {
+          "r1": "Datum",
+          "x1": "5. Januar",
+          "r2": "Projekt",
+          "x2": "Beispielprojekt",
+          "r3": "Person",
+          "x3": "Entwickler 1",
+          "r4": "Stunden",
+          "x4": "8"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: einen Tag erfassen",
+        "development": "Entwicklung",
+        "testing": "Test",
+        "support": "Support",
+        "meeting": "Meeting",
+        "admin": "Verwaltung",
+        "hours": "Stunden: {n}",
+        "overtime": "Überstunden: {n}",
+        "billable": "Abrechenbar",
+        "notBillable": "Nicht abrechenbar",
+        "saved": "Protokoll: {hours} h + {extra} h Überstunden · {task} · {bill}"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Arbeit zur Rechnung",
+        "title": "Sechs Schritte, Stunden belegt",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Einsatz",
+          "copy": "Die Person ist im Projekt."
+        },
+        "s2": {
+          "title": "Erfassen",
+          "copy": "Täglich Stunden und Tätigkeit."
+        },
+        "s3": {
+          "title": "Importieren",
+          "copy": "Oder aus Excel."
+        },
+        "s4": {
+          "title": "Woche",
+          "copy": "Der Wochenzettel."
+        },
+        "s5": {
+          "title": "Einreichen",
+          "copy": "Mit Status."
+        },
+        "s6": {
+          "title": "Abrechnen",
+          "copy": "Stunden auf der Rechnung wählen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Stunden ohne Nachfassen",
+        "lead": "Sechs Teile ersetzen die gemailten Tabellen.",
+        "m1": {
+          "title": "Tagesprotokoll",
+          "copy": "Was getan wurde.",
+          "c1": "Datum",
+          "c2": "Stunden",
+          "c3": "Tätigkeit"
+        },
+        "m2": {
+          "title": "Überstunden und Abrechnung",
+          "copy": "Was zählt.",
+          "c1": "Überstunden",
+          "c2": "Abrechenbar",
+          "c3": "Kurztext"
+        },
+        "m3": {
+          "title": "Excel-/CSV-Import",
+          "copy": "Viele Zeilen auf einmal.",
+          "c1": "Erwartete Spalten",
+          "c2": "Datei",
+          "c3": "Protokolle"
+        },
+        "m4": {
+          "title": "Wochenzettel",
+          "copy": "Die Woche in einer Zeile.",
+          "c1": "Wochenbeginn",
+          "c2": "Stunden",
+          "c3": "Notizen"
+        },
+        "m5": {
+          "title": "Status",
+          "copy": "Wo er steht.",
+          "c1": "Entwurf",
+          "c2": "Eingereicht",
+          "c3": "Freigegeben oder abgelehnt"
+        },
+        "m6": {
+          "title": "Bereit zur Rechnung",
+          "copy": "Keine Stunde doppelt.",
+          "c1": "Eingereicht oder freigegeben",
+          "c2": "Noch nicht berechnet",
+          "c3": "Als berechnet markiert"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Vor und nach den Stunden",
+        "lead": "Wozu sie gehören und wohin sie gehen.",
+        "n1": {
+          "title": "Einsätze",
+          "copy": "Wer ist wo."
+        },
+        "n2": {
+          "title": "Angebote und Onboarding",
+          "copy": "Wie sie gestartet sind."
+        },
+        "n3": {
+          "title": "Nach dem Start",
+          "copy": "Rechnungen und Zahlungen."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr Stunden hinterherlaufen",
+        "text": "Sehen Sie Ihre Stundenzettel in Synax."
+      }
+    },
+    "invoices": {
+      "name": "Rechnungen und Zahlungen",
+      "seoTitle": "Abrechnung und Zahlungsverfolgung für Personaldienstleister",
+      "seoDescription": "Rechnungen aus Stunden mit Überstunden, Steuer und Einbehalt, Zahlungen erfassen und Überfälliges sehen.",
+      "eyebrow": "Personalvermittlung · Rechnungen",
+      "titleHead": "Stunden abrechnen,",
+      "titleTail": "Geld einziehen",
+      "lead": "Rechnungen aus Stundenzetteln, Zahlungen dazu erfasst und Überfälliges sichtbar.",
+      "more": "So funktionieren Rechnungen und Zahlungen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "sheet": {
+        "sample": "Beispieldaten",
+        "week": "Woche {n} · {hours} h",
+        "addOvertime": "Überstunden · {n} h",
+        "title": "Rechnungsvorschau",
+        "terms": "Zahlungsziel: 15 Tage",
+        "base": "{hours} h × {rate}",
+        "overtimeLine": "Überstunden mit 1,5×",
+        "tax": "Steuer 18%",
+        "withholding": "Einbehalt 10%",
+        "total": "Gesamtbetrag",
+        "hint": "Probieren Sie es: Wochen wählen, Überstunden zufügen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen der Buchhaltung",
+        "lead": "Rechnungen werden aus Tabellen abgetippt und offene Posten sind unklar. Wählen Sie eine Frage.",
+        "q1": "Was können wir berechnen?",
+        "a1": "Noch nicht berechnete Stundenzettel des Einsatzes stehen zur Wahl.",
+        "q2": "Wer schuldet uns, wie lange?",
+        "a2": "Der Fälligkeitsbericht zeigt Rechnung, Fälligkeit, Betrag und Verzugstage.",
+        "q3": "Ist das Geld da?",
+        "a3": "Jede Zahlung hält Betrag, Art, Datum und Status fest.",
+        "q4": "Wie viel berechnet und erhalten?",
+        "a4": "Der Umsatzbericht zeigt beides."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Abzurechnende Stunden",
+        "v1": {
+          "r1": "Entwickler 1 · Wo. 1",
+          "x1": "40 h",
+          "r2": "Entwickler 1 · Wo. 2",
+          "x2": "36 h",
+          "r3": "Entwickler 1 · Wo. 3",
+          "x3": "40 h",
+          "r4": "Ausgewählt",
+          "x4": "116 h"
+        },
+        "h2": "Fälligkeitsbericht",
+        "v2": {
+          "r1": "Kunde A · INV-014",
+          "x1": "24 Tage",
+          "r2": "Kunde B · INV-011",
+          "x2": "12 Tage",
+          "r3": "Kunde A · INV-017",
+          "x3": "3 Tage",
+          "r4": "Kunde C · INV-009",
+          "x4": "41 Tage"
+        },
+        "h3": "Zahlung",
+        "v3": {
+          "r1": "Zahlungsart",
+          "x1": "UPI",
+          "r2": "Betrag",
+          "x2": "₹1,25,000",
+          "r3": "Gezahlt am",
+          "x3": "15. März",
+          "r4": "Status",
+          "x4": "Erhalten"
+        },
+        "h4": "Umsatzbericht",
+        "v4": {
+          "r1": "Kunde A",
+          "x1": "Berechnet ₹4,20,000",
+          "r2": "Erhalten",
+          "x2": "₹3,00,000",
+          "r3": "Kunde B",
+          "x3": "Berechnet ₹2,10,000",
+          "r4": "Erhalten",
+          "x4": "₹2,10,000"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Ist die Rechnung überfällig?",
+        "terms": "Zahlungsziel: {n} Tage",
+        "age": "Rechnung vor {n} Tagen",
+        "overdue": "{n} Tage überfällig",
+        "due": "Fällig in {n} Tagen"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von Stunden zu Geld",
+        "title": "Sechs Schritte, eine Spur",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Umfang",
+          "copy": "Einsatz wählen."
+        },
+        "s2": {
+          "title": "Stunden",
+          "copy": "Zettel wählen."
+        },
+        "s3": {
+          "title": "Anpassen",
+          "copy": "Überstunden, Zuschläge, Rabatt."
+        },
+        "s4": {
+          "title": "Steuer",
+          "copy": "Steuer und Einbehalt."
+        },
+        "s5": {
+          "title": "Erzeugen",
+          "copy": "Mit Nummer und Fälligkeit."
+        },
+        "s6": {
+          "title": "Einziehen",
+          "copy": "Jede Zahlung erfassen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Abrechnen ohne Abtippen",
+        "lead": "Sechs Teile ersetzen die Tabelle.",
+        "m1": {
+          "title": "Abrechnungsbereich",
+          "copy": "Von der Arbeit ausgehen.",
+          "c1": "Einsatz",
+          "c2": "Stundenzettel",
+          "c3": "Voraussichtliche Summe"
+        },
+        "m2": {
+          "title": "Überstunden und Extras",
+          "copy": "Was dazukommt.",
+          "c1": "Überstundenfaktor",
+          "c2": "Zusatzkosten",
+          "c3": "Rabatt"
+        },
+        "m3": {
+          "title": "Steuer und Summen",
+          "copy": "Automatisch gerechnet.",
+          "c1": "Steuer %",
+          "c2": "Einbehalt %",
+          "c3": "Rundung"
+        },
+        "m4": {
+          "title": "Fälligkeiten",
+          "copy": "Wann es kommen soll.",
+          "c1": "Zahlungsziel",
+          "c2": "Fällig am",
+          "c3": "Währung"
+        },
+        "m5": {
+          "title": "Zahlungen",
+          "copy": "Was einging.",
+          "c1": "Bank, UPI, bar, Scheck",
+          "c2": "Gezahlt am",
+          "c3": "Erhalten oder teilweise"
+        },
+        "m6": {
+          "title": "Berichte",
+          "copy": "Wo das Geld ist.",
+          "c1": "Umsatz",
+          "c2": "Marge",
+          "c3": "Fälligkeit"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Vor der Rechnung",
+        "lead": "Woher die Stunden kommen.",
+        "n1": {
+          "title": "Stundenzettel",
+          "copy": "Die abgerechneten Stunden."
+        },
+        "n2": {
+          "title": "Einsätze",
+          "copy": "Sätze und Marge."
+        },
+        "n3": {
+          "title": "Nach dem Start",
+          "copy": "Der ganze Ablauf."
+        }
+      },
+      "cta": {
+        "title": "Keine Stunden mehr abtippen",
+        "text": "Sehen Sie Ihre Abrechnung in Synax."
       }
     }
   }

@@ -25,6 +25,7 @@ const MODULE_ICONS: LucideIcon[] = [FileText, Boxes, Settings2, Activity, FileCh
 /** What is inside: the module directory by area. */
 export function ErpModules() {
   const t = useTranslations("ProductPage.precision");
+  const tf = useTranslations("FeaturePage");
   const tm = useTranslations("Modules");
   return (
     <Block id="modules" tag={t("modules.tag")} title={t("modules.title")} lead={t("modules.lead")}>
@@ -55,6 +56,32 @@ export function ErpModules() {
           );
         })}
       </ul>
+      <p className="mt-6 text-center">
+        <Link href={`${hrefFor("precision")}/sales-purchase-stores`} className="text-sm font-semibold text-brand hover:underline">
+          {tf("sales.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/route-cards`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("routeCards.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/machine-monitoring`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("machines.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/customer-material`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("customerMaterial.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/quality-audit`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("quality.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/gst-tally`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("gstTally.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/rubber-compounds`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("rubber.more")} →
+        </Link>
+        <Link href={`${hrefFor("precision")}/maintenance-reports`} className="ml-6 text-sm font-semibold text-brand hover:underline">
+          {tf("maintenance.more")} →
+        </Link>
+      </p>
       {/* Attendance and payroll belong to HRMS, so they are a link here and not manufacturing modules */}
       <p className="mt-6 text-center text-sm text-slate-600">
         {t.rich("modules.hrms", {

@@ -38,7 +38,7 @@ export function RequestTracker() {
       <ol className="mt-3 grid gap-3 sm:grid-cols-3">
         {STEPS.map((n) => (
           <li key={n} className={`flex items-center gap-2 rounded-xl border p-3 text-sm font-semibold transition-colors ${step >= n ? "border-emerald-200 bg-emerald-50 text-slate-900" : "border-slate-200 bg-slate-50 text-slate-500"}`}>
-            <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${step >= n ? "bg-emerald-600 text-white" : "border border-slate-300"}`}>
+            <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${step >= n ? "bg-emerald-600 text-white dark:text-[#0b1220]" : "border border-slate-300"}`}>
               {step >= n ? <Check className="size-3.5" strokeWidth={3} aria-hidden="true" /> : n}
             </span>
             {t(`s${n}`)}

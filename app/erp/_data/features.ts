@@ -6,6 +6,20 @@ import { routeFor } from "./products";
  * product page that links to it (-1: linked elsewhere on that page).
  */
 export const FEATURE_PAGES = [
+  { product: "precision", sub: "maintenance-reports", key: "maintenance", slot: 7, stage: -1 },
+  { product: "precision", sub: "rubber-compounds", key: "rubber", slot: 6, stage: -1 },
+  { product: "precision", sub: "gst-tally", key: "gstTally", slot: 5, stage: -1 },
+  { product: "precision", sub: "quality-audit", key: "quality", slot: 4, stage: -1 },
+  { product: "precision", sub: "customer-material", key: "customerMaterial", slot: 3, stage: -1 },
+  { product: "precision", sub: "machine-monitoring", key: "machines", slot: 2, stage: -1 },
+  { product: "precision", sub: "route-cards", key: "routeCards", slot: 1, stage: -1 },
+  { product: "precision", sub: "sales-purchase-stores", key: "sales", slot: 0, stage: -1 },
+  { product: "staffing", sub: "requirements", key: "requirements", slot: 0, stage: -1 },
+  { product: "staffing", sub: "candidates", key: "candidates", slot: 1, stage: -1 },
+  { product: "staffing", sub: "offers-onboarding", key: "offers", slot: 2, stage: -1 },
+  { product: "staffing", sub: "deployments", key: "deployments", slot: 3, stage: -1 },
+  { product: "staffing", sub: "timesheets", key: "timesheets", slot: 4, stage: -1 },
+  { product: "staffing", sub: "invoices-payments", key: "invoices", slot: 5, stage: -1 },
   { product: "hrms", sub: "recruitment", key: "recruitment", slot: 0, stage: 0 },
   { product: "hrms", sub: "joining-records", key: "joining", slot: 1, stage: 1 },
   { product: "hrms", sub: "attendance-leave", key: "attendance", slot: 2, stage: 3 },

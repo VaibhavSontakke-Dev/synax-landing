@@ -41,7 +41,7 @@ export function PayrollVault() {
         <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-3">
           <p className="flex items-center justify-between gap-2 text-sm font-bold text-slate-900">
             {t("sheet")}
-            <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${step === DONE ? "bg-emerald-600 text-white" : "bg-orange-50 text-accent-strong"}`}>
+            <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${step === DONE ? "bg-emerald-600 text-white dark:text-[#0b1220]" : "bg-orange-50 text-accent-strong"}`}>
               {step === DONE ? t("locked") : t("open")}
             </span>
           </p>
@@ -71,7 +71,7 @@ export function PayrollVault() {
               const waiting = step === n;
               return (
                 <li key={n} className={`flex items-center gap-3 rounded-xl border px-3 py-2 text-sm font-semibold transition-colors duration-300 ${given ? "border-emerald-200 bg-emerald-50 text-slate-900" : waiting ? "border-orange-200 bg-orange-50 text-slate-900" : "border-slate-200 bg-surface text-slate-500"}`}>
-                  <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${given ? "bg-emerald-600 text-white" : waiting ? "bg-accent-strong text-white motion-safe:animate-pulse" : "border border-slate-300"}`}>
+                  <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${given ? "bg-emerald-600 text-white dark:text-[#0b1220]" : waiting ? "bg-accent-strong text-white dark:text-[#0b1220] motion-safe:animate-pulse" : "border border-slate-300"}`}>
                     {given ? <Check className="size-3.5" strokeWidth={3} aria-hidden="true" /> : n}
                   </span>
                   {t(`a${n}`)}

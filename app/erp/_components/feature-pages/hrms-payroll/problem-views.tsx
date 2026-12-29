@@ -26,7 +26,7 @@ export function PayrollView({ index }: { index: number }) {
         <ol className="space-y-2.5">
           {[1, 2, 3, 4].map((n) => (
             <li key={n} className={`flex items-center gap-3 ${ROW}`}>
-              <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white">
+              <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white dark:text-[#0b1220]">
                 <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
               </span>
               <span className="text-sm">

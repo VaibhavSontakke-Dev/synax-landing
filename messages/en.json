@@ -4663,7 +4663,7 @@
     "attendance": {
       "name": "Attendance & leave",
       "seoTitle": "Attendance and Leave Software in HRMS",
-      "seoDescription": "Biometric attendance, leave as per your policy and approved overtime, recorded every day.",
+      "seoDescription": "Biometric attendance, leave as per your policy and approved overtime, ready before payroll.",
       "eyebrow": "HRMS · Attendance & leave",
       "titleHead": "No more fights",
       "titleTail": "over the muster",
@@ -4685,8 +4685,8 @@
         "a2": "Each request keeps the hours asked, the hours approved, who approved and when.",
         "q3": "Who is on leave today?",
         "a3": "Leave requests and approvals are recorded, and the leave dashboard shows who is on leave today.",
-        "q4": "Is the month ready to close?",
-        "a4": "Attendance, leave and overtime are approved first, so the month closes on clean records."
+        "q4": "Is the month ready for payroll?",
+        "a4": "Attendance, leave and overtime are approved first, so payroll starts from clean records."
       },
       "views": {
         "sample": "Sample data",
@@ -4694,7 +4694,7 @@
         "h1": "Today at a glance",
         "h2": "Overtime approvals",
         "h3": "On leave today",
-        "h4": "Before month end",
+        "h4": "Before payroll",
         "k1": "Present",
         "k2": "Not marked",
         "k3": "Late in",
@@ -4708,7 +4708,7 @@
         "ready1": "Missing punches corrected",
         "ready2": "Leave approved",
         "ready3": "Overtime approved",
-        "ready4": "Records ready to close",
+        "ready4": "Records ready for payroll",
         "lv1": "Casual leave",
         "lv2": "Sick leave",
         "lv3": "Earned leave"
@@ -4718,16 +4718,16 @@
         "asked": "{n} h overtime asked",
         "approve": "Approve",
         "reject": "Reject",
-        "yes": "Approved and recorded",
+        "yes": "Approved, goes to payroll",
         "no": "Rejected",
-        "total": "{n} h approved this month",
+        "total": "{n} h approved for payroll",
         "waiting": "Requests waiting: {n}",
         "reset": "Start again",
         "sample": "Sample data"
       },
       "flow": {
         "tag": "How it works",
-        "label": "From shift to month end",
+        "label": "From shift to payroll",
         "title": "The working day, in six steps",
         "lead": "Point at a step to see what happens there.",
         "s1": {
@@ -4751,8 +4751,8 @@
           "copy": "Extra hours are approved before they are counted."
         },
         "s6": {
-          "title": "Month closed",
-          "copy": "Approved records are ready for your accounts team."
+          "title": "Payroll ready",
+          "copy": "Approved records move on to payroll."
         }
       },
       "inside": {
@@ -4807,8 +4807,8 @@
         "title": "A clean month, everywhere it is needed",
         "lead": "Attendance feeds the rest of Synax.",
         "n1": {
-          "title": "Month end",
-          "copy": "See how attendance, leave and overtime come together."
+          "title": "Payroll",
+          "copy": "See how approved records reach payroll."
         },
         "n2": {
           "title": "Employee self-service",
@@ -4856,16 +4856,16 @@
       "vault": {
         "sheet": "Salary run · this month",
         "open": "Open",
-        "locked": "Month locked",
+        "locked": "Paid",
         "needCode": "Verification code needed",
         "a1": "Prepared",
-        "a2": "Checked",
+        "a2": "Sent for approval",
         "a3": "Approved",
-        "a4": "Released",
+        "a4": "Paid",
         "unlock": "Unlock with code",
-        "approve": "Give approval {n} of 4",
+        "approve": "Next step {n} of 4",
         "again": "Run it again",
-        "hint": "Try it: unlock the sheet and approve the month",
+        "hint": "Try it: unlock the sheet and take the month to payment",
         "sample": "Sample data"
       },
       "problems": {
@@ -4897,16 +4897,16 @@
         "val4": "0",
         "by1": "Prepared",
         "at1": "HR · 1st of the month",
-        "by2": "Checked",
-        "at2": "Accounts · 1st",
+        "by2": "Sent for approval",
+        "at2": "HR · 1st",
         "by3": "Approved",
         "at3": "Manager · 2nd",
-        "by4": "Released",
-        "at4": "Owner · 2nd",
+        "by4": "Paid",
+        "at4": "Accounts · 2nd",
         "safe1": "Verification code to open payroll",
         "safe2": "Locks after 15 minutes without activity",
         "safe3": "Only permitted roles get in",
-        "safe4": "Closed again when you leave",
+        "safe4": "Sensitive actions ask for a fresh code",
         "tpl1": "Operator template",
         "tpld1": "One structure for shop floor operators",
         "tpl2": "Staff template",
@@ -4934,7 +4934,7 @@
       },
       "flow": {
         "tag": "How it works",
-        "label": "From salary template to locked month",
+        "label": "From salary template to paid salary",
         "title": "Six steps to payday",
         "lead": "Point at a step to see what happens there.",
         "s1": {
@@ -4955,11 +4955,11 @@
         },
         "s5": {
           "title": "Approve",
-          "copy": "The right people approve before anyone is paid."
+          "copy": "Salary waits for approval before it is paid."
         },
         "s6": {
-          "title": "Lock",
-          "copy": "Access closes behind a verification code."
+          "title": "Pay",
+          "copy": "The payment is recorded, and payroll stays behind a code."
         }
       },
       "inside": {
@@ -4989,7 +4989,7 @@
         },
         "m4": {
           "title": "Payroll approvals",
-          "copy": "Nobody is paid on one person's say.",
+          "copy": "Salary waits for approval before it counts.",
           "c1": "Prepared",
           "c2": "Approved",
           "c3": "Record"
@@ -5002,11 +5002,11 @@
           "c3": "Permitted roles"
         },
         "m6": {
-          "title": "Employee records",
-          "copy": "CTC and experience in one list.",
-          "c1": "Designation",
-          "c2": "CTC",
-          "c3": "Excel export"
+          "title": "Payroll register",
+          "copy": "Everyone's salary month in one place.",
+          "c1": "CTC",
+          "c2": "Paid days",
+          "c3": "Net pay"
         }
       },
       "next": {
@@ -6051,6 +6051,2851 @@
       "cta": {
         "title": "Stop waiting for the sheet",
         "text": "See which HR reports would answer your questions in Synax HRMS."
+      }
+    },
+    "sales": {
+      "name": "Sales, purchase & stores",
+      "seoTitle": "Sales, Purchase and Stores in Manufacturing ERP",
+      "seoDescription": "RFQ, customer PO, contract review, vendor PO, store inward, GRN and material ledger in one flow.",
+      "eyebrow": "Manufacturing ERP · Sales, purchase & stores",
+      "titleHead": "Know what was ordered,",
+      "titleTail": "and what arrived",
+      "lead": "From the customer's enquiry to material in your store, each document follows from the one before.",
+      "more": "See how sales, purchase and stores work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "lanes": {
+        "sell": "What you sell",
+        "buy": "What you buy",
+        "job": "Store",
+        "ready": "Order reviewed and material in stock. The job can start.",
+        "hint": "Try it: tap a document",
+        "sample": "Sample data",
+        "d1": "RFQ",
+        "d2": "Quotation",
+        "d3": "Customer PO",
+        "d4": "Contract review",
+        "d5": "Purchase indent",
+        "d6": "Vendor PO",
+        "d7": "Store inward",
+        "d8": "GRN",
+        "n1": "The customer's enquiry, with the date the quote is due.",
+        "n2": "Your quotation against the enquiry.",
+        "n3": "The order, with its due date and billing position.",
+        "n4": "The order is reviewed before work starts.",
+        "n5": "A department asks for material, for approval.",
+        "n6": "The order to the vendor, approved.",
+        "n7": "Material arrives and is entered at the store.",
+        "n8": "Receipt is recorded and reaches the material ledger."
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every owner asks",
+        "lead": "Orders live in mail, purchases in a notebook and stock in someone's head. Pick a question.",
+        "q1": "Which customer orders are late?",
+        "a1": "The customer PO register shows orders overdue, due soon and not yet billed.",
+        "q2": "Has our purchase arrived?",
+        "a2": "Store inward and GRN show what was received against each PO.",
+        "q3": "Did the material pass inspection?",
+        "a3": "Inward inspection records accepted and rejected quantity.",
+        "q4": "What do we owe the vendor?",
+        "a4": "Vendor payables show received, not invoiced, open and due."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Customer PO register",
+        "v1": {
+          "r1": "All orders",
+          "x1": "15",
+          "r2": "Not billed",
+          "x2": "11",
+          "r3": "Partially billed",
+          "x3": "2",
+          "r4": "Overdue",
+          "x4": "8"
+        },
+        "h2": "GRN register",
+        "v2": {
+          "r1": "GRN",
+          "x1": "GRN-0012",
+          "r2": "Against PO",
+          "x2": "PO-RM-0005",
+          "r3": "Invoice no.",
+          "x3": "INV-4471",
+          "r4": "Status",
+          "x4": "Received"
+        },
+        "h3": "Inward inspection",
+        "v3": {
+          "r1": "Quantity received",
+          "x1": "80",
+          "r2": "Accepted",
+          "x2": "75",
+          "r3": "Rejected",
+          "x3": "5",
+          "r4": "Inspector",
+          "x4": "Recorded"
+        },
+        "h4": "Vendor payables",
+        "v4": {
+          "r1": "Received",
+          "x1": "₹ 1,80,000",
+          "r2": "Not invoiced",
+          "x2": "₹ 40,000",
+          "r3": "Open",
+          "x3": "₹ 1,40,000",
+          "r4": "Due",
+          "x4": "₹ 65,000"
+        }
+      },
+      "try": {
+        "title": "Try it: receive an order of {n} pieces",
+        "received": "Received: {n}",
+        "accepted": "Accepted in inspection: {n}",
+        "pending": "Still to come",
+        "rejected": "Rejected",
+        "stock": "Goes to stock",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From enquiry to stock",
+        "title": "Six steps, one thread",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Enquiry",
+          "copy": "RFQ recorded and quoted."
+        },
+        "s2": {
+          "title": "Order",
+          "copy": "Customer PO registered with its due date."
+        },
+        "s3": {
+          "title": "Review",
+          "copy": "Contract review before you commit."
+        },
+        "s4": {
+          "title": "Buy",
+          "copy": "Purchase indent, approval and vendor PO."
+        },
+        "s5": {
+          "title": "Receive",
+          "copy": "Store inward, inspection and GRN."
+        },
+        "s6": {
+          "title": "Issue",
+          "copy": "Material issue requests from the floor."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "From order to store in six parts",
+        "lead": "Each part replaces a register.",
+        "m1": {
+          "title": "RFQ & quotations",
+          "copy": "Every enquiry and its quote.",
+          "c1": "Quote due",
+          "c2": "Priority",
+          "c3": "Status"
+        },
+        "m2": {
+          "title": "Customer PO",
+          "copy": "Orders and where they stand.",
+          "c1": "Due date",
+          "c2": "Billing",
+          "c3": "Contract review"
+        },
+        "m3": {
+          "title": "Purchasing",
+          "copy": "Ask, approve, order.",
+          "c1": "Purchase indent",
+          "c2": "Vendor PO",
+          "c3": "Approval"
+        },
+        "m4": {
+          "title": "Receiving",
+          "copy": "Nothing enters unrecorded.",
+          "c1": "Store inward",
+          "c2": "Inspection",
+          "c3": "GRN"
+        },
+        "m5": {
+          "title": "Stores",
+          "copy": "Stock you can trust.",
+          "c1": "Material ledger",
+          "c2": "Issue requests",
+          "c3": "Stock counts"
+        },
+        "m6": {
+          "title": "Payables",
+          "copy": "What you owe, from what you received.",
+          "c1": "Not invoiced",
+          "c2": "Open",
+          "c3": "Due"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "The order moves to the floor",
+        "lead": "See the rest of Manufacturing ERP.",
+        "n1": {
+          "title": "Shop floor",
+          "copy": "Route cards and machines."
+        },
+        "n2": {
+          "title": "Customer material",
+          "copy": "Job-work ledger and returns."
+        },
+        "n3": {
+          "title": "GST & Tally",
+          "copy": "Invoice and accounts."
+        }
+      },
+      "cta": {
+        "title": "Run the order, not the paperwork",
+        "text": "See how your own orders and purchases would run in Synax Manufacturing ERP."
+      }
+    },
+    "routeCards": {
+      "name": "Route cards",
+      "seoTitle": "Route Cards in Manufacturing ERP",
+      "seoDescription": "Release jobs on route cards, plan machine load and follow each job from the shop floor to invoice.",
+      "eyebrow": "Manufacturing ERP · Route cards",
+      "titleHead": "No job starts blind,",
+      "titleTail": "no job gets lost",
+      "lead": "A route card is released when the order is complete, then follows the job through every operation.",
+      "more": "See how route cards work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "card": {
+        "title": "Route card R-0012",
+        "sub": "Customer PO 4471 · Qty 50",
+        "released": "Released",
+        "hold": "On hold",
+        "hint": "Try it: tick or untick a check",
+        "sample": "Sample data",
+        "c1": "Order acknowledgement",
+        "c2": "Customer sign-off copy",
+        "c3": "Hard-copy records checked",
+        "o1": "Cutting",
+        "o2": "Turning",
+        "o3": "Milling",
+        "o4": "Inspection",
+        "m1": "Saw S-01",
+        "m2": "CNC T-02",
+        "m3": "VMC M-03",
+        "m4": "QC bench"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions heard on every shop floor",
+        "lead": "A paper card goes missing and someone walks the floor to find the job. Pick a question.",
+        "q1": "Why has this job not started?",
+        "a1": "The order list shows what is missing before a route card can be made.",
+        "q2": "How many are done?",
+        "a2": "Operators confirm the quantity, with a reason when it differs from the machine count.",
+        "q3": "Which machine is overloaded?",
+        "a3": "The load chart shows planned time per machine and day.",
+        "q4": "Where is this job now?",
+        "a4": "Each route card keeps its operations and their progress."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Order not yet eligible",
+        "v1": {
+          "r1": "Order acknowledgement",
+          "x1": "Incomplete",
+          "r2": "Customer sign-off copy",
+          "x2": "Missing",
+          "r3": "Hard-copy records",
+          "x3": "Not checked",
+          "r4": "Route card",
+          "x4": "Not yet"
+        },
+        "h2": "Operator confirmation",
+        "v2": {
+          "r1": "Machine count",
+          "x1": "50",
+          "r2": "Confirmed good",
+          "x2": "48",
+          "r3": "Difference",
+          "x3": "2",
+          "r4": "Reason",
+          "x4": "Recorded"
+        },
+        "h3": "Load chart, today",
+        "v3": {
+          "r1": "CNC T-02",
+          "x1": "72%",
+          "r2": "VMC M-03",
+          "x2": "88%",
+          "r3": "VMC M-04",
+          "x3": "112%",
+          "r4": "Saw S-01",
+          "x4": "40%"
+        },
+        "h4": "Route card R-0012",
+        "v4": {
+          "r1": "10 Cutting",
+          "x1": "Done",
+          "r2": "20 Turning",
+          "x2": "Done",
+          "r3": "30 Milling",
+          "x3": "24 / 50",
+          "r4": "40 Inspection",
+          "x4": "Waiting"
+        }
+      },
+      "try": {
+        "title": "Try it: load one machine for a {n} minute shift",
+        "planned": "Work planned: {n} minutes",
+        "room": "Room for more work",
+        "full": "Nearly full",
+        "over": "Over-booked: move a job",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From customer PO to dispatch",
+        "title": "One card, six steps",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Order",
+          "copy": "The customer PO is registered."
+        },
+        "s2": {
+          "title": "Release",
+          "copy": "Checks pass and the route card is made."
+        },
+        "s3": {
+          "title": "Plan",
+          "copy": "The job is placed on a machine."
+        },
+        "s4": {
+          "title": "Run",
+          "copy": "The operator works and confirms."
+        },
+        "s5": {
+          "title": "Inspect",
+          "copy": "Parts are checked and recorded."
+        },
+        "s6": {
+          "title": "Dispatch",
+          "copy": "Goods leave with their documents."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Everything on the card",
+        "lead": "Six parts that replace the paper traveller.",
+        "m1": {
+          "title": "Route cards",
+          "copy": "One card per job.",
+          "c1": "Customer PO",
+          "c2": "Quantity",
+          "c3": "Operations"
+        },
+        "m2": {
+          "title": "Release checks",
+          "copy": "Incomplete orders wait.",
+          "c1": "Acknowledgement",
+          "c2": "Sign-off copy",
+          "c3": "Records"
+        },
+        "m3": {
+          "title": "Load chart",
+          "copy": "See capacity before you promise.",
+          "c1": "Per machine",
+          "c2": "Per day",
+          "c3": "Over-booked"
+        },
+        "m4": {
+          "title": "Operator job card",
+          "copy": "What was done, by whom.",
+          "c1": "Operator",
+          "c2": "Machine",
+          "c3": "Quantity"
+        },
+        "m5": {
+          "title": "Machine counts",
+          "copy": "Proposed by the machine.",
+          "c1": "Cycle count",
+          "c2": "Confirm",
+          "c3": "Reason"
+        },
+        "m6": {
+          "title": "Quality record",
+          "copy": "The job carries its checks.",
+          "c1": "Inspection",
+          "c2": "FAIR",
+          "c3": "Certificate"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the job card",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Machine monitoring",
+          "copy": "Live counts from connected machines."
+        },
+        "n2": {
+          "title": "Quality & audit",
+          "copy": "Inspection to certificate."
+        },
+        "n3": {
+          "title": "Sales, purchase & stores",
+          "copy": "The order and its material."
+        }
+      },
+      "cta": {
+        "title": "Put every job on a card you can find",
+        "text": "See how your own jobs would run on route cards in Synax Manufacturing ERP."
+      }
+    },
+    "machines": {
+      "name": "Machine monitoring",
+      "seoTitle": "Machine Monitoring and OEE in Manufacturing ERP",
+      "seoDescription": "Connected machines, downtime with reasons and shift-wise OEE inside your ERP.",
+      "eyebrow": "Manufacturing ERP · Machine monitoring",
+      "titleHead": "See which machine stopped,",
+      "titleTail": "and why",
+      "lead": "Connected machines report to the ERP, every stop gets a reason, and each shift shows its OEE.",
+      "more": "See how machine monitoring works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "line": {
+        "title": "Today, first shift",
+        "r": "Running",
+        "i": "Idle",
+        "s": "Stopped",
+        "stop": "{machine} stopped for {n} minutes. Why?",
+        "w1": "Tool change",
+        "w2": "No material",
+        "w3": "Breakdown",
+        "hint": "Try it: tap a red stop, then give the reason",
+        "sample": "Sample data"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions asked at the end of every shift",
+        "lead": "The target was missed and nobody can say where the hours went. Pick a question.",
+        "q1": "Is the machine running right now?",
+        "a1": "The monitoring screen shows the connected machines without a walk to the floor.",
+        "q2": "Why did we lose those hours?",
+        "a2": "Each stop is listed with its duration and the reason given.",
+        "q3": "How good was the shift?",
+        "a3": "The shift report shows availability, performance, quality and OEE.",
+        "q4": "What if a machine cannot connect?",
+        "a4": "Operators confirm counts on the shop floor, so the job still moves."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Machines now",
+        "v1": {
+          "r1": "CNC T-02",
+          "x1": "Running",
+          "r2": "VMC M-03",
+          "x2": "Stopped",
+          "r3": "VMC M-04",
+          "x3": "Running",
+          "r4": "Saw S-01",
+          "x4": "Idle"
+        },
+        "h2": "Downtime today",
+        "v2": {
+          "r1": "VMC M-03 · 96 min",
+          "x1": "No material",
+          "r2": "VMC M-04 · 86 min",
+          "x2": "Breakdown",
+          "r3": "CNC T-02 · 29 min",
+          "x3": "Tool change",
+          "r4": "VMC M-03 · 48 min",
+          "x4": "Idle"
+        },
+        "h3": "Shift report",
+        "v3": {
+          "r1": "Availability",
+          "x1": "88%",
+          "r2": "Performance",
+          "x2": "82%",
+          "r3": "Quality",
+          "x3": "96%",
+          "r4": "OEE",
+          "x4": "69%"
+        },
+        "h4": "Operator confirmation",
+        "v4": {
+          "r1": "Route card",
+          "x1": "R-0012",
+          "r2": "Parts confirmed",
+          "x2": "48",
+          "r3": "Machine",
+          "x3": "Saw S-01",
+          "r4": "Entered by",
+          "x4": "Operator"
+        }
+      },
+      "try": {
+        "title": "Try it with your own shift",
+        "stopped": "Stopped: {n} min",
+        "made": "Parts made: {n}",
+        "bad": "Rejected: {n}",
+        "a": "Availability",
+        "p": "Performance",
+        "q": "Quality",
+        "oee": "OEE",
+        "sample": "Sample data",
+        "shift": "Shift length (minutes)",
+        "cycle": "Time per part (minutes)"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From machine to report",
+        "title": "Six steps, set up once",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Gateway",
+          "copy": "A PC on the shop floor reads the machines."
+        },
+        "s2": {
+          "title": "Connect",
+          "copy": "Choose how each machine is read."
+        },
+        "s3": {
+          "title": "Reasons",
+          "copy": "Add your own downtime reasons."
+        },
+        "s4": {
+          "title": "Watch",
+          "copy": "See the machines from your desk."
+        },
+        "s5": {
+          "title": "Explain",
+          "copy": "Each stop gets its reason."
+        },
+        "s6": {
+          "title": "Review",
+          "copy": "Read OEE by shift and machine."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "The shop floor, on your screen",
+        "lead": "No separate MES or integrator.",
+        "m1": {
+          "title": "Gateway setup",
+          "copy": "Start in three steps.",
+          "c1": "Gateway",
+          "c2": "Machines",
+          "c3": "Reasons"
+        },
+        "m2": {
+          "title": "Live monitoring",
+          "copy": "What is running now.",
+          "c1": "Status",
+          "c2": "Parts",
+          "c3": "Updated"
+        },
+        "m3": {
+          "title": "Downtime & alarms",
+          "copy": "Every stop on record.",
+          "c1": "Duration",
+          "c2": "Reason",
+          "c3": "Given by"
+        },
+        "m4": {
+          "title": "Shift OEE",
+          "copy": "One report per shift.",
+          "c1": "Availability",
+          "c2": "Performance",
+          "c3": "Quality"
+        },
+        "m5": {
+          "title": "Cycle time",
+          "copy": "Where seconds go.",
+          "c1": "Cycle-on",
+          "c2": "Spindle cut",
+          "c3": "Average cycle"
+        },
+        "m6": {
+          "title": "Shop-floor terminal",
+          "copy": "For operators at the machine.",
+          "c1": "Paired terminal",
+          "c2": "Job",
+          "c3": "Quantity"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the machine",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Route cards",
+          "copy": "The job on the machine."
+        },
+        "n2": {
+          "title": "Quality & audit",
+          "copy": "Inspect what was made."
+        },
+        "n3": {
+          "title": "Maintenance & reports",
+          "copy": "Keep machines healthy."
+        }
+      },
+      "cta": {
+        "title": "Stop guessing where the hours went",
+        "text": "See how your own machines would report into Synax Manufacturing ERP."
+      }
+    },
+    "customerMaterial": {
+      "name": "Customer material",
+      "seoTitle": "Customer Material and Job Work in Manufacturing ERP",
+      "seoDescription": "Track customer-supplied material from inward challan to finished goods, rejects, scrap and balance.",
+      "eyebrow": "Manufacturing ERP · Customer material",
+      "titleHead": "Every piece they sent,",
+      "titleTail": "accounted for",
+      "lead": "Know what each customer's material became: finished goods, rejects, scrap, or still with you.",
+      "more": "See how customer material is tracked",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "grid": {
+        "title": "One challan: 100 pieces from your customer",
+        "alt": "100 squares, one per piece, coloured by where each piece is now",
+        "hint": "Try it: pick a day, or tap a colour to find those pieces",
+        "sample": "Sample data",
+        "s1": "Day 1",
+        "s2": "Day 12",
+        "s3": "Day 30",
+        "s4": "Day 55",
+        "s5": "Day 70",
+        "b1": "Still with us",
+        "b2": "On the floor",
+        "b3": "Sent back as goods",
+        "b4": "Rejected",
+        "b5": "Scrap"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions your customer asks",
+        "lead": "The material is theirs, the record is a spreadsheet, and the numbers never quite match. Pick a question.",
+        "q1": "How much of our material is with you?",
+        "a1": "Choose the customer and see what came in, what went back and what remains.",
+        "q2": "Which challan did this part come from?",
+        "a2": "Job-work traceability follows each challan line through production and billing.",
+        "q3": "What was rejected or scrapped?",
+        "a3": "Rejects and scrap stay recorded against that customer's material.",
+        "q4": "Which challans are getting old?",
+        "a4": "Open challans older than 90 days are counted separately."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Customer balance",
+        "v1": {
+          "r1": "Received",
+          "x1": "100",
+          "r2": "Back in finished goods",
+          "x2": "52",
+          "r3": "Rejects and scrap",
+          "x3": "8",
+          "r4": "Still with us",
+          "x4": "40"
+        },
+        "h2": "Challan 1234",
+        "v2": {
+          "r1": "Customer PO",
+          "x1": "PO-4471",
+          "r2": "Accepted",
+          "x2": "95",
+          "r3": "In progress",
+          "x3": "25",
+          "r4": "Invoiced",
+          "x4": "52"
+        },
+        "h3": "Rejects and scrap",
+        "v3": {
+          "r1": "Rejected at inward",
+          "x1": "5",
+          "r2": "Rejected in process",
+          "x2": "3",
+          "r3": "Scrap",
+          "x3": "2",
+          "r4": "Customer",
+          "x4": "Recorded"
+        },
+        "h4": "Open challans",
+        "v4": {
+          "r1": "CH-1201 · 34 days",
+          "x1": "Open",
+          "r2": "CH-1188 · 62 days",
+          "x2": "Open",
+          "r3": "CH-1150 · 104 days",
+          "x3": "Over 90",
+          "r4": "CH-1102",
+          "x4": "Closed"
+        }
+      },
+      "try": {
+        "title": "Try it: a challan of {n} pieces",
+        "back": "Sent back: {n}",
+        "days": "Days since it arrived: {n}",
+        "pending": "{n} pending",
+        "closed": "Fully returned: challan closed",
+        "open": "Open and within 90 days",
+        "late": "Open more than 90 days: follow up now",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From their challan to your return",
+        "title": "Six steps, one trail",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Challan in",
+          "copy": "Their material is entered at the gate."
+        },
+        "s2": {
+          "title": "Store",
+          "copy": "It is kept apart as customer-supplied."
+        },
+        "s3": {
+          "title": "Issue",
+          "copy": "It is issued against the route card."
+        },
+        "s4": {
+          "title": "Make",
+          "copy": "Parts are produced and inspected."
+        },
+        "s5": {
+          "title": "Send back",
+          "copy": "Goods, rejects or scrap leave on documents."
+        },
+        "s6": {
+          "title": "Balance",
+          "copy": "What remains is known and ready for ITC-04."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Their material, on its own record",
+        "lead": "Six parts that replace the side spreadsheet.",
+        "m1": {
+          "title": "Customer supplied register",
+          "copy": "Kept apart from your purchases.",
+          "c1": "Inward ref",
+          "c2": "Gate entry",
+          "c3": "Quantity"
+        },
+        "m2": {
+          "title": "Material balance",
+          "copy": "Export an ITC-04 data pack of material sent, returned and held.",
+          "c1": "Received",
+          "c2": "Returned",
+          "c3": "ITC-04 pack"
+        },
+        "m3": {
+          "title": "Job-work traceability",
+          "copy": "Follow every challan line.",
+          "c1": "Accepted",
+          "c2": "In progress",
+          "c3": "Invoiced"
+        },
+        "m4": {
+          "title": "Delivery challans",
+          "copy": "Material out, with paperwork.",
+          "c1": "Register",
+          "c2": "Pending",
+          "c3": "Returns"
+        },
+        "m5": {
+          "title": "Customer returns",
+          "copy": "When goods come back.",
+          "c1": "Receive",
+          "c2": "NCR",
+          "c3": "Credit note"
+        },
+        "m6": {
+          "title": "Ageing alerts",
+          "copy": "Nothing forgotten with a vendor.",
+          "c1": "Days held",
+          "c2": "Severity",
+          "c3": "Resolve"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Before and after the material",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Sales, purchase & stores",
+          "copy": "The order and the store."
+        },
+        "n2": {
+          "title": "Route cards",
+          "copy": "Where the material is used."
+        },
+        "n3": {
+          "title": "GST & Tally",
+          "copy": "Invoice what went back."
+        }
+      },
+      "cta": {
+        "title": "Answer your customer in seconds, not days",
+        "text": "See how your own customers' material would be tracked in Synax Manufacturing ERP."
+      }
+    },
+    "quality": {
+      "name": "Quality & audit",
+      "seoTitle": "Quality, FAIR and Traceability in Manufacturing ERP",
+      "seoDescription": "Inspection, FAIR, certificate of conformance, NCR, CAPA, calibration and two-way traceability.",
+      "eyebrow": "Manufacturing ERP · Quality & audit",
+      "titleHead": "When the auditor asks,",
+      "titleTail": "answer in one search",
+      "lead": "Trace any part from its heat code to its invoice, with inspection, FAIR and certificate on the way.",
+      "more": "See how quality and audit work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "chain": {
+        "hint": "Try it: tap the heat, receipt, route card, certificate or invoice",
+        "sample": "Sample data",
+        "ask1": "Which parts came from heat H-4471?",
+        "ask2": "Where did receipt RI-0032 go?",
+        "ask3": "What happened on route card R-0012?",
+        "ask6": "Show everything behind certificate COC-0912",
+        "ask7": "What went into invoice INV-2201?",
+        "l1": "Heat code",
+        "l2": "Material receipt",
+        "l3": "Route card",
+        "l4": "Inspection",
+        "l5": "FAIR",
+        "l6": "Certificate",
+        "l7": "Invoice",
+        "v1": "H-4471",
+        "v2": "RI-0032",
+        "v3": "R-0012",
+        "v4": "Passed",
+        "v5": "FAIR-05",
+        "v6": "COC-0912",
+        "v7": "INV-2201"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every audit brings",
+        "lead": "The answer exists, in three files and somebody's memory. Pick a question.",
+        "q1": "Where did this material come from?",
+        "a1": "Search a route card, heat, batch, certificate or invoice and trace it both ways.",
+        "q2": "Is the first article approved?",
+        "a2": "The FAIR register shows each report and its status.",
+        "q3": "What did we do about the failure?",
+        "a3": "Each NCR is recorded and can be followed by a CAPA.",
+        "q4": "Is this gauge still in calibration?",
+        "a4": "The calibration register keeps each instrument's due date."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Trace from certificate",
+        "v1": {
+          "r1": "Certificate",
+          "x1": "COC-0912",
+          "r2": "Route card",
+          "x2": "R-0012",
+          "r3": "Material receipt",
+          "x3": "RI-0032",
+          "r4": "Heat code",
+          "x4": "H-4471"
+        },
+        "h2": "FAIR register",
+        "v2": {
+          "r1": "FAIR-05",
+          "x1": "Closed",
+          "r2": "FAIR-04",
+          "x2": "Planning",
+          "r3": "FAIR-03",
+          "x3": "Waiting approval",
+          "r4": "Export",
+          "x4": "Excel"
+        },
+        "h3": "NCR",
+        "v3": {
+          "r1": "NCR-0021",
+          "x1": "Closed",
+          "r2": "Severity",
+          "x2": "Major",
+          "r3": "Found",
+          "x3": "In process",
+          "r4": "CAPA",
+          "x4": "Linked"
+        },
+        "h4": "Calibration",
+        "v4": {
+          "r1": "Gauge G-01",
+          "x1": "Calibrated",
+          "r2": "Gauge G-02",
+          "x2": "Calibrated",
+          "r3": "Gauge G-03",
+          "x3": "Overdue",
+          "r4": "G-01 due",
+          "x4": "12 Mar"
+        }
+      },
+      "try": {
+        "title": "Try it: a job needs gauge G-01",
+        "due": "Calibration due in {n} days",
+        "over": "Calibration overdue by {n} days",
+        "start": "The job can start",
+        "blocked": "The start gate blocks the job until the gauge is calibrated",
+        "sample": "Sample data"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From gate to certificate",
+        "title": "Six checks, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Inward",
+          "copy": "Material is inspected on receipt."
+        },
+        "s2": {
+          "title": "Start",
+          "copy": "Gates check before work begins."
+        },
+        "s3": {
+          "title": "Make",
+          "copy": "Operations are bought off."
+        },
+        "s4": {
+          "title": "Verify",
+          "copy": "Final inspection and FAIR."
+        },
+        "s5": {
+          "title": "Certify",
+          "copy": "The certificate of conformance is issued."
+        },
+        "s6": {
+          "title": "Correct",
+          "copy": "NCR and CAPA close the gap."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Quality built into the work",
+        "lead": "With an AS9100D clause reference linked to the ERP screens.",
+        "m1": {
+          "title": "Inward inspection",
+          "copy": "Nothing bad enters.",
+          "c1": "Accepted",
+          "c2": "Rejected",
+          "c3": "Inspector"
+        },
+        "m2": {
+          "title": "FAIR register",
+          "copy": "First article on record.",
+          "c1": "New FAIR",
+          "c2": "Approval",
+          "c3": "Excel"
+        },
+        "m3": {
+          "title": "Certificate of conformance",
+          "copy": "Issued from the record.",
+          "c1": "Final inspection",
+          "c2": "COC",
+          "c3": "Dispatch"
+        },
+        "m4": {
+          "title": "NCR, CAPA and complaints",
+          "copy": "Failures followed to the end.",
+          "c1": "NCR",
+          "c2": "CAPA",
+          "c3": "8D"
+        },
+        "m5": {
+          "title": "Calibration",
+          "copy": "Gauges you can rely on.",
+          "c1": "Due date",
+          "c2": "Status",
+          "c3": "Start gate"
+        },
+        "m6": {
+          "title": "Traceability",
+          "copy": "Both directions.",
+          "c1": "Heat code",
+          "c2": "Batch",
+          "c3": "Invoice"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Quality follows the job",
+        "lead": "See the records it draws on.",
+        "n1": {
+          "title": "Route cards",
+          "copy": "Operations and buy-off."
+        },
+        "n2": {
+          "title": "Customer material",
+          "copy": "Whose material it was."
+        },
+        "n3": {
+          "title": "Quality on the ERP page",
+          "copy": "The whole quality flow."
+        }
+      },
+      "cta": {
+        "title": "Walk into your next audit calm",
+        "text": "See how your own parts would be traced in Synax Manufacturing ERP."
+      }
+    },
+    "gstTally": {
+      "name": "GST & Tally",
+      "seoTitle": "GST E-Invoice and Tally Bridge in Manufacturing ERP",
+      "seoDescription": "Invoice approval, IRN and QR code, e-way bill and posting to TallyPrime from one ERP.",
+      "eyebrow": "Manufacturing ERP · GST & Tally",
+      "titleHead": "Raise it once,",
+      "titleTail": "never type it twice",
+      "lead": "Approve the invoice, get the IRN and e-way bill, and send it to your Tally books.",
+      "more": "See how GST and Tally work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "journey": {
+        "sample": "Sample data",
+        "s1": "Approve",
+        "s2": "IRN & QR",
+        "s3": "E-way bill",
+        "s4": "To Tally",
+        "invoice": "Tax invoice",
+        "draft": "Draft",
+        "approved": "Approved",
+        "part": "Machined part · 100 nos",
+        "gst": "GST 18%",
+        "total": "Total",
+        "eway": "E-way bill",
+        "books": "Your books in Tally",
+        "voucher": "Voucher",
+        "sales": "Sales",
+        "party": "Party ledger",
+        "customer": "Your customer",
+        "posted": "Posted to Tally",
+        "waiting": "Not posted yet",
+        "hint": "Try it: tap a step"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions at month end",
+        "lead": "The same invoice is typed in the ERP, the GST portal and Tally, and the three rarely agree. Pick a question.",
+        "q1": "Which invoices are waiting for approval?",
+        "a1": "The invoice dashboard shows what is to approve and what is overdue.",
+        "q2": "Does this invoice carry its IRN?",
+        "a2": "Each invoice shows its e-invoice status, and the PDF carries the IRN and QR code.",
+        "q3": "Did it reach Tally?",
+        "a3": "The posting queue shows each document's status and history.",
+        "q4": "Has the goods movement got an e-way bill?",
+        "a4": "Generate it, or record the number made on the portal."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Customer invoices",
+        "v1": {
+          "r1": "To approve",
+          "x1": "3",
+          "r2": "Within terms",
+          "x2": "12",
+          "r3": "Overdue",
+          "x3": "2",
+          "r4": "GRN pending",
+          "x4": "5"
+        },
+        "h2": "E-invoice",
+        "v2": {
+          "r1": "Invoice",
+          "x1": "INV-2201",
+          "r2": "Status",
+          "x2": "Generated",
+          "r3": "IRN",
+          "x3": "9f2c41a7…",
+          "r4": "QR code",
+          "x4": "On the PDF"
+        },
+        "h3": "Posting queue",
+        "v3": {
+          "r1": "INV-2201",
+          "x1": "Posted",
+          "r2": "INV-2202",
+          "x2": "Queued",
+          "r3": "DN-0041",
+          "x3": "Posted",
+          "r4": "PI-0318",
+          "x4": "Choose ledger"
+        },
+        "h4": "E-way bill",
+        "v4": {
+          "r1": "Invoice",
+          "x1": "INV-2201",
+          "r2": "E-way bill",
+          "x2": "3214 5678 9012",
+          "r3": "Dated",
+          "x3": "Recorded",
+          "r4": "At dispatch",
+          "x4": "Checked"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: change the invoice and the bridge",
+        "gstin": "Buyer has a GSTIN",
+        "inr": "Invoice is in rupees",
+        "bridge": "Tally bridge is running",
+        "inScope": "In e-invoice scope: the IRN can be generated",
+        "outScope": "Outside e-invoice scope: no IRN is needed",
+        "posts": "Approved invoice is posted to Tally",
+        "queued": "The document waits safely in the queue"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From invoice to books",
+        "title": "Six steps, one entry",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Invoice",
+          "copy": "Raised from what was dispatched."
+        },
+        "s2": {
+          "title": "Approve",
+          "copy": "Checked before it leaves."
+        },
+        "s3": {
+          "title": "IRN",
+          "copy": "Generated through your GST provider."
+        },
+        "s4": {
+          "title": "E-way bill",
+          "copy": "Generated or recorded."
+        },
+        "s5": {
+          "title": "Dispatch",
+          "copy": "A check can require the e-way bill."
+        },
+        "s6": {
+          "title": "Tally",
+          "copy": "The bridge posts the voucher."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Billing and books, joined",
+        "lead": "Six parts that end double entry.",
+        "m1": {
+          "title": "Customer invoices",
+          "copy": "Approve, email, follow.",
+          "c1": "To approve",
+          "c2": "Overdue",
+          "c3": "Templates"
+        },
+        "m2": {
+          "title": "GST e-invoice",
+          "copy": "IRN and QR on the PDF.",
+          "c1": "Generate",
+          "c2": "Cancel",
+          "c3": "History"
+        },
+        "m3": {
+          "title": "E-way bill",
+          "copy": "For goods that move.",
+          "c1": "Generate",
+          "c2": "Record",
+          "c3": "Dispatch check"
+        },
+        "m4": {
+          "title": "Debit & credit notes",
+          "copy": "Corrections done properly.",
+          "c1": "Returns",
+          "c2": "Notes",
+          "c3": "Ledger"
+        },
+        "m5": {
+          "title": "Tally bridge",
+          "copy": "Posts to TallyPrime.",
+          "c1": "Companies",
+          "c2": "Party ledgers",
+          "c3": "Voucher types"
+        },
+        "m6": {
+          "title": "Posting queue",
+          "copy": "Nothing silently lost.",
+          "c1": "Status",
+          "c2": "History",
+          "c3": "Waiting"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the invoice",
+        "lead": "See what feeds it.",
+        "n1": {
+          "title": "Sales, purchase & stores",
+          "copy": "The order behind the invoice."
+        },
+        "n2": {
+          "title": "Customer material",
+          "copy": "What went back to the customer."
+        },
+        "n3": {
+          "title": "Accounts on the ERP page",
+          "copy": "The whole finance picture."
+        }
+      },
+      "cta": {
+        "title": "Close the month without retyping",
+        "text": "See how your own invoices would move from Synax to your GST provider and Tally."
+      }
+    },
+    "rubber": {
+      "name": "Rubber compounds",
+      "seoTitle": "Rubber Compound Mixing and Traceability in Manufacturing ERP",
+      "seoDescription": "Rubber formulas, weighing on a connected scale with tolerances, cure records and mix-lot traceability.",
+      "eyebrow": "Manufacturing ERP · Rubber compounds",
+      "titleHead": "Every batch weighed right,",
+      "titleTail": "and you can prove it",
+      "lead": "The scale tells the mixer when a weight is inside tolerance, and each batch gets a lot you can trace.",
+      "more": "See how rubber compounding works",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "screen": {
+        "sample": "Sample data",
+        "title": "Mixing order weighing",
+        "order": "Sample compound · {n} kg",
+        "onScale": "On scale",
+        "tolerance": "Tolerance ± {n} kg",
+        "add": "Material on the scale",
+        "below": "Below the minimum. Add more.",
+        "inside": "Inside tolerance. Confirm the ingredient.",
+        "above": "Above the maximum. Remove material.",
+        "confirm": "Confirm ingredient",
+        "lot": "Mix lot created",
+        "lotNote": "Every weight and ingredient lot is on the record.",
+        "again": "Weigh another batch",
+        "hint": "Try it: slide until it is inside tolerance, then confirm",
+        "i1": "NBR polymer",
+        "i2": "Carbon black",
+        "i3": "Process oil",
+        "i4": "Sulphur and additives"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions after a bad batch",
+        "lead": "The recipe is in a notebook and the weights are on the mixer's word. Pick a question.",
+        "q1": "What exactly goes into this compound?",
+        "a1": "The formula lists each ingredient, its weight and ratio, under a version.",
+        "q2": "Was it weighed correctly?",
+        "a2": "The weighing report shows target, weighed and difference for every ingredient.",
+        "q3": "How was the part cured?",
+        "a3": "The process log records the mould, press, oven, cure recipe and time.",
+        "q4": "Which parts used this batch?",
+        "a4": "Trace a mix lot to the route cards that used it, and back to the ingredient lots."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Formula, version 2",
+        "v1": {
+          "r1": "NBR polymer",
+          "x1": "60%",
+          "r2": "Carbon black",
+          "x2": "28%",
+          "r3": "Process oil",
+          "x3": "8%",
+          "r4": "Sulphur and additives",
+          "x4": "4%"
+        },
+        "h2": "Weighing report",
+        "v2": {
+          "r1": "NBR polymer · 30.00",
+          "x1": "30.04 kg",
+          "r2": "Carbon black · 14.00",
+          "x2": "13.98 kg",
+          "r3": "Process oil · 4.00",
+          "x3": "4.01 kg",
+          "r4": "Total weighed",
+          "x4": "50.03 kg"
+        },
+        "h3": "Rubber process log",
+        "v3": {
+          "r1": "Mould",
+          "x1": "MD-014",
+          "r2": "Cure recipe",
+          "x2": "CR-02",
+          "r3": "Actual time",
+          "x3": "360 s",
+          "r4": "Produced",
+          "x4": "480 pcs"
+        },
+        "h4": "Rubber traceability",
+        "v4": {
+          "r1": "Mix lot",
+          "x1": "ML-0021",
+          "r2": "Ingredient lots",
+          "x2": "4",
+          "r3": "Route cards",
+          "x3": "R-0012, R-0014",
+          "r4": "Inspection lot",
+          "x4": "Passed"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: change the batch size",
+        "quantity": "Batch quantity: {n} kg"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From formula to finished part",
+        "title": "Six steps, one mix lot",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Formula",
+          "copy": "Approved ingredients and ratios."
+        },
+        "s2": {
+          "title": "Order",
+          "copy": "A mixing order fixes the formula version."
+        },
+        "s3": {
+          "title": "Weigh",
+          "copy": "Each ingredient, on the scale."
+        },
+        "s4": {
+          "title": "Test",
+          "copy": "Record the lab result; a pass releases the lot."
+        },
+        "s5": {
+          "title": "Cure",
+          "copy": "Mould, press, recipe and time are booked."
+        },
+        "s6": {
+          "title": "Trace",
+          "copy": "From mix lot to parts and back."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "The mixing room, on record",
+        "lead": "Six parts that replace the mixer's notebook.",
+        "m1": {
+          "title": "Rubber formulas",
+          "copy": "Including ASTM D2000 and NF L 17-107 codes.",
+          "c1": "Ingredients",
+          "c2": "Ratio",
+          "c3": "Version"
+        },
+        "m2": {
+          "title": "Mixing orders",
+          "copy": "Plan what to mix.",
+          "c1": "Quantity",
+          "c2": "Due date",
+          "c3": "Status"
+        },
+        "m3": {
+          "title": "Weighing on the scale",
+          "copy": "Stable readings only.",
+          "c1": "Target",
+          "c2": "Tolerance",
+          "c3": "Weigher"
+        },
+        "m4": {
+          "title": "Stock lots",
+          "copy": "Earliest expiry first.",
+          "c1": "Lot number",
+          "c2": "Expiry",
+          "c3": "Stock posting"
+        },
+        "m5": {
+          "title": "Process log",
+          "copy": "What happened at the press.",
+          "c1": "Mould",
+          "c2": "Cure recipe",
+          "c3": "Rejects"
+        },
+        "m6": {
+          "title": "Rubber traceability",
+          "copy": "Both directions.",
+          "c1": "Mix lot",
+          "c2": "Ingredient lots",
+          "c3": "Route cards"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the batch",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Quality & audit",
+          "copy": "Inspection and certificates."
+        },
+        "n2": {
+          "title": "Sales, purchase & stores",
+          "copy": "Ingredients bought and received."
+        },
+        "n3": {
+          "title": "Rubber Manufacturing",
+          "copy": "The whole rubber picture."
+        }
+      },
+      "cta": {
+        "title": "Stop guessing what went into the batch",
+        "text": "See how your own compounds would be weighed and traced in Synax Manufacturing ERP."
+      }
+    },
+    "maintenance": {
+      "name": "Maintenance & reports",
+      "seoTitle": "Machine Maintenance and Reports in Manufacturing ERP",
+      "seoDescription": "Work orders, preventive maintenance plans, tool life, MTTR and MTBF, and ready reports with Excel.",
+      "eyebrow": "Manufacturing ERP · Maintenance & reports",
+      "titleHead": "Fix it, verify it,",
+      "titleTail": "and learn from it",
+      "lead": "Every breakdown becomes a work order, and the reports you need are already there.",
+      "more": "See how maintenance and reports work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "order": {
+        "sample": "Sample data",
+        "s1": "Open",
+        "s2": "In progress",
+        "s3": "Awaiting verification",
+        "s4": "Closed",
+        "b1": "Start work",
+        "b2": "Save and complete",
+        "b3": "Verify & close",
+        "b4": "Raise another breakdown",
+        "reject": "Reject (redo)",
+        "problem": "Spindle overheating",
+        "type": "Breakdown · High",
+        "c1": "Work done and root cause",
+        "c2": "Spares issued by Store",
+        "c3": "Labour minutes",
+        "down": "Machine is down",
+        "up": "Back in production",
+        "hint": "Try it: work the order until the machine is back"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions after a breakdown",
+        "lead": "The repair is done on a phone call and nobody remembers it next month. Pick a question.",
+        "q1": "Which machines are down?",
+        "a1": "Work orders show what is open and which machine cannot produce.",
+        "q2": "Is preventive maintenance due?",
+        "a2": "Plans call by days, parts made or run hours.",
+        "q3": "Which machine fails most?",
+        "a3": "Reliability shows availability, MTTR, MTBF and the top cause.",
+        "q4": "Where is that report?",
+        "a4": "The Report Hub keeps sales, stock, production, quality and machine reports, with Excel."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Maintenance work orders",
+        "v1": {
+          "r1": "VMC M-03 · Breakdown",
+          "x1": "In progress",
+          "r2": "CNC T-02 · Preventive",
+          "x2": "Open",
+          "r3": "VMC M-04 · Corrective",
+          "x3": "Awaiting verification",
+          "r4": "Saw S-01 · Preventive",
+          "x4": "Closed"
+        },
+        "h2": "PM plans",
+        "v2": {
+          "r1": "Spindle check",
+          "x1": "Every 30 days",
+          "r2": "Die inspection",
+          "x2": "Every 5000 parts",
+          "r3": "Coolant service",
+          "x3": "Every 500 hours",
+          "r4": "Next order",
+          "x4": "Raised when due"
+        },
+        "h3": "Reliability, last 30 days",
+        "v3": {
+          "r1": "Availability",
+          "x1": "98.3%",
+          "r2": "MTTR",
+          "x2": "240 min",
+          "r3": "MTBF",
+          "x3": "236 h",
+          "r4": "Top cause",
+          "x4": "Bearing"
+        },
+        "h4": "Report Hub",
+        "v4": {
+          "r1": "Customer order book",
+          "x1": "Run",
+          "r2": "Vendor PO lines",
+          "x2": "Run",
+          "r3": "Stock overview",
+          "x3": "Run",
+          "r4": "Production confirmations",
+          "x4": "Excel"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: a 30 day month on one machine",
+        "count": "Breakdowns: {n}",
+        "hours": "Total repair time: {n} h",
+        "mttr": "MTTR",
+        "mtbf": "MTBF",
+        "avail": "Availability"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From breakdown to lesson",
+        "title": "Six steps, one history",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Raise",
+          "copy": "Say which machine and what is wrong."
+        },
+        "s2": {
+          "title": "Start",
+          "copy": "The technician starts the work."
+        },
+        "s3": {
+          "title": "Spares",
+          "copy": "Store issues them against the order."
+        },
+        "s4": {
+          "title": "Complete",
+          "copy": "Record work done and root cause."
+        },
+        "s5": {
+          "title": "Verify",
+          "copy": "Close it, or send it back to redo."
+        },
+        "s6": {
+          "title": "Review",
+          "copy": "Read reliability by machine."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Upkeep and answers",
+        "lead": "Six parts that replace the maintenance diary.",
+        "m1": {
+          "title": "Work orders",
+          "copy": "Breakdown and corrective work.",
+          "c1": "Priority",
+          "c2": "Machine down",
+          "c3": "Verify"
+        },
+        "m2": {
+          "title": "PM plans",
+          "copy": "Before it breaks.",
+          "c1": "Days",
+          "c2": "Parts",
+          "c3": "Run hours"
+        },
+        "m3": {
+          "title": "Checklists & spares",
+          "copy": "Proof of what was done.",
+          "c1": "Check points",
+          "c2": "Spares",
+          "c3": "Labour"
+        },
+        "m4": {
+          "title": "Tool life",
+          "copy": "Replace tools in time.",
+          "c1": "Life limit",
+          "c2": "Consumed",
+          "c3": "Warning"
+        },
+        "m5": {
+          "title": "Reliability",
+          "copy": "Which machine needs attention.",
+          "c1": "MTTR",
+          "c2": "MTBF",
+          "c3": "Availability"
+        },
+        "m6": {
+          "title": "Report Hub",
+          "copy": "Ready reports.",
+          "c1": "Excel",
+          "c2": "Charts",
+          "c3": "Favourites"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the machine",
+        "lead": "See what feeds it and what follows.",
+        "n1": {
+          "title": "Machine monitoring",
+          "copy": "Stops and run hours."
+        },
+        "n2": {
+          "title": "Quality & audit",
+          "copy": "Quality after the repair."
+        },
+        "n3": {
+          "title": "More on the ERP page",
+          "copy": "Cost of poor quality and Synax AI."
+        }
+      },
+      "cta": {
+        "title": "Stop repairing the same fault twice",
+        "text": "See how your own machines and reports would look in Synax Manufacturing ERP."
+      }
+    },
+    "requirements": {
+      "name": "Requirements",
+      "seoTitle": "Staffing Requirement Management Software",
+      "seoDescription": "Record what each customer needs, approve it, map candidates and keep documents and history on one requirement.",
+      "eyebrow": "Staffing · Requirements",
+      "titleHead": "Every customer request,",
+      "titleTail": "approved and tracked",
+      "lead": "One record from sales to approval to delivery, so nobody recruits on a verbal promise.",
+      "more": "See how a customer requirement is handled",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "relay": {
+        "sample": "Sample data",
+        "who1": "Sales",
+        "who2": "Approver",
+        "who3": "Delivery manager",
+        "title": "Java developers for a sample client",
+        "facts": "3 openings · 4 to 6 years · Pune",
+        "draft": "Draft",
+        "submitted": "Submitted",
+        "review": "Under review",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "closed": "Closed",
+        "move": "Move to {status}",
+        "approve": "Approve",
+        "reject": "Reject",
+        "again": "Start again",
+        "hint": "Try it: pass the requirement along"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions before you recruit",
+        "lead": "The need arrives by phone or mail and every team hears a different version. Pick a question.",
+        "q1": "What exactly does the customer need?",
+        "a1": "One record holds openings, experience, budget, location and skills.",
+        "q2": "Who said yes to this?",
+        "a2": "Approval status and the audit history stay on the requirement.",
+        "q3": "Who is lined up for it?",
+        "a3": "Mapped candidates are listed with their experience and status.",
+        "q4": "What did we agree with the customer?",
+        "a4": "The SOW records value, dates and terms for the project."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Requirement",
+        "v1": {
+          "r1": "Openings",
+          "x1": "3",
+          "r2": "Experience",
+          "x2": "4 to 6 years",
+          "r3": "Budget per month",
+          "x3": "Sample rate",
+          "r4": "Skills",
+          "x4": "Java, Spring"
+        },
+        "h2": "Approvals and audit",
+        "v2": {
+          "r1": "Created",
+          "x1": "Sales",
+          "r2": "Submitted",
+          "x2": "Sales",
+          "r3": "Under review",
+          "x3": "Approver",
+          "r4": "Approved",
+          "x4": "Approver"
+        },
+        "h3": "Mapped candidates",
+        "v3": {
+          "r1": "Candidate A · 5 yrs",
+          "x1": "Shortlisted",
+          "r2": "Candidate B · 4 yrs",
+          "x2": "Screening",
+          "r3": "Candidate C · 6 yrs",
+          "x3": "Interview scheduled",
+          "r4": "Candidate D · 4 yrs",
+          "x4": "Sourced"
+        },
+        "h4": "Statement of work",
+        "v4": {
+          "r1": "Value type",
+          "x1": "Monthly",
+          "r2": "Start date",
+          "x2": "1 January",
+          "r3": "End date",
+          "x3": "31 December",
+          "r4": "Terms",
+          "x4": "Recorded"
+        }
+      },
+      "try": {
+        "title": "Try it: who may do what?",
+        "role1": "Sales",
+        "role2": "Approver",
+        "role3": "Delivery manager",
+        "role4": "Admin",
+        "allowed": "Allowed",
+        "blocked": "Not allowed"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From a request to a closed position",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Record",
+          "copy": "Sales enters what the customer needs."
+        },
+        "s2": {
+          "title": "Submit",
+          "copy": "It goes for review."
+        },
+        "s3": {
+          "title": "Review",
+          "copy": "The approver checks it."
+        },
+        "s4": {
+          "title": "Decide",
+          "copy": "Approve or reject."
+        },
+        "s5": {
+          "title": "Map",
+          "copy": "Candidates are linked to it."
+        },
+        "s6": {
+          "title": "Close",
+          "copy": "Delivery closes the requirement."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One requirement, everything on it",
+        "lead": "Six parts that replace the mail thread.",
+        "m1": {
+          "title": "Requirement record",
+          "copy": "What is needed.",
+          "c1": "Openings",
+          "c2": "Experience",
+          "c3": "Budget"
+        },
+        "m2": {
+          "title": "Approval flow",
+          "copy": "A clear yes or no.",
+          "c1": "Submitted",
+          "c2": "Under review",
+          "c3": "Approved"
+        },
+        "m3": {
+          "title": "Role-based moves",
+          "copy": "The right person acts.",
+          "c1": "Sales",
+          "c2": "Approver",
+          "c3": "Delivery"
+        },
+        "m4": {
+          "title": "Mapped candidates",
+          "copy": "Who is in line.",
+          "c1": "Code",
+          "c2": "Experience",
+          "c3": "Status"
+        },
+        "m5": {
+          "title": "Documents and audit",
+          "copy": "Proof and history.",
+          "c1": "Attachments",
+          "c2": "Changes",
+          "c3": "Who did it"
+        },
+        "m6": {
+          "title": "SOW",
+          "copy": "The agreement.",
+          "c1": "Value",
+          "c2": "Dates",
+          "c3": "Terms"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After the requirement is approved",
+        "lead": "See how people are found and placed.",
+        "n1": {
+          "title": "Hiring steps",
+          "copy": "Candidates, interviews and offers."
+        },
+        "n2": {
+          "title": "After joining",
+          "copy": "Deployments, timesheets and invoices."
+        },
+        "n3": {
+          "title": "HRMS",
+          "copy": "For your own employees."
+        }
+      },
+      "cta": {
+        "title": "Stop recruiting on a verbal promise",
+        "text": "See how your own customer requirements would look in Synax."
+      }
+    },
+    "candidates": {
+      "name": "Candidates",
+      "seoTitle": "Candidate Pipeline and Interview Feedback Software for Staffing",
+      "seoDescription": "Track every candidate from sourced to hired against a requirement, with interview rounds, ratings and recommendations.",
+      "eyebrow": "Staffing · Candidates",
+      "titleHead": "Every candidate,",
+      "titleTail": "and exactly where they stand",
+      "lead": "One pipeline from the first profile to the hire, with each interview on record.",
+      "more": "See how candidates are tracked",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "lanes": {
+        "sample": "Sample data",
+        "sourced": "Sourced",
+        "sourcedNote": "Fresh profiles in intake",
+        "screening": "Screening",
+        "screeningNote": "Under recruiter validation",
+        "shortlisted": "Shortlisted",
+        "shortlistedNote": "Matched to open demand",
+        "scheduled": "Interview scheduled",
+        "scheduledNote": "Interview slots confirmed",
+        "interviewed": "Interviewed",
+        "interviewedNote": "Feedback under review",
+        "offered": "Offered",
+        "offeredNote": "Offer in negotiation",
+        "hired": "Hired",
+        "hiredNote": "Successfully onboarded",
+        "rejected": "Rejected",
+        "rejectedNote": "Closed with no hire",
+        "c1": "Candidate A",
+        "c2": "Candidate B",
+        "c3": "Candidate C",
+        "move": "Move to {stage}",
+        "reject": "Reject",
+        "again": "Start again",
+        "hint": "Try it: pick a candidate and move them"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions every staffing lead asks",
+        "lead": "Profiles sit in mail boxes and each recruiter keeps a private sheet. Pick a question.",
+        "q1": "Who do we have for this role?",
+        "a1": "Candidates are listed with code, primary skill and experience.",
+        "q2": "Where is each one now?",
+        "a2": "The pipeline shows every candidate under their stage.",
+        "q3": "How did the interview go?",
+        "a3": "Round, interviewer, rating and recommendation stay on record.",
+        "q4": "What will they cost and when can they join?",
+        "a4": "Current and expected CTC and notice days are on the profile."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Candidates",
+        "v1": {
+          "r1": "Candidate A · Java",
+          "x1": "5 yrs",
+          "r2": "Candidate B · Java",
+          "x2": "4 yrs",
+          "r3": "Candidate C · Testing",
+          "x3": "6 yrs",
+          "r4": "Candidate D · DevOps",
+          "x4": "3 yrs"
+        },
+        "h2": "Candidate pipeline",
+        "v2": {
+          "r1": "Screening",
+          "x1": "8",
+          "r2": "Shortlisted",
+          "x2": "5",
+          "r3": "Interview scheduled",
+          "x3": "3",
+          "r4": "Offered",
+          "x4": "1"
+        },
+        "h3": "Interview feedback",
+        "v3": {
+          "r1": "Round",
+          "x1": "Technical",
+          "r2": "Rating",
+          "x2": "4 of 5",
+          "r3": "Recommendation",
+          "x3": "Select",
+          "r4": "Notes",
+          "x4": "Recorded"
+        },
+        "h4": "Candidate profile",
+        "v4": {
+          "r1": "Current CTC",
+          "x1": "Sample figure",
+          "r2": "Expected CTC",
+          "x2": "Sample figure",
+          "r3": "Notice",
+          "x3": "30 days",
+          "r4": "Location",
+          "x4": "Pune"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: record an interview",
+        "rating": "Rating (1 to 5)",
+        "stars": "{n} stars",
+        "recommendation": "Recommendation",
+        "select": "Select",
+        "hold": "Hold",
+        "reject": "Reject",
+        "saved": "Feedback saved: {rating} of 5 · {choice}"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From profile to hire",
+        "title": "Six steps, one history",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Add",
+          "copy": "Profile, skills and resume."
+        },
+        "s2": {
+          "title": "Screen",
+          "copy": "The recruiter checks the fit."
+        },
+        "s3": {
+          "title": "Shortlist",
+          "copy": "Matched to the requirement."
+        },
+        "s4": {
+          "title": "Schedule",
+          "copy": "Round, slot, online or offline."
+        },
+        "s5": {
+          "title": "Feedback",
+          "copy": "Rating and recommendation."
+        },
+        "s6": {
+          "title": "Offer",
+          "copy": "Then mark as hired."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One profile, the whole story",
+        "lead": "Six parts that replace the recruiter's private sheet.",
+        "m1": {
+          "title": "Candidate record",
+          "copy": "Who they are.",
+          "c1": "Primary skill",
+          "c2": "Experience",
+          "c3": "Resume"
+        },
+        "m2": {
+          "title": "Pipeline",
+          "copy": "Where they are.",
+          "c1": "Stages",
+          "c2": "Move",
+          "c3": "Reject"
+        },
+        "m3": {
+          "title": "Requirement link",
+          "copy": "What they are for.",
+          "c1": "Requirement",
+          "c2": "Status",
+          "c3": "Remarks"
+        },
+        "m4": {
+          "title": "Interview schedule",
+          "copy": "When and how.",
+          "c1": "Round",
+          "c2": "Slot",
+          "c3": "Online or offline"
+        },
+        "m5": {
+          "title": "Interview feedback",
+          "copy": "What was found.",
+          "c1": "Rating",
+          "c2": "Recommendation",
+          "c3": "Notes"
+        },
+        "m6": {
+          "title": "Role-based moves",
+          "copy": "The right person acts.",
+          "c1": "Recruiter",
+          "c2": "Interviewer",
+          "c3": "HR"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Before and after the hire",
+        "lead": "See where candidates come from and go to.",
+        "n1": {
+          "title": "Requirements",
+          "copy": "What the customer asked for."
+        },
+        "n2": {
+          "title": "Hiring steps",
+          "copy": "The full path to joining."
+        },
+        "n3": {
+          "title": "After joining",
+          "copy": "Deployments, timesheets and invoices."
+        }
+      },
+      "cta": {
+        "title": "Stop chasing candidate status",
+        "text": "See how your own candidate pipeline would look in Synax."
+      }
+    },
+    "offers": {
+      "name": "Offers & onboarding",
+      "seoTitle": "Offer and Onboarding Management Software for Staffing",
+      "seoDescription": "Offers with contracts and status, checks before a hire, and a joining checklist for documents, background and assets.",
+      "eyebrow": "Staffing · Offers & onboarding",
+      "titleHead": "No offer by mistake,",
+      "titleTail": "no joining half done",
+      "lead": "The system checks the interview result and the acceptance, then tracks the joining checklist.",
+      "more": "See how offers and joining work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "desk": {
+        "sample": "Sample data",
+        "offer": "Offer · Candidate A",
+        "facts": "Java developer · joining 1 February",
+        "draft": "Draft",
+        "sent": "Sent",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "candidate": "Candidate:",
+        "interviewed": "Interviewed",
+        "offered": "Offered",
+        "hired": "Hired",
+        "rejected": "Rejected",
+        "onboarding": "Onboarding",
+        "progress": "In progress",
+        "completed": "Completed",
+        "k1": "Document verification",
+        "k2": "Background verification",
+        "k3": "Asset allocation",
+        "done": "Done",
+        "pending": "Pending",
+        "hint": "Try it: change the offer, tick the checks"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions around joining day",
+        "lead": "Offers go out by mail and the joining tasks are remembered too late. Pick a question.",
+        "q1": "Which offers are still open?",
+        "a1": "Each offer shows its status against the candidate.",
+        "q2": "What is waiting for approval?",
+        "a2": "The approvals queue shows each request, the role and who asked.",
+        "q3": "Is the new person ready to join?",
+        "a3": "The checklist shows what is done and what is pending.",
+        "q4": "What did we offer against the client budget?",
+        "a4": "The offer form shows the pay, the client's monthly budget and the contract."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Offers",
+        "v1": {
+          "r1": "Candidate A",
+          "x1": "Sent",
+          "r2": "Candidate B",
+          "x2": "Accepted",
+          "r3": "Candidate C",
+          "x3": "Draft",
+          "r4": "Candidate D",
+          "x4": "Declined"
+        },
+        "h2": "Approvals queue",
+        "v2": {
+          "r1": "Module",
+          "x1": "Requirements",
+          "r2": "Requested by",
+          "x2": "Sales",
+          "r3": "Assigned role",
+          "x3": "Approver",
+          "r4": "Status",
+          "x4": "Pending"
+        },
+        "h3": "Onboarding checklist",
+        "v3": {
+          "r1": "Document verification",
+          "x1": "Done",
+          "r2": "Background verification",
+          "x2": "Done",
+          "r3": "Asset allocation",
+          "x3": "Pending",
+          "r4": "Status",
+          "x4": "In progress"
+        },
+        "h4": "Offer",
+        "v4": {
+          "r1": "Pay",
+          "x1": "Sample figure",
+          "r2": "Client budget per month",
+          "x2": "Sample figure",
+          "r3": "Joining date",
+          "x3": "1 February",
+          "r4": "Offer contract",
+          "x4": "Uploaded"
+        }
+      },
+      "try": {
+        "title": "Try it: what does the system allow?",
+        "feedback": "Interview recommendation",
+        "offerStatus": "Offer status",
+        "select": "Select",
+        "hold": "Hold",
+        "reject": "Reject",
+        "draft": "Draft",
+        "sent": "Sent",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "offeredYes": "The candidate can move to Offered.",
+        "offeredNo": "No offer yet: interview feedback must be Select.",
+        "hiredYes": "The candidate can move to Hired.",
+        "hiredNo": "Not hired yet: the offer must be Accepted."
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From selected to ready",
+        "title": "Six steps, nothing skipped",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Select",
+          "copy": "The interview says yes."
+        },
+        "s2": {
+          "title": "Draft",
+          "copy": "Designation, pay and joining date."
+        },
+        "s3": {
+          "title": "Send",
+          "copy": "The candidate shows as Offered."
+        },
+        "s4": {
+          "title": "Accept",
+          "copy": "The candidate shows as Hired."
+        },
+        "s5": {
+          "title": "Verify",
+          "copy": "Documents and background."
+        },
+        "s6": {
+          "title": "Equip",
+          "copy": "Assets allocated, checklist complete."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Offer to first day",
+        "lead": "Six parts that replace the follow-up mails.",
+        "m1": {
+          "title": "Offer record",
+          "copy": "What was offered.",
+          "c1": "Designation",
+          "c2": "Pay",
+          "c3": "Joining date"
+        },
+        "m2": {
+          "title": "Offer contract",
+          "copy": "The signed paper.",
+          "c1": "Upload",
+          "c2": "Replace",
+          "c3": "View"
+        },
+        "m3": {
+          "title": "Offer status",
+          "copy": "Where it stands.",
+          "c1": "Draft",
+          "c2": "Sent",
+          "c3": "Accepted or declined"
+        },
+        "m4": {
+          "title": "Hiring checks",
+          "copy": "No skipped steps.",
+          "c1": "Feedback: Select",
+          "c2": "Offer: Accepted",
+          "c3": "Candidate status"
+        },
+        "m5": {
+          "title": "Onboarding checklist",
+          "copy": "Ready to start.",
+          "c1": "Documents",
+          "c2": "Background",
+          "c3": "Assets"
+        },
+        "m6": {
+          "title": "Approvals queue",
+          "copy": "What needs a yes.",
+          "c1": "Module",
+          "c2": "Role",
+          "c3": "Approve or reject"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Before and after joining",
+        "lead": "See what led here and what follows.",
+        "n1": {
+          "title": "Candidates",
+          "copy": "The pipeline and interviews."
+        },
+        "n2": {
+          "title": "Requirements",
+          "copy": "What the customer asked for."
+        },
+        "n3": {
+          "title": "After joining",
+          "copy": "Deployments, timesheets and invoices."
+        }
+      },
+      "cta": {
+        "title": "Stop finding out on joining day",
+        "text": "See how your own offers and joining checklist would look in Synax."
+      }
+    },
+    "deployments": {
+      "name": "Deployments",
+      "seoTitle": "Staff Deployment, Allocation and Replacement Software",
+      "seoDescription": "See who is placed with which customer, with allocation, dates, bill and cost rates, margin and replacement requests.",
+      "eyebrow": "Staffing · Deployments",
+      "titleHead": "Who is where,",
+      "titleTail": "and what it earns",
+      "lead": "Every person placed with a customer, how much of their time is booked, and who needs replacing.",
+      "more": "See how deployments are managed",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "board": {
+        "sample": "Sample data",
+        "site1": "Customer A",
+        "site2": "Customer B",
+        "p1": "Developer 1",
+        "p2": "Tester 1",
+        "p3": "Developer 2",
+        "p4": "DevOps 1",
+        "active": "Active",
+        "replacement": "Replacement: {status}",
+        "open": "Open",
+        "progress": "In progress",
+        "closed": "Closed",
+        "b1": "Raise replacement",
+        "b2": "Start working on it",
+        "b3": "Close request",
+        "b4": "Clear",
+        "hint": "Try it: pick a person and raise a replacement"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions a delivery head asks",
+        "lead": "Placements live in a spreadsheet that is out of date the day it is saved. Pick a question.",
+        "q1": "Who is working where?",
+        "a1": "Each deployment shows the person, customer and project.",
+        "q2": "How long are they booked?",
+        "a2": "Start date, end date, allocation and status are on the record.",
+        "q3": "Who needs replacing?",
+        "a3": "Replacement requests carry priority, date needed, status and reason.",
+        "q4": "Are we making money on them?",
+        "a4": "The margin report shows bill rate, cost rate and margin per person."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Deployments",
+        "v1": {
+          "r1": "Developer 1",
+          "x1": "Customer A",
+          "r2": "Tester 1",
+          "x2": "Customer A",
+          "r3": "Developer 2",
+          "x3": "Customer B",
+          "r4": "DevOps 1",
+          "x4": "Customer B"
+        },
+        "h2": "Deployment",
+        "v2": {
+          "r1": "Start",
+          "x1": "1 February",
+          "r2": "End",
+          "x2": "31 January",
+          "r3": "Allocation",
+          "x3": "100%",
+          "r4": "Status",
+          "x4": "Active"
+        },
+        "h3": "Replacement request",
+        "v3": {
+          "r1": "Priority",
+          "x1": "High",
+          "r2": "Required by",
+          "x2": "15 March",
+          "r3": "Status",
+          "x3": "Open",
+          "r4": "Reason",
+          "x4": "Recorded"
+        },
+        "h4": "Margin report",
+        "v4": {
+          "r1": "Developer 1",
+          "x1": "₹40,000",
+          "r2": "Tester 1",
+          "x2": "₹18,000",
+          "r3": "Developer 2",
+          "x3": "₹35,000",
+          "r4": "DevOps 1",
+          "x4": "₹28,000"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: margin on one person, per month",
+        "bill": "Bill rate: {n}",
+        "cost": "Cost rate: {n}",
+        "good": "Margin per month",
+        "bad": "No margin: check the rates"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From hired to earning",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Customer",
+          "copy": "Pick the customer."
+        },
+        "s2": {
+          "title": "Project",
+          "copy": "Then the project."
+        },
+        "s3": {
+          "title": "Person",
+          "copy": "Only interview-selected people."
+        },
+        "s4": {
+          "title": "Book",
+          "copy": "Dates and allocation."
+        },
+        "s5": {
+          "title": "Price",
+          "copy": "Bill rate and cost rate."
+        },
+        "s6": {
+          "title": "Replace",
+          "copy": "Raise a request when needed."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Every placement, clear",
+        "lead": "Six parts that replace the placement sheet.",
+        "m1": {
+          "title": "Deployment record",
+          "copy": "Who is where.",
+          "c1": "Customer",
+          "c2": "Project",
+          "c3": "Person"
+        },
+        "m2": {
+          "title": "Selected people only",
+          "copy": "No unchecked placements.",
+          "c1": "Interview",
+          "c2": "Customer",
+          "c3": "Project"
+        },
+        "m3": {
+          "title": "Allocation",
+          "copy": "How much time is booked.",
+          "c1": "25 to 100%",
+          "c2": "Start",
+          "c3": "End"
+        },
+        "m4": {
+          "title": "Status",
+          "copy": "Where it stands.",
+          "c1": "Active",
+          "c2": "On hold",
+          "c3": "Completed"
+        },
+        "m5": {
+          "title": "Replacements",
+          "copy": "Cover in time.",
+          "c1": "Priority",
+          "c2": "Required by",
+          "c3": "Reason"
+        },
+        "m6": {
+          "title": "Margin report",
+          "copy": "What each person earns.",
+          "c1": "Bill rate",
+          "c2": "Cost rate",
+          "c3": "Margin"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the placement",
+        "lead": "See how people arrive and what follows.",
+        "n1": {
+          "title": "Offers & onboarding",
+          "copy": "How they joined."
+        },
+        "n2": {
+          "title": "Candidates",
+          "copy": "Where replacements come from."
+        },
+        "n3": {
+          "title": "After joining",
+          "copy": "Timesheets, invoices and payments."
+        }
+      },
+      "cta": {
+        "title": "Stop guessing who is free",
+        "text": "See how your own deployments would look in Synax."
+      }
+    },
+    "timesheets": {
+      "name": "Timesheets",
+      "seoTitle": "Work Log and Timesheet Software for Staffing",
+      "seoDescription": "Daily work logs or Excel import, weekly timesheets with status, and hours ready to invoice.",
+      "eyebrow": "Staffing · Timesheets",
+      "titleHead": "Every hour worked,",
+      "titleTail": "ready to be billed",
+      "lead": "Daily logs and weekly timesheets against the deployment, so billing does not wait for a mail chase.",
+      "more": "See how work logs and timesheets work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "entry": {
+        "sample": "Sample data",
+        "new": "New weekly entry",
+        "hours": "Hours: {n}",
+        "draft": "Draft",
+        "submitted": "Submitted",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "submit": "Submit Timesheet",
+        "week": "Week {n}",
+        "invoiced": "Invoiced",
+        "ready": "ready to invoice",
+        "hint": "Try it: enter a week and submit"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions at month end",
+        "lead": "Hours arrive late, in different formats, and billing waits. Pick a question.",
+        "q1": "Who worked on what?",
+        "a1": "Daily logs record hours, overtime and task type for each person.",
+        "q2": "Has the week been sent?",
+        "a2": "Each weekly timesheet shows its status.",
+        "q3": "What can we bill now?",
+        "a3": "Submitted or approved hours not yet invoiced are offered on the invoice.",
+        "q4": "The customer sends hours in Excel. Now what?",
+        "a4": "Import the work logs from an Excel or CSV export."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Work logs",
+        "v1": {
+          "r1": "Monday · Development",
+          "x1": "8 h",
+          "r2": "Tuesday · Development",
+          "x2": "9 h",
+          "r3": "Wednesday · Testing",
+          "x3": "8 h",
+          "r4": "Thursday · Meeting",
+          "x4": "2 h"
+        },
+        "h2": "Timesheets",
+        "v2": {
+          "r1": "Developer 1",
+          "x1": "Approved",
+          "r2": "Tester 1",
+          "x2": "Submitted",
+          "r3": "Developer 2",
+          "x3": "Draft",
+          "r4": "DevOps 1",
+          "x4": "Rejected"
+        },
+        "h3": "Ready to invoice",
+        "v3": {
+          "r1": "Developer 1 · week 2",
+          "x1": "40 h",
+          "r2": "Developer 1 · week 3",
+          "x2": "36 h",
+          "r3": "Tester 1 · week 3",
+          "x3": "40 h",
+          "r4": "Total",
+          "x4": "116 h"
+        },
+        "h4": "Excel / CSV import",
+        "v4": {
+          "r1": "Date",
+          "x1": "5 January",
+          "r2": "Project",
+          "x2": "Sample project",
+          "r3": "Resource",
+          "x3": "Developer 1",
+          "r4": "Hours",
+          "x4": "8"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: log one day",
+        "development": "Development",
+        "testing": "Testing",
+        "support": "Support",
+        "meeting": "Meeting",
+        "admin": "Admin",
+        "hours": "Hours: {n}",
+        "overtime": "Overtime hours: {n}",
+        "billable": "Billable",
+        "notBillable": "Not billable",
+        "saved": "Work log: {hours} h + {extra} h overtime · {task} · {bill}"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From work done to invoice",
+        "title": "Six steps, hours on record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Deploy",
+          "copy": "The person is on a project."
+        },
+        "s2": {
+          "title": "Log",
+          "copy": "Hours and task each day."
+        },
+        "s3": {
+          "title": "Import",
+          "copy": "Or bring them from Excel."
+        },
+        "s4": {
+          "title": "Enter",
+          "copy": "The weekly timesheet."
+        },
+        "s5": {
+          "title": "Submit",
+          "copy": "With its status."
+        },
+        "s6": {
+          "title": "Bill",
+          "copy": "Pick the hours on the invoice."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Hours without chasing",
+        "lead": "Six parts that replace the mailed spreadsheets.",
+        "m1": {
+          "title": "Daily work log",
+          "copy": "What was done.",
+          "c1": "Date",
+          "c2": "Hours",
+          "c3": "Task type"
+        },
+        "m2": {
+          "title": "Overtime and billable",
+          "copy": "What counts.",
+          "c1": "Overtime",
+          "c2": "Billable",
+          "c3": "Summary"
+        },
+        "m3": {
+          "title": "Excel / CSV import",
+          "copy": "Many rows at once.",
+          "c1": "Expected headers",
+          "c2": "Import file",
+          "c3": "Work logs"
+        },
+        "m4": {
+          "title": "Weekly timesheet",
+          "copy": "The week in one line.",
+          "c1": "Week start",
+          "c2": "Hours",
+          "c3": "Notes"
+        },
+        "m5": {
+          "title": "Timesheet status",
+          "copy": "Where it stands.",
+          "c1": "Draft",
+          "c2": "Submitted",
+          "c3": "Approved or rejected"
+        },
+        "m6": {
+          "title": "Ready for invoice",
+          "copy": "No hour billed twice.",
+          "c1": "Submitted or approved",
+          "c2": "Not yet invoiced",
+          "c3": "Marked invoiced"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Before and after the hours",
+        "lead": "See what the hours belong to and where they go.",
+        "n1": {
+          "title": "Deployments",
+          "copy": "Who is where."
+        },
+        "n2": {
+          "title": "Offers & onboarding",
+          "copy": "How they joined."
+        },
+        "n3": {
+          "title": "After joining",
+          "copy": "Invoices and payments."
+        }
+      },
+      "cta": {
+        "title": "Stop chasing hours at month end",
+        "text": "See how your own timesheets would look in Synax."
+      }
+    },
+    "invoices": {
+      "name": "Invoices & payments",
+      "seoTitle": "Staffing Invoicing and Payment Tracking Software",
+      "seoDescription": "Build invoices from timesheet hours with overtime, tax and withholding, record payments and see what is overdue.",
+      "eyebrow": "Staffing · Invoices & payments",
+      "titleHead": "Bill the hours,",
+      "titleTail": "collect the money",
+      "lead": "Invoices built from timesheets, payments recorded against them, and overdue amounts in plain view.",
+      "more": "See how billing and payments work",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "sheet": {
+        "sample": "Sample data",
+        "week": "Week {n} · {hours} h",
+        "addOvertime": "Overtime · {n} h",
+        "title": "Invoice preview",
+        "terms": "Payment terms: 15 days",
+        "base": "{hours} h × {rate}",
+        "overtimeLine": "Overtime at 1.5×",
+        "tax": "Tax 18%",
+        "withholding": "Withholding 10%",
+        "total": "Grand total",
+        "hint": "Try it: pick the weeks and add overtime"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions finance asks",
+        "lead": "Billing is retyped from spreadsheets and nobody is sure what is still unpaid. Pick a question.",
+        "q1": "What can we bill now?",
+        "a1": "Timesheets of the deployment that are not yet invoiced are listed to choose.",
+        "q2": "Who owes us, and how late?",
+        "a2": "The aging report shows invoice, due date, amount and days overdue.",
+        "q3": "Has the money come in?",
+        "a3": "Each payment records amount, mode, date and status.",
+        "q4": "How much have we billed and collected?",
+        "a4": "The revenue report shows invoiced and collected amounts."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Timesheets to bill",
+        "v1": {
+          "r1": "Developer 1 · week 1",
+          "x1": "40 h",
+          "r2": "Developer 1 · week 2",
+          "x2": "36 h",
+          "r3": "Developer 1 · week 3",
+          "x3": "40 h",
+          "r4": "Selected",
+          "x4": "116 h"
+        },
+        "h2": "Aging report",
+        "v2": {
+          "r1": "Customer A · INV-014",
+          "x1": "24 days",
+          "r2": "Customer B · INV-011",
+          "x2": "12 days",
+          "r3": "Customer A · INV-017",
+          "x3": "3 days",
+          "r4": "Customer C · INV-009",
+          "x4": "41 days"
+        },
+        "h3": "Payment",
+        "v3": {
+          "r1": "Mode",
+          "x1": "UPI",
+          "r2": "Amount",
+          "x2": "₹1,25,000",
+          "r3": "Paid on",
+          "x3": "15 March",
+          "r4": "Status",
+          "x4": "Received"
+        },
+        "h4": "Revenue report",
+        "v4": {
+          "r1": "Customer A",
+          "x1": "Invoiced ₹4,20,000",
+          "r2": "Collected",
+          "x2": "₹3,00,000",
+          "r3": "Customer B",
+          "x3": "Invoiced ₹2,10,000",
+          "r4": "Collected",
+          "x4": "₹2,10,000"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: is this invoice late?",
+        "terms": "Payment terms: {n} days",
+        "age": "Invoice raised {n} days ago",
+        "overdue": "{n} days overdue",
+        "due": "Due in {n} days"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From hours to money",
+        "title": "Six steps, one trail",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Scope",
+          "copy": "Pick the deployment."
+        },
+        "s2": {
+          "title": "Hours",
+          "copy": "Choose the timesheets."
+        },
+        "s3": {
+          "title": "Adjust",
+          "copy": "Overtime, charges, discount."
+        },
+        "s4": {
+          "title": "Tax",
+          "copy": "Tax and withholding."
+        },
+        "s5": {
+          "title": "Generate",
+          "copy": "With number and due date."
+        },
+        "s6": {
+          "title": "Collect",
+          "copy": "Record each payment."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Billing without retyping",
+        "lead": "Six parts that replace the billing spreadsheet.",
+        "m1": {
+          "title": "Billing workspace",
+          "copy": "Start from the work done.",
+          "c1": "Deployment",
+          "c2": "Timesheets",
+          "c3": "Projected total"
+        },
+        "m2": {
+          "title": "Overtime and extras",
+          "copy": "What goes on top.",
+          "c1": "Overtime multiplier",
+          "c2": "Additional charges",
+          "c3": "Discount"
+        },
+        "m3": {
+          "title": "Tax and totals",
+          "copy": "Worked out for you.",
+          "c1": "Tax %",
+          "c2": "Withholding %",
+          "c3": "Round off"
+        },
+        "m4": {
+          "title": "Due dates",
+          "copy": "When to expect it.",
+          "c1": "Payment terms",
+          "c2": "Due date",
+          "c3": "Currency"
+        },
+        "m5": {
+          "title": "Payments",
+          "copy": "What came in.",
+          "c1": "Bank, UPI, cash, cheque",
+          "c2": "Paid on",
+          "c3": "Received or partial"
+        },
+        "m6": {
+          "title": "Reports",
+          "copy": "Where the money is.",
+          "c1": "Revenue",
+          "c2": "Margin",
+          "c3": "Aging"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Before the invoice",
+        "lead": "See where the hours come from.",
+        "n1": {
+          "title": "Timesheets",
+          "copy": "The hours you bill."
+        },
+        "n2": {
+          "title": "Deployments",
+          "copy": "Rates and margin."
+        },
+        "n3": {
+          "title": "After joining",
+          "copy": "The whole cycle on the staffing page."
+        }
+      },
+      "cta": {
+        "title": "Stop retyping hours into invoices",
+        "text": "See how your own billing would look in Synax."
       }
     }
   }

@@ -23,6 +23,90 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Staffing: Invoices & payments feature page
+
+/products/staffing-resource-management/invoices-payments, linked from the Products popup and the staffing page. Invoice calculation, payment modes and statuses, aging and revenue reports taken from the portal's screens. `feature-pages/staffing-invoices/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Staffing: Timesheets feature page
+
+/products/staffing-resource-management/timesheets, linked from the Products popup and the staffing page. Work log and timesheet fields, statuses and invoice eligibility taken from the portal's screens. No approval step is shown: the portal has none for timesheets. `feature-pages/staffing-timesheets/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Staffing: Deployments feature page
+
+/products/staffing-resource-management/deployments, linked from the Products popup and the staffing page. Deployment fields, allocation steps, statuses, replacements and the margin report taken from the portal's screens. `feature-pages/staffing-deployments/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Staffing: Offers & onboarding feature page
+
+/products/staffing-resource-management/offers-onboarding, linked from the Products popup and the staffing page. Offer statuses, the two hiring checks, the joining checklist and the approvals queue taken from the portal's screens. `feature-pages/staffing-offers/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Staffing: Candidates feature page
+
+/products/staffing-resource-management/candidates, linked from the Products popup and the staffing page. Stages, allowed moves and interview feedback fields taken from the portal's screens. `feature-pages/staffing-candidates/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Staffing: Requirements feature page
+
+/products/staffing-resource-management/requirements, linked from the Products popup and the staffing page's funnel. Statuses, actions and roles taken from the portal's requirement screens. `feature-pages/staffing-requirements/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Dark mode text on green and orange fills
+
+White text on emerald and accent fills was hard to read in dark mode; it is dark there now. Filed documents on Joining & records are slightly darker. `feature-pages/*` (the filled buttons, badges and panels), including `hrms-joining/joining-file.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Maintenance & reports feature page
+
+/products/manufacturing-erp/maintenance-reports, linked from the Products popup and the ERP page's module section. Items matched to the portal's maintenance screens and Report Hub before building. `feature-pages/erp-maintenance/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Dark panels stay dark in dark mode
+
+The dark theme turns slate-900 white, which hid text on the Machine monitoring and Rubber weighing pictures. Fixed colours now. `erp-machines/shift-timeline.tsx`, `erp-rubber/weigh-screen.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Rubber compounds feature page
+
+/products/manufacturing-erp/rubber-compounds, linked from the Products popup and the ERP page's module section. Items matched to the portal's rubber screens before building. `feature-pages/erp-rubber/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — GST & Tally feature page
+
+/products/manufacturing-erp/gst-tally, linked from the Products popup and the ERP page's module section. Claims checked against the portal. `feature-pages/erp-gst-tally/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Trace starts only from records the portal can search
+
+Inspection and FAIR in the Quality hero are no longer tappable. `feature-pages/erp-quality/trace-chain.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Quality & audit feature page
+
+/products/manufacturing-erp/quality-audit, linked from the Products popup and the ERP page's module section. Claims checked in the portal. `feature-pages/erp-quality/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Payroll page matched to the portal
+
+Four named approvals replaced by Prepared, Sent for approval, Approved, Paid; the employee-list card (experience, Excel export) replaced by the payroll register. `messages/*.json` (FeaturePage.payroll). Rollback: revert the commit.
+
+### Pending (next commit) — ITC-04 data pack on the Customer material page
+
+Seen in the portal under Manufacturing → Customer material. `messages/*.json` (FeaturePage.customerMaterial). Rollback: revert the commit.
+
+### Pending (next commit) — Customer material feature page
+
+/products/manufacturing-erp/customer-material, linked from the Products popup and the ERP page's module section. Also fixes a dead #tally-gst link on the Sales page (now #accounts). `feature-pages/erp-customer-material/*`, `feature-pages/erp-sales/index.tsx`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Own shift length and time per part in the OEE try-it
+
+`feature-pages/erp-machines/oee-check.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Machine monitoring feature page
+
+/products/manufacturing-erp/machine-monitoring, linked from the Products popup and the ERP page's module section. `feature-pages/erp-machines/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Route cards feature page
+
+/products/manufacturing-erp/route-cards, linked from the Products popup and the ERP page's module section. `feature-pages/erp-route-cards/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Payroll wording restored on Attendance
+
+Payroll exists in the portal (Manufacturing → HR → Payroll), so the handover wording is back and the card links to the Payroll page. `messages/*.json`, `hrms-attendance/index.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Sales, purchase & stores feature page
+
+First Manufacturing ERP feature page, /products/manufacturing-erp/sales-purchase-stores, linked from the Products popup and the ERP page's module section. `feature-pages/erp-sales/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `manufacturing-erp/modules.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.
+
 ### Pending (next commit) — HR reports feature page
 
 New page /products/hrms/hr-reports with a dashboard hero and a filterable sample report; linked from the Products popup and the HRMS page. `feature-pages/hrms-reports/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new files.

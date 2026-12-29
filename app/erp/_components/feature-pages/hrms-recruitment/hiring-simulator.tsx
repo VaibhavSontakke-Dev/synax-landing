@@ -98,7 +98,7 @@ export function HiringSimulator() {
                     onClick={() => move(who)}
                     disabled={!canMove(who)}
                     aria-label={i < JOINED ? t("sim.move", { who, stage: t(`board.c${i + 2}`) }) : who}
-                    className={`flex size-8 items-center justify-center rounded-full border text-[11px] font-bold transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 enabled:cursor-pointer enabled:hover:scale-110 sm:size-11 ${i === JOINED ? "border-emerald-200 bg-emerald-50 text-emerald-700" : who === last ? "border-transparent bg-accent-strong text-white ring-4 ring-orange-200" : "border-slate-300 bg-surface text-slate-700"}`}
+                    className={`flex size-8 items-center justify-center rounded-full border text-[11px] font-bold transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 enabled:cursor-pointer enabled:hover:scale-110 sm:size-11 ${i === JOINED ? "border-emerald-200 bg-emerald-50 text-emerald-700" : who === last ? "border-transparent bg-accent-strong text-white dark:text-[#0b1220] ring-4 ring-orange-200" : "border-slate-300 bg-surface text-slate-700"}`}
                   >
                     {who}
                   </button>

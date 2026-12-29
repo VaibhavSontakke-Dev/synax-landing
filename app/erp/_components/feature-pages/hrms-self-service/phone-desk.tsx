@@ -62,7 +62,7 @@ export function PhoneDesk() {
         <div className="flex flex-col">
           <p className="flex items-center justify-between gap-2 text-sm font-bold text-slate-900">
             {t("desk")}
-            <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${waiting ? "bg-orange-50 text-accent-strong" : "bg-emerald-600 text-white"}`}>
+            <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${waiting ? "bg-orange-50 text-accent-strong" : "bg-emerald-600 text-white dark:text-[#0b1220]"}`}>
               {waiting ? t("waiting", { n: waiting }) : t("clear")}
             </span>
           </p>
