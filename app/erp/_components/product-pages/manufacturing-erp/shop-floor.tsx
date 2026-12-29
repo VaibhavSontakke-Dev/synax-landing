@@ -1,34 +1,28 @@
 import { useTranslations } from "next-intl";
-import { Hand, PlugZap, Server } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { Block } from "../../site-page";
 import { ShopFloorBoard } from "./shop-floor-board";
 
-/** How a machine connects (words from "ProductPage.shopfloor.connect.c<n>"). */
-const CONNECT: { icon: LucideIcon }[] = [{ icon: PlugZap }, { icon: Server }, { icon: Hand }];
+/** How a machine connects, as in the ERP's machine monitoring setup (words from "ProductPage.precision.shop.connect.<id>"). */
+const CONNECT = ["fanuc", "mtconnect", "older", "none"] as const;
 
-/** Shop floor and machines: plan, run, watch, and how a machine connects (the words are the Shop Floor page's own). */
+/** Shop floor and machines: plan, run, watch, and one short row on how a machine connects. */
 export function ShopFloor() {
-  const t = useTranslations("ProductPage.precision");
-  const tsf = useTranslations("ProductPage.shopfloor");
+  const t = useTranslations("ProductPage.precision.shop");
   return (
-    <Block id="shop-floor" tag={t("shop.tag")} title={t("shop.title")} lead={t("shop.lead")}>
+    <Block id="shop-floor" tag={t("tag")} title={t("title")} lead={t("lead")}>
       <ShopFloorBoard />
-      <p className="mt-8 mb-4 text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("shop.connectTag")}</p>
-      <ul className="grid gap-4 md:grid-cols-3">
-        {CONNECT.map((c, i) => {
-          const Icon = c.icon;
-          return (
-            <li key={i} className="rounded-2xl border border-t-4 border-slate-200 border-t-emerald-600 bg-surface p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg">
-              <span className="flex size-11 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-600">
-                <Icon className="size-5" aria-hidden="true" />
-              </span>
-              <h3 className="mt-3 text-base font-bold text-slate-900">{tsf(`connect.c${i + 1}.title`)}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{tsf(`connect.c${i + 1}.copy`)}</p>
+      <div className="mt-6 rounded-2xl border border-slate-200 bg-surface p-4 shadow-sm">
+        <p className="text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">{t("connectTag")}</p>
+        <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {CONNECT.map((id) => (
+            <li key={id} className="border-l-4 border-emerald-600 pl-3">
+              <h3 className="text-sm font-bold text-slate-900">{t(`connect.${id}.title`)}</h3>
+              <p className="text-xs leading-relaxed text-slate-600">{t(`connect.${id}.copy`)}</p>
             </li>
-          );
-        })}
-      </ul>
+          ))}
+        </ul>
+        <p className="mt-3 text-xs text-slate-500">{t("gateway")}</p>
+      </div>
     </Block>
   );
 }

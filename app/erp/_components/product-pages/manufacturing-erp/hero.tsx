@@ -14,11 +14,11 @@ export function ErpHero() {
   const tn = useTranslations("Nav");
   return (
     <HeroBand productKey="precision">
-      <div className="grid items-center gap-10 lg:items-start lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:gap-y-[clamp(1rem,3vh,2rem)]">
+      <div className="grid items-center gap-10 lg:items-start lg:grid-cols-[0.95fr_1.05fr] lg:gap-14 lg:gap-y-[clamp(1rem,3vh,2rem)]">
         {/* Copy: eyebrow, headline in two lines, a one-line promise, three points and both buttons (same design as the HRMS page) */}
         <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
           <SectionTag lines="start">{t("eyebrow")}</SectionTag>
-          <h1 id="product-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-4xl lg:text-[2.6rem]">
+          <h1 id="product-heading" className="mt-3 text-2xl leading-[1.1] font-extrabold tracking-tight text-brand sm:text-4xl lg:text-[3rem]">
             {t("hero.titleHead")}
             <span className="block text-accent-strong">
               <span className="relative inline-block">
@@ -30,11 +30,11 @@ export function ErpHero() {
               </span>
             </span>
           </h1>
-          <p className="mt-2 text-[15px] font-semibold text-slate-700">{t("subtitle")}</p>
-          <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700">{t("hero.lead")}</p>
+          <p className="mt-3 text-[15px] font-semibold text-slate-700 lg:text-[17px]">{t("subtitle")}</p>
+          <p className="mt-2 text-[13.5px] leading-relaxed text-slate-700 lg:text-[15px]">{t("hero.lead")}</p>
           <ul className="mt-3 space-y-1.5 text-left">
             {(["p1", "p2", "p3"] as const).map((k) => (
-              <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800">
+              <li key={k} className="flex items-start gap-3 text-[13.5px] leading-snug font-medium text-slate-800 lg:text-[14.5px]">
                 <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-orange-100 text-accent-strong">
                   <Check className="size-3.5" strokeWidth={3} aria-hidden="true" />
                 </span>
@@ -48,7 +48,7 @@ export function ErpHero() {
               <Link
                 key={x.key}
                 href={x.href}
-                className="inline-flex items-center gap-1 rounded-full bg-[#047857] px-3 py-1 text-xs font-semibold text-white transition-colors hover:bg-[#065f46] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+                className="inline-flex items-center gap-1 rounded-full bg-[#047857] px-3.5 py-1.5 text-xs lg:text-[13px] font-semibold text-white transition-colors hover:bg-[#065f46] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
               >
                 {tn(x.key)}
                 <ArrowRight className="size-3" aria-hidden="true" />
@@ -62,7 +62,7 @@ export function ErpHero() {
           </div>
         </div>
         {/* Our own picture: a CNC machining centre with the record of one customer order around it (erp-hero-visual.tsx) */}
-        <div className="mx-auto aspect-[680/470] w-full max-w-xl lg:aspect-auto lg:h-[clamp(14rem,42vh,27rem)] lg:max-w-none">
+        <div className="mx-auto aspect-[680/412] w-full max-w-xl lg:max-w-none">
           <ErpHeroVisual />
         </div>
       </div>

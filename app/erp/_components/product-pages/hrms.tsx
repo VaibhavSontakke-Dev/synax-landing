@@ -1,17 +1,18 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { slug } from "@/i18n/slug";
-import { BarChart3, Building2, CalendarCheck, CalendarDays, Check, Factory, FileText, Fingerprint, IdCard, LogOut, UserCog, UserPlus, UserRoundCheck, Wallet } from "lucide-react";
+import { BarChart3, Building2, CalendarDays, Check, Factory, FileText, Fingerprint, LogOut, UserCog } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { FEATURE_PAGES, featureHref } from "../../_data/features";
 import { industryHref } from "../../_data/industries";
 import { hrefFor, routeFor } from "../../_data/products";
 import { Block } from "../site-page";
+import { JumpBar } from "../jump-bar";
+import { QuestionRows } from "./question-rows";
 import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
-import { Reveal } from "../reveal";
 import { HrmsHeroVisual } from "./people-hero-visuals";
-import { HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./shared";
+import { HrmsLifecycle } from "./hrms-lifecycle";
+import { HrmsConnect } from "./hrms-connect";
+import { HeroBand, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
  * HRMS — our own hero picture (an employee badge), a six-stage lifecycle, a monthly cycle and a plant/office split.
@@ -19,42 +20,17 @@ import { HeroBand, ModChips, ProductTail, faqItems, relatedProduct } from "./sha
  */
 
 
-// The modules are the portal's HRMS menu (checked 28 December 2026).
-const LIFECYCLE: { icon: LucideIcon; modules: string[] }[] = [
-  {
-    icon: UserPlus,
-    modules: ["Manpower requests", "Interviews & talent pool", "Employee referrals", "Offer management"],
-  },
-  {
-    icon: UserRoundCheck,
-    modules: ["Pre-joining verification", "Joining checklists", "Probation management"],
-  },
-  {
-    icon: IdCard,
-    modules: ["Employee records", "Document center", "Change requests", "HR analytics & reports"],
-  },
-  {
-    icon: CalendarCheck,
-    modules: ["Attendance & leave", "Biometric device sync", "Attendance & OT approval", "Break pass management"],
-  },
-  {
-    icon: Wallet,
-    modules: ["Payroll with approvals", "CTC templates"],
-  },
-  {
-    icon: LogOut,
-    modules: ["Performance reviews", "Department KPIs", "Offboarding", "Post-exit access"],
-  },
-];
-
 /** What an employee does for themselves (the portal's Self Service menu); words are "ProductPage.hrms.self.s<n>". */
 const SELF_SERVICE: LucideIcon[] = [CalendarDays, FileText, UserCog, LogOut];
+
+/** One hard question each; `sub` is the feature page that answers it. */
+const MOMENTS = ["attendance-leave", "self-service", "payroll", "performance-exit"].map((sub, i) => ({ id: `m${i + 1}`, href: `${hrefFor("hrms")}/${sub}` }));
+const SECTIONS = ["problems", "lifecycle", "self-service", "month", "plant-office"] as const;
 
 const MONTHLY = ["m1", "m2", "m3", "m4"] as const;
 
 export function HrmsPage() {
   const t = useTranslations("ProductPage.hrms");
-  const tm = useTranslations("Modules");
   const tf = useTranslations("ProductPage.hrms.faq");
   const tfp = useTranslations("FeaturePage");
   return (
@@ -93,6 +69,12 @@ export function HrmsPage() {
         </div>
       </HeroBand>
 
+      <JumpBar items={SECTIONS.map((id) => ({ id, label: t(`jump.${id}`) }))} />
+
+      <Block id="problems" tag={t("problems.tag")} title={t("problems.title")} lead={t("problems.lead")} tone="white">
+        <QuestionRows namespace="ProductPage.hrms.problems" moments={MOMENTS} product="HRMS" />
+      </Block>
+
       {/* Lifecycle */}
       <Block
         id="lifecycle"
@@ -100,33 +82,7 @@ export function HrmsPage() {
         title={t("lifecycle.title")}
         lead={t("lifecycle.lead")}
       >
-        <ol className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {LIFECYCLE.map((s, i) => {
-            const Icon = s.icon;
-            return (
-              <Reveal key={i} as="li" delay={(i % 3) * 70} className="flex">
-                <div className="flex w-full flex-col rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
-                  <div className="flex items-center gap-3">
-                    <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
-                      <Icon className="size-5" aria-hidden="true" />
-                    </span>
-                    <div>
-                      <p className="text-[11px] font-bold tracking-wider text-accent-strong uppercase">{t("lifecycle.stage", { n: i + 1 })}</p>
-                      <h3 className="text-base font-bold text-slate-900">{t(`lifecycle.s${i + 1}.title`)}</h3>
-                    </div>
-                  </div>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">{t(`lifecycle.s${i + 1}.copy`)}</p>
-                  <ModChips items={s.modules.map((m) => tm(slug(m)))} className="mt-4" />
-                  {FEATURE_PAGES.filter((f) => f.product === "hrms" && f.stage === i).map((f) => (
-                    <Link key={f.key} href={featureHref(f)} className="mt-4 text-sm font-semibold text-brand hover:underline">
-                      {tfp(`${f.key}.more`)} →
-                    </Link>
-                  ))}
-                </div>
-              </Reveal>
-            );
-          })}
-        </ol>
+        <HrmsLifecycle />
       </Block>
 
       {/* Employee self-service */}
@@ -182,7 +138,8 @@ export function HrmsPage() {
         lead={t("plantOffice.lead")}
         tone="white"
       >
-        <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-2">
+        <HrmsConnect />
+        <div className="mx-auto mt-5 grid max-w-4xl gap-5 md:grid-cols-2">
           <div className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
             <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
               <Factory className="size-5" aria-hidden="true" />

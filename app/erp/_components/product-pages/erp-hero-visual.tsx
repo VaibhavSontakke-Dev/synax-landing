@@ -27,10 +27,10 @@ export const HERO_LINKS = [
 ];
 
 /** Frame and SVG shell (680 x 470) shared by the pictures. */
-export function HeroFrame({ label, children }: { label: string; children: React.ReactNode }) {
+export function HeroFrame({ label, viewBox = "0 0 680 470", children }: { label: string; /** A tighter box crops the empty edges; give the frame the same aspect ratio. */ viewBox?: string; children: React.ReactNode }) {
   return (
     <div className="keep-light-palette relative size-full overflow-hidden rounded-3xl border border-slate-200 bg-[#e8f3fc]">
-      <svg viewBox="0 0 680 470" role="img" aria-label={label} className="block size-full" preserveAspectRatio="xMidYMid meet">
+      <svg viewBox={viewBox} role="img" aria-label={label} className="block size-full" preserveAspectRatio="xMidYMid meet">
         <HeroDefs />
         <rect width="680" height="470" fill="#e8f3fc" />
         <rect width="680" height="470" fill="url(#erp-dots)" opacity=".7" />
@@ -127,9 +127,9 @@ export function HeroLiveCard({ tag, title, fill, delay = "-1.6s" }: { tag: strin
 }
 
 /** A small "Illustration" note, bottom left: the pictures are drawings with made-up figures. */
-export function HeroSample({ text }: { text: string }) {
+export function HeroSample({ text, y = 456 }: { text: string; y?: number }) {
   return (
-    <text x="24" y="456" fontFamily="system-ui,sans-serif" fontSize="9" fill="#94a3b8">
+    <text x="24" y={y} fontFamily="system-ui,sans-serif" fontSize="9" fill="#94a3b8">
       {text}
     </text>
   );
@@ -155,7 +155,7 @@ export function ErpHeroVisual() {
   const count = 46 + useHeroTick(5, 2);
 
   return (
-    <HeroFrame label={t("alt")}>
+    <HeroFrame label={t("alt")} viewBox="0 10 680 412">
       {/* The machine: a vertical machining centre with its door window, spindle, vise, control pendant and stack light */}
       <circle cx={CX} cy={CY} r="140" fill="none" stroke="#1e3a8a" strokeOpacity=".16" strokeWidth="1.5" />
       <circle className="synax-erp-spin" cx={CX} cy={CY} r="126" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
@@ -285,7 +285,7 @@ export function ErpHeroVisual() {
           </text>
         </HeroCard>
       </g>
-      <HeroSample text={t("sample")} />
+      <HeroSample text={t("sample")} y={416} />
     </HeroFrame>
   );
 }

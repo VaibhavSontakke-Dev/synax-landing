@@ -23,6 +23,106 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — HRMS: buyer questions
+
+A jump bar and four buyer questions after the hero. `product-pages/hrms.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Asset Management: buyer questions and moving steps
+
+Same treatment as Project Management; `project-flow.tsx` now serves both. `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Project Management: buyer questions and moving steps
+
+Adds a jump bar and four buyer questions, makes the four steps light up in turn with a link each, and shows the feature links as buttons. Asset Management is unchanged. `product-pages/project-asset.tsx`, `project-flow.tsx` (new), `messages/*.json`. Rollback: revert the commit and delete project-flow.tsx.
+
+### Pending (next commit) — Staffing: buyer questions and after-day-one story
+
+Adds a jump bar and four buyer questions (rows now shared with Manufacturing in `product-pages/question-rows.tsx`), turns "After day one" into hours-to-payment steps (`staffing-after.tsx`), and shows the feature links as buttons. Also `staffing.tsx`, `manufacturing-erp/problem-board.tsx`, `messages/*.json`. Rollback: revert the commit and delete the two new files.
+
+### Pending (next commit) — Staffing: animated hiring pipeline
+
+A fill runs through the six funnel stages and ticks each one passed; it repeats and waits on mouse hover. `product-pages/staffing-pipeline.tsx` (new), `staffing.tsx`. Rollback: revert the commit and delete staffing-pipeline.tsx.
+
+### Pending (next commit) — HRMS: standalone or integrated, shown as connections
+
+A self-moving diagram of HRMS alone, with Manufacturing ERP and with Staffing, above the plant and office cards. `product-pages/hrms-connect.tsx` (new), `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete hrms-connect.tsx.
+
+### Pending (next commit) — HRMS: interactive employee lifecycle
+
+Six clickable stages on one path, with a sample employee record that fills up stage by stage. `product-pages/hrms-lifecycle.tsx` (new), `hrms.tsx`, `messages/*.json`. Rollback: revert the commit and delete hrms-lifecycle.tsx.
+
+### Pending (next commit) — Manufacturing ERP: tighter shop floor section
+
+Shorter steps with links to Route cards and Machine monitoring, a larger picture, and a one-row connection list naming FANUC, MTConnect, I/O module and manual. `product-pages/manufacturing-erp/shop-floor*.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP: "What goes wrong today" as four factory questions
+
+Each row shows a question, what happens today and what Synax shows, with a link to the feature page. `product-pages/manufacturing-erp/problem-board.tsx`, `problem-art.tsx` (removed), `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP: bigger hero picture
+
+The picture card now matches the drawing's shape, so the empty space at its sides is gone. The text beside it is larger to match. `product-pages/manufacturing-erp/hero.tsx`, `product-pages/erp-hero-visual.tsx` (optional `viewBox` / `y`, other pictures unchanged). Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP: feature links inside the module cards
+
+The eight feature-page links moved from one line under the module directory into its six area cards. The cards are also more compact. `product-pages/manufacturing-erp/modules.tsx`. Rollback: revert the commit.
+
+### Pending (next commit) — Route cards page rebuilt
+
+Own layout instead of the feature template: one job walked across four stations (release checks, OK/reject/rework), a rush job saved as planned on a machine, and paper against route card side by side. `feature-pages/erp-route-cards/*` (travel-card, load-check, problem-views removed), `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Sales, purchase & stores page rebuilt
+
+Own layout instead of the feature template: one sample order the visitor carries through, four calls answered from the registers, and what each desk does. `feature-pages/erp-sales/*` (order-lanes, problem-views and receipt-check removed), `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Assets: Returns and History pages, claims restored
+
+Added /products/asset-management/returns and history, built on the portal's HRMS asset register (/hrms/assets), and listed them in the Products menu (7 items). Restored the overview, carousel, card and meta claims removed earlier: that module supports them. `feature-pages/assets/*`, `_data/features.ts`, `_data/products.ts`, route `page.tsx`, `products-menu.tsx`, `project-asset.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Assets: overview copy matched to the portal
+
+Removed claims the portal does not show (return date and condition, history, lost/retired, own asset types, make/model, branch) from the Asset overview page, home carousel, products card and meta text. `messages/*.json`, `_data/products.ts`, `product-pages/project-asset.tsx`. The films are unchanged. Rollback: revert the commit.
+
+### Pending (next commit) — Assets: five feature pages
+
+/products/asset-management/register, asset-details, warranty, assignment, maintenance, built on the portal's asset screens. Products menu lists these five (Returns and History replaced by Maintenance). `feature-pages/assets/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `products-menu.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the folder.
+
+### Pending (next commit) — Projects: interactive feature-page pictures
+
+All eight Project Management hero pictures are interactive visuals built on portal fields, rules and statuses. `feature-pages/projects-*/`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Projects: Contract & schedule and Billing terms feature pages
+
+/products/project-management/contract-schedule and /billing-terms, linked from the Products popup and the project page. Fields, choices, the 15-day renewal rule and its message follow the portal's Add Project form. `feature-pages/projects-contract/*`, `projects-terms/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the two folders.
+
+### Pending (next commit) — Projects: Project setup feature page
+
+/products/project-management/setup, linked from the Products popup and the project page. Fields, messages and statuses follow the portal's Add Project form. `feature-pages/projects-setup/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Projects: Signals feature page
+
+/products/project-management/signals, linked from the Products popup and the project page. Signal names, levels and project flags follow the portal's project analytics screen. `feature-pages/projects-signals/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Projects: Analytics feature page
+
+/products/project-management/analytics, linked from the Products popup and the project page. Earning pace, signals, the six tabs and the outlook cases follow the portal's project analytics screen. `feature-pages/projects-analytics/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Projects: Project billing feature page
+
+/products/project-management/project-billing, linked from the Products popup and the project page. Totals, monthly invoice and received amounts and the outstanding rule follow the portal's billing tracker. `feature-pages/projects-billing/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Projects: Team & hours feature page
+
+/products/project-management/team-hours, linked from the Products popup and the project page. Daily timesheet, leave marks, monthly columns and shift teams follow the portal's project screens; no formula is claimed for extra hours or loss revenue. `feature-pages/projects-team-hours/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Projects: Cost & margin feature page
+
+/products/project-management/cost-margin, linked from the Products popup and the project page. Bands, what-if, thresholds and bench list follow the portal's Project dev cost review. `feature-pages/projects-cost-margin/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.
+
+### Pending (next commit) — Products popup: two more Project Management features
+
+Added Cost & margin and Team & hours (from the portal's cost review and monthly hours screens). `products-menu.tsx`, `messages/*.json`. Rollback: revert the commit.
+
 ### Pending (next commit) — Staffing: Invoices & payments feature page
 
 /products/staffing-resource-management/invoices-payments, linked from the Products popup and the staffing page. Invoice calculation, payment modes and statuses, aging and revenue reports taken from the portal's screens. `feature-pages/staffing-invoices/*`, `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `product-pages/staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the new folder.

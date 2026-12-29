@@ -1,8 +1,8 @@
 import { useTranslations } from "next-intl";
 
-/** The four sample screens behind the questions; words are "FeaturePage.sales.views". */
-export function SalesView({ index }: { index: number }) {
-  const t = useTranslations("FeaturePage.sales.views");
+/** The four sample screens behind the questions; words are "FeaturePage.projectContract.views". */
+export function ContractView({ index }: { index: number }) {
+  const t = useTranslations("FeaturePage.projectContract.views");
   return (
     <figure className="min-h-[21rem] rounded-3xl border border-slate-200 bg-slate-50 p-4 shadow-md sm:p-5">
       <p className="mb-3 text-sm font-bold text-slate-900">{t(`h${index + 1}`)}</p>

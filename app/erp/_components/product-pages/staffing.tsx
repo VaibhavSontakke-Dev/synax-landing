@@ -1,26 +1,36 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { LayoutDashboard, RefreshCw, Timer, Users } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-import { industryHref } from "../../_data/industries";
 import { Check } from "lucide-react";
+import { industryHref } from "../../_data/industries";
 import { hrefFor, routeFor } from "../../_data/products";
 import { Block } from "../site-page";
+import { JumpBar } from "../jump-bar";
+import { QuestionRows } from "./question-rows";
+import { StaffingAfter } from "./staffing-after";
 import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
 import { StaffingHeroVisual } from "./people-hero-visuals";
+import { StaffingPipeline } from "./staffing-pipeline";
 import { HeroBand, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
  * Staffing & Resource Management — copy left, our own hero picture right, a narrowing hiring funnel and what happens after day one.
- * The words come from messages/*.json ("ProductPage.staffing"); the arrays keep icons, widths and keys.
+ * The words come from messages/*.json ("ProductPage.staffing"); the arrays keep icons and keys.
  */
 
-const STAGE_WIDTHS = ["100%", "88%", "76%", "64%", "52%", "40%"];
+/** The pages behind the pipeline and the placement, as buttons under the funnel. */
+const PAGES = [
+  ["requirements", "requirements"],
+  ["candidates", "candidates"],
+  ["offers", "offers-onboarding"],
+  ["deployments", "deployments"],
+  ["timesheets", "timesheets"],
+  ["invoices", "invoices-payments"],
+] as const;
 
-// The portal's Staffing menu after deployment: Performance & Risk, Replacements, Work Logs, Timesheets, Invoices and
-// Payments, and the Dashboard, Reports and Audit Trail (seen 2 December 2026).
-const AFTER: { icon: LucideIcon }[] = [{ icon: Users }, { icon: RefreshCw }, { icon: Timer }, { icon: LayoutDashboard }];
+/** One hard question each; `sub` is the feature page that answers it. */
+const MOMENTS = ["candidates", "offers-onboarding", "deployments", "invoices-payments"].map((sub, i) => ({ id: `m${i + 1}`, href: `${hrefFor("staffing")}/${sub}` }));
+const SECTIONS = ["problems", "pipeline", "after"] as const;
 
 export function StaffingPage() {
   const t = useTranslations("ProductPage.staffing");
@@ -63,6 +73,12 @@ export function StaffingPage() {
         </div>
       </HeroBand>
 
+      <JumpBar items={SECTIONS.map((id) => ({ id, label: t(`jump.${id}`) }))} />
+
+      <Block id="problems" tag={t("problems.tag")} title={t("problems.title")} lead={t("problems.lead")} tone="white">
+        <QuestionRows namespace="ProductPage.staffing.problems" moments={MOMENTS} product="Staffing & Resource Management" />
+      </Block>
+
       {/* Funnel */}
       <Block
         id="pipeline"
@@ -70,58 +86,21 @@ export function StaffingPage() {
         title={t("pipeline.title")}
         lead={t("pipeline.lead")}
       >
-        <ol className="mx-auto max-w-4xl space-y-3">
-          {STAGE_WIDTHS.map((width, i) => (
-            <li key={i} className="grid items-center gap-2 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-5">
-              <div
-                className="flex items-center gap-3 rounded-xl border border-orange-200 px-4 py-3"
-                style={{ width, backgroundColor: `rgba(249, 115, 22, ${0.16 - i * 0.02})` }}
-              >
-                <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-solid text-[11px] font-semibold text-white">{i + 1}</span>
-                <p className="text-sm font-bold text-slate-900">{t(`pipeline.s${i + 1}.title`)}</p>
-              </div>
-              <p className="text-[13px] leading-relaxed text-slate-600">{t(`pipeline.s${i + 1}.copy`)}</p>
+        <StaffingPipeline />
+        <ul className="mx-auto mt-6 flex max-w-4xl flex-wrap justify-center gap-2">
+          {PAGES.map(([key, sub]) => (
+            <li key={sub}>
+              <Link href={`${hrefFor("staffing")}/${sub}`} className="inline-block rounded-full border border-slate-200 bg-surface px-3.5 py-1.5 text-xs font-semibold text-brand shadow-sm transition-colors hover:border-orange-300 hover:bg-orange-50">
+                {tp(`${key}.more`)} →
+              </Link>
             </li>
           ))}
-        </ol>
-        <p className="mx-auto mt-6 max-w-4xl">
-          <Link href={`${hrefFor("staffing")}/requirements`} className="text-sm font-semibold text-brand hover:underline">
-            {tp("requirements.more")} →
-          </Link>
-          <Link href={`${hrefFor("staffing")}/candidates`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tp("candidates.more")} →
-          </Link>
-          <Link href={`${hrefFor("staffing")}/offers-onboarding`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tp("offers.more")} →
-          </Link>
-          <Link href={`${hrefFor("staffing")}/deployments`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tp("deployments.more")} →
-          </Link>
-          <Link href={`${hrefFor("staffing")}/timesheets`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tp("timesheets.more")} →
-          </Link>
-          <Link href={`${hrefFor("staffing")}/invoices-payments`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tp("invoices.more")} →
-          </Link>
-        </p>
+        </ul>
       </Block>
 
       {/* After day one */}
       <Block id="after" tag={t("after.tag")} title={t("after.title")} lead={t("after.lead")} tone="white">
-        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-          {AFTER.map((a, i) => {
-            const Icon = a.icon;
-            return (
-              <li key={i} className="rounded-2xl border border-t-4 border-slate-200 border-t-orange-600 bg-surface p-5 shadow-sm">
-                <span className="flex size-10 items-center justify-center rounded-xl border border-orange-200 bg-orange-50 text-accent-strong">
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
-                <h3 className="mt-3 text-base font-bold text-slate-900">{t(`after.a${i + 1}.title`)}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t(`after.a${i + 1}.copy`)}</p>
-              </li>
-            );
-          })}
-        </ul>
+        <StaffingAfter />
       </Block>
 
       <ProductTail

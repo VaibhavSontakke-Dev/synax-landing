@@ -3,8 +3,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import {
-  ArrowRight, Banknote, BarChart3, FolderKanban, History, Laptop, ListChecks, TriangleAlert, Undo2, Boxes, Briefcase, CalendarCheck, CalendarClock, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
+import { History, Undo2,
+  ArrowRight, Banknote, BarChart3, FolderKanban, Laptop, ListChecks, TriangleAlert, Boxes, Briefcase, CalendarCheck, CalendarClock, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
   Gauge, IdCard, MessageSquare, Play, Receipt, Route, ShieldCheck, ShoppingCart, Sparkles, Target, Wrench, UserCheck, UserPlus, UserSearch, Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -40,13 +40,13 @@ const FILM: Partial<Record<MainKey, string>> = {
   assets: "/videos/asset-who-has-it.mp4",
 };
 
-/** Icons of each product's features, in the order of Nav.menu.<product>.f1, f2, … (six, or eight for Manufacturing ERP and HRMS). */
+/** Icons of each product's features, in the order of Nav.menu.<product>.f1, f2, … (six, or eight for Manufacturing ERP, HRMS and Project Management). */
 const FEATURE_ICONS: Record<MainKey, LucideIcon[]> = {
   precision: [ShoppingCart, Route, Gauge, Boxes, ShieldCheck, Receipt, FlaskConical, Wrench],
   hrms: [UserPlus, IdCard, Fingerprint, UserCheck, Banknote, Target, CalendarClock, BarChart3],
   staffing: [ClipboardList, UserSearch, UserPlus, UserCheck, Clock, Receipt],
-  projects: [ClipboardList, CalendarCheck, Receipt, Banknote, BarChart3, TriangleAlert],
-  assets: [Laptop, IdCard, ShieldCheck, UserCheck, Undo2, History],
+  projects: [ClipboardList, CalendarCheck, Receipt, Banknote, BarChart3, TriangleAlert, Gauge, Users],
+  assets: [Laptop, IdCard, ShieldCheck, UserCheck, Undo2, History, Wrench],
 };
 
 const STYLE: Record<MainKey, { Icon: LucideIcon; tile: string; banner: string }> = {

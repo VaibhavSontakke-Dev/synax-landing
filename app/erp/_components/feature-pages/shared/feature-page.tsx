@@ -30,7 +30,8 @@ export function FeaturePage({
   /** The picture under the headline, different on every page. */
   hero: React.ReactNode;
   views: React.ReactNode[];
-  tryIt: React.ReactNode;
+  /** Left out when there is no real ERP action to try. */
+  tryIt?: React.ReactNode;
   moduleIcons: LucideIcon[];
   nextHrefs: string[];
 }) {
@@ -59,7 +60,7 @@ export function FeaturePage({
 
       <Block id="flow" tag={t("flow.tag")} title={t("flow.title")} lead={t("flow.lead")}>
         <StepStrip label={t("flow.label")} steps={[1, 2, 3, 4, 5, 6].map((n) => ({ title: t(`flow.s${n}.title`), copy: t(`flow.s${n}.copy`) }))} />
-        <div className="mx-auto mt-5 max-w-5xl">{tryIt}</div>
+        {tryIt && <div className="mx-auto mt-5 max-w-5xl">{tryIt}</div>}
       </Block>
 
       <Block id="inside" tag={t("inside.tag")} title={t("inside.title")} lead={t("inside.lead")} tone="white">

@@ -23,6 +23,15 @@ import { OffersPage } from "../../../../erp/_components/feature-pages/staffing-o
 import { DeploymentsPage } from "../../../../erp/_components/feature-pages/staffing-deployments";
 import { TimesheetsPage } from "../../../../erp/_components/feature-pages/staffing-timesheets";
 import { InvoicesPage } from "../../../../erp/_components/feature-pages/staffing-invoices";
+import { CostMarginPage } from "../../../../erp/_components/feature-pages/projects-cost-margin";
+import { TeamHoursPage } from "../../../../erp/_components/feature-pages/projects-team-hours";
+import { ProjectBillingPage } from "../../../../erp/_components/feature-pages/projects-billing";
+import { ProjectAnalyticsPage } from "../../../../erp/_components/feature-pages/projects-analytics";
+import { ProjectSignalsPage } from "../../../../erp/_components/feature-pages/projects-signals";
+import { ProjectSetupPage } from "../../../../erp/_components/feature-pages/projects-setup";
+import { ProjectContractPage } from "../../../../erp/_components/feature-pages/projects-contract";
+import { ProjectTermsPage } from "../../../../erp/_components/feature-pages/projects-terms";
+import { AssetAssignmentPage, AssetDetailsPage, AssetHistoryPage, AssetMaintenancePage, AssetRegisterPage, AssetReturnsPage, AssetWarrantyPage } from "../../../../erp/_components/feature-pages/assets";
 import { JoiningPage } from "../../../../erp/_components/feature-pages/hrms-joining";
 import { RecruitmentPage } from "../../../../erp/_components/feature-pages/hrms-recruitment";
 import { IndustryPagePremium } from "../../../../erp/_components/industry-page-premium";
@@ -43,7 +52,7 @@ export const instant = false;
  */
 const ERP_SLUG = routeFor("precision").slug;
 
-const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage, shifts: ShiftsPage, reports: ReportsPage, sales: SalesPage, routeCards: RouteCardsPage, machines: MachinesPage, customerMaterial: CustomerMaterialPage, quality: QualityPage, gstTally: GstTallyPage, rubber: RubberPage, maintenance: MaintenancePage, requirements: RequirementsPage, candidates: CandidatesPage, offers: OffersPage, deployments: DeploymentsPage, timesheets: TimesheetsPage, invoices: InvoicesPage };
+const FEATURES = { recruitment: RecruitmentPage, attendance: AttendancePage, payroll: PayrollPage, selfService: SelfServicePage, joining: JoiningPage, exit: ExitPage, shifts: ShiftsPage, reports: ReportsPage, sales: SalesPage, routeCards: RouteCardsPage, machines: MachinesPage, customerMaterial: CustomerMaterialPage, quality: QualityPage, gstTally: GstTallyPage, rubber: RubberPage, maintenance: MaintenancePage, requirements: RequirementsPage, candidates: CandidatesPage, offers: OffersPage, deployments: DeploymentsPage, timesheets: TimesheetsPage, invoices: InvoicesPage, costMargin: CostMarginPage, teamHours: TeamHoursPage, projectBilling: ProjectBillingPage, projectAnalytics: ProjectAnalyticsPage, projectSignals: ProjectSignalsPage, projectSetup: ProjectSetupPage, projectContract: ProjectContractPage, projectTerms: ProjectTermsPage, assetRegister: AssetRegisterPage, assetDetails: AssetDetailsPage, assetWarranty: AssetWarrantyPage, assetAssign: AssetAssignmentPage, assetMaintenance: AssetMaintenancePage, assetReturns: AssetReturnsPage, assetHistory: AssetHistoryPage };
 
 export function generateStaticParams() {
   return [

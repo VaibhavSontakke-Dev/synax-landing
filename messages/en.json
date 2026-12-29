@@ -160,6 +160,14 @@
           "title": "Signals",
           "text": "Missing timesheets and contracts ending soon."
         },
+        "f7": {
+          "title": "Cost & margin",
+          "text": "Developer cost against billing, with margin."
+        },
+        "f8": {
+          "title": "Team & hours",
+          "text": "Developers, billable days, leave and lost revenue."
+        },
         "video": "Follow a project from its contract to the money received."
       },
       "assets": {
@@ -169,7 +177,7 @@
         },
         "f2": {
           "title": "Asset details",
-          "text": "Make, model, serial number, company and branch."
+          "text": "Asset number, make, model, serial number and branch."
         },
         "f3": {
           "title": "Warranty",
@@ -177,7 +185,7 @@
         },
         "f4": {
           "title": "Assignment",
-          "text": "Which employee, from when, and due back when."
+          "text": "Employee, accessories, issue date and due-back date."
         },
         "f5": {
           "title": "Returns",
@@ -186,6 +194,10 @@
         "f6": {
           "title": "History",
           "text": "See what happened to each asset."
+        },
+        "f7": {
+          "title": "Maintenance",
+          "text": "Repair records: vendor, cost and status."
         },
         "video": "Keep every laptop and phone accounted for."
       },
@@ -3193,8 +3205,8 @@
       "shop": {
         "tag": "Shop floor and machines",
         "title": "Stop walking the floor to ask how many are done",
-        "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
-        "connectTag": "Connect your machines",
+        "lead": "Connect your machines and let their cycle counts, alarms and downtime drive production confirmation.",
+        "connectTag": "How your machines connect",
         "art": {
           "alt": "Illustration: a machine load chart, an operator scanning a route card at a machine, and a board showing machines running, idle and stopped",
           "plan": "Load chart",
@@ -3205,6 +3217,30 @@
           "stopped": "Stopped",
           "card": "ROUTE CARD",
           "sample": "Illustration"
+        },
+        "l1": "Load the machines and release each job. Start it by route card number or barcode scan.",
+        "l2": "The machine proposes the count. The operator confirms it, with a reason if it differs.",
+        "l3": "See which machine is running, idle or stopped, with alarms and downtime reasons.",
+        "link1": "See route cards",
+        "link3": "See machine monitoring",
+        "gateway": "Connected machines report through a gateway PC on your shop floor, or through the maker's own platform.",
+        "connect": {
+          "fanuc": {
+            "title": "FANUC controls",
+            "copy": "Read over Ethernet (FOCAS)."
+          },
+          "mtconnect": {
+            "title": "Mazak, Haas and newer",
+            "copy": "Read through MTConnect."
+          },
+          "older": {
+            "title": "Older machines",
+            "copy": "An I/O module reads run and alarm signals."
+          },
+          "none": {
+            "title": "Not connected",
+            "copy": "The operator enters the count on screen."
+          }
         }
       },
       "modules": {
@@ -3287,20 +3323,43 @@
       "problems": {
         "tag": "What goes wrong today",
         "title": "The audit is on Monday. Where is the file?",
-        "lead": "If any of these sound like your week, you're not alone.",
+        "lead": "Four questions every factory gets. See how each one is answered today, and in Synax.",
         "pick": "This happens to us",
         "picked": "Yes, this is us",
-        "countNone": "Tap the ones that happen in your factory.",
+        "countNone": "Tick the ones that happen in your factory.",
         "count": "You picked {n} of 4. Let us show you those first.",
-        "art": {
-          "alt": "Illustration: a person preparing for Monday's audit, surrounded by a material spreadsheet, hand tallies, a weighing scale and dispatch paperwork",
-          "day": "MONDAY",
-          "audit": "AUDIT",
-          "l1": "Customer material",
-          "l2": "Counts by hand",
-          "l3": "Mix weights",
-          "l4": "Dispatch papers",
-          "sample": "Illustration"
+        "col": {
+          "ask": "Someone asks",
+          "today": "Today",
+          "synax": "In Synax"
+        },
+        "m1": {
+          "who": "The auditor, 9:10 in the morning",
+          "ask": "“Whose material is this, and how much is left?”",
+          "today": "Someone opens a side spreadsheet and hopes the last entry is up to date.",
+          "synax": "The customer material ledger shows received, issued, returned and scrap against each inward challan.",
+          "link": "See customer material"
+        },
+        "m2": {
+          "who": "Your customer on the phone, 11:40",
+          "ask": "“How many of my parts are done?”",
+          "today": "A supervisor walks the floor, counts, and somebody types it in later.",
+          "synax": "The route card shows OK, reject and rework quantity at every operation.",
+          "link": "See route cards"
+        },
+        "m3": {
+          "who": "A complaint, 2:15 in the afternoon",
+          "ask": "“This moulded part failed. Which mix was it?”",
+          "today": "The weights are on a sheet in a drawer, so the batch is hard to trace.",
+          "synax": "The part traces back to its mix lot, with ingredient weights taken on the scale.",
+          "link": "See rubber compounds"
+        },
+        "m4": {
+          "who": "The dispatch bay, 6:05 in the evening",
+          "ask": "“The truck is waiting. Where are the papers?”",
+          "today": "Invoice, IRN and e-way bill are prepared one by one, after the job is done.",
+          "synax": "Invoice from the dispatched route card, then IRN and e-way bill through your GST provider.",
+          "link": "See GST & Tally"
         }
       },
       "demoCall": {
@@ -3448,6 +3507,30 @@
         "s6": {
           "title": "Performance and exit",
           "copy": "Run performance reviews and track department KPIs. When someone leaves, manage clearances, final settlement, the exit interview and their system access."
+        },
+        "record": {
+          "title": "One employee, one record",
+          "sample": "Sample employee · Illustration",
+          "next": "Next: {stage}",
+          "again": "Start again",
+          "r1a": "Manpower request approved",
+          "r1b": "Interview rounds and feedback",
+          "r1c": "Offer letter released",
+          "r2a": "Details verified before day one",
+          "r2b": "Joining checklist done",
+          "r2c": "Probation confirmed",
+          "r3a": "Documents in the document center",
+          "r3b": "Changes made only after approval",
+          "r3c": "Ready in reports and Excel export",
+          "r4a": "Punches from the biometric device",
+          "r4b": "Leave as per your policy",
+          "r4c": "Overtime approved before payroll",
+          "r5a": "Salary from a CTC template",
+          "r5b": "Payroll run with approvals",
+          "r5c": "Verification code for payroll access",
+          "r6a": "Performance review and department KPIs",
+          "r6b": "Clearance and final settlement",
+          "r6c": "Exit interview done, access removed"
         }
       },
       "month": {
@@ -3548,6 +3631,80 @@
           "title": "Assets and resignation",
           "copy": "See the assets issued to them and submit a resignation the same way."
         }
+      },
+      "connect": {
+        "alone": {
+          "tab": "HRMS on its own",
+          "title": "Everything about your people, without any other product",
+          "p1": "Biometric attendance, with missing-punch and late-in flags",
+          "p2": "Leave, overtime approval and payroll",
+          "p3": "Performance reviews and department KPIs"
+        },
+        "mfg": {
+          "tab": "With Manufacturing ERP",
+          "title": "The shop floor knows who has clocked in",
+          "p1": "You can set a check on today's login before an operator's job runs",
+          "p2": "The operator is matched by employee code",
+          "p3": "A night-shift login from yesterday still counts, for 16 hours",
+          "link": "See Manufacturing ERP"
+        },
+        "staff": {
+          "tab": "With Staffing",
+          "title": "Hiring and projects see the same people",
+          "p1": "Assign employees to projects",
+          "p2": "See who is on the bench",
+          "p3": "Staffing status sits with the employee's details",
+          "link": "See Staffing"
+        }
+      },
+      "jump": {
+        "problems": "The questions",
+        "lifecycle": "Lifecycle",
+        "self-service": "Self-service",
+        "month": "Every month",
+        "plant-office": "Standalone or integrated"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Salary day is near. Is the attendance right?",
+        "lead": "Four questions every HR desk gets, from the morning count to the last working day.",
+        "pick": "This happens to us",
+        "picked": "Yes, this is us",
+        "countNone": "Tick the ones that happen in your company.",
+        "count": "You picked {n} of 4. Let us show you those first.",
+        "m1": {
+          "who": "A supervisor, first thing in the morning",
+          "ask": "“Who is missing today?”",
+          "today": "Registers and biometric exports are matched by hand.",
+          "synax": "Missing punches and late arrivals are flagged for each day.",
+          "link": "See attendance and leave"
+        },
+        "m2": {
+          "who": "An employee at your desk",
+          "ask": "“Did my leave go through?”",
+          "today": "They queue, and HR searches mail and a sheet.",
+          "synax": "Employees apply for leave and follow the status of their requests themselves.",
+          "link": "See self-service"
+        },
+        "m3": {
+          "who": "Accounts, before salary day",
+          "ask": "“Is this overtime approved?”",
+          "today": "Overtime is confirmed by phone and typed into the salary sheet.",
+          "synax": "Overtime is approved before it reaches payroll, and payroll runs with approvals.",
+          "link": "See payroll"
+        },
+        "m4": {
+          "who": "IT, on someone's last day",
+          "ask": "“Is everything cleared?”",
+          "today": "Assets and access are remembered one by one, or missed.",
+          "synax": "Offboarding tracks clearances, final settlement, the exit interview and system access.",
+          "link": "See performance and exit"
+        },
+        "col": {
+          "ask": "Someone asks",
+          "today": "Today",
+          "synax": "In Synax"
+        }
       }
     },
     "staffing": {
@@ -3600,8 +3757,8 @@
       },
       "after": {
         "tag": "After day one",
-        "title": "Keep the placement healthy",
-        "lead": "Placing a person is the start. These modules cover what happens next.",
+        "title": "From hours worked to money received",
+        "lead": "Placing a person is the start. This is what follows, without typing it again.",
         "a1": {
           "title": "Performance & risk",
           "copy": "See how each deployment is doing, and where the risks are."
@@ -3610,13 +3767,30 @@
           "title": "Replacements",
           "copy": "Raise and track replacements, with approvals."
         },
-        "a3": {
-          "title": "Work logs, timesheets & invoices",
-          "copy": "Record work logs and timesheets, then raise invoices and track payments, in the same module."
-        },
         "a4": {
           "title": "Dashboard, reports & audit trail",
           "copy": "A staffing dashboard and reports, with an audit trail of who changed what."
+        },
+        "alongside": "Watched alongside",
+        "c1": {
+          "title": "Work log",
+          "copy": "Daily hours, overtime and type of task for each person.",
+          "link": "See work logs"
+        },
+        "c2": {
+          "title": "Weekly timesheet",
+          "copy": "Submitted, then approved or rejected, with the status in view.",
+          "link": "See timesheets"
+        },
+        "c3": {
+          "title": "Invoice",
+          "copy": "Built from hours that are not yet invoiced, with overtime and tax.",
+          "link": "See invoices"
+        },
+        "c4": {
+          "title": "Payment",
+          "copy": "Each payment is recorded with amount, mode, date and status.",
+          "link": "See payments"
         }
       },
       "related": {
@@ -3671,6 +3845,53 @@
         "p3": "Work logs, timesheets, invoices and payments follow the deployment",
         "note": "AI is built in. It only proposes, and a person approves every action.",
         "call": "INTERVIEW"
+      },
+      "jump": {
+        "problems": "The questions",
+        "pipeline": "Hiring pipeline",
+        "after": "After day one"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The client is on the line. Do you know the answer?",
+        "lead": "Four questions every staffing business gets, from the first call to the last payment.",
+        "col": {
+          "ask": "Someone asks",
+          "today": "Today",
+          "synax": "In Synax"
+        },
+        "pick": "This happens to us",
+        "picked": "Yes, this is us",
+        "countNone": "Tick the ones that happen in your business.",
+        "count": "You picked {n} of 4. Let us show you those first.",
+        "m1": {
+          "who": "A client, Monday morning",
+          "ask": "“Who have you got for this role?”",
+          "today": "Each recruiter searches mail and a private sheet.",
+          "synax": "Candidates for the requirement are listed with their skill, experience and stage.",
+          "link": "See candidates"
+        },
+        "m2": {
+          "who": "Your manager, before an offer goes out",
+          "ask": "“Who said yes to this?”",
+          "today": "Someone scrolls back through mail to find the approval.",
+          "synax": "The approvals queue shows each request, the role and who asked.",
+          "link": "See offers and joining"
+        },
+        "m3": {
+          "who": "Your delivery head, mid-month",
+          "ask": "“Are we making money on this person?”",
+          "today": "Rates are in one sheet and hours in another.",
+          "synax": "The margin report shows bill rate, cost rate and margin for each person.",
+          "link": "See deployments"
+        },
+        "m4": {
+          "who": "Finance, last day of the month",
+          "ask": "“What can we bill, and who has not paid?”",
+          "today": "Hours are retyped into invoices and late payments are noticed late.",
+          "synax": "Hours not yet invoiced are ready to pick, and the ageing report shows days overdue.",
+          "link": "See billing and payments"
+        }
       }
     },
     "it": {
@@ -4058,19 +4279,23 @@
         "lead": "Four steps, on one project record.",
         "s1": {
           "title": "Set up the project",
-          "copy": "Project ID, billing client, end client, location, technologies and status."
+          "copy": "Project ID, billing client, end client, location, technologies and status.",
+          "link": "Set up a project"
         },
         "s2": {
           "title": "Fix the terms",
-          "copy": "Start and end dates, working hours, value, currency, GST and invoice cycle, with the signed contract."
+          "copy": "Start and end dates, working hours, value, currency, GST and invoice cycle, with the signed contract.",
+          "link": "Fix the terms"
         },
         "s3": {
           "title": "Name the team",
-          "copy": "The client's line and project managers, and your project manager and coordinator."
+          "copy": "The client's line and project managers, and your project manager and coordinator.",
+          "link": "Team and hours"
         },
         "s4": {
           "title": "Bill and follow up",
-          "copy": "See billed, received and outstanding amounts, and export them to Excel."
+          "copy": "See billed, received and outstanding amounts, and export them to Excel.",
+          "link": "Billing and payments"
         }
       },
       "see": {
@@ -4108,6 +4333,53 @@
         "a3": "Yes. Project analytics flags missing timesheets, earnings behind pace and contracts ending within 30 days.",
         "q4": "How soon can we start using it for our projects?",
         "a4": "It depends on how many projects and clients you bring in and how ready your contract and billing details are. A rollout plan is agreed with you during discovery, and you can start with your active projects."
+      },
+      "jump": {
+        "problems": "The questions",
+        "flow": "How it works",
+        "see": "What you see"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The month is ending. Is the project making money?",
+        "lead": "Four questions every delivery business gets, before the invoice goes out.",
+        "col": {
+          "ask": "Someone asks",
+          "today": "Today",
+          "synax": "In Synax"
+        },
+        "pick": "This happens to us",
+        "picked": "Yes, this is us",
+        "countNone": "Tick the ones that happen in your company.",
+        "count": "You picked {n} of 4. Let us show you those first.",
+        "m1": {
+          "who": "The owner, Monday morning",
+          "ask": "“Is this project making money?”",
+          "today": "Contract value is in one file and hours in another.",
+          "synax": "Contract value, amount earned from timesheets, invoiced and received sit on one screen.",
+          "link": "See analytics"
+        },
+        "m2": {
+          "who": "Finance, mid-month",
+          "ask": "“How much is still to come?”",
+          "today": "Someone adds up invoices from mail and a sheet.",
+          "synax": "Billed, received and outstanding amounts for each financial year, with Excel export.",
+          "link": "See project billing"
+        },
+        "m3": {
+          "who": "Delivery lead, month end",
+          "ask": "“Whose timesheets are missing?”",
+          "today": "It is found when the invoice is already late.",
+          "synax": "Projects with weekdays without hours are named, with the amount not yet counted.",
+          "link": "See the warnings"
+        },
+        "m4": {
+          "who": "Your client, on a call",
+          "ask": "“When does our contract end?”",
+          "today": "The date is in a signed PDF in someone's mail.",
+          "synax": "The signed contract and its dates stay on the project, and ending soon is flagged.",
+          "link": "See contract and schedule"
+        }
       }
     },
     "assets": {
@@ -4159,19 +4431,23 @@
         "lead": "Four steps, on one asset record.",
         "s1": {
           "title": "Register the asset",
-          "copy": "Name, type, company, branch, make, model and serial number. The asset code is generated."
+          "copy": "Name, type, company, branch, make, model and serial number. The asset code is generated.",
+          "link": "See the register"
         },
         "s2": {
           "title": "Note its condition",
-          "copy": "Purchase date, warranty expiry, initial condition and status."
+          "copy": "Purchase date, warranty expiry, initial condition and status.",
+          "link": "See warranty"
         },
         "s3": {
           "title": "Assign it",
-          "copy": "Choose the employee, the issue date, the expected return date and the condition."
+          "copy": "Choose the employee, the issue date, the expected return date and the condition.",
+          "link": "See assignment"
         },
         "s4": {
           "title": "Take it back",
-          "copy": "Record the return date and condition, or close the assignment of a lost item."
+          "copy": "Record the return date and condition, or close the assignment of a lost item.",
+          "link": "See returns"
         }
       },
       "see": {
@@ -4213,6 +4489,53 @@
         "a5": "Yes. Each asset has its own history, you can record a return, and an assignment for a lost item can be closed.",
         "q6": "How soon can we start our asset register?",
         "a6": "It depends on how many assets you have and how ready your list is. Set up your asset types, then register each item with its company, branch and condition."
+      },
+      "jump": {
+        "problems": "The questions",
+        "flow": "How it works",
+        "see": "What you see"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "A new joiner starts Monday. Which laptop is free?",
+        "lead": "Four questions every office gets about its own equipment.",
+        "pick": "This happens to us",
+        "picked": "Yes, this is us",
+        "countNone": "Tick the ones that happen in your office.",
+        "count": "You picked {n} of 4. Let us show you those first.",
+        "m1": {
+          "who": "HR, before joining day",
+          "ask": "“Which laptop can I give?”",
+          "today": "Someone checks a shelf and an old sheet.",
+          "synax": "The register shows what is available and what is assigned, by type.",
+          "link": "See the register"
+        },
+        "m2": {
+          "who": "A manager, on someone's last day",
+          "ask": "“What did we give this person?”",
+          "today": "Nobody remembers the charger or the headphone.",
+          "synax": "The assignment lists the asset, its accessories and the issue date.",
+          "link": "See assignment"
+        },
+        "m3": {
+          "who": "Accounts, before paying a repair",
+          "ask": "“Is it still under warranty?”",
+          "today": "The bill is searched for after the repair is paid.",
+          "synax": "Warranty start and end dates stay on each asset.",
+          "link": "See warranty"
+        },
+        "m4": {
+          "who": "The auditor",
+          "ask": "“Who had this before it was damaged?”",
+          "today": "Old mails and memory give different names.",
+          "synax": "Each asset keeps its history: what happened, when, to whom and who did it.",
+          "link": "See history"
+        },
+        "col": {
+          "ask": "Someone asks",
+          "today": "Today",
+          "synax": "In Synax"
+        }
       }
     }
   },
@@ -6060,50 +6383,12 @@
       "eyebrow": "Manufacturing ERP · Sales, purchase & stores",
       "titleHead": "Know what was ordered,",
       "titleTail": "and what arrived",
-      "lead": "From the customer's enquiry to material in your store, each document follows from the one before.",
+      "lead": "Take one order from the first enquiry to the shop floor. You decide what arrives and what passes.",
       "more": "See how sales, purchase and stores work",
       "jump": {
-        "problems": "The problem",
-        "flow": "How it works",
-        "inside": "What is inside",
+        "calls": "Monday's calls",
+        "desks": "Who does what",
         "next": "What comes next"
-      },
-      "lanes": {
-        "sell": "What you sell",
-        "buy": "What you buy",
-        "job": "Store",
-        "ready": "Order reviewed and material in stock. The job can start.",
-        "hint": "Try it: tap a document",
-        "sample": "Sample data",
-        "d1": "RFQ",
-        "d2": "Quotation",
-        "d3": "Customer PO",
-        "d4": "Contract review",
-        "d5": "Purchase indent",
-        "d6": "Vendor PO",
-        "d7": "Store inward",
-        "d8": "GRN",
-        "n1": "The customer's enquiry, with the date the quote is due.",
-        "n2": "Your quotation against the enquiry.",
-        "n3": "The order, with its due date and billing position.",
-        "n4": "The order is reviewed before work starts.",
-        "n5": "A department asks for material, for approval.",
-        "n6": "The order to the vendor, approved.",
-        "n7": "Material arrives and is entered at the store.",
-        "n8": "Receipt is recorded and reaches the material ledger."
-      },
-      "problems": {
-        "tag": "What goes wrong today",
-        "title": "The questions every owner asks",
-        "lead": "Orders live in mail, purchases in a notebook and stock in someone's head. Pick a question.",
-        "q1": "Which customer orders are late?",
-        "a1": "The customer PO register shows orders overdue, due soon and not yet billed.",
-        "q2": "Has our purchase arrived?",
-        "a2": "Store inward and GRN show what was received against each PO.",
-        "q3": "Did the material pass inspection?",
-        "a3": "Inward inspection records accepted and rejected quantity.",
-        "q4": "What do we owe the vendor?",
-        "a4": "Vendor payables show received, not invoiced, open and due."
       },
       "views": {
         "sample": "Sample data",
@@ -6152,92 +6437,6 @@
           "x4": "₹ 65,000"
         }
       },
-      "try": {
-        "title": "Try it: receive an order of {n} pieces",
-        "received": "Received: {n}",
-        "accepted": "Accepted in inspection: {n}",
-        "pending": "Still to come",
-        "rejected": "Rejected",
-        "stock": "Goes to stock",
-        "sample": "Sample data"
-      },
-      "flow": {
-        "tag": "How it works",
-        "label": "From enquiry to stock",
-        "title": "Six steps, one thread",
-        "lead": "Point at a step to see what happens there.",
-        "s1": {
-          "title": "Enquiry",
-          "copy": "RFQ recorded and quoted."
-        },
-        "s2": {
-          "title": "Order",
-          "copy": "Customer PO registered with its due date."
-        },
-        "s3": {
-          "title": "Review",
-          "copy": "Contract review before you commit."
-        },
-        "s4": {
-          "title": "Buy",
-          "copy": "Purchase indent, approval and vendor PO."
-        },
-        "s5": {
-          "title": "Receive",
-          "copy": "Store inward, inspection and GRN."
-        },
-        "s6": {
-          "title": "Issue",
-          "copy": "Material issue requests from the floor."
-        }
-      },
-      "inside": {
-        "tag": "What is inside",
-        "title": "From order to store in six parts",
-        "lead": "Each part replaces a register.",
-        "m1": {
-          "title": "RFQ & quotations",
-          "copy": "Every enquiry and its quote.",
-          "c1": "Quote due",
-          "c2": "Priority",
-          "c3": "Status"
-        },
-        "m2": {
-          "title": "Customer PO",
-          "copy": "Orders and where they stand.",
-          "c1": "Due date",
-          "c2": "Billing",
-          "c3": "Contract review"
-        },
-        "m3": {
-          "title": "Purchasing",
-          "copy": "Ask, approve, order.",
-          "c1": "Purchase indent",
-          "c2": "Vendor PO",
-          "c3": "Approval"
-        },
-        "m4": {
-          "title": "Receiving",
-          "copy": "Nothing enters unrecorded.",
-          "c1": "Store inward",
-          "c2": "Inspection",
-          "c3": "GRN"
-        },
-        "m5": {
-          "title": "Stores",
-          "copy": "Stock you can trust.",
-          "c1": "Material ledger",
-          "c2": "Issue requests",
-          "c3": "Stock counts"
-        },
-        "m6": {
-          "title": "Payables",
-          "copy": "What you owe, from what you received.",
-          "c1": "Not invoiced",
-          "c2": "Open",
-          "c3": "Due"
-        }
-      },
       "next": {
         "tag": "What comes next",
         "title": "The order moves to the floor",
@@ -6258,6 +6457,162 @@
       "cta": {
         "title": "Run the order, not the paperwork",
         "text": "See how your own orders and purchases would run in Synax Manufacturing ERP."
+      },
+      "story": {
+        "thread": "Steps of the order",
+        "trail": "Documents so far",
+        "arrived": "How many arrived?",
+        "passed": "How many passed?",
+        "again": "Run the order again",
+        "ordered": "Ordered",
+        "store": "Passed to store",
+        "coming": "Still to come",
+        "hint": "Your move: press the blue button",
+        "sample": "Sample order",
+        "rfq": {
+          "who": "Sales desk · Monday",
+          "line": "A pump maker asks for {n} flanges and wants your price this week.",
+          "action": "Start",
+          "doc": "RFQ",
+          "note": "{n} flanges · quote due Friday",
+          "stamp": "Recorded"
+        },
+        "quote": {
+          "who": "Sales desk",
+          "line": "The quotation goes out against that enquiry. No searching old mail for the price.",
+          "action": "Send the quotation",
+          "doc": "Quotation",
+          "note": "Against RFQ-0042",
+          "stamp": "Sent"
+        },
+        "po": {
+          "who": "Sales desk",
+          "line": "They say yes. Their purchase order is registered with its due date.",
+          "action": "Register their PO",
+          "doc": "Customer PO",
+          "note": "{n} pieces · due date set",
+          "stamp": "Registered"
+        },
+        "review": {
+          "who": "Before you commit",
+          "line": "The order is reviewed first, so nobody promises what the floor cannot make.",
+          "action": "Review the contract",
+          "doc": "Contract review",
+          "note": "Checked before work starts",
+          "stamp": "Reviewed"
+        },
+        "indent": {
+          "who": "Production",
+          "line": "Material is needed. A purchase indent goes up for approval.",
+          "action": "Ask for material",
+          "doc": "Purchase indent",
+          "note": "Material for {n} pieces",
+          "stamp": "Approved"
+        },
+        "vendor": {
+          "who": "Purchase desk",
+          "line": "The vendor gets an approved order for {n}.",
+          "action": "Order from the vendor",
+          "doc": "Vendor PO",
+          "note": "{n} pieces ordered",
+          "stamp": "Approved"
+        },
+        "inward": {
+          "who": "Store · the truck is here",
+          "line": "{received} pieces came against your order. {short} are still to come.",
+          "action": "Receive the material",
+          "doc": "Store inward",
+          "note": "Gate entry · {received} of {n} received",
+          "stamp": "Entered"
+        },
+        "inspect": {
+          "who": "Quality",
+          "line": "{good} passed, {rejected} rejected. Only good material moves on.",
+          "action": "Inspect it",
+          "doc": "Inward inspection",
+          "note": "Accepted {good} · rejected {rejected}",
+          "stamp": "Inspected"
+        },
+        "grn": {
+          "who": "Store",
+          "line": "The receipt is recorded and reaches the material ledger.",
+          "action": "Make the GRN",
+          "doc": "GRN",
+          "note": "Against PO-RM-0005",
+          "stamp": "Received"
+        },
+        "issue": {
+          "who": "Shop floor",
+          "line": "The floor asks the store for material, and the job can start. One order, one thread.",
+          "action": "Issue to the floor",
+          "doc": "Material issue request",
+          "note": "Against stock in the ledger",
+          "stamp": "Raised"
+        }
+      },
+      "calls": {
+        "tag": "Monday, 9 a.m.",
+        "title": "Four calls, answered while still on the line",
+        "lead": "Pick a call. The line that answers it lights up.",
+        "open": "You open",
+        "say": "You say",
+        "c1": {
+          "who": "Your customer",
+          "ask": "Is my order running late?",
+          "reply": "The register shows what is overdue, what is due soon and what is not yet billed. You know before they call."
+        },
+        "c2": {
+          "who": "Your production head",
+          "ask": "Has that material come?",
+          "reply": "Yes or no from the GRN register, with the purchase order and invoice number beside it."
+        },
+        "c3": {
+          "who": "Your quality head",
+          "ask": "How much of it can I use?",
+          "reply": "Inspection shows accepted and rejected quantity, so nobody plans with rejected pieces."
+        },
+        "c4": {
+          "who": "Your vendor",
+          "ask": "When do I get paid?",
+          "reply": "Payables show what is received but not invoiced, what is open and what is due."
+        }
+      },
+      "desks": {
+        "tag": "Your people",
+        "title": "Nobody types the same thing twice",
+        "lead": "Each desk starts from what the last one saved. Pick a desk.",
+        "sales": {
+          "name": "Sales",
+          "says": "“I can see every enquiry that still needs a quote.”",
+          "d1": "Records the RFQ with its quote due date and priority.",
+          "d2": "Sends the quotation against it.",
+          "d3": "Registers the customer PO with its due date.",
+          "passes": "Passes on a reviewed order."
+        },
+        "purchase": {
+          "name": "Purchase",
+          "says": "“I buy only what was asked for and approved.”",
+          "d1": "Picks up the purchase indent.",
+          "d2": "Takes it through approval.",
+          "d3": "Raises the vendor PO.",
+          "passes": "Passes on an order the store can receive against."
+        },
+        "store": {
+          "name": "Store",
+          "says": "“Nothing enters my store without a record.”",
+          "d1": "Enters the material at store inward.",
+          "d2": "Gets it inspected and makes the GRN.",
+          "d3": "Answers issue requests and does stock counts.",
+          "passes": "Passes on stock the floor can trust."
+        },
+        "accounts": {
+          "name": "Accounts",
+          "says": "“I know what we owe before the vendor asks.”",
+          "d1": "Sees what is received and not invoiced.",
+          "d2": "Follows open payables.",
+          "d3": "Sees what is due.",
+          "passes": "Passes on a payables list you can act on."
+        }
       }
     },
     "routeCards": {
@@ -6267,177 +6622,12 @@
       "eyebrow": "Manufacturing ERP · Route cards",
       "titleHead": "No job starts blind,",
       "titleTail": "no job gets lost",
-      "lead": "A route card is released when the order is complete, then follows the job through every operation.",
+      "lead": "Walk one job across your floor. It cannot start until the order is complete, and every piece is counted.",
       "more": "See how route cards work",
       "jump": {
-        "problems": "The problem",
-        "flow": "How it works",
-        "inside": "What is inside",
+        "rush": "A rush job",
+        "paper": "Paper or card",
         "next": "What comes next"
-      },
-      "card": {
-        "title": "Route card R-0012",
-        "sub": "Customer PO 4471 · Qty 50",
-        "released": "Released",
-        "hold": "On hold",
-        "hint": "Try it: tick or untick a check",
-        "sample": "Sample data",
-        "c1": "Order acknowledgement",
-        "c2": "Customer sign-off copy",
-        "c3": "Hard-copy records checked",
-        "o1": "Cutting",
-        "o2": "Turning",
-        "o3": "Milling",
-        "o4": "Inspection",
-        "m1": "Saw S-01",
-        "m2": "CNC T-02",
-        "m3": "VMC M-03",
-        "m4": "QC bench"
-      },
-      "problems": {
-        "tag": "What goes wrong today",
-        "title": "The questions heard on every shop floor",
-        "lead": "A paper card goes missing and someone walks the floor to find the job. Pick a question.",
-        "q1": "Why has this job not started?",
-        "a1": "The order list shows what is missing before a route card can be made.",
-        "q2": "How many are done?",
-        "a2": "Operators confirm the quantity, with a reason when it differs from the machine count.",
-        "q3": "Which machine is overloaded?",
-        "a3": "The load chart shows planned time per machine and day.",
-        "q4": "Where is this job now?",
-        "a4": "Each route card keeps its operations and their progress."
-      },
-      "views": {
-        "sample": "Sample data",
-        "h1": "Order not yet eligible",
-        "v1": {
-          "r1": "Order acknowledgement",
-          "x1": "Incomplete",
-          "r2": "Customer sign-off copy",
-          "x2": "Missing",
-          "r3": "Hard-copy records",
-          "x3": "Not checked",
-          "r4": "Route card",
-          "x4": "Not yet"
-        },
-        "h2": "Operator confirmation",
-        "v2": {
-          "r1": "Machine count",
-          "x1": "50",
-          "r2": "Confirmed good",
-          "x2": "48",
-          "r3": "Difference",
-          "x3": "2",
-          "r4": "Reason",
-          "x4": "Recorded"
-        },
-        "h3": "Load chart, today",
-        "v3": {
-          "r1": "CNC T-02",
-          "x1": "72%",
-          "r2": "VMC M-03",
-          "x2": "88%",
-          "r3": "VMC M-04",
-          "x3": "112%",
-          "r4": "Saw S-01",
-          "x4": "40%"
-        },
-        "h4": "Route card R-0012",
-        "v4": {
-          "r1": "10 Cutting",
-          "x1": "Done",
-          "r2": "20 Turning",
-          "x2": "Done",
-          "r3": "30 Milling",
-          "x3": "24 / 50",
-          "r4": "40 Inspection",
-          "x4": "Waiting"
-        }
-      },
-      "try": {
-        "title": "Try it: load one machine for a {n} minute shift",
-        "planned": "Work planned: {n} minutes",
-        "room": "Room for more work",
-        "full": "Nearly full",
-        "over": "Over-booked: move a job",
-        "sample": "Sample data"
-      },
-      "flow": {
-        "tag": "How it works",
-        "label": "From customer PO to dispatch",
-        "title": "One card, six steps",
-        "lead": "Point at a step to see what happens there.",
-        "s1": {
-          "title": "Order",
-          "copy": "The customer PO is registered."
-        },
-        "s2": {
-          "title": "Release",
-          "copy": "Checks pass and the route card is made."
-        },
-        "s3": {
-          "title": "Plan",
-          "copy": "The job is placed on a machine."
-        },
-        "s4": {
-          "title": "Run",
-          "copy": "The operator works and confirms."
-        },
-        "s5": {
-          "title": "Inspect",
-          "copy": "Parts are checked and recorded."
-        },
-        "s6": {
-          "title": "Dispatch",
-          "copy": "Goods leave with their documents."
-        }
-      },
-      "inside": {
-        "tag": "What is inside",
-        "title": "Everything on the card",
-        "lead": "Six parts that replace the paper traveller.",
-        "m1": {
-          "title": "Route cards",
-          "copy": "One card per job.",
-          "c1": "Customer PO",
-          "c2": "Quantity",
-          "c3": "Operations"
-        },
-        "m2": {
-          "title": "Release checks",
-          "copy": "Incomplete orders wait.",
-          "c1": "Acknowledgement",
-          "c2": "Sign-off copy",
-          "c3": "Records"
-        },
-        "m3": {
-          "title": "Load chart",
-          "copy": "See capacity before you promise.",
-          "c1": "Per machine",
-          "c2": "Per day",
-          "c3": "Over-booked"
-        },
-        "m4": {
-          "title": "Operator job card",
-          "copy": "What was done, by whom.",
-          "c1": "Operator",
-          "c2": "Machine",
-          "c3": "Quantity"
-        },
-        "m5": {
-          "title": "Machine counts",
-          "copy": "Proposed by the machine.",
-          "c1": "Cycle count",
-          "c2": "Confirm",
-          "c3": "Reason"
-        },
-        "m6": {
-          "title": "Quality record",
-          "copy": "The job carries its checks.",
-          "c1": "Inspection",
-          "c2": "FAIR",
-          "c3": "Certificate"
-        }
       },
       "next": {
         "tag": "What comes next",
@@ -6459,6 +6649,62 @@
       "cta": {
         "title": "Put every job on a card you can find",
         "text": "See how your own jobs would run on route cards in Synax Manufacturing ERP."
+      },
+      "walk": {
+        "o1": "Cutting",
+        "o2": "Turning",
+        "o3": "Milling",
+        "o4": "Inspection",
+        "c1": "Order acknowledgement done",
+        "c2": "Customer sign-off copy received",
+        "c3": "Hard copies maintained",
+        "x1": "Order acknowledgement incomplete",
+        "x2": "Customer sign-off copy missing",
+        "x3": "Hard-copy records flag not checked",
+        "release": "Create the route card",
+        "reject": "Reject",
+        "rework": "Rework",
+        "at": "{machine} has {n} pieces to work on.",
+        "confirm": "Confirm {n} OK",
+        "ok": "{n} OK",
+        "done": "{start} started. {good} good, {reject} rejected, {rework} for rework. You know where each one went.",
+        "again": "Walk another job",
+        "hintLock": "Your move: tick the three checks, then create the card",
+        "hintRun": "Your move: enter rejects or rework, then confirm",
+        "sample": "Sample job"
+      },
+      "rush": {
+        "tag": "11 a.m.",
+        "title": "A rush job lands. Where does it go?",
+        "lead": "Pick a machine for the job, save it as planned, then read the load.",
+        "job": "Rush job · {n} minutes of milling",
+        "ask": "Which machine would you give it to?",
+        "room": "{machine} goes to {n}%. There is room.",
+        "full": "{machine} goes to {n}%. It fits, but only just.",
+        "over": "{machine} goes to {n}%. Over-booked: choose another.",
+        "sample": "Sample shift of 480 minutes",
+        "save": "Save as planned",
+        "back": "Cancel the run",
+        "picked": "{machine} chosen. Save it to see the load."
+      },
+      "paper": {
+        "tag": "The same floor",
+        "title": "What changes when the paper goes",
+        "lead": "Side by side: paper on the left, route card on the right.",
+        "paper": "On paper",
+        "card": "On a route card",
+        "q1": "Why has it not started?",
+        "q2": "How many are done?",
+        "q3": "Which machine is overloaded?",
+        "q4": "Where is the job now?",
+        "p1": "Someone phones the office to ask what is missing.",
+        "a1": "The order list shows what is missing before a route card can be made.",
+        "p2": "The number is on a slip in someone's pocket.",
+        "a2": "Operators enter OK, reject and rework quantity at each operation.",
+        "p3": "You find out when the job is already late.",
+        "a3": "The load chart shows planned time per machine and day.",
+        "p4": "A walk round the floor, machine by machine.",
+        "a4": "Each route card keeps its operations and their progress."
       }
     },
     "machines": {
@@ -8896,6 +9142,2946 @@
       "cta": {
         "title": "Stop retyping hours into invoices",
         "text": "See how your own billing would look in Synax."
+      }
+    },
+    "costMargin": {
+      "name": "Cost & margin",
+      "seoTitle": "Project Cost and Margin Tracking Software",
+      "seoDescription": "See developer cost against monthly billing for every project, with margin, health bands and what-if.",
+      "eyebrow": "Projects · Cost & margin",
+      "titleHead": "Know which project",
+      "titleTail": "makes money",
+      "lead": "Developer cost against monthly billing for every project, with the ones that need action on top.",
+      "more": "See which projects make money",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "board": {
+        "sample": "Sample data",
+        "a": "Project A",
+        "b": "Project B",
+        "c": "Project C",
+        "d": "Project D",
+        "actNow": "Act now",
+        "review": "Review",
+        "monitor": "Monitor",
+        "healthy": "Healthy",
+        "devPct": "Dev cost {n} of billing",
+        "whatIf": "What-if · {project}",
+        "developer": "Developer {n}",
+        "billing": "Monthly billing: {amount}",
+        "margin": "Margin {n}",
+        "hint": "Try it: untick a developer or change billing"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions owners ask",
+        "lead": "Billing looks healthy in total while one project quietly eats the profit. Pick a question.",
+        "q1": "Which project is losing money?",
+        "a1": "Each project shows its margin and a band: Act now, Review, Monitor or Healthy.",
+        "q2": "Is a team costing more than it should?",
+        "a2": "Developer cost is compared with a standard cost per project.",
+        "q3": "What would fix it?",
+        "a3": "Untick a developer or change the billing and see the result. Nothing is saved.",
+        "q4": "Who is paid but not billing?",
+        "a4": "Developers outside live projects are listed with their monthly cost."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Cost health by band",
+        "v1": {
+          "r1": "Project D · 52%",
+          "x1": "Act now",
+          "r2": "Project C · 35%",
+          "x2": "Review",
+          "r3": "Project B · 22%",
+          "x3": "Monitor",
+          "r4": "Project A · 18%",
+          "x4": "Healthy"
+        },
+        "h2": "Dev cost against standard",
+        "v2": {
+          "r1": "Project A",
+          "x1": "₹3,000 under",
+          "r2": "Project B",
+          "x2": "₹25,000 over",
+          "r3": "Project C",
+          "x3": "₹40,000 over",
+          "r4": "Project D",
+          "x4": "₹22,000 over"
+        },
+        "h3": "Project D · getting under 30%",
+        "v3": {
+          "r1": "Monthly dev cost",
+          "x1": "₹52,000",
+          "r2": "Monthly billing",
+          "x2": "₹1,00,000",
+          "r3": "Review from",
+          "x3": "30%",
+          "r4": "Billing needed",
+          "x4": "₹1,73,334"
+        },
+        "h4": "Developers to look at",
+        "v4": {
+          "r1": "Developer 9 · not on a live project",
+          "x1": "₹25,000",
+          "r2": "Developer 10 · not on a live project",
+          "x2": "₹20,000",
+          "r3": "Developer 1 · counted on",
+          "x3": "2 projects",
+          "r4": "Monthly cost with no billing",
+          "x4": "₹45,000"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: set your own limits",
+        "review": "Review from {n}% of billing",
+        "act": "Act now from {n}% of billing",
+        "order": "The review limit must be at or below the act-now limit."
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From team to margin",
+        "title": "Six steps, one view",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Project",
+          "copy": "With its billing."
+        },
+        "s2": {
+          "title": "Team",
+          "copy": "Developers on it."
+        },
+        "s3": {
+          "title": "Cost",
+          "copy": "Their monthly CTC."
+        },
+        "s4": {
+          "title": "Compare",
+          "copy": "Against billing."
+        },
+        "s5": {
+          "title": "Band",
+          "copy": "Act now to Healthy."
+        },
+        "s6": {
+          "title": "Decide",
+          "copy": "What-if, then act."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Margin without spreadsheets",
+        "lead": "Six parts of the dev cost review. Margin here means billing less developer cost.",
+        "m1": {
+          "title": "Cost health by band",
+          "copy": "The portfolio at a glance.",
+          "c1": "Act now",
+          "c2": "Review",
+          "c3": "Monitor or healthy"
+        },
+        "m2": {
+          "title": "Standard cost",
+          "copy": "What a project should cost.",
+          "c1": "Over standard",
+          "c2": "Under standard",
+          "c3": "Excess amount"
+        },
+        "m3": {
+          "title": "Project detail",
+          "copy": "Who makes up the cost.",
+          "c1": "Developers",
+          "c2": "Voice or technical",
+          "c3": "Monthly CTC"
+        },
+        "m4": {
+          "title": "What-if",
+          "copy": "Test before you change.",
+          "c1": "Untick a developer",
+          "c2": "Change billing",
+          "c3": "Nothing saved"
+        },
+        "m5": {
+          "title": "Your thresholds",
+          "copy": "Your own limits.",
+          "c1": "Review from",
+          "c2": "Act now from",
+          "c3": "Defaults"
+        },
+        "m6": {
+          "title": "Bench and report",
+          "copy": "What is not billing.",
+          "c1": "Non-billable developers",
+          "c2": "On several projects",
+          "c3": "Download PDF"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the margin",
+        "lead": "See where the people and the billing come from.",
+        "n1": {
+          "title": "Project Management",
+          "copy": "Contracts, billing and signals."
+        },
+        "n2": {
+          "title": "HRMS",
+          "copy": "The people and their attendance."
+        },
+        "n3": {
+          "title": "Deployments",
+          "copy": "Margin on placed staff."
+        }
+      },
+      "cta": {
+        "title": "Find the project that is losing money",
+        "text": "See how your own projects would look in Synax."
+      }
+    },
+    "teamHours": {
+      "name": "Team & hours",
+      "seoTitle": "Project Team and Timesheet Software",
+      "seoDescription": "Developers on each project, daily hours and leave, monthly totals, revenue and Excel export.",
+      "eyebrow": "Projects · Team & hours",
+      "titleHead": "Who is on what,",
+      "titleTail": "and for how long",
+      "lead": "Developers on each project, daily hours and leave, and the month's totals without a spreadsheet.",
+      "more": "See who works on what, and for how long",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions at month end",
+        "lead": "Team lists, hours and leave sit in separate sheets, so the invoice waits. Pick a question.",
+        "q1": "Who is working on what?",
+        "a1": "Each project holds its technical and voice developers and its shift.",
+        "q2": "How many hours did each project get?",
+        "a2": "The monthly list shows working days, total hours and extra hours for each project.",
+        "q3": "How much leave was there?",
+        "a3": "Paid leave, unpaid leave and holidays are marked on the daily timesheet and totalled.",
+        "q4": "What did we earn and lose?",
+        "a4": "Revenue and loss revenue columns, shown only to roles allowed to see money."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Project teams",
+        "v1": {
+          "r1": "Project A · Morning",
+          "x1": "2 developers",
+          "r2": "Project B · Morning",
+          "x2": "2 developers",
+          "r3": "Project C · Afternoon",
+          "x3": "3 developers",
+          "r4": "Project D · Evening",
+          "x4": "1 developer"
+        },
+        "h2": "Monthly project timesheets",
+        "v2": {
+          "r1": "Project A",
+          "x1": "320 h",
+          "r2": "Project B",
+          "x2": "296 h",
+          "r3": "Project C",
+          "x3": "488 h",
+          "r4": "Project D",
+          "x4": "160 h"
+        },
+        "h3": "Leave this month · Project C",
+        "v3": {
+          "r1": "Paid Leave",
+          "x1": "2 days",
+          "r2": "Unpaid Leave",
+          "x2": "1 day",
+          "r3": "Holiday",
+          "x3": "3 days",
+          "r4": "Total hours",
+          "x4": "488 h"
+        },
+        "h4": "Revenue",
+        "v4": {
+          "r1": "Project A · total revenue",
+          "x1": "₹1,50,000",
+          "r2": "Project A · loss revenue",
+          "x2": "₹0",
+          "r3": "Project B · total revenue",
+          "x3": "₹2,38,000",
+          "r4": "Project B · loss revenue",
+          "x4": "₹12,000"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: see the team in each shift",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "a": "Project A",
+        "b": "Project B",
+        "c": "Project C",
+        "d": "Project D",
+        "technical": "Technical",
+        "voice": "Voice",
+        "developer": "Developer {n}",
+        "none": "None"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From team to invoice",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Assign",
+          "copy": "Developers to the project."
+        },
+        "s2": {
+          "title": "Shift",
+          "copy": "Morning to evening."
+        },
+        "s3": {
+          "title": "Log",
+          "copy": "Hours each day."
+        },
+        "s4": {
+          "title": "Leave",
+          "copy": "Mark paid, unpaid, holiday."
+        },
+        "s5": {
+          "title": "Review",
+          "copy": "The month by project."
+        },
+        "s6": {
+          "title": "Invoice",
+          "copy": "Start it from the row."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "The month without spreadsheets",
+        "lead": "Six parts, from the team list to the invoice.",
+        "m1": {
+          "title": "Team on each project",
+          "copy": "Who is assigned.",
+          "c1": "Technical developers",
+          "c2": "Voice developers",
+          "c3": "Shift"
+        },
+        "m2": {
+          "title": "Daily timesheet",
+          "copy": "One entry a day.",
+          "c1": "Date",
+          "c2": "Hours",
+          "c3": "Mark as Leave"
+        },
+        "m3": {
+          "title": "Leave and holidays",
+          "copy": "Counted for you.",
+          "c1": "Paid Leave",
+          "c2": "Unpaid Leave",
+          "c3": "Monthly paid allowance"
+        },
+        "m4": {
+          "title": "Monthly view",
+          "copy": "One row a project.",
+          "c1": "Billable days",
+          "c2": "Total hours",
+          "c3": "Extra hours"
+        },
+        "m5": {
+          "title": "Revenue",
+          "copy": "Shown by role.",
+          "c1": "Daily and monthly",
+          "c2": "Total revenue",
+          "c3": "Loss revenue"
+        },
+        "m6": {
+          "title": "Export and invoice",
+          "copy": "Take it further.",
+          "c1": "Same-month date range",
+          "c2": "Export Excel",
+          "c3": "Generate Invoice"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "From hours to profit",
+        "lead": "See what the team costs and what the project brings in.",
+        "n1": {
+          "title": "Cost & margin",
+          "copy": "Which project makes money."
+        },
+        "n2": {
+          "title": "Project Management",
+          "copy": "Contracts and billing."
+        },
+        "n3": {
+          "title": "HRMS",
+          "copy": "Attendance, leave and people."
+        }
+      },
+      "cta": {
+        "title": "Stop collecting hours by mail",
+        "text": "See how your own teams would look in Synax."
+      },
+      "sheet": {
+        "sample": "Sample data",
+        "title": "Daily project timesheet",
+        "allowance": "Paid leave allowed this month: 1",
+        "full": "8 h day",
+        "long": "10 h day",
+        "paid": "Paid Leave",
+        "unpaid": "Unpaid Leave",
+        "holiday": "Holiday",
+        "paidShort": "PL",
+        "unpaidShort": "UL",
+        "holidayShort": "Hol",
+        "worked": "Days worked",
+        "hours": "Hours",
+        "day": "Day {n}: {mark}",
+        "noPaid": "No paid leaves remaining for this month.",
+        "hint": "Try it: choose a mark, then click a day"
+      }
+    },
+    "projectBilling": {
+      "name": "Project billing",
+      "seoTitle": "Project Billing and Collection Tracking Software",
+      "seoDescription": "Contract value, billed, received and outstanding for every project, month by month, with invoice copies and Excel export.",
+      "eyebrow": "Projects · Billing",
+      "titleHead": "Billed, received,",
+      "titleTail": "still to come",
+      "lead": "Every project's invoices and receipts month by month, and the amount still outstanding.",
+      "more": "See what is billed and still to come",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions at month end",
+        "lead": "Invoices are in one file, bank receipts in another, and nobody is sure what is pending. Pick a question.",
+        "q1": "How much have we billed and received?",
+        "a1": "Four totals show contract value, billed, received and outstanding.",
+        "q2": "Which project still owes us?",
+        "a2": "Each project row shows contract, billed, received, outstanding and status.",
+        "q3": "What happened in a particular month?",
+        "a3": "A billing timeline holds each month's invoice and received amounts.",
+        "q4": "Where is the invoice copy?",
+        "a4": "Attach it to the month, with the date the money came."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Totals for the year",
+        "v1": {
+          "r1": "Total contract value",
+          "x1": "₹36,00,000",
+          "r2": "Billed",
+          "x2": "₹14,00,000",
+          "r3": "Received",
+          "x3": "₹11,60,000",
+          "r4": "Outstanding",
+          "x4": "₹2,40,000"
+        },
+        "h2": "Outstanding by project",
+        "v2": {
+          "r1": "Project A",
+          "x1": "₹1,40,000",
+          "r2": "Project B",
+          "x2": "₹0",
+          "r3": "Project C",
+          "x3": "₹1,00,000",
+          "r4": "Project D",
+          "x4": "₹0"
+        },
+        "h3": "Project A · April",
+        "v3": {
+          "r1": "Invoice amount",
+          "x1": "₹1,00,000",
+          "r2": "Received amount",
+          "x2": "₹60,000",
+          "r3": "Outstanding",
+          "x3": "₹40,000",
+          "r4": "Status",
+          "x4": "In Progress"
+        },
+        "h4": "Invoice and receipt",
+        "v4": {
+          "r1": "Invoice attachment",
+          "x1": "PDF, JPG or PNG",
+          "r2": "Received date",
+          "x2": "28 April",
+          "r3": "Search",
+          "x3": "Project, client or status",
+          "r4": "Export",
+          "x4": "Excel"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: contract, deductions and billing",
+        "contract": "Contract amount: {amount}",
+        "deduction": "Deductions: {amount}",
+        "billed": "Billed: {amount}",
+        "result": "Contract value {value} · billed {n}% of it"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From contract to money received",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Contract",
+          "copy": "Value on the project."
+        },
+        "s2": {
+          "title": "Invoice",
+          "copy": "Amount for the month."
+        },
+        "s3": {
+          "title": "Attach",
+          "copy": "The invoice copy."
+        },
+        "s4": {
+          "title": "Receive",
+          "copy": "Amount and date."
+        },
+        "s5": {
+          "title": "Follow up",
+          "copy": "What is outstanding."
+        },
+        "s6": {
+          "title": "Export",
+          "copy": "To Excel."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Billing in one place",
+        "lead": "Six parts of the project billing tracker.",
+        "m1": {
+          "title": "Four totals",
+          "copy": "The year at a glance.",
+          "c1": "Contract value",
+          "c2": "Billed and received",
+          "c3": "Outstanding"
+        },
+        "m2": {
+          "title": "Project list",
+          "copy": "One row a project.",
+          "c1": "Contract",
+          "c2": "Outstanding",
+          "c3": "Status"
+        },
+        "m3": {
+          "title": "Monthly timeline",
+          "copy": "Month by month.",
+          "c1": "Invoice amount",
+          "c2": "Received amount",
+          "c3": "Received date"
+        },
+        "m4": {
+          "title": "Invoice copy",
+          "copy": "Kept with the month.",
+          "c1": "PDF",
+          "c2": "JPG",
+          "c3": "PNG"
+        },
+        "m5": {
+          "title": "Find fast",
+          "copy": "Narrow the list.",
+          "c1": "Year",
+          "c2": "Search",
+          "c3": "Filters"
+        },
+        "m6": {
+          "title": "Records",
+          "copy": "Keep it complete.",
+          "c1": "Export Excel",
+          "c2": "Completed projects",
+          "c3": "Monthly trend"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the billing",
+        "lead": "See what earns the money.",
+        "n1": {
+          "title": "Cost & margin",
+          "copy": "Which project makes money."
+        },
+        "n2": {
+          "title": "Team & hours",
+          "copy": "Who worked and how long."
+        },
+        "n3": {
+          "title": "Project Management",
+          "copy": "Contracts and signals."
+        }
+      },
+      "cta": {
+        "title": "Stop chasing what is pending",
+        "text": "See how your own projects would look in Synax."
+      },
+      "timeline": {
+        "sample": "Sample data",
+        "title": "Project billing · one year",
+        "months": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
+        "contract": "Contract value",
+        "billed": "Billed",
+        "received": "Received",
+        "outstanding": "Outstanding",
+        "ofContract": "{n} of contract",
+        "year": "this project",
+        "invoiceAmount": "Invoice amount · {month}: {amount}",
+        "receivedAmount": "Received amount: {amount}",
+        "hint": "Try it: pick a month and enter the amounts"
+      }
+    },
+    "projectAnalytics": {
+      "name": "Analytics",
+      "seoTitle": "Project Analytics and Revenue Outlook Software",
+      "seoDescription": "What timesheets have earned against contract pace, signals, year comparison, client and finance views and a 12-month outlook.",
+      "eyebrow": "Projects · Analytics",
+      "titleHead": "Is every contract",
+      "titleTail": "earning on time?",
+      "lead": "What your timesheets have earned against what the contract expects, and a signal when hours go missing.",
+      "more": "See earnings against your contracts",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions owners ask",
+        "lead": "The contract says one amount, and the shortfall shows only after month end. Pick a question.",
+        "q1": "Are we earning at the pace we signed?",
+        "a1": "Cumulative earned is shown against contract pace, project by project.",
+        "q2": "What needs attention today?",
+        "a2": "Signals flag earnings behind pace, missing timesheets and projects past their end date.",
+        "q3": "Is this year better than last?",
+        "a3": "Year comparison sets contract revenue, invoiced, received and projects side by side.",
+        "q4": "Do we depend on one client?",
+        "a4": "Client concentration shows the share of your top client and top five."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Overview",
+        "v1": {
+          "r1": "Contract revenue",
+          "x1": "₹86,00,000",
+          "r2": "Earned (timesheets)",
+          "x2": "₹71,00,000",
+          "r3": "Invoiced",
+          "x3": "₹64,00,000",
+          "r4": "Lead conversion",
+          "x4": "25%"
+        },
+        "h2": "Signals",
+        "v2": {
+          "r1": "Earnings behind pace",
+          "x1": "Risk",
+          "r2": "Timesheets missing",
+          "x2": "Watch",
+          "r3": "Running past planned end",
+          "x3": "Watch",
+          "r4": "Contract ending soon",
+          "x4": "Watch"
+        },
+        "h3": "This year against last",
+        "v3": {
+          "r1": "Contract revenue",
+          "x1": "▲ 8.4%",
+          "r2": "Invoiced",
+          "x2": "▲ 6.1%",
+          "r3": "Received",
+          "x3": "▲ 4.9%",
+          "r4": "Active projects",
+          "x4": "5 · last year 4"
+        },
+        "h4": "Client concentration",
+        "v4": {
+          "r1": "Top client",
+          "x1": "42%",
+          "r2": "Top 5 clients",
+          "x2": "91%",
+          "r3": "Foreign currency",
+          "x3": "60%",
+          "r4": "Clients",
+          "x4": "8"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: the next 12 months",
+        "chance": "Renewal chance: {n}%",
+        "worst": "Worst case",
+        "base": "Base case",
+        "best": "Best case",
+        "worstNote": "Committed contracts only",
+        "baseNote": "Expected renewals and weighted leads",
+        "bestNote": "All renewals and strong win rates"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From contract to outlook",
+        "title": "Six steps, one set of numbers",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Contract",
+          "copy": "What was signed."
+        },
+        "s2": {
+          "title": "Timesheets",
+          "copy": "Hours each day."
+        },
+        "s3": {
+          "title": "Earned",
+          "copy": "Against contract pace."
+        },
+        "s4": {
+          "title": "Money",
+          "copy": "Invoiced and received."
+        },
+        "s5": {
+          "title": "Signals",
+          "copy": "What needs action."
+        },
+        "s6": {
+          "title": "Outlook",
+          "copy": "The next 12 months."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Six views of your projects",
+        "lead": "The tabs of project analytics, with Excel and PDF export.",
+        "m1": {
+          "title": "Overview",
+          "copy": "The month at a glance.",
+          "c1": "Contract and earned",
+          "c2": "Invoiced",
+          "c3": "Signals"
+        },
+        "m2": {
+          "title": "Year comparison",
+          "copy": "This year and last.",
+          "c1": "Month or year to date",
+          "c2": "Revenue",
+          "c3": "Projects"
+        },
+        "m3": {
+          "title": "Projects",
+          "copy": "Each one's pace.",
+          "c1": "Missing hours",
+          "c2": "Behind pace",
+          "c3": "Past end date"
+        },
+        "m4": {
+          "title": "Clients and leads",
+          "copy": "Where work comes from.",
+          "c1": "Client concentration",
+          "c2": "Lead pipeline",
+          "c3": "Meetings"
+        },
+        "m5": {
+          "title": "Finance",
+          "copy": "Where money stands.",
+          "c1": "Receivables ageing",
+          "c2": "Gross margin",
+          "c3": "Bench cost"
+        },
+        "m6": {
+          "title": "Outlook",
+          "copy": "What is coming.",
+          "c1": "Worst, base, best",
+          "c2": "Renewal chance",
+          "c3": "Next-year projection"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Behind the numbers",
+        "lead": "Open the part that needs work.",
+        "n1": {
+          "title": "Project billing",
+          "copy": "Billed and outstanding."
+        },
+        "n2": {
+          "title": "Cost & margin",
+          "copy": "Which project makes money."
+        },
+        "n3": {
+          "title": "Team & hours",
+          "copy": "Where the hours come from."
+        }
+      },
+      "cta": {
+        "title": "Find the gap before month end",
+        "text": "See how your own projects would look in Synax."
+      },
+      "pace": {
+        "sample": "Sample data",
+        "title": "Earning pace · one project, one month",
+        "value": "Contract this month: {amount}",
+        "chart": "Earned {earned} of {due}",
+        "earned": "Earned from timesheets: {amount}",
+        "pace": "Contract pace",
+        "day": "Weekday {n}",
+        "behind": "Earnings behind pace",
+        "behindText": "{n}% of the value due so far",
+        "missing": "Timesheets missing",
+        "missingText": "Weekdays without hours: {n}, about {amount} not yet counted",
+        "onPace": "Every weekday has hours. Earnings are on pace.",
+        "hint": "Try it: click a day to add or remove its hours"
+      }
+    },
+    "projectSignals": {
+      "name": "Signals",
+      "seoTitle": "Project Warning Signals Software",
+      "seoDescription": "Warnings for missing timesheets, contracts ending soon, projects past their end date and earnings behind pace.",
+      "eyebrow": "Projects · Signals",
+      "titleHead": "Know about it",
+      "titleTail": "before month end",
+      "lead": "Missing timesheets, ending contracts and earnings behind pace, listed with the projects behind each one.",
+      "more": "See the warnings before month end",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions owners ask",
+        "lead": "A contract lapses or a week of hours is missing, and someone notices too late. Pick a question.",
+        "q1": "What needs action today?",
+        "a1": "Signals list each warning with a level: Risk or Watch.",
+        "q2": "Whose timesheets are missing?",
+        "a2": "Projects with weekdays without hours are named, with the amount not yet counted.",
+        "q3": "Which contracts need renewal?",
+        "a3": "Ending soon and past end date are flagged on each project.",
+        "q4": "Are we leaning on one client?",
+        "a4": "A signal shows how much of the month's revenue one client brings."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Signals",
+        "v1": {
+          "r1": "Earnings behind pace",
+          "x1": "Risk",
+          "r2": "Timesheets missing",
+          "x2": "Watch",
+          "r3": "Running past planned end",
+          "x3": "Watch",
+          "r4": "Client concentration",
+          "x4": "Watch"
+        },
+        "h2": "Missing hours",
+        "v2": {
+          "r1": "Project A",
+          "x1": "4 weekdays",
+          "r2": "Project C",
+          "x2": "2 weekdays",
+          "r3": "Projects affected",
+          "x3": "2",
+          "r4": "Not yet counted",
+          "x4": "₹1,20,000"
+        },
+        "h3": "End dates",
+        "v3": {
+          "r1": "Project B",
+          "x1": "Ending soon",
+          "r2": "Project D",
+          "x2": "Ending soon",
+          "r3": "Project C",
+          "x3": "Past end date",
+          "r4": "Next step",
+          "x4": "Propose new end date"
+        },
+        "h4": "Client concentration",
+        "v4": {
+          "r1": "Top client",
+          "x1": "42% of the month",
+          "r2": "Top 5 clients",
+          "x2": "91%",
+          "r3": "Clients",
+          "x3": "8",
+          "r4": "Level",
+          "x4": "Watch"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: when does a project get flagged?",
+        "days": "Planned end in {n} days",
+        "overdue": "{n} days past planned end",
+        "hours": "Weekdays without hours: {n}",
+        "pace": "Earned: {n}% of due",
+        "result": "Flags: {flags} · pace shown {colour}",
+        "none": "none",
+        "ending": "Ending soon",
+        "past": "Past end date",
+        "missing": "Missing hours",
+        "green": "green",
+        "amber": "amber",
+        "red": "red"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From hours to action",
+        "title": "Six steps, no chasing",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Contract",
+          "copy": "Dates and value."
+        },
+        "s2": {
+          "title": "Timesheets",
+          "copy": "Hours each day."
+        },
+        "s3": {
+          "title": "Check",
+          "copy": "Against dates and pace."
+        },
+        "s4": {
+          "title": "Flag",
+          "copy": "Risk or Watch."
+        },
+        "s5": {
+          "title": "Open",
+          "copy": "The projects behind it."
+        },
+        "s6": {
+          "title": "Act",
+          "copy": "Fill hours or renew."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Warnings you can act on",
+        "lead": "Six parts of the signals in project analytics.",
+        "m1": {
+          "title": "Money",
+          "copy": "What may be slipping.",
+          "c1": "Leakage",
+          "c2": "Not invoiced",
+          "c3": "Behind pace"
+        },
+        "m2": {
+          "title": "Timesheets",
+          "copy": "What is not counted.",
+          "c1": "Missing hours",
+          "c2": "Weekdays without hours",
+          "c3": "Amount at stake"
+        },
+        "m3": {
+          "title": "End dates",
+          "copy": "Before and after.",
+          "c1": "Ending soon",
+          "c2": "Past end date",
+          "c3": "Propose new end date"
+        },
+        "m4": {
+          "title": "Client risk",
+          "copy": "Too much in one place.",
+          "c1": "Top client",
+          "c2": "Top five",
+          "c3": "Share of revenue"
+        },
+        "m5": {
+          "title": "Levels",
+          "copy": "What comes first.",
+          "c1": "Risk",
+          "c2": "Watch",
+          "c3": "Good"
+        },
+        "m6": {
+          "title": "Drill down",
+          "copy": "From warning to project.",
+          "c1": "Show all",
+          "c2": "Filtered projects",
+          "c3": "Day-by-day timesheet"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Where to act",
+        "lead": "Open the numbers behind a warning.",
+        "n1": {
+          "title": "Analytics",
+          "copy": "Pace, year and outlook."
+        },
+        "n2": {
+          "title": "Team & hours",
+          "copy": "Fill the missing hours."
+        },
+        "n3": {
+          "title": "Project billing",
+          "copy": "Invoice what is earned."
+        }
+      },
+      "cta": {
+        "title": "Stop finding out too late",
+        "text": "See how your own projects would look in Synax."
+      },
+      "board": {
+        "sample": "Sample data",
+        "pace": "Earnings behind pace",
+        "sheets": "Timesheets missing",
+        "end": "Running past planned end",
+        "paceText": "Projects earning less than contract pace",
+        "sheetsText": "Projects with weekdays without hours",
+        "endText": "Confirm the extension or close them",
+        "risk": "Risk",
+        "watch": "Watch",
+        "projects": "Projects: {n}",
+        "a": "Project A",
+        "b": "Project B",
+        "c": "Project C",
+        "d": "Project D",
+        "leakage": "Leakage",
+        "notInvoiced": "Not invoiced",
+        "behind": "Behind pace",
+        "missing": "Missing hours",
+        "ending": "Ending soon",
+        "past": "Past end date",
+        "hint": "Try it: click a warning to see its projects"
+      }
+    },
+    "projectSetup": {
+      "name": "Project setup",
+      "seoTitle": "Project Setup and Project Register Software",
+      "seoDescription": "One record for each client project: clients, location, technologies, status, team contacts and signed contract.",
+      "eyebrow": "Projects · Project setup",
+      "titleHead": "One record,",
+      "titleTail": "the whole project",
+      "lead": "Billing client, end client, location, technologies and status on one form, so nobody asks twice.",
+      "more": "See how a project is set up",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions everyone asks",
+        "lead": "Project details live in mails and personal sheets, so each team keeps its own version. Pick a question.",
+        "q1": "Where are the project's details?",
+        "a1": "One record holds name, clients, location, description and technologies.",
+        "q2": "Who do we bill, and who is the end client?",
+        "a2": "Both names are recorded separately.",
+        "q3": "Which projects are running?",
+        "a3": "Each project has a status: Not Started, In Progress or Completed.",
+        "q4": "Did it come from a lead?",
+        "a4": "The project takes its ID from a converted lead."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "One project record",
+        "v1": {
+          "r1": "Project Name",
+          "x1": "Customer portal",
+          "r2": "Client Location",
+          "x2": "Pune",
+          "r3": "Technologies",
+          "x3": "React, Node.js",
+          "r4": "Status",
+          "x4": "In Progress"
+        },
+        "h2": "Clients and contacts",
+        "v2": {
+          "r1": "Billing Client",
+          "x1": "Client A",
+          "r2": "End Client",
+          "x2": "Client B",
+          "r3": "Client Line Manager",
+          "x3": "Contact 1",
+          "r4": "Client Project Manager",
+          "x4": "Contact 2"
+        },
+        "h3": "Project list",
+        "v3": {
+          "r1": "Customer portal",
+          "x1": "In Progress",
+          "r2": "Mobile app",
+          "x2": "In Progress",
+          "r3": "Data migration",
+          "x3": "Not Started",
+          "r4": "Support desk",
+          "x4": "Completed"
+        },
+        "h4": "From lead to project",
+        "v4": {
+          "r1": "Lead",
+          "x1": "Converted Successfully",
+          "r2": "Project Onboarded ID",
+          "x2": "PRJ-104",
+          "r3": "Onboarding Date",
+          "x3": "5 January",
+          "r4": "Next",
+          "x4": "Schedule and billing"
+        }
+      },
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: the project list by status",
+        "notStarted": "Not Started",
+        "inProgress": "In Progress",
+        "completed": "Completed",
+        "a": "Customer portal",
+        "b": "Mobile app",
+        "c": "Data migration",
+        "d": "Support desk",
+        "aText": "Client A · React, Node.js",
+        "bText": "Client C · Flutter",
+        "cText": "Client D · SQL",
+        "dText": "Client E · .NET"
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From won lead to signed project",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Lead won",
+          "copy": "It gives the project ID."
+        },
+        "s2": {
+          "title": "Project",
+          "copy": "Clients and technologies."
+        },
+        "s3": {
+          "title": "Schedule",
+          "copy": "Dates and hours."
+        },
+        "s4": {
+          "title": "Billing",
+          "copy": "Value and cycle."
+        },
+        "s5": {
+          "title": "Team",
+          "copy": "Both sides' contacts."
+        },
+        "s6": {
+          "title": "Contract",
+          "copy": "Upload the signed copy."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One form, one truth",
+        "lead": "Six parts of setting up a project.",
+        "m1": {
+          "title": "Identity",
+          "copy": "What the project is.",
+          "c1": "Onboarded ID",
+          "c2": "Project name",
+          "c3": "Description"
+        },
+        "m2": {
+          "title": "Clients",
+          "copy": "Who it is for.",
+          "c1": "Billing client",
+          "c2": "End client",
+          "c3": "Location"
+        },
+        "m3": {
+          "title": "Technologies",
+          "copy": "What it uses.",
+          "c1": "Add technology",
+          "c2": "More than one",
+          "c3": "Searchable list"
+        },
+        "m4": {
+          "title": "Status",
+          "copy": "Where it stands.",
+          "c1": "Not Started",
+          "c2": "In Progress",
+          "c3": "Completed"
+        },
+        "m5": {
+          "title": "Team contacts",
+          "copy": "Who to talk to.",
+          "c1": "Client managers",
+          "c2": "Project manager",
+          "c3": "Coordinator"
+        },
+        "m6": {
+          "title": "Project list",
+          "copy": "All in one place.",
+          "c1": "Search",
+          "c2": "Status",
+          "c3": "Excel report"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After setup",
+        "lead": "What the record is used for.",
+        "n1": {
+          "title": "Team & hours",
+          "copy": "Put developers on it."
+        },
+        "n2": {
+          "title": "Project billing",
+          "copy": "Bill and follow up."
+        },
+        "n3": {
+          "title": "Signals",
+          "copy": "Be warned early."
+        }
+      },
+      "cta": {
+        "title": "Stop asking where the details are",
+        "text": "See how your own projects would look in Synax."
+      },
+      "form": {
+        "sample": "Sample data",
+        "title": "Add Project",
+        "sections": "1 of 5: Project",
+        "save": "Save Project",
+        "invalid": "Project Form Is Invalid.",
+        "added": "Project Added Successfully.",
+        "hint": "Try it: empty or fill a field, then save",
+        "id": "Project Onboarded ID",
+        "idValue": "PRJ-104",
+        "name": "Project Name",
+        "nameValue": "Customer portal",
+        "billing": "Billing Client Name",
+        "billingValue": "Client A",
+        "end": "End Client Name",
+        "endValue": "Client B",
+        "location": "Client Location",
+        "locationValue": "Pune",
+        "status": "Status",
+        "statusValue": "In Progress",
+        "description": "Project Description",
+        "descriptionValue": "Portal build and support",
+        "technologies": "Technologies",
+        "technologiesValue": "React, Node.js"
+      }
+    },
+    "projectContract": {
+      "try": {
+        "sample": "Sample data",
+        "title": "Try it: set the schedule",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening",
+        "hours": "Working day: {n} hours",
+        "leave": "Monthly paid leave: {n}",
+        "result": "{shift} shift · {from} to {to} · paid leave {leave} a month"
+      },
+      "name": "Contract & schedule",
+      "seoTitle": "Project Contract and Schedule Software",
+      "seoDescription": "Start and end dates, shift and working hours, paid leave, the signed contract and renewal near the end date.",
+      "eyebrow": "Projects · Contract & schedule",
+      "titleHead": "No contract",
+      "titleTail": "ends unnoticed",
+      "lead": "Dates, working hours and the signed contract on the project, with renewal opening before the end date.",
+      "more": "See contracts and renewals",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions that come too late",
+        "lead": "The signed copy is in someone's mail and the end date passes quietly. Pick a question.",
+        "q1": "When does this contract end?",
+        "a1": "Start and end dates are on the project record.",
+        "q2": "Where is the signed copy?",
+        "a2": "It is uploaded to the project, with the latest contract to view.",
+        "q3": "What hours were agreed?",
+        "a3": "Start time, end time, shift and monthly paid leave are recorded.",
+        "q4": "How do we extend it?",
+        "a4": "From 15 days before the end, propose a new end date with the new contract."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Contract dates",
+        "v1": {
+          "r1": "Start Date",
+          "x1": "1 April",
+          "r2": "End Date",
+          "x2": "31 March",
+          "r3": "Status",
+          "x3": "In Progress",
+          "r4": "Signed contract",
+          "x4": "Uploaded"
+        },
+        "h2": "Contracts",
+        "v2": {
+          "r1": "Latest contract",
+          "x1": "View",
+          "r2": "Project A",
+          "x2": "Uploaded",
+          "r3": "Project B",
+          "x3": "Uploaded",
+          "r4": "Project C",
+          "x4": "No contract"
+        },
+        "h3": "Schedule",
+        "v3": {
+          "r1": "Shift Time",
+          "x1": "Morning",
+          "r2": "Start Time",
+          "x2": "09:00",
+          "r3": "End Time",
+          "x3": "18:00",
+          "r4": "Monthly Paid Leave",
+          "x4": "1"
+        },
+        "h4": "Renewal",
+        "v4": {
+          "r1": "Days to end date",
+          "x1": "12",
+          "r2": "New end date",
+          "x2": "30 September",
+          "r3": "New contract",
+          "x3": "Attached",
+          "r4": "Contract End Reason",
+          "x4": "Recorded when it ends"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From signature to renewal",
+        "title": "Six steps on one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Dates",
+          "copy": "Start and end."
+        },
+        "s2": {
+          "title": "Hours",
+          "copy": "Shift and times."
+        },
+        "s3": {
+          "title": "Leave",
+          "copy": "Paid days a month."
+        },
+        "s4": {
+          "title": "Upload",
+          "copy": "The signed contract."
+        },
+        "s5": {
+          "title": "Watch",
+          "copy": "The end date nears."
+        },
+        "s6": {
+          "title": "Renew",
+          "copy": "New date and contract."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "The agreement, kept with the work",
+        "lead": "Six parts of contract and schedule.",
+        "m1": {
+          "title": "Contract dates",
+          "copy": "When it runs.",
+          "c1": "Start date",
+          "c2": "End date",
+          "c3": "End reason"
+        },
+        "m2": {
+          "title": "Working hours",
+          "copy": "What was agreed.",
+          "c1": "Start time",
+          "c2": "End time",
+          "c3": "Shift"
+        },
+        "m3": {
+          "title": "Paid leave",
+          "copy": "The monthly allowance.",
+          "c1": "0 to 10 days",
+          "c2": "Per project",
+          "c3": "Used in timesheets"
+        },
+        "m4": {
+          "title": "Signed contract",
+          "copy": "The copy at hand.",
+          "c1": "Upload",
+          "c2": "View latest",
+          "c3": "On the project"
+        },
+        "m5": {
+          "title": "Renewal",
+          "copy": "Before it lapses.",
+          "c1": "New end date",
+          "c2": "New contract",
+          "c3": "Submit"
+        },
+        "m6": {
+          "title": "Warnings",
+          "copy": "Told in time.",
+          "c1": "Ending soon",
+          "c2": "Past end date",
+          "c3": "Signals"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "With the contract in place",
+        "lead": "Fix the money and put the team on it.",
+        "n1": {
+          "title": "Billing terms",
+          "copy": "Value and invoice cycle."
+        },
+        "n2": {
+          "title": "Team & hours",
+          "copy": "Developers and timesheets."
+        },
+        "n3": {
+          "title": "Signals",
+          "copy": "Ending and overdue projects."
+        }
+      },
+      "cta": {
+        "title": "Stop finding lapsed contracts later",
+        "text": "See how your own projects would look in Synax."
+      },
+      "watch": {
+        "sample": "Sample data",
+        "title": "Project A · contract",
+        "signed": "Contract uploaded",
+        "notSigned": "No contract",
+        "days": "Days to end date: {n}",
+        "propose": "Propose new end date",
+        "openText": "Open: add the new date and the new contract",
+        "closedText": "Opens 15 days before the end date, or when no contract is uploaded",
+        "newDate": "New end date",
+        "newFile": "New contract",
+        "submit": "Submit new contract",
+        "need": "Please select new end date and contract file.",
+        "done": "New end date and contract added.",
+        "hint": "Try it: move the days, then renew"
+      }
+    },
+    "projectTerms": {
+      "name": "Billing terms",
+      "seoTitle": "Project Billing Terms Software",
+      "seoDescription": "Total cost, deductions, currency, GST, invoice date, invoice cycle, invoice type and bank account on every project.",
+      "eyebrow": "Projects · Billing terms",
+      "titleHead": "Agree once,",
+      "titleTail": "bill the same way",
+      "lead": "Value, currency, GST and invoice cycle fixed on the project, so every month is billed as agreed.",
+      "more": "See how billing terms are fixed",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions at invoice time",
+        "lead": "The rate, tax and date are remembered differently by each person. Pick a question.",
+        "q1": "What is this project really worth?",
+        "a1": "Total cost less total deduction gives the actual value.",
+        "q2": "Which currency and tax?",
+        "a2": "Currency and With GST or Without GST are set on the project.",
+        "q3": "When do we raise the invoice?",
+        "a3": "The invoice date and cycle, same month or next, are recorded.",
+        "q4": "Where should the money come?",
+        "a4": "The bank account is chosen on the project."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Value",
+        "v1": {
+          "r1": "Total Cost",
+          "x1": "INR 12,00,000",
+          "r2": "Total Deduction",
+          "x2": "INR 1,00,000",
+          "r3": "Project Actual Value",
+          "x3": "INR 11,00,000",
+          "r4": "Currency",
+          "x4": "INR"
+        },
+        "h2": "Tax and type",
+        "v2": {
+          "r1": "GST",
+          "x1": "With GST",
+          "r2": "Invoice Type",
+          "x2": "Time-Sheet",
+          "r3": "Project B",
+          "x3": "Without GST",
+          "r4": "Project B type",
+          "x4": "Manual"
+        },
+        "h3": "Invoice timing",
+        "v3": {
+          "r1": "Invoice Date",
+          "x1": "5",
+          "r2": "Invoice Cycle",
+          "x2": "Next Month",
+          "r3": "Project B date",
+          "x3": "1",
+          "r4": "Project B cycle",
+          "x4": "Same Month"
+        },
+        "h4": "Bank and currencies",
+        "v4": {
+          "r1": "Bank Account",
+          "x1": "Selected on project",
+          "r2": "Currencies",
+          "x2": "INR, USD, GBP, EURO",
+          "r3": "Also",
+          "x3": "CAD, AUD, ZAR",
+          "r4": "Chosen",
+          "x4": "Once per project"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From agreed value to invoice",
+        "title": "Six choices, made once",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Value",
+          "copy": "Cost and deduction."
+        },
+        "s2": {
+          "title": "Currency",
+          "copy": "Seven to choose."
+        },
+        "s3": {
+          "title": "Tax",
+          "copy": "With or without GST."
+        },
+        "s4": {
+          "title": "Date",
+          "copy": "Day of the month."
+        },
+        "s5": {
+          "title": "Cycle",
+          "copy": "Same or next month."
+        },
+        "s6": {
+          "title": "Bank",
+          "copy": "Where it is paid."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Terms that do not change by memory",
+        "lead": "Six parts of the billing section.",
+        "m1": {
+          "title": "Actual value",
+          "copy": "Worked out.",
+          "c1": "Total cost",
+          "c2": "Total deduction",
+          "c3": "Actual value"
+        },
+        "m2": {
+          "title": "Currency",
+          "copy": "The client's own.",
+          "c1": "INR and USD",
+          "c2": "GBP and EURO",
+          "c3": "CAD, AUD, ZAR"
+        },
+        "m3": {
+          "title": "GST",
+          "copy": "Tax as agreed.",
+          "c1": "With GST",
+          "c2": "Without GST",
+          "c3": "Per project"
+        },
+        "m4": {
+          "title": "Invoice date",
+          "copy": "When to raise it.",
+          "c1": "Day of month",
+          "c2": "Same month",
+          "c3": "Next month"
+        },
+        "m5": {
+          "title": "Invoice type",
+          "copy": "How it is made.",
+          "c1": "Manual",
+          "c2": "Time-Sheet",
+          "c3": "Per project"
+        },
+        "m6": {
+          "title": "Bank account",
+          "copy": "Where to be paid.",
+          "c1": "Chosen on project",
+          "c2": "Company accounts",
+          "c3": "Once per project"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "From terms to money",
+        "lead": "Bill against what was agreed.",
+        "n1": {
+          "title": "Project billing",
+          "copy": "Billed, received, outstanding."
+        },
+        "n2": {
+          "title": "Contract & schedule",
+          "copy": "Dates and renewal."
+        },
+        "n3": {
+          "title": "Analytics",
+          "copy": "Earned against contract."
+        }
+      },
+      "cta": {
+        "title": "Bill what was agreed, every month",
+        "text": "See how your own projects would look in Synax."
+      },
+      "form": {
+        "sample": "Sample data",
+        "total": "Total cost: {amount}",
+        "deduction": "Total deduction: {amount}",
+        "day": "Invoice date: {n}",
+        "gst": "GST",
+        "withGst": "With GST",
+        "withoutGst": "Without GST",
+        "cycle": "Invoice cycle",
+        "same": "Same Month",
+        "next": "Next Month",
+        "type": "Invoice type",
+        "manual": "Manual",
+        "sheet": "Time-Sheet",
+        "value": "Project actual value",
+        "raisedSame": "Invoice Date {n} · Invoice Cycle Same Month · {gst} · {type}",
+        "raisedNext": "Invoice Date {n} · Invoice Cycle Next Month · {gst} · {type}",
+        "hint": "Try it: change the terms"
+      }
+    },
+    "assetRegister": {
+      "name": "Asset register",
+      "seoTitle": "Company Asset Register Software",
+      "seoDescription": "One register for laptops, desktops, tablets, mobiles and headphones, with counts by type and warranty end dates.",
+      "eyebrow": "Assets · Register",
+      "titleHead": "Every device,",
+      "titleTail": "counted and listed",
+      "lead": "Laptops, desktops, tablets, mobiles and headphones in one register, with how many are assigned.",
+      "more": "See the asset register",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "laptop": "Laptop",
+        "desktop": "Desktop",
+        "tablet": "Tablet",
+        "mobile": "Mobile",
+        "headphone": "Headphone",
+        "all": "All Assets",
+        "assigned": "Assigned Assets",
+        "warrantyEnd": "Warranty End",
+        "hint": "Try it: pick a type"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions nobody can answer quickly",
+        "lead": "Lists sit in someone's sheet and are never quite right. Pick a question.",
+        "q1": "How many laptops do we have?",
+        "a1": "Each type tab shows its count.",
+        "q2": "How many are with people?",
+        "a2": "Assigned Assets has its own tab and count.",
+        "q3": "Where is that serial number?",
+        "a3": "Search the list and sort any column.",
+        "q4": "Is it still under warranty?",
+        "a4": "Warranty End shows green or red."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Counts by type",
+        "v1": {
+          "r1": "Laptop",
+          "x1": "3",
+          "r2": "Desktop",
+          "x2": "0",
+          "r3": "Tablet",
+          "x3": "1",
+          "r4": "All Assets",
+          "x4": "6"
+        },
+        "h2": "One row",
+        "v2": {
+          "r1": "Company Name",
+          "x1": "Company A",
+          "r2": "Serial Number",
+          "x2": "SN-LAP-001",
+          "r3": "Asset Number",
+          "x3": "ASTLTPKHD001",
+          "r4": "Charger No.",
+          "x4": "CH-01"
+        },
+        "h3": "Dates on the list",
+        "v3": {
+          "r1": "Purchase Date",
+          "x1": "17-Nov-2026",
+          "r2": "Warranty Start",
+          "x2": "17-Nov-2026",
+          "r3": "Warranty End",
+          "x3": "16-Nov-2027",
+          "r4": "Configuration",
+          "x4": "16 GB, 512 GB SSD"
+        },
+        "h4": "Actions",
+        "v4": {
+          "r1": "Add Asset",
+          "x1": "New record",
+          "r2": "Assign Asset",
+          "x2": "Give it out",
+          "r3": "Edit",
+          "x3": "Change details",
+          "r4": "Delete",
+          "x4": "Remove a record"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From purchase to the list",
+        "title": "From purchase to the list",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Add Asset",
+          "copy": "Start a record."
+        },
+        "s2": {
+          "title": "Pick the type",
+          "copy": "Fields follow it."
+        },
+        "s3": {
+          "title": "Number it",
+          "copy": "Auto or manual."
+        },
+        "s4": {
+          "title": "Dates",
+          "copy": "Purchase and warranty."
+        },
+        "s5": {
+          "title": "Save",
+          "copy": "It joins the list."
+        },
+        "s6": {
+          "title": "Assign",
+          "copy": "Give it to someone."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "One list for the equipment",
+        "lead": "Six things the register does.",
+        "m1": {
+          "title": "Type tabs",
+          "copy": "Sorted by kind.",
+          "c1": "Laptop, Desktop",
+          "c2": "Tablet, Mobile",
+          "c3": "Headphone"
+        },
+        "m2": {
+          "title": "Counts",
+          "copy": "At a glance.",
+          "c1": "Per type",
+          "c2": "All assets",
+          "c3": "Assigned"
+        },
+        "m3": {
+          "title": "Assigned list",
+          "copy": "Who holds what.",
+          "c1": "Employee",
+          "c2": "Project",
+          "c3": "Assigned date"
+        },
+        "m4": {
+          "title": "Search",
+          "copy": "Find it fast.",
+          "c1": "Search box",
+          "c2": "Sort columns",
+          "c3": "Paging"
+        },
+        "m5": {
+          "title": "Columns",
+          "copy": "What matters.",
+          "c1": "Serial number",
+          "c2": "Asset number",
+          "c3": "Warranty dates"
+        },
+        "m6": {
+          "title": "Add and edit",
+          "copy": "Keep it right.",
+          "c1": "Add Asset",
+          "c2": "Edit",
+          "c3": "Delete"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After the register",
+        "lead": "Fill in and hand out.",
+        "n1": {
+          "title": "Asset details",
+          "copy": "How each item is numbered."
+        },
+        "n2": {
+          "title": "Warranty",
+          "copy": "Watch the end dates."
+        },
+        "n3": {
+          "title": "Assignment",
+          "copy": "Who has it."
+        }
+      },
+      "cta": {
+        "title": "Stop counting laptops by hand",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetDetails": {
+      "name": "Asset details",
+      "seoTitle": "Asset Numbering and Details Software",
+      "seoDescription": "Asset type, automatic asset number from category and location codes, company, serial number and configuration.",
+      "eyebrow": "Assets · Details",
+      "titleHead": "Every item,",
+      "titleTail": "its own number",
+      "lead": "The asset number is built from a category code, a location code and a running number.",
+      "more": "See how assets are numbered",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "asset": "Asset",
+        "category": "Asset Category Code",
+        "location": "Location Code",
+        "run": "Running No (NNN)",
+        "number": "Asset Number · Auto mode",
+        "hint": "Try it: pick the codes"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Two laptops, one name",
+        "lead": "Without a fixed number, nobody is sure which item is which. Pick a question.",
+        "q1": "Which laptop is this?",
+        "a1": "Each has its own asset number and serial number.",
+        "q2": "Where does it belong?",
+        "a2": "The location code is part of the number.",
+        "q3": "What is inside it?",
+        "a3": "Configuration is recorded on the item.",
+        "q4": "Can we keep our old numbers?",
+        "a4": "Manual mode lets you type the number."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Asset number",
+        "v1": {
+          "r1": "Prefix",
+          "x1": "AST",
+          "r2": "Category code",
+          "x2": "LTP",
+          "r3": "Location code",
+          "x3": "KHD",
+          "r4": "Running No",
+          "x4": "001"
+        },
+        "h2": "Laptop record",
+        "v2": {
+          "r1": "Asset Type",
+          "x1": "Laptop",
+          "r2": "Company Name",
+          "x2": "Company A",
+          "r3": "Serial Number",
+          "x3": "SN-LAP-001",
+          "r4": "Configuration",
+          "x4": "16 GB, 512 GB SSD"
+        },
+        "h3": "Other types",
+        "v3": {
+          "r1": "Headphone Type",
+          "x1": "Wired or Wireless",
+          "r2": "Charger Number",
+          "x2": "CH-01",
+          "r3": "Notes",
+          "x3": "Optional",
+          "r4": "Vendor Company Name",
+          "x4": "Vendor A"
+        },
+        "h4": "Number mode",
+        "v4": {
+          "r1": "Auto",
+          "x1": "Built from codes",
+          "r2": "Manual",
+          "x2": "Typed by you",
+          "r3": "Example",
+          "x3": "ASTLTPQLT001",
+          "r4": "Saved",
+          "x4": "With the asset"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "How a number is made",
+        "title": "How a number is made",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Type",
+          "copy": "Pick the asset type."
+        },
+        "s2": {
+          "title": "Mode",
+          "copy": "Auto or manual."
+        },
+        "s3": {
+          "title": "Category",
+          "copy": "Choose its code."
+        },
+        "s4": {
+          "title": "Location",
+          "copy": "Choose where."
+        },
+        "s5": {
+          "title": "Running no.",
+          "copy": "Three digits."
+        },
+        "s6": {
+          "title": "Save",
+          "copy": "Asset created."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "What is on the record",
+        "lead": "Six parts of an asset's details.",
+        "m1": {
+          "title": "Asset type",
+          "copy": "First choice.",
+          "c1": "Laptop, Desktop",
+          "c2": "Tablet, Mobile",
+          "c3": "Headphone"
+        },
+        "m2": {
+          "title": "Category code",
+          "copy": "Kind of item.",
+          "c1": "LTP laptop",
+          "c2": "Many codes",
+          "c3": "Fixed list"
+        },
+        "m3": {
+          "title": "Location code",
+          "copy": "Where it sits.",
+          "c1": "KHD, KSN",
+          "c2": "TRM, QLT",
+          "c3": "PRD, MNT"
+        },
+        "m4": {
+          "title": "Configuration",
+          "copy": "What is inside.",
+          "c1": "RAM",
+          "c2": "Storage",
+          "c3": "Processor"
+        },
+        "m5": {
+          "title": "Company",
+          "copy": "Who it is from.",
+          "c1": "Company name",
+          "c2": "Vendor",
+          "c3": "Serial number"
+        },
+        "m6": {
+          "title": "Extras",
+          "copy": "What goes with it.",
+          "c1": "Charger number",
+          "c2": "Headphone type",
+          "c3": "Notes"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "With the number set",
+        "lead": "Dates and people.",
+        "n1": {
+          "title": "Warranty",
+          "copy": "Purchase and end dates."
+        },
+        "n2": {
+          "title": "Asset register",
+          "copy": "All items in one list."
+        },
+        "n3": {
+          "title": "Assignment",
+          "copy": "Hand it out."
+        }
+      },
+      "cta": {
+        "title": "Stop guessing which laptop is which",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetWarranty": {
+      "name": "Warranty",
+      "seoTitle": "Asset Warranty Tracking Software",
+      "seoDescription": "Purchase date, warranty start and warranty end on each asset, shown green while running and red once over.",
+      "eyebrow": "Assets · Warranty",
+      "titleHead": "Claim it",
+      "titleTail": "before it lapses",
+      "lead": "Purchase and warranty dates sit on each asset, and an ended warranty shows red on the list.",
+      "more": "See warranty dates",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "purchase": "Purchase Date",
+        "start": "Warranty Start",
+        "end": "Warranty End",
+        "hint": "Try it: pick an asset"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Paying for what was covered",
+        "lead": "The bill is in a drawer and the warranty date is forgotten. Pick a question.",
+        "q1": "Is this still covered?",
+        "a1": "Warranty End is green while running.",
+        "q2": "Which ones have ended?",
+        "a2": "Their end date shows red.",
+        "q3": "When did we buy it?",
+        "a3": "Purchase Date is on the record.",
+        "q4": "Can we sort by end date?",
+        "a4": "Yes, on the Warranty End column."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Dates on one asset",
+        "v1": {
+          "r1": "Purchase Date",
+          "x1": "17-Nov-2026",
+          "r2": "Warranty Start",
+          "x2": "17-Nov-2026",
+          "r3": "Warranty End",
+          "x3": "16-Nov-2027",
+          "r4": "Colour",
+          "x4": "Green"
+        },
+        "h2": "Ended warranty",
+        "v2": {
+          "r1": "Asset",
+          "x1": "ASTLTPPRD003",
+          "r2": "Warranty End",
+          "x2": "26-Dec-2026",
+          "r3": "Colour",
+          "x3": "Red",
+          "r4": "Next step",
+          "x4": "Check before repair"
+        },
+        "h3": "Sorted by end date",
+        "v3": {
+          "r1": "ASTDTSKHD001",
+          "x1": "31-Jul-2026",
+          "r2": "ASTLTPPRD003",
+          "x2": "26-Dec-2026",
+          "r3": "ASTLTPQLT002",
+          "x3": "05-May-2027",
+          "r4": "ASTLTPKHD001",
+          "x4": "16-Nov-2027"
+        },
+        "h4": "Required on add",
+        "v4": {
+          "r1": "Purchase Date",
+          "x1": "Required",
+          "r2": "Warranty Start",
+          "x2": "Required",
+          "r3": "Warranty End",
+          "x3": "Required",
+          "r4": "Notes",
+          "x4": "Optional"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From bill to warranty date",
+        "title": "From bill to warranty date",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Buy",
+          "copy": "Keep the dates."
+        },
+        "s2": {
+          "title": "Add Asset",
+          "copy": "Start the record."
+        },
+        "s3": {
+          "title": "Purchase",
+          "copy": "Enter the date."
+        },
+        "s4": {
+          "title": "Warranty",
+          "copy": "Start and end."
+        },
+        "s5": {
+          "title": "Watch",
+          "copy": "Green or red."
+        },
+        "s6": {
+          "title": "Repair",
+          "copy": "Record maintenance."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Dates that stay with the item",
+        "lead": "Six things about warranty.",
+        "m1": {
+          "title": "Purchase date",
+          "copy": "When bought.",
+          "c1": "On the record",
+          "c2": "On the list",
+          "c3": "Sortable"
+        },
+        "m2": {
+          "title": "Warranty start",
+          "copy": "Cover begins.",
+          "c1": "Required",
+          "c2": "On the list",
+          "c3": "Sortable"
+        },
+        "m3": {
+          "title": "Warranty end",
+          "copy": "Cover ends.",
+          "c1": "Required",
+          "c2": "Green running",
+          "c3": "Red ended"
+        },
+        "m4": {
+          "title": "List view",
+          "copy": "All dates.",
+          "c1": "Three columns",
+          "c2": "Search",
+          "c3": "Sort"
+        },
+        "m5": {
+          "title": "Edit",
+          "copy": "Correct a date.",
+          "c1": "Open the item",
+          "c2": "Change",
+          "c3": "Save"
+        },
+        "m6": {
+          "title": "Notes",
+          "copy": "Anything else.",
+          "c1": "Optional",
+          "c2": "On the asset",
+          "c3": "Free text"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After the dates",
+        "lead": "Repairs and holders.",
+        "n1": {
+          "title": "Maintenance",
+          "copy": "Record repairs and cost."
+        },
+        "n2": {
+          "title": "Asset register",
+          "copy": "See every item."
+        },
+        "n3": {
+          "title": "Assignment",
+          "copy": "Who has it."
+        }
+      },
+      "cta": {
+        "title": "Stop paying for covered repairs",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetAssign": {
+      "name": "Assignment",
+      "seoTitle": "Employee Asset Assignment Software",
+      "seoDescription": "Assign a laptop, desktop or tablet and accessories to an employee and project, with date and status.",
+      "eyebrow": "Assets · Assignment",
+      "titleHead": "Know who has",
+      "titleTail": "what, and since when",
+      "lead": "One form gives the laptop and its accessories to an employee, with the project, date and status.",
+      "more": "See how assets are assigned",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "primary": "Laptop · primary asset",
+        "employee": "Employee 1",
+        "project": "Project A",
+        "charger": "Charger",
+        "headphone": "Headphone",
+        "mobile": "Mobile",
+        "screen": "Screen",
+        "keyboard": "Keyboard",
+        "mouse": "Mouse",
+        "provided": "Provided",
+        "notProvided": "Not Provided",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "returned": "Returned",
+        "hint": "Try it: switch an accessory or the status"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Who took the charger?",
+        "lead": "Handovers happen at a desk and nothing is written. Pick a question.",
+        "q1": "Who has this laptop?",
+        "a1": "The assigned list shows the employee.",
+        "q2": "What else went with it?",
+        "a2": "Each accessory is marked Provided or not.",
+        "q3": "For which project?",
+        "a3": "The project is on the assignment.",
+        "q4": "Has it come back?",
+        "a4": "Set the status to Returned."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Assignment",
+        "v1": {
+          "r1": "Employee Name",
+          "x1": "Employee 1",
+          "r2": "Project Name",
+          "x2": "Project A",
+          "r3": "Assigned Date",
+          "x3": "05-Dec-2026",
+          "r4": "Status",
+          "x4": "Active"
+        },
+        "h2": "Primary asset",
+        "v2": {
+          "r1": "Primary Asset Type",
+          "x1": "Laptop",
+          "r2": "Company",
+          "x2": "Company A",
+          "r3": "Serial No.",
+          "x3": "SN-LAP-001",
+          "r4": "Comment",
+          "x4": "New joiner"
+        },
+        "h3": "Accessories",
+        "v3": {
+          "r1": "Charger",
+          "x1": "Provided",
+          "r2": "Headphone",
+          "x2": "Provided",
+          "r3": "Mouse",
+          "x3": "Provided",
+          "r4": "Screen",
+          "x4": "Not Provided"
+        },
+        "h4": "Assigned list",
+        "v4": {
+          "r1": "Employee 1",
+          "x1": "Laptop",
+          "r2": "Employee 2",
+          "x2": "Desktop",
+          "r3": "Employee 3",
+          "x3": "Tablet",
+          "r4": "Columns",
+          "x4": "Accessories and date"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From stock to desk",
+        "title": "From stock to desk",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Who",
+          "copy": "Project and employee."
+        },
+        "s2": {
+          "title": "Date",
+          "copy": "Assigned date."
+        },
+        "s3": {
+          "title": "Asset",
+          "copy": "Type and serial."
+        },
+        "s4": {
+          "title": "Accessories",
+          "copy": "Mark each one."
+        },
+        "s5": {
+          "title": "Assign",
+          "copy": "Saved as Active."
+        },
+        "s6": {
+          "title": "Return",
+          "copy": "Set Returned."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "The handover, written down",
+        "lead": "Six parts of an assignment.",
+        "m1": {
+          "title": "Person",
+          "copy": "Who gets it.",
+          "c1": "Employee",
+          "c2": "Project",
+          "c3": "Picked by name"
+        },
+        "m2": {
+          "title": "Primary asset",
+          "copy": "The main item.",
+          "c1": "Laptop",
+          "c2": "Desktop",
+          "c3": "Tablet"
+        },
+        "m3": {
+          "title": "Accessories",
+          "copy": "What goes along.",
+          "c1": "Charger, mouse",
+          "c2": "Keyboard, screen",
+          "c3": "Mobile, headphone"
+        },
+        "m4": {
+          "title": "Numbers",
+          "copy": "Which exact one.",
+          "c1": "Serial number",
+          "c2": "Charger number",
+          "c3": "Picked from list"
+        },
+        "m5": {
+          "title": "Status",
+          "copy": "Where it stands.",
+          "c1": "Active",
+          "c2": "Inactive",
+          "c3": "Returned"
+        },
+        "m6": {
+          "title": "Comment",
+          "copy": "Anything to note.",
+          "c1": "Free text",
+          "c2": "On the record",
+          "c3": "Editable"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After handover",
+        "lead": "Keep the items right.",
+        "n1": {
+          "title": "Asset register",
+          "copy": "Counts by type."
+        },
+        "n2": {
+          "title": "Maintenance",
+          "copy": "Repairs and cost."
+        },
+        "n3": {
+          "title": "Asset details",
+          "copy": "Numbers and configuration."
+        }
+      },
+      "cta": {
+        "title": "Stop asking around for a laptop",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetMaintenance": {
+      "name": "Maintenance",
+      "seoTitle": "Asset Maintenance Record Software",
+      "seoDescription": "Maintenance records on each asset: date, vendor, cost, problem and status.",
+      "eyebrow": "Assets · Maintenance",
+      "titleHead": "Every repair,",
+      "titleTail": "on the item itself",
+      "lead": "Date, vendor, cost, problem and status are recorded on the asset that was repaired.",
+      "more": "See maintenance records",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "title": "ASTLTPKHD001 · Maintenance",
+        "add": "Add record",
+        "a": "Vendor A",
+        "b": "Vendor B",
+        "battery": "Battery replaced",
+        "screen": "Screen flicker",
+        "key": "Key stuck",
+        "pending": "Pending",
+        "progress": "In Progress",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "hint": "Try it: add a record or press a status"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The same laptop, again",
+        "lead": "Repairs are paid and forgotten, so nobody sees the pattern. Pick a question.",
+        "q1": "Has this been repaired before?",
+        "a1": "Its records are listed on the asset.",
+        "q2": "Who repaired it?",
+        "a2": "The vendor is on each record.",
+        "q3": "What did it cost?",
+        "a3": "Each record has its cost.",
+        "q4": "Is it done?",
+        "a4": "Status shows Pending to Completed."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "One record",
+        "v1": {
+          "r1": "Maintenance Date",
+          "x1": "18-Dec-2026",
+          "r2": "Vendor",
+          "x2": "Vendor B",
+          "r3": "Cost",
+          "x3": "₹6,200",
+          "r4": "Status",
+          "x4": "In Progress"
+        },
+        "h2": "Problem noted",
+        "v2": {
+          "r1": "Problem Description",
+          "x1": "Screen flicker",
+          "r2": "Asset",
+          "x2": "ASTLTPKHD001",
+          "r3": "Saved with",
+          "x3": "The asset",
+          "r4": "Added by",
+          "x4": "Add record"
+        },
+        "h3": "Records",
+        "v3": {
+          "r1": "04-Dec-2026",
+          "x1": "Completed",
+          "r2": "18-Dec-2026",
+          "x2": "In Progress",
+          "r3": "29-Dec-2026",
+          "x3": "Pending",
+          "r4": "Kept",
+          "x4": "On the item"
+        },
+        "h4": "Four statuses",
+        "v4": {
+          "r1": "Pending",
+          "x1": "Waiting",
+          "r2": "In Progress",
+          "x2": "With vendor",
+          "r3": "Completed",
+          "x3": "Done",
+          "r4": "Cancelled",
+          "x4": "Not done"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From fault to fixed",
+        "title": "From fault to fixed",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Fault",
+          "copy": "Someone reports it."
+        },
+        "s2": {
+          "title": "Open asset",
+          "copy": "Edit the item."
+        },
+        "s3": {
+          "title": "Add record",
+          "copy": "Date and vendor."
+        },
+        "s4": {
+          "title": "Cost",
+          "copy": "Enter the amount."
+        },
+        "s5": {
+          "title": "Status",
+          "copy": "Follow it."
+        },
+        "s6": {
+          "title": "Save",
+          "copy": "Stays with asset."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "A repair book on every item",
+        "lead": "Six fields of a record.",
+        "m1": {
+          "title": "Date",
+          "copy": "When.",
+          "c1": "Maintenance date",
+          "c2": "Per record",
+          "c3": "On the record"
+        },
+        "m2": {
+          "title": "Vendor",
+          "copy": "Who repairs.",
+          "c1": "Vendor company",
+          "c2": "Kept on asset",
+          "c3": "Per record"
+        },
+        "m3": {
+          "title": "Cost",
+          "copy": "What it took.",
+          "c1": "Amount",
+          "c2": "Per record",
+          "c3": "Kept on asset"
+        },
+        "m4": {
+          "title": "Problem",
+          "copy": "What went wrong.",
+          "c1": "Description",
+          "c2": "Per record",
+          "c3": "Plain words"
+        },
+        "m5": {
+          "title": "Status",
+          "copy": "Where it is.",
+          "c1": "Pending",
+          "c2": "In Progress",
+          "c3": "Completed"
+        },
+        "m6": {
+          "title": "Saved with asset",
+          "copy": "Nothing separate.",
+          "c1": "On the item",
+          "c2": "Current records",
+          "c3": "Add record"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the repair",
+        "lead": "Cover and custody.",
+        "n1": {
+          "title": "Warranty",
+          "copy": "Check cover first."
+        },
+        "n2": {
+          "title": "Asset register",
+          "copy": "All items."
+        },
+        "n3": {
+          "title": "Assignment",
+          "copy": "Who holds it."
+        }
+      },
+      "cta": {
+        "title": "Stop repairing blind",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetReturns": {
+      "name": "Returns",
+      "seoTitle": "Employee Asset Return Software",
+      "seoDescription": "Record the return of a company asset with its date and condition, or close the assignment of a lost item.",
+      "eyebrow": "Assets · Returns",
+      "titleHead": "Take it back,",
+      "titleTail": "with its condition",
+      "lead": "A return is recorded with its date, the condition and remarks. A lost item's assignment can be closed.",
+      "more": "See how returns are recorded",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "emp1": "Employee 1",
+        "emp2": "Employee 2",
+        "emp3": "Employee 3",
+        "assigned": "Assigned",
+        "available": "Available",
+        "lost": "Lost",
+        "closed": "Closed",
+        "returnTitle": "Return asset",
+        "closeTitle": "Close lost assignment",
+        "returnDate": "Return Date",
+        "resolutionDate": "Resolution Date",
+        "condition": "Return Condition",
+        "recorded": "Recorded Condition",
+        "good": "Good",
+        "scratched": "Scratched",
+        "damaged": "Damaged",
+        "undo": "Start again",
+        "returnedMessage": "Asset {code} returned successfully.",
+        "closedMessage": "Lost assignment for {code} closed successfully.",
+        "hint": "Try it: pick an asset and return it"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "It came back. Or did it?",
+        "lead": "Items are handed back at a desk and nothing is written. Pick a question.",
+        "q1": "Has it come back?",
+        "a1": "The return is recorded with its date.",
+        "q2": "In what state?",
+        "a2": "The return condition is noted.",
+        "q3": "It was lost. Now what?",
+        "a3": "Its assignment can be closed with remarks.",
+        "q4": "Who had it?",
+        "a4": "The history keeps the employee."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Return",
+        "v1": {
+          "r1": "Return Date",
+          "x1": "29-Dec-2026",
+          "r2": "Return Condition",
+          "x2": "Good",
+          "r3": "Remarks",
+          "x3": "Charger included",
+          "r4": "Button",
+          "x4": "Return asset"
+        },
+        "h2": "Condition",
+        "v2": {
+          "r1": "At issue",
+          "x1": "Good",
+          "r2": "At return",
+          "x2": "Scratched",
+          "r3": "Both",
+          "x3": "Recorded",
+          "r4": "Remarks",
+          "x4": "Free text"
+        },
+        "h3": "Lost item",
+        "v3": {
+          "r1": "Status",
+          "x1": "Lost",
+          "r2": "Resolution Date",
+          "x2": "29-Dec-2026",
+          "r3": "Recorded Condition",
+          "x3": "Not recovered",
+          "r4": "Button",
+          "x4": "Close lost assignment"
+        },
+        "h4": "Before and after",
+        "v4": {
+          "r1": "Before",
+          "x1": "Assigned",
+          "r2": "Action",
+          "x2": "Return",
+          "r3": "Message",
+          "x3": "Returned successfully",
+          "r4": "History",
+          "x4": "Entry added"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From desk to stock",
+        "title": "From desk to stock",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Open",
+          "copy": "HRMS asset register."
+        },
+        "s2": {
+          "title": "Find",
+          "copy": "Code, name or serial."
+        },
+        "s3": {
+          "title": "Return",
+          "copy": "Press the action."
+        },
+        "s4": {
+          "title": "Date",
+          "copy": "When it came back."
+        },
+        "s5": {
+          "title": "Condition",
+          "copy": "Note the state."
+        },
+        "s6": {
+          "title": "Save",
+          "copy": "It is on record."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "A return, written down",
+        "lead": "Six parts of it.",
+        "m1": {
+          "title": "Return action",
+          "copy": "On assigned assets.",
+          "c1": "In the list",
+          "c2": "One click",
+          "c3": "By permission"
+        },
+        "m2": {
+          "title": "Return date",
+          "copy": "When.",
+          "c1": "Required form",
+          "c2": "On record",
+          "c3": "In history"
+        },
+        "m3": {
+          "title": "Condition",
+          "copy": "What state.",
+          "c1": "At issue",
+          "c2": "At return",
+          "c3": "Compared"
+        },
+        "m4": {
+          "title": "Remarks",
+          "copy": "Anything else.",
+          "c1": "Free text",
+          "c2": "On the return",
+          "c3": "In history"
+        },
+        "m5": {
+          "title": "Lost item",
+          "copy": "Close it.",
+          "c1": "Resolution date",
+          "c2": "Recorded condition",
+          "c3": "Remarks"
+        },
+        "m6": {
+          "title": "The asset",
+          "copy": "Its details stay.",
+          "c1": "Make and model",
+          "c2": "Serial number",
+          "c3": "Branch"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After the return",
+        "lead": "Look back, hand out again.",
+        "n1": {
+          "title": "Asset history",
+          "copy": "Every event."
+        },
+        "n2": {
+          "title": "Assignment",
+          "copy": "Hand it out again."
+        },
+        "n3": {
+          "title": "Asset register",
+          "copy": "All items."
+        }
+      },
+      "cta": {
+        "title": "Stop losing track at handback",
+        "text": "See how your own assets would look in Synax."
+      }
+    },
+    "assetHistory": {
+      "name": "Asset history",
+      "seoTitle": "Company Asset History Software",
+      "seoDescription": "A history on each asset: registered, assigned and returned, with date, employee and who performed it.",
+      "eyebrow": "Assets · History",
+      "titleHead": "Every handover,",
+      "titleTail": "on the record",
+      "lead": "Each asset keeps its events with the date, the employee and who performed them.",
+      "more": "See the asset history",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "hero": {
+        "sample": "Sample data",
+        "title": "Asset History",
+        "registered": "Registered",
+        "assigned": "Assigned",
+        "returned": "Returned",
+        "employee": "Employee",
+        "status": "Status",
+        "by": "Performed by",
+        "admin": "Admin",
+        "emp1": "Employee 1",
+        "emp2": "Employee 2",
+        "available": "Available",
+        "assignedStatus": "Assigned",
+        "hint": "Try it: press an event"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "Who had it before?",
+        "lead": "The story of a laptop lives in people's memory. Pick a question.",
+        "q1": "Who had it before?",
+        "a1": "Each assignment is an event with the employee.",
+        "q2": "When did it come back?",
+        "a2": "The return has its date.",
+        "q3": "Who recorded this?",
+        "a3": "Performed by is shown.",
+        "q4": "What changed?",
+        "a4": "The status before and after."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "One event",
+        "v1": {
+          "r1": "Event",
+          "x1": "Assigned",
+          "r2": "Date",
+          "x2": "05-Oct-2026",
+          "r3": "Employee",
+          "x3": "Employee 2",
+          "r4": "Performed by",
+          "x4": "Admin"
+        },
+        "h2": "Status change",
+        "v2": {
+          "r1": "Before",
+          "x1": "Available",
+          "r2": "After",
+          "x2": "Assigned",
+          "r3": "On return",
+          "x3": "Available",
+          "r4": "Shown",
+          "x4": "On the event"
+        },
+        "h3": "The line",
+        "v3": {
+          "r1": "02-Feb-2026",
+          "x1": "Registered",
+          "r2": "09-Feb-2026",
+          "x2": "Assigned",
+          "r3": "30-Sep-2026",
+          "x3": "Returned",
+          "r4": "05-Oct-2026",
+          "x4": "Assigned"
+        },
+        "h4": "Open it",
+        "v4": {
+          "r1": "From",
+          "x1": "Asset list",
+          "r2": "Action",
+          "x2": "View history",
+          "r3": "Per",
+          "x3": "Asset",
+          "r4": "Remarks",
+          "x4": "Kept with event"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "How the history builds",
+        "title": "How the history builds",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Register",
+          "copy": "First event."
+        },
+        "s2": {
+          "title": "Assign",
+          "copy": "To an employee."
+        },
+        "s3": {
+          "title": "Use",
+          "copy": "It is with them."
+        },
+        "s4": {
+          "title": "Return",
+          "copy": "With condition."
+        },
+        "s5": {
+          "title": "Again",
+          "copy": "Next employee."
+        },
+        "s6": {
+          "title": "Look back",
+          "copy": "View history."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "What each event holds",
+        "lead": "Six parts.",
+        "m1": {
+          "title": "Event",
+          "copy": "What happened.",
+          "c1": "Registered",
+          "c2": "Assigned",
+          "c3": "Returned"
+        },
+        "m2": {
+          "title": "Date",
+          "copy": "When.",
+          "c1": "Effective date",
+          "c2": "On each event",
+          "c3": "In order"
+        },
+        "m3": {
+          "title": "Status",
+          "copy": "What changed.",
+          "c1": "Before",
+          "c2": "After",
+          "c3": "On the event"
+        },
+        "m4": {
+          "title": "Employee",
+          "copy": "Who held it.",
+          "c1": "Name",
+          "c2": "Code",
+          "c3": "Department"
+        },
+        "m5": {
+          "title": "Remarks",
+          "copy": "Notes.",
+          "c1": "Free text",
+          "c2": "Per event",
+          "c3": "Kept"
+        },
+        "m6": {
+          "title": "Find the asset",
+          "copy": "Then its history.",
+          "c1": "Code",
+          "c2": "Name",
+          "c3": "Serial number"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the history",
+        "lead": "Returns and the list.",
+        "n1": {
+          "title": "Returns",
+          "copy": "Record handback."
+        },
+        "n2": {
+          "title": "Asset register",
+          "copy": "All items."
+        },
+        "n3": {
+          "title": "Assignment",
+          "copy": "Hand it out."
+        }
+      },
+      "cta": {
+        "title": "Stop relying on memory",
+        "text": "See how your own assets would look in Synax."
       }
     }
   }

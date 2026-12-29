@@ -14,7 +14,7 @@ export function ShopFloorArt({ active }: { active: number }) {
   const lift = (i: number) => ({ transform: i === active ? "translateY(-7px)" : "none" });
 
   return (
-    <div className="keep-light-palette mx-auto aspect-[600/440] w-full max-w-md lg:max-w-[30rem] overflow-hidden rounded-3xl border border-sky-200 bg-[#e8f3fc] shadow-md">
+    <div className="keep-light-palette mx-auto aspect-[600/440] w-full max-w-md lg:max-w-[36rem] overflow-hidden rounded-3xl border border-sky-200 bg-[#e8f3fc] shadow-md">
       <svg viewBox="0 0 600 440" role="img" aria-label={t("alt")} className="block size-full">
         <rect width="600" height="440" fill="#e8f3fc" />
 

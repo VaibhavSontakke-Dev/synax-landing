@@ -160,6 +160,14 @@
           "title": "Hinweise",
           "text": "Fehlende Zeiten und endende Verträge."
         },
+        "f7": {
+          "title": "Kosten und Marge",
+          "text": "Entwicklerkosten gegen Abrechnung, mit Marge."
+        },
+        "f8": {
+          "title": "Team und Stunden",
+          "text": "Entwickler, abrechenbare Tage, Urlaub und Umsatzausfall."
+        },
         "video": "Ein Projekt vom Vertrag bis zum Zahlungseingang."
       },
       "assets": {
@@ -169,7 +177,7 @@
         },
         "f2": {
           "title": "Gerätedaten",
-          "text": "Marke, Modell, Serie, Firma und Standort."
+          "text": "Anlagennummer, Marke, Modell, Serie und Standort."
         },
         "f3": {
           "title": "Garantie",
@@ -177,7 +185,7 @@
         },
         "f4": {
           "title": "Ausgabe",
-          "text": "An wen, seit wann, Rückgabe geplant."
+          "text": "Mitarbeiter, Zubehör, Ausgabe- und Rückgabedatum."
         },
         "f5": {
           "title": "Rückgaben",
@@ -186,6 +194,10 @@
         "f6": {
           "title": "Historie",
           "text": "Was mit jedem Gerät passiert ist."
+        },
+        "f7": {
+          "title": "Wartung",
+          "text": "Reparaturen: Firma, Kosten und Status."
         },
         "video": "Jedes Laptop und Telefon im Blick."
       },
@@ -3193,8 +3205,8 @@
       "shop": {
         "tag": "Shop floor and machines",
         "title": "Stop walking the floor to ask how many are done",
-        "lead": "Connect your machines and let real cycle counts, alarms and downtime drive production confirmation, with no separate MES or integrator. Schedule the work, give operators the job in front of them, and see what every machine is doing.",
-        "connectTag": "Connect your machines",
+        "lead": "Verbinden Sie Ihre Maschinen: Stückzahlen, Alarme und Stillstände steuern die Fertigungsmeldung.",
+        "connectTag": "So werden Ihre Maschinen verbunden",
         "art": {
           "alt": "Illustration: ein Belegungsplan, ein Bediener, der an der Maschine eine Arbeitsgangkarte scannt, und eine Tafel mit laufenden, wartenden und stehenden Maschinen",
           "plan": "Belegungsplan",
@@ -3205,6 +3217,30 @@
           "stopped": "Steht",
           "card": "LAUFKARTE",
           "sample": "Illustration"
+        },
+        "l1": "Maschinen belegen und jeden Auftrag starten, per Laufkartennummer oder Barcode.",
+        "l2": "Die Maschine schlägt die Stückzahl vor. Der Bediener bestätigt, bei Abweichung mit Grund.",
+        "l3": "Sehen, welche Maschine läuft, wartet oder steht, mit Alarmen und Stillstandsgründen.",
+        "link1": "Laufkarten ansehen",
+        "link3": "Maschinenüberwachung ansehen",
+        "gateway": "Verbundene Maschinen melden über einen Gateway-PC in der Halle oder die Plattform des Herstellers.",
+        "connect": {
+          "fanuc": {
+            "title": "FANUC-Steuerungen",
+            "copy": "Über Ethernet gelesen (FOCAS)."
+          },
+          "mtconnect": {
+            "title": "Mazak, Haas und neuere",
+            "copy": "Über MTConnect gelesen."
+          },
+          "older": {
+            "title": "Ältere Maschinen",
+            "copy": "Ein E/A-Modul liest Lauf- und Alarmsignale."
+          },
+          "none": {
+            "title": "Nicht verbunden",
+            "copy": "Der Bediener gibt die Stückzahl ein."
+          }
         }
       },
       "modules": {
@@ -3287,20 +3323,43 @@
       "problems": {
         "tag": "What goes wrong today",
         "title": "The audit is on Monday. Where is the file?",
-        "lead": "If any of these sound like your week, you're not alone.",
+        "lead": "Vier Fragen, die jede Fabrik bekommt. So wird jede heute beantwortet, und so in Synax.",
         "pick": "Das passiert bei uns",
         "picked": "Ja, das sind wir",
-        "countNone": "Tippen Sie an, was in Ihrem Werk passiert.",
+        "countNone": "Haken Sie an, was in Ihrer Fabrik passiert.",
         "count": "{n} von 4 kommen Ihnen bekannt vor. Die zeigen wir zuerst.",
-        "art": {
-          "alt": "Illustration: jemand bereitet das Audit am Montag vor, umgeben von Materialtabelle, Strichliste, Waage und Versandpapieren",
-          "day": "MONTAG",
-          "audit": "AUDIT",
-          "l1": "Kundenmaterial",
-          "l2": "Handzählung",
-          "l3": "Mischgewichte",
-          "l4": "Versandpapiere",
-          "sample": "Illustration"
+        "col": {
+          "ask": "Jemand fragt",
+          "today": "Heute",
+          "synax": "In Synax"
+        },
+        "m1": {
+          "who": "Der Auditor, 9:10 Uhr",
+          "ask": "„Wem gehört dieses Material, und wie viel ist noch da?“",
+          "today": "Jemand öffnet eine Nebentabelle und hofft, dass der letzte Eintrag aktuell ist.",
+          "synax": "Das Kundenmaterialkonto zeigt Eingang, Ausgabe, Rückgabe und Ausschuss je Eingangsschein.",
+          "link": "Kundenmaterial ansehen"
+        },
+        "m2": {
+          "who": "Ihr Kunde am Telefon, 11:40 Uhr",
+          "ask": "„Wie viele meiner Teile sind fertig?“",
+          "today": "Ein Meister geht durch die Halle, zählt, und später tippt es jemand ein.",
+          "synax": "Die Laufkarte zeigt Gut, Ausschuss und Nacharbeit je Arbeitsgang.",
+          "link": "Laufkarten ansehen"
+        },
+        "m3": {
+          "who": "Eine Reklamation, 14:15 Uhr",
+          "ask": "„Dieses Formteil ist ausgefallen. Welche Mischung war es?“",
+          "today": "Die Gewichte stehen auf einem Blatt in der Schublade; die Charge ist schwer zu finden.",
+          "synax": "Das Teil führt zurück zur Mischcharge, mit auf der Waage erfassten Gewichten.",
+          "link": "Gummimischungen ansehen"
+        },
+        "m4": {
+          "who": "Der Versand, 18:05 Uhr",
+          "ask": "„Der LKW wartet. Wo sind die Papiere?“",
+          "today": "Rechnung, IRN und E-Way-Bill werden einzeln erstellt, nach dem Auftrag.",
+          "synax": "Rechnung aus der versandten Laufkarte, dann IRN und E-Way-Bill über Ihren GST-Anbieter.",
+          "link": "GST & Tally ansehen"
         }
       },
       "demoCall": {
@@ -3448,6 +3507,30 @@
         "s6": {
           "title": "Leistung und Austritt",
           "copy": "Leistungsbeurteilungen durchführen und Kennzahlen je Abteilung verfolgen. Beim Austritt Endabrechnung, Gespräch und Zugriffe regeln."
+        },
+        "record": {
+          "title": "Ein Mitarbeiter, eine Akte",
+          "sample": "Beispielperson · Illustration",
+          "next": "Weiter: {stage}",
+          "again": "Von vorn",
+          "r1a": "Personalanforderung genehmigt",
+          "r1b": "Gesprächsrunden und Feedback",
+          "r1c": "Angebotsschreiben ausgestellt",
+          "r2a": "Angaben vor dem ersten Tag geprüft",
+          "r2b": "Einstiegs-Checkliste erledigt",
+          "r2c": "Probezeit bestätigt",
+          "r3a": "Dokumente im Dokumentencenter",
+          "r3b": "Änderungen erst nach Genehmigung",
+          "r3c": "In Berichten und Excel-Export",
+          "r4a": "Stempelungen vom Biometriegerät",
+          "r4b": "Urlaub nach Ihren Regeln",
+          "r4c": "Überstunden vor der Abrechnung genehmigt",
+          "r5a": "Gehalt aus CTC-Vorlage",
+          "r5b": "Abrechnung mit Freigaben",
+          "r5c": "Prüfcode für den Abrechnungszugriff",
+          "r6a": "Beurteilung und Abteilungs-KPIs",
+          "r6b": "Entlastung und Schlussabrechnung",
+          "r6c": "Austrittsgespräch geführt, Zugang entfernt"
         }
       },
       "month": {
@@ -3548,6 +3631,80 @@
           "title": "Ausstattung und Kündigung",
           "copy": "Ausgegebene Ausstattung sehen und die Kündigung auf demselben Weg einreichen."
         }
+      },
+      "connect": {
+        "alone": {
+          "tab": "HRMS allein",
+          "title": "Alles über Ihre Leute, ohne weiteres Produkt",
+          "p1": "Biometrische Zeiterfassung mit fehlenden Stempelungen und Verspätungen",
+          "p2": "Urlaub, genehmigte Überstunden und Abrechnung",
+          "p3": "Beurteilungen und Abteilungs-KPIs"
+        },
+        "mfg": {
+          "tab": "Mit Manufacturing ERP",
+          "title": "Die Werkstatt weiß, wer eingestempelt hat",
+          "p1": "Vor dem Auftrag eines Bedieners kann die heutige Anmeldung geprüft werden",
+          "p2": "Der Bediener wird über die Personalnummer erkannt",
+          "p3": "Eine Nachtschicht-Anmeldung von gestern zählt noch 16 Stunden",
+          "link": "Manufacturing ERP ansehen"
+        },
+        "staff": {
+          "tab": "Mit Staffing",
+          "title": "Personalplanung und Projekte sehen dieselben Personen",
+          "p1": "Mitarbeiter Projekten zuweisen",
+          "p2": "Sehen, wer gerade ohne Projekt ist",
+          "p3": "Der Einsatzstatus steht bei den Mitarbeiterdaten",
+          "link": "Staffing ansehen"
+        }
+      },
+      "jump": {
+        "problems": "Die Fragen",
+        "lifecycle": "Lebenszyklus",
+        "self-service": "Self-Service",
+        "month": "Jeden Monat",
+        "plant-office": "Allein oder integriert"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Der Zahltag naht. Stimmt die Anwesenheit?",
+        "lead": "Vier Fragen, die jede Personalabteilung hört, vom Morgen bis zum letzten Arbeitstag.",
+        "pick": "Das passiert uns",
+        "picked": "Ja, das sind wir",
+        "countNone": "Haken Sie an, was bei Ihnen passiert.",
+        "count": "{n} von 4 gewählt. Die zeigen wir zuerst.",
+        "m1": {
+          "who": "Eine Schichtleitung, am Morgen",
+          "ask": "„Wer fehlt heute?“",
+          "today": "Listen und Biometrie-Exporte werden von Hand abgeglichen.",
+          "synax": "Fehlende Stempelungen und Verspätungen werden je Tag markiert.",
+          "link": "Anwesenheit ansehen"
+        },
+        "m2": {
+          "who": "Ein Mitarbeiter an Ihrem Tisch",
+          "ask": "„Ist mein Urlaub durch?“",
+          "today": "Man wartet, und HR sucht in Mails und Tabellen.",
+          "synax": "Mitarbeiter beantragen Urlaub und verfolgen ihre Anträge selbst.",
+          "link": "Self-Service ansehen"
+        },
+        "m3": {
+          "who": "Die Buchhaltung, vor dem Zahltag",
+          "ask": "„Sind diese Überstunden genehmigt?“",
+          "today": "Man fragt telefonisch nach und tippt sie in die Gehaltstabelle.",
+          "synax": "Überstunden werden vor der Abrechnung genehmigt, die Abrechnung mit Freigaben.",
+          "link": "Abrechnung ansehen"
+        },
+        "m4": {
+          "who": "Die IT, am letzten Tag",
+          "ask": "„Ist alles geklärt?“",
+          "today": "Geräte und Zugänge werden aus dem Kopf eingesammelt oder vergessen.",
+          "synax": "Der Austritt verfolgt Entlastung, Schlussabrechnung, Gespräch und Zugänge.",
+          "link": "Leistung und Austritt ansehen"
+        },
+        "col": {
+          "ask": "Jemand fragt",
+          "today": "Heute",
+          "synax": "In Synax"
+        }
       }
     },
     "staffing": {
@@ -3599,9 +3756,9 @@
         }
       },
       "after": {
-        "tag": "Nach dem ersten Tag",
-        "title": "Den Einsatz gesund halten",
-        "lead": "Eine Person einzusetzen ist erst der Anfang. Diese Module decken ab, was danach geschieht.",
+        "tag": "Nach Tag eins",
+        "title": "Von geleisteten Stunden zum Geldeingang",
+        "lead": "Die Vermittlung ist erst der Anfang. So geht es weiter, ohne neu zu tippen.",
         "a1": {
           "title": "Leistung & Risiko",
           "copy": "Sehen Sie, wie jeder Einsatz läuft und wo die Risiken liegen."
@@ -3610,13 +3767,30 @@
           "title": "Ersatz",
           "copy": "Ersatz anstoßen und verfolgen, mit Freigaben."
         },
-        "a3": {
-          "title": "Arbeitsprotokolle, Zeitnachweise & Rechnungen",
-          "copy": "Arbeitsprotokolle und Zeitnachweise erfassen, dann Rechnungen stellen und Zahlungen verfolgen, im selben Modul."
-        },
         "a4": {
           "title": "Dashboard, Berichte & Audit-Trail",
           "copy": "Ein Staffing-Dashboard und Berichte, mit einem Audit-Trail, wer was geändert hat."
+        },
+        "alongside": "Daneben im Blick",
+        "c1": {
+          "title": "Arbeitsprotokoll",
+          "copy": "Stunden, Überstunden und Aufgabenart je Tag.",
+          "link": "Protokolle ansehen"
+        },
+        "c2": {
+          "title": "Wochenzettel",
+          "copy": "Eingereicht, dann genehmigt oder abgelehnt.",
+          "link": "Stundenzettel ansehen"
+        },
+        "c3": {
+          "title": "Rechnung",
+          "copy": "Aus noch nicht berechneten Stunden, mit Überstunden und Steuer.",
+          "link": "Rechnungen ansehen"
+        },
+        "c4": {
+          "title": "Zahlung",
+          "copy": "Betrag, Art, Datum und Status werden erfasst.",
+          "link": "Zahlungen ansehen"
         }
       },
       "related": {
@@ -3671,6 +3845,53 @@
         "p3": "Work logs, timesheets, invoices and payments follow the deployment",
         "note": "AI is built in. It only proposes, and a person approves every action.",
         "call": "INTERVIEW"
+      },
+      "jump": {
+        "problems": "Die Fragen",
+        "pipeline": "Einstellung",
+        "after": "Nach Tag eins"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Der Kunde ist am Telefon. Kennen Sie die Antwort?",
+        "lead": "Vier Fragen, die jeder Personaldienstleister hört, vom ersten Anruf bis zur letzten Zahlung.",
+        "col": {
+          "ask": "Jemand fragt",
+          "today": "Heute",
+          "synax": "In Synax"
+        },
+        "pick": "Das passiert uns",
+        "picked": "Ja, das sind wir",
+        "countNone": "Haken Sie an, was bei Ihnen passiert.",
+        "count": "{n} von 4 gewählt. Die zeigen wir zuerst.",
+        "m1": {
+          "who": "Ein Kunde, Montagmorgen",
+          "ask": "„Wen haben Sie für diese Stelle?“",
+          "today": "Jeder Recruiter sucht in Mails und eigener Tabelle.",
+          "synax": "Kandidaten zum Bedarf stehen mit Fähigkeit, Erfahrung und Stufe in der Liste.",
+          "link": "Kandidaten ansehen"
+        },
+        "m2": {
+          "who": "Ihr Vorgesetzter, vor einem Angebot",
+          "ask": "„Wer hat zugestimmt?“",
+          "today": "Jemand sucht die Freigabe in alten Mails.",
+          "synax": "Die Freigabeliste zeigt jede Anfrage, die Stelle und wer fragte.",
+          "link": "Angebote ansehen"
+        },
+        "m3": {
+          "who": "Ihre Einsatzleitung, Monatsmitte",
+          "ask": "„Verdienen wir an dieser Person?“",
+          "today": "Sätze stehen in einer Tabelle, Stunden in einer anderen.",
+          "synax": "Der Margenbericht zeigt Verrechnungssatz, Kosten und Marge je Person.",
+          "link": "Einsätze ansehen"
+        },
+        "m4": {
+          "who": "Die Buchhaltung, Monatsende",
+          "ask": "„Was können wir abrechnen, und wer hat nicht gezahlt?“",
+          "today": "Stunden werden abgetippt und Verzug spät bemerkt.",
+          "synax": "Offene Stunden stehen bereit, und der Altersbericht zeigt den Verzug.",
+          "link": "Abrechnung ansehen"
+        }
       }
     },
     "it": {
@@ -4058,19 +4279,23 @@
         "lead": "Vier Schritte in einem Datensatz.",
         "s1": {
           "title": "Projekt anlegen",
-          "copy": "Projekt-ID, Rechnungskunde, Endkunde, Ort, Technologien und Status."
+          "copy": "Projekt-ID, Rechnungskunde, Endkunde, Ort, Technologien und Status.",
+          "link": "Projekt anlegen"
         },
         "s2": {
           "title": "Konditionen festlegen",
-          "copy": "Termine, Arbeitszeit, Wert, Währung, GST, Zyklus und Vertrag."
+          "copy": "Termine, Arbeitszeit, Wert, Währung, GST, Zyklus und Vertrag.",
+          "link": "Konditionen festlegen"
         },
         "s3": {
           "title": "Team benennen",
-          "copy": "Ansprechpartner des Kunden sowie Projektleiter und Koordinator."
+          "copy": "Ansprechpartner des Kunden sowie Projektleiter und Koordinator.",
+          "link": "Team und Stunden"
         },
         "s4": {
           "title": "Abrechnen und nachfassen",
-          "copy": "Berechnet, erhalten und offen, mit Excel-Export."
+          "copy": "Berechnet, erhalten und offen, mit Excel-Export.",
+          "link": "Abrechnung und Zahlungen"
         }
       },
       "see": {
@@ -4108,6 +4333,53 @@
         "a3": "Ja: fehlende Zeiten, Erlösrückstand und Verträge mit Ende in 30 Tagen.",
         "q4": "Wie schnell können wir mit unseren Projekten starten?",
         "a4": "Das hängt von der Zahl der Projekte und Kunden ab und davon, wie vollständig Vertrags- und Abrechnungsdaten sind. Der Einführungsplan wird mit Ihnen abgestimmt; Sie können mit den laufenden Projekten beginnen."
+      },
+      "jump": {
+        "problems": "Die Fragen",
+        "flow": "So funktioniert es",
+        "see": "Was Sie sehen"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Der Monat endet. Verdient das Projekt Geld?",
+        "lead": "Vier Fragen, die jeder Dienstleister vor der Rechnung hört.",
+        "col": {
+          "ask": "Jemand fragt",
+          "today": "Heute",
+          "synax": "In Synax"
+        },
+        "pick": "Das passiert uns",
+        "picked": "Ja, das sind wir",
+        "countNone": "Haken Sie an, was bei Ihnen passiert.",
+        "count": "{n} von 4 gewählt. Die zeigen wir zuerst.",
+        "m1": {
+          "who": "Die Geschäftsführung, Montag",
+          "ask": "„Verdient dieses Projekt Geld?“",
+          "today": "Vertragswert in einer Datei, Stunden in einer anderen.",
+          "synax": "Vertragswert, aus Stundenzetteln Erwirtschaftetes, berechnet und erhalten auf einem Bildschirm.",
+          "link": "Analysen ansehen"
+        },
+        "m2": {
+          "who": "Die Buchhaltung, Monatsmitte",
+          "ask": "„Wie viel steht noch aus?“",
+          "today": "Jemand addiert Rechnungen aus Mails und einer Tabelle.",
+          "synax": "Berechnet, erhalten und offen je Geschäftsjahr, mit Excel-Export.",
+          "link": "Abrechnung ansehen"
+        },
+        "m3": {
+          "who": "Die Teamleitung, Monatsende",
+          "ask": "„Wessen Stundenzettel fehlt?“",
+          "today": "Es fällt auf, wenn die Rechnung schon zu spät ist.",
+          "synax": "Projekte mit Werktagen ohne Stunden werden benannt, mit dem noch nicht gezählten Betrag.",
+          "link": "Warnungen ansehen"
+        },
+        "m4": {
+          "who": "Ihr Kunde, am Telefon",
+          "ask": "„Wann endet unser Vertrag?“",
+          "today": "Das Datum steht in einem PDF in irgendeinem Postfach.",
+          "synax": "Vertrag und Termine bleiben am Projekt; ein baldiges Ende wird markiert.",
+          "link": "Vertrag ansehen"
+        }
       }
     },
     "assets": {
@@ -4159,19 +4431,23 @@
         "lead": "Vier Schritte in einem Datensatz.",
         "s1": {
           "title": "Gerät erfassen",
-          "copy": "Name, Art, Firma, Standort, Marke, Modell und Serie. Der Code wird erzeugt."
+          "copy": "Name, Art, Firma, Standort, Marke, Modell und Serie. Der Code wird erzeugt.",
+          "link": "Register ansehen"
         },
         "s2": {
           "title": "Zustand notieren",
-          "copy": "Kaufdatum, Garantieende, Anfangszustand und Status."
+          "copy": "Kaufdatum, Garantieende, Anfangszustand und Status.",
+          "link": "Garantie ansehen"
         },
         "s3": {
           "title": "Ausgeben",
-          "copy": "Mitarbeiter, Ausgabedatum, geplante Rückgabe und Zustand."
+          "copy": "Mitarbeiter, Ausgabedatum, geplante Rückgabe und Zustand.",
+          "link": "Zuweisung ansehen"
         },
         "s4": {
           "title": "Zurücknehmen",
-          "copy": "Rückgabedatum und Zustand, oder Verlust abschließen."
+          "copy": "Rückgabedatum und Zustand, oder Verlust abschließen.",
+          "link": "Rückgaben ansehen"
         }
       },
       "see": {
@@ -4213,6 +4489,53 @@
         "a5": "Ja. Jedes Gerät hat eine Historie, Rückgaben werden erfasst, und Verluste können abgeschlossen werden.",
         "q6": "Wie schnell steht unser Geräteverzeichnis?",
         "a6": "Das hängt von der Zahl der Geräte und vom Stand Ihrer Liste ab. Arten anlegen, dann jedes Gerät erfassen."
+      },
+      "jump": {
+        "problems": "Die Fragen",
+        "flow": "So funktioniert es",
+        "see": "Was Sie sehen"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Montag beginnt jemand Neues. Welcher Laptop ist frei?",
+        "lead": "Vier Fragen, die jedes Büro zu seiner Ausstattung hört.",
+        "pick": "Das passiert uns",
+        "picked": "Ja, das sind wir",
+        "countNone": "Haken Sie an, was bei Ihnen passiert.",
+        "count": "{n} von 4 gewählt. Die zeigen wir zuerst.",
+        "m1": {
+          "who": "Die Personalabteilung, vor dem Start",
+          "ask": "„Welchen Laptop kann ich ausgeben?“",
+          "today": "Jemand schaut ins Regal und in eine alte Tabelle.",
+          "synax": "Das Register zeigt je Typ, was frei und was zugewiesen ist.",
+          "link": "Register ansehen"
+        },
+        "m2": {
+          "who": "Eine Führungskraft, am letzten Tag",
+          "ask": "„Was haben wir dieser Person gegeben?“",
+          "today": "Niemand erinnert sich an Ladegerät oder Headset.",
+          "synax": "Die Zuweisung nennt Gerät, Zubehör und Ausgabedatum.",
+          "link": "Zuweisung ansehen"
+        },
+        "m3": {
+          "who": "Die Buchhaltung, vor einer Reparatur",
+          "ask": "„Ist noch Garantie darauf?“",
+          "today": "Die Rechnung wird erst nach der Zahlung gesucht.",
+          "synax": "Garantiebeginn und -ende stehen bei jedem Gerät.",
+          "link": "Garantie ansehen"
+        },
+        "m4": {
+          "who": "Der Auditor",
+          "ask": "„Wer hatte es vor dem Schaden?“",
+          "today": "Alte Mails und Erinnerung nennen verschiedene Namen.",
+          "synax": "Jedes Gerät behält seine Historie: was, wann, bei wem und durch wen.",
+          "link": "Historie ansehen"
+        },
+        "col": {
+          "ask": "Jemand fragt",
+          "today": "Heute",
+          "synax": "In Synax"
+        }
       }
     }
   },
@@ -6060,50 +6383,12 @@
       "eyebrow": "Fertigungs-ERP · Verkauf, Einkauf und Lager",
       "titleHead": "Wissen, was bestellt ist,",
       "titleTail": "und was angekommen ist",
-      "lead": "Von der Anfrage bis zum Material im Lager folgt jedes Dokument dem vorherigen.",
+      "lead": "Führen Sie einen Auftrag von der Anfrage bis in die Werkstatt. Sie entscheiden, was ankommt und was besteht.",
       "more": "So laufen Verkauf, Einkauf und Lager",
       "jump": {
-        "problems": "Das Problem",
-        "flow": "So funktioniert es",
-        "inside": "Inhalt",
+        "calls": "Anrufe am Montag",
+        "desks": "Wer macht was",
         "next": "Wie es weitergeht"
-      },
-      "lanes": {
-        "sell": "Was Sie verkaufen",
-        "buy": "Was Sie einkaufen",
-        "job": "Lager",
-        "ready": "Auftrag geprüft, Material auf Lager. Der Job kann starten.",
-        "hint": "Probieren Sie es: Dokument antippen",
-        "sample": "Beispieldaten",
-        "d1": "Anfrage",
-        "d2": "Angebot",
-        "d3": "Kundenauftrag",
-        "d4": "Vertragsprüfung",
-        "d5": "Bedarfsanforderung",
-        "d6": "Bestellung",
-        "d7": "Lagereingang",
-        "d8": "Wareneingang",
-        "n1": "Die Anfrage mit Angebotsfrist.",
-        "n2": "Ihr Angebot zur Anfrage.",
-        "n3": "Der Auftrag mit Termin und Abrechnung.",
-        "n4": "Prüfung vor Arbeitsbeginn.",
-        "n5": "Eine Abteilung fordert Material an.",
-        "n6": "Die freigegebene Bestellung.",
-        "n7": "Material trifft ein und wird erfasst.",
-        "n8": "Der Eingang steht im Materialbuch."
-      },
-      "problems": {
-        "tag": "Was heute schiefläuft",
-        "title": "Die Fragen jedes Inhabers",
-        "lead": "Aufträge in Mails, Einkäufe im Heft, Bestand im Kopf. Wählen Sie eine Frage.",
-        "q1": "Welche Aufträge sind überfällig?",
-        "a1": "Das Register zeigt überfällige, fällige und nicht berechnete.",
-        "q2": "Ist die Lieferung da?",
-        "a2": "Wareneingang zeigt, was je Bestellung ankam.",
-        "q3": "Hat das Material bestanden?",
-        "a3": "Die Prüfung erfasst angenommene und abgelehnte Mengen.",
-        "q4": "Was schulden wir dem Lieferanten?",
-        "a4": "Verbindlichkeiten zeigen erhalten, unberechnet, offen, fällig."
       },
       "views": {
         "sample": "Beispieldaten",
@@ -6152,92 +6437,6 @@
           "x4": "₹ 65,000"
         }
       },
-      "try": {
-        "title": "Probieren Sie es: {n} Stück annehmen",
-        "received": "Erhalten: {n}",
-        "accepted": "Geprüft gut: {n}",
-        "pending": "Noch offen",
-        "rejected": "Abgelehnt",
-        "stock": "Ins Lager",
-        "sample": "Beispieldaten"
-      },
-      "flow": {
-        "tag": "So funktioniert es",
-        "label": "Von der Anfrage zum Bestand",
-        "title": "Sechs Schritte, ein Faden",
-        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
-        "s1": {
-          "title": "Anfrage",
-          "copy": "Erfasst und angeboten."
-        },
-        "s2": {
-          "title": "Auftrag",
-          "copy": "Mit Termin eingetragen."
-        },
-        "s3": {
-          "title": "Prüfung",
-          "copy": "Vor der Zusage."
-        },
-        "s4": {
-          "title": "Einkauf",
-          "copy": "Anforderung, Freigabe, Bestellung."
-        },
-        "s5": {
-          "title": "Eingang",
-          "copy": "Lager, Prüfung, Beleg."
-        },
-        "s6": {
-          "title": "Ausgabe",
-          "copy": "Materialanforderungen aus der Halle."
-        }
-      },
-      "inside": {
-        "tag": "Inhalt",
-        "title": "Vom Auftrag zum Lager in sechs Teilen",
-        "lead": "Jeder Teil ersetzt ein Buch.",
-        "m1": {
-          "title": "Anfragen und Angebote",
-          "copy": "Jede Anfrage mit Angebot.",
-          "c1": "Frist",
-          "c2": "Priorität",
-          "c3": "Status"
-        },
-        "m2": {
-          "title": "Kundenaufträge",
-          "copy": "Stand jedes Auftrags.",
-          "c1": "Termin",
-          "c2": "Abrechnung",
-          "c3": "Prüfung"
-        },
-        "m3": {
-          "title": "Einkauf",
-          "copy": "Anfordern, freigeben, bestellen.",
-          "c1": "Anforderung",
-          "c2": "Bestellung",
-          "c3": "Freigabe"
-        },
-        "m4": {
-          "title": "Wareneingang",
-          "copy": "Nichts ohne Beleg.",
-          "c1": "Eingang",
-          "c2": "Prüfung",
-          "c3": "Beleg"
-        },
-        "m5": {
-          "title": "Lager",
-          "copy": "Verlässlicher Bestand.",
-          "c1": "Materialbuch",
-          "c2": "Ausgaben",
-          "c3": "Inventur"
-        },
-        "m6": {
-          "title": "Verbindlichkeiten",
-          "copy": "Was Sie schulden.",
-          "c1": "Unberechnet",
-          "c2": "Offen",
-          "c3": "Fällig"
-        }
-      },
       "next": {
         "tag": "Wie es weitergeht",
         "title": "Der Auftrag geht in die Halle",
@@ -6258,6 +6457,162 @@
       "cta": {
         "title": "Den Auftrag führen, nicht das Papier",
         "text": "Sehen Sie Ihre Aufträge in Synax Fertigungs-ERP."
+      },
+      "story": {
+        "thread": "Schritte des Auftrags",
+        "trail": "Bisherige Belege",
+        "arrived": "Wie viele kamen an?",
+        "passed": "Wie viele sind gut?",
+        "again": "Auftrag erneut durchlaufen",
+        "ordered": "Bestellt",
+        "store": "Freigegeben",
+        "coming": "Noch offen",
+        "hint": "Ihr Zug: den blauen Knopf drücken",
+        "sample": "Beispielauftrag",
+        "rfq": {
+          "who": "Vertrieb · Montag",
+          "line": "Ein Pumpenbauer fragt {n} Flansche an und will diese Woche Ihren Preis.",
+          "action": "Start",
+          "doc": "Anfrage",
+          "note": "{n} Flansche · Angebot bis Freitag",
+          "stamp": "Erfasst"
+        },
+        "quote": {
+          "who": "Vertrieb",
+          "line": "Das Angebot geht zur Anfrage raus. Kein Suchen in alten Mails.",
+          "action": "Angebot senden",
+          "doc": "Angebot",
+          "note": "Zu RFQ-0042",
+          "stamp": "Gesendet"
+        },
+        "po": {
+          "who": "Vertrieb",
+          "line": "Zusage. Die Kundenbestellung wird mit Termin erfasst.",
+          "action": "Bestellung erfassen",
+          "doc": "Kundenbestellung",
+          "note": "{n} Stück · Termin gesetzt",
+          "stamp": "Erfasst"
+        },
+        "review": {
+          "who": "Vor der Zusage",
+          "line": "Der Auftrag wird zuerst geprüft.",
+          "action": "Vertrag prüfen",
+          "doc": "Vertragsprüfung",
+          "note": "Vor Arbeitsbeginn geprüft",
+          "stamp": "Geprüft"
+        },
+        "indent": {
+          "who": "Fertigung",
+          "line": "Material wird gebraucht. Die Bedarfsmeldung geht zur Freigabe.",
+          "action": "Material anfordern",
+          "doc": "Bedarfsmeldung",
+          "note": "Material für {n} Stück",
+          "stamp": "Freigegeben"
+        },
+        "vendor": {
+          "who": "Einkauf",
+          "line": "Der Lieferant erhält eine freigegebene Bestellung über {n}.",
+          "action": "Beim Lieferanten bestellen",
+          "doc": "Lieferantenbestellung",
+          "note": "{n} Stück bestellt",
+          "stamp": "Freigegeben"
+        },
+        "inward": {
+          "who": "Lager · der Lkw ist da",
+          "line": "{received} Stück sind angekommen. {short} stehen noch aus.",
+          "action": "Material annehmen",
+          "doc": "Wareneingang",
+          "note": "Torbuchung · {received} von {n} erhalten",
+          "stamp": "Erfasst"
+        },
+        "inspect": {
+          "who": "Qualität",
+          "line": "{good} angenommen, {rejected} abgelehnt.",
+          "action": "Prüfen",
+          "doc": "Eingangsprüfung",
+          "note": "Angenommen {good} · abgelehnt {rejected}",
+          "stamp": "Geprüft"
+        },
+        "grn": {
+          "who": "Lager",
+          "line": "Der Eingang wird im Materialbuch geführt.",
+          "action": "WE-Beleg erstellen",
+          "doc": "WE-Beleg",
+          "note": "Zu PO-RM-0005",
+          "stamp": "Erhalten"
+        },
+        "issue": {
+          "who": "Werkstatt",
+          "line": "Die Werkstatt fordert Material an und die Arbeit beginnt.",
+          "action": "An die Werkstatt ausgeben",
+          "doc": "Materialanforderung",
+          "note": "Aus dem Bestand",
+          "stamp": "Angelegt"
+        }
+      },
+      "calls": {
+        "tag": "Montag, 9 Uhr",
+        "title": "Vier Anrufe, sofort beantwortet",
+        "lead": "Wählen Sie einen Anruf. Die passende Zeile leuchtet auf.",
+        "open": "Sie öffnen",
+        "say": "Sie sagen",
+        "c1": {
+          "who": "Ihr Kunde",
+          "ask": "Ist mein Auftrag verspätet?",
+          "reply": "Das Register zeigt Überfälliges, bald Fälliges und noch nicht Berechnetes."
+        },
+        "c2": {
+          "who": "Fertigungsleitung",
+          "ask": "Ist das Material da?",
+          "reply": "Das WE-Register antwortet, mit Bestellung und Rechnungsnummer."
+        },
+        "c3": {
+          "who": "Qualitätsleitung",
+          "ask": "Wie viel kann ich nutzen?",
+          "reply": "Die Prüfung zeigt angenommene und abgelehnte Menge."
+        },
+        "c4": {
+          "who": "Ihr Lieferant",
+          "ask": "Wann werde ich bezahlt?",
+          "reply": "Die Verbindlichkeiten zeigen Unberechnetes, Offenes und Fälliges."
+        }
+      },
+      "desks": {
+        "tag": "Ihr Team",
+        "title": "Niemand tippt doppelt",
+        "lead": "Jeder Platz startet mit dem, was der vorige gespeichert hat.",
+        "sales": {
+          "name": "Vertrieb",
+          "says": "„Ich sehe jede Anfrage ohne Angebot.“",
+          "d1": "Erfasst die Anfrage mit Termin und Priorität.",
+          "d2": "Sendet das Angebot.",
+          "d3": "Erfasst die Kundenbestellung.",
+          "passes": "Gibt einen geprüften Auftrag weiter."
+        },
+        "purchase": {
+          "name": "Einkauf",
+          "says": "„Ich kaufe nur Freigegebenes.“",
+          "d1": "Übernimmt die Bedarfsmeldung.",
+          "d2": "Holt die Freigabe.",
+          "d3": "Erstellt die Bestellung.",
+          "passes": "Gibt eine Bestellung zur Annahme weiter."
+        },
+        "store": {
+          "name": "Lager",
+          "says": "„Nichts kommt ohne Beleg herein.“",
+          "d1": "Erfasst den Wareneingang.",
+          "d2": "Lässt prüfen und erstellt den Beleg.",
+          "d3": "Bedient Anforderungen und zählt Bestand.",
+          "passes": "Gibt verlässlichen Bestand weiter."
+        },
+        "accounts": {
+          "name": "Buchhaltung",
+          "says": "„Ich weiß, was wir schulden.“",
+          "d1": "Sieht Erhaltenes ohne Rechnung.",
+          "d2": "Verfolgt offene Posten.",
+          "d3": "Sieht Fälliges.",
+          "passes": "Gibt eine Liste zum Handeln weiter."
+        }
       }
     },
     "routeCards": {
@@ -6267,177 +6622,12 @@
       "eyebrow": "Fertigungs-ERP · Laufkarten",
       "titleHead": "Kein Job startet blind,",
       "titleTail": "keiner geht verloren",
-      "lead": "Die Laufkarte wird freigegeben, wenn der Auftrag vollständig ist, und begleitet jeden Arbeitsgang.",
+      "lead": "Begleiten Sie einen Auftrag durch Ihre Halle. Er startet erst, wenn die Bestellung vollständig ist, und jedes Teil wird gezählt.",
       "more": "So funktionieren Laufkarten",
       "jump": {
-        "problems": "Das Problem",
-        "flow": "So funktioniert es",
-        "inside": "Inhalt",
+        "rush": "Ein Eilauftrag",
+        "paper": "Papier oder Karte",
         "next": "Wie es weitergeht"
-      },
-      "card": {
-        "title": "Laufkarte R-0012",
-        "sub": "Kundenauftrag 4471 · Menge 50",
-        "released": "Freigegeben",
-        "hold": "Gesperrt",
-        "hint": "Probieren Sie es: Prüfung abhaken",
-        "sample": "Beispieldaten",
-        "c1": "Auftragsbestätigung",
-        "c2": "Unterschrift des Kunden",
-        "c3": "Papierakte geprüft",
-        "o1": "Sägen",
-        "o2": "Drehen",
-        "o3": "Fräsen",
-        "o4": "Prüfen",
-        "m1": "Säge S-01",
-        "m2": "CNC T-02",
-        "m3": "BAZ M-03",
-        "m4": "QS-Platz"
-      },
-      "problems": {
-        "tag": "Was heute schiefläuft",
-        "title": "Die Fragen in der Halle",
-        "lead": "Eine Papierkarte fehlt und jemand sucht den Job. Wählen Sie eine Frage.",
-        "q1": "Warum läuft der Job noch nicht?",
-        "a1": "Die Liste zeigt, was vor der Laufkarte fehlt.",
-        "q2": "Wie viele sind fertig?",
-        "a2": "Der Bediener bestätigt die Menge, bei Abweichung mit Grund.",
-        "q3": "Welche Maschine ist überlastet?",
-        "a3": "Die Belastung zeigt geplante Zeit je Maschine und Tag.",
-        "q4": "Wo ist der Job jetzt?",
-        "a4": "Jede Laufkarte führt Arbeitsgänge und Fortschritt."
-      },
-      "views": {
-        "sample": "Beispieldaten",
-        "h1": "Auftrag noch nicht frei",
-        "v1": {
-          "r1": "Bestätigung",
-          "x1": "Unvollständig",
-          "r2": "Unterschrift",
-          "x2": "Fehlt",
-          "r3": "Papierakte",
-          "x3": "Nicht geprüft",
-          "r4": "Laufkarte",
-          "x4": "Noch nicht"
-        },
-        "h2": "Rückmeldung",
-        "v2": {
-          "r1": "Maschinenzähler",
-          "x1": "50",
-          "r2": "Gutteile bestätigt",
-          "x2": "48",
-          "r3": "Abweichung",
-          "x3": "2",
-          "r4": "Grund",
-          "x4": "Erfasst"
-        },
-        "h3": "Belastung heute",
-        "v3": {
-          "r1": "CNC T-02",
-          "x1": "72%",
-          "r2": "BAZ M-03",
-          "x2": "88%",
-          "r3": "BAZ M-04",
-          "x3": "112%",
-          "r4": "Säge S-01",
-          "x4": "40%"
-        },
-        "h4": "Laufkarte R-0012",
-        "v4": {
-          "r1": "10 Sägen",
-          "x1": "Fertig",
-          "r2": "20 Drehen",
-          "x2": "Fertig",
-          "r3": "30 Fräsen",
-          "x3": "24 / 50",
-          "r4": "40 Prüfen",
-          "x4": "Wartet"
-        }
-      },
-      "try": {
-        "title": "Probieren Sie es: eine Maschine für {n} Minuten Schicht belegen",
-        "planned": "Geplante Arbeit: {n} Minuten",
-        "room": "Noch Platz",
-        "full": "Fast voll",
-        "over": "Überbucht: Job verschieben",
-        "sample": "Beispieldaten"
-      },
-      "flow": {
-        "tag": "So funktioniert es",
-        "label": "Vom Auftrag bis zum Versand",
-        "title": "Eine Karte, sechs Schritte",
-        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
-        "s1": {
-          "title": "Auftrag",
-          "copy": "Der Kundenauftrag wird erfasst."
-        },
-        "s2": {
-          "title": "Freigabe",
-          "copy": "Prüfungen bestanden, Karte erstellt."
-        },
-        "s3": {
-          "title": "Planung",
-          "copy": "Der Job kommt auf eine Maschine."
-        },
-        "s4": {
-          "title": "Fertigung",
-          "copy": "Der Bediener arbeitet und meldet."
-        },
-        "s5": {
-          "title": "Prüfung",
-          "copy": "Teile werden geprüft."
-        },
-        "s6": {
-          "title": "Versand",
-          "copy": "Mit allen Papieren."
-        }
-      },
-      "inside": {
-        "tag": "Inhalt",
-        "title": "Alles auf der Karte",
-        "lead": "Sechs Teile ersetzen die Papierkarte.",
-        "m1": {
-          "title": "Laufkarten",
-          "copy": "Eine je Job.",
-          "c1": "Auftrag",
-          "c2": "Menge",
-          "c3": "Arbeitsgänge"
-        },
-        "m2": {
-          "title": "Freigabeprüfungen",
-          "copy": "Unvollständiges wartet.",
-          "c1": "Bestätigung",
-          "c2": "Unterschrift",
-          "c3": "Akte"
-        },
-        "m3": {
-          "title": "Belastung",
-          "copy": "Kapazität vor der Zusage.",
-          "c1": "Je Maschine",
-          "c2": "Je Tag",
-          "c3": "Überbucht"
-        },
-        "m4": {
-          "title": "Bedienerkarte",
-          "copy": "Wer was gemacht hat.",
-          "c1": "Bediener",
-          "c2": "Maschine",
-          "c3": "Menge"
-        },
-        "m5": {
-          "title": "Maschinenzähler",
-          "copy": "Vorschlag der Maschine.",
-          "c1": "Zyklen",
-          "c2": "Bestätigen",
-          "c3": "Grund"
-        },
-        "m6": {
-          "title": "Qualität",
-          "copy": "Der Job trägt seine Prüfungen.",
-          "c1": "Prüfung",
-          "c2": "FAIR",
-          "c3": "Zertifikat"
-        }
       },
       "next": {
         "tag": "Wie es weitergeht",
@@ -6459,6 +6649,62 @@
       "cta": {
         "title": "Jeder Job auf einer auffindbaren Karte",
         "text": "Sehen Sie Ihre Jobs in Synax Fertigungs-ERP."
+      },
+      "walk": {
+        "o1": "Sägen",
+        "o2": "Drehen",
+        "o3": "Fräsen",
+        "o4": "Prüfen",
+        "c1": "Auftragsbestätigung erledigt",
+        "c2": "Gegengezeichnete Kopie erhalten",
+        "c3": "Papierkopien abgelegt",
+        "x1": "Auftragsbestätigung unvollständig",
+        "x2": "Gegengezeichnete Kopie fehlt",
+        "x3": "Papierkopien nicht angehakt",
+        "release": "Laufkarte erstellen",
+        "reject": "Ausschuss",
+        "rework": "Nacharbeit",
+        "at": "{machine} hat {n} Teile zu bearbeiten.",
+        "confirm": "{n} gut melden",
+        "ok": "{n} gut",
+        "done": "{start} gestartet. {good} gut, {reject} Ausschuss, {rework} Nacharbeit.",
+        "again": "Noch einen Auftrag",
+        "hintLock": "Ihr Zug: drei Prüfungen abhaken, dann Karte erstellen",
+        "hintRun": "Ihr Zug: Ausschuss oder Nacharbeit eintragen, dann melden",
+        "sample": "Beispielauftrag"
+      },
+      "rush": {
+        "tag": "11 Uhr",
+        "title": "Ein Eilauftrag kommt. Wohin damit?",
+        "lead": "Maschine wählen, als geplant speichern, dann die Auslastung lesen.",
+        "job": "Eilauftrag · {n} Minuten Fräsen",
+        "ask": "Welche Maschine bekommt ihn?",
+        "room": "{machine} steigt auf {n} %. Es ist Platz.",
+        "full": "{machine} steigt auf {n} %. Passt knapp.",
+        "over": "{machine} steigt auf {n} %. Überbucht: andere wählen.",
+        "sample": "Beispielschicht mit 480 Minuten",
+        "save": "Als geplant speichern",
+        "back": "Lauf stornieren",
+        "picked": "{machine} gewählt. Speichern zeigt die Auslastung."
+      },
+      "paper": {
+        "tag": "Dieselbe Halle",
+        "title": "Was ohne Papier anders ist",
+        "lead": "Nebeneinander: links Papier, rechts Laufkarte.",
+        "paper": "Auf Papier",
+        "card": "Auf der Laufkarte",
+        "q1": "Warum nicht gestartet?",
+        "q2": "Wie viele sind fertig?",
+        "q3": "Welche Maschine ist überlastet?",
+        "q4": "Wo ist der Auftrag?",
+        "p1": "Jemand ruft im Büro an.",
+        "a1": "Die Auftragsliste zeigt, was vor der Laufkarte fehlt.",
+        "p2": "Die Zahl steht auf einem Zettel.",
+        "a2": "Die Bediener erfassen gut, Ausschuss und Nacharbeit je Arbeitsgang.",
+        "p3": "Man merkt es, wenn es zu spät ist.",
+        "a3": "Die Auslastung zeigt geplante Zeit je Maschine und Tag.",
+        "p4": "Ein Rundgang von Maschine zu Maschine.",
+        "a4": "Jede Laufkarte führt ihre Arbeitsgänge und den Stand."
       }
     },
     "machines": {
@@ -8896,6 +9142,2946 @@
       "cta": {
         "title": "Keine Stunden mehr abtippen",
         "text": "Sehen Sie Ihre Abrechnung in Synax."
+      }
+    },
+    "costMargin": {
+      "name": "Kosten und Marge",
+      "seoTitle": "Projektkosten und Marge im Blick",
+      "seoDescription": "Entwicklerkosten gegen Monatsabrechnung je Projekt, mit Marge, Stufen und Was-wäre-wenn.",
+      "eyebrow": "Projekte · Kosten und Marge",
+      "titleHead": "Wissen, welches Projekt",
+      "titleTail": "Geld verdient",
+      "lead": "Entwicklerkosten gegen Monatsabrechnung je Projekt, Handlungsbedarf zuerst.",
+      "more": "Welche Projekte verdienen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "board": {
+        "sample": "Beispieldaten",
+        "a": "Projekt A",
+        "b": "Projekt B",
+        "c": "Projekt C",
+        "d": "Projekt D",
+        "actNow": "Handeln",
+        "review": "Prüfen",
+        "monitor": "Beobachten",
+        "healthy": "Gesund",
+        "devPct": "Kosten {n} der Abrechnung",
+        "whatIf": "Was-wäre-wenn · {project}",
+        "developer": "Entwickler {n}",
+        "billing": "Monatsabrechnung: {amount}",
+        "margin": "Marge {n}",
+        "hint": "Probieren: Entwickler abwählen oder Betrag ändern"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen der Geschäftsführung",
+        "lead": "Die Summe sieht gut aus, während ein Projekt den Gewinn aufzehrt. Wählen Sie eine Frage.",
+        "q1": "Welches Projekt verliert Geld?",
+        "a1": "Jedes Projekt zeigt Marge und Stufe.",
+        "q2": "Kostet ein Team zu viel?",
+        "a2": "Die Kosten werden mit Standardkosten je Projekt verglichen.",
+        "q3": "Was würde helfen?",
+        "a3": "Entwickler abwählen oder Abrechnung ändern. Nichts wird gespeichert.",
+        "q4": "Wer wird bezahlt, aber nicht berechnet?",
+        "a4": "Entwickler außerhalb laufender Projekte mit Monatskosten."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Zustand nach Stufe",
+        "v1": {
+          "r1": "Projekt D · 52%",
+          "x1": "Handeln",
+          "r2": "Projekt C · 35%",
+          "x2": "Prüfen",
+          "r3": "Projekt B · 22%",
+          "x3": "Beobachten",
+          "r4": "Projekt A · 18%",
+          "x4": "Gesund"
+        },
+        "h2": "Kosten gegen Standard",
+        "v2": {
+          "r1": "Projekt A",
+          "x1": "₹3,000 darunter",
+          "r2": "Projekt B",
+          "x2": "₹25,000 darüber",
+          "r3": "Projekt C",
+          "x3": "₹40,000 darüber",
+          "r4": "Projekt D",
+          "x4": "₹22,000 darüber"
+        },
+        "h3": "Projekt D · unter 30% kommen",
+        "v3": {
+          "r1": "Monatliche Kosten",
+          "x1": "₹52,000",
+          "r2": "Monatsabrechnung",
+          "x2": "₹1,00,000",
+          "r3": "Prüfen ab",
+          "x3": "30%",
+          "r4": "Nötige Abrechnung",
+          "x4": "₹1,73,334"
+        },
+        "h4": "Entwickler im Blick",
+        "v4": {
+          "r1": "Entwickler 9 · ohne Projekt",
+          "x1": "₹25,000",
+          "r2": "Entwickler 10 · ohne Projekt",
+          "x2": "₹20,000",
+          "r3": "Entwickler 1 · gezählt in",
+          "x3": "2 Projekten",
+          "r4": "Monatskosten ohne Abrechnung",
+          "x4": "₹45,000"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: eigene Grenzen setzen",
+        "review": "Prüfen ab {n}% der Abrechnung",
+        "act": "Handeln ab {n}% der Abrechnung",
+        "order": "Die Prüfgrenze darf nicht über der Handlungsgrenze liegen."
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Team zur Marge",
+        "title": "Sechs Schritte, eine Ansicht",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Projekt",
+          "copy": "Mit Abrechnung."
+        },
+        "s2": {
+          "title": "Team",
+          "copy": "Seine Entwickler."
+        },
+        "s3": {
+          "title": "Kosten",
+          "copy": "Monatliches CTC."
+        },
+        "s4": {
+          "title": "Vergleich",
+          "copy": "Mit der Abrechnung."
+        },
+        "s5": {
+          "title": "Stufe",
+          "copy": "Handeln bis Gesund."
+        },
+        "s6": {
+          "title": "Entscheiden",
+          "copy": "Prüfen, dann handeln."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Marge ohne Tabellen",
+        "lead": "Sechs Teile der Kostenprüfung. Marge heißt Abrechnung minus Entwicklerkosten.",
+        "m1": {
+          "title": "Zustand nach Stufe",
+          "copy": "Alles auf einen Blick.",
+          "c1": "Handeln",
+          "c2": "Prüfen",
+          "c3": "Beobachten oder gesund"
+        },
+        "m2": {
+          "title": "Standardkosten",
+          "copy": "Was ein Projekt kosten sollte.",
+          "c1": "Darüber",
+          "c2": "Darunter",
+          "c3": "Mehrbetrag"
+        },
+        "m3": {
+          "title": "Projektdetail",
+          "copy": "Woraus die Kosten bestehen.",
+          "c1": "Entwickler",
+          "c2": "Voice oder Technik",
+          "c3": "Monats-CTC"
+        },
+        "m4": {
+          "title": "Was-wäre-wenn",
+          "copy": "Testen vor dem Ändern.",
+          "c1": "Entwickler abwählen",
+          "c2": "Betrag ändern",
+          "c3": "Nichts gespeichert"
+        },
+        "m5": {
+          "title": "Eigene Schwellen",
+          "copy": "Ihre Grenzen.",
+          "c1": "Prüfen ab",
+          "c2": "Handeln ab",
+          "c3": "Standardwerte"
+        },
+        "m6": {
+          "title": "Bank und Bericht",
+          "copy": "Was nicht berechnet wird.",
+          "c1": "Nicht berechnete Entwickler",
+          "c2": "In mehreren Projekten",
+          "c3": "PDF laden"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Marge",
+        "lead": "Woher Personen und Abrechnung kommen.",
+        "n1": {
+          "title": "Projektmanagement",
+          "copy": "Verträge, Abrechnung, Hinweise."
+        },
+        "n2": {
+          "title": "HRMS",
+          "copy": "Die Menschen und ihre Anwesenheit."
+        },
+        "n3": {
+          "title": "Einsätze",
+          "copy": "Marge bei vermitteltem Personal."
+        }
+      },
+      "cta": {
+        "title": "Finden Sie das Verlustprojekt",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      }
+    },
+    "teamHours": {
+      "name": "Team und Stunden",
+      "seoTitle": "Projektteams und Stundenzettel",
+      "seoDescription": "Entwickler je Projekt, tägliche Stunden und Urlaub, Monatssummen, Umsatz und Excel-Export.",
+      "eyebrow": "Projekte · Team und Stunden",
+      "titleHead": "Wer macht was,",
+      "titleTail": "und wie lange",
+      "lead": "Entwickler je Projekt, tägliche Stunden und Urlaub und die Monatssummen ohne Tabelle.",
+      "more": "Wer arbeitet woran, und wie lange",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen zum Monatsende",
+        "lead": "Teams, Stunden und Urlaub liegen in getrennten Tabellen, die Rechnung wartet. Wählen Sie eine Frage.",
+        "q1": "Wer arbeitet woran?",
+        "a1": "Jedes Projekt hat Technik- und Voice-Entwickler und seine Schicht.",
+        "q2": "Wie viele Stunden je Projekt?",
+        "a2": "Die Monatsliste zeigt Tage, Stunden und Mehrstunden.",
+        "q3": "Wie viel Urlaub gab es?",
+        "a3": "Bezahlter, unbezahlter Urlaub und Feiertage werden erfasst und summiert.",
+        "q4": "Was haben wir verdient und verloren?",
+        "a4": "Umsatz und Umsatzausfall, nur für berechtigte Rollen."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Projektteams",
+        "v1": {
+          "r1": "Projekt A · Früh",
+          "x1": "2 Entwickler",
+          "r2": "Projekt B · Früh",
+          "x2": "2 Entwickler",
+          "r3": "Projekt C · Nachmittag",
+          "x3": "3 Entwickler",
+          "r4": "Projekt D · Abend",
+          "x4": "1 Entwickler"
+        },
+        "h2": "Monatliche Stundenzettel",
+        "v2": {
+          "r1": "Projekt A",
+          "x1": "320 h",
+          "r2": "Projekt B",
+          "x2": "296 h",
+          "r3": "Projekt C",
+          "x3": "488 h",
+          "r4": "Projekt D",
+          "x4": "160 h"
+        },
+        "h3": "Urlaub im Monat · Projekt C",
+        "v3": {
+          "r1": "Bezahlt frei",
+          "x1": "2 Tage",
+          "r2": "Unbezahlt",
+          "x2": "1 Tag",
+          "r3": "Feiertage",
+          "x3": "3 Tage",
+          "r4": "Stunden",
+          "x4": "488 h"
+        },
+        "h4": "Umsatz",
+        "v4": {
+          "r1": "Projekt A · Umsatz",
+          "x1": "₹1,50,000",
+          "r2": "Projekt A · Ausfall",
+          "x2": "₹0",
+          "r3": "Projekt B · Umsatz",
+          "x3": "₹2,38,000",
+          "r4": "Projekt B · Ausfall",
+          "x4": "₹12,000"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Team je Schicht",
+        "morning": "Früh",
+        "afternoon": "Nachmittag",
+        "evening": "Abend",
+        "a": "Projekt A",
+        "b": "Projekt B",
+        "c": "Projekt C",
+        "d": "Projekt D",
+        "technical": "Technik",
+        "voice": "Voice",
+        "developer": "Entwickler {n}",
+        "none": "Keine"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Team zur Rechnung",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Zuordnen",
+          "copy": "Entwickler zum Projekt."
+        },
+        "s2": {
+          "title": "Schicht",
+          "copy": "Früh bis Abend."
+        },
+        "s3": {
+          "title": "Erfassen",
+          "copy": "Stunden je Tag."
+        },
+        "s4": {
+          "title": "Urlaub",
+          "copy": "Bezahlt, unbezahlt, Feiertag."
+        },
+        "s5": {
+          "title": "Prüfen",
+          "copy": "Der Monat je Projekt."
+        },
+        "s6": {
+          "title": "Abrechnen",
+          "copy": "Aus der Zeile heraus."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Der Monat ohne Tabellen",
+        "lead": "Sechs Teile, vom Team bis zur Rechnung.",
+        "m1": {
+          "title": "Team je Projekt",
+          "copy": "Wer zugeordnet ist.",
+          "c1": "Technik-Entwickler",
+          "c2": "Voice-Entwickler",
+          "c3": "Schicht"
+        },
+        "m2": {
+          "title": "Tageserfassung",
+          "copy": "Ein Eintrag je Tag.",
+          "c1": "Datum",
+          "c2": "Stunden",
+          "c3": "Als Urlaub markieren"
+        },
+        "m3": {
+          "title": "Urlaub und Feiertage",
+          "copy": "Automatisch gezählt.",
+          "c1": "Bezahlt",
+          "c2": "Unbezahlt",
+          "c3": "Monatskontingent"
+        },
+        "m4": {
+          "title": "Monatsansicht",
+          "copy": "Eine Zeile je Projekt.",
+          "c1": "Abrechenbare Tage",
+          "c2": "Stunden",
+          "c3": "Mehrstunden"
+        },
+        "m5": {
+          "title": "Umsatz",
+          "copy": "Nach Rolle.",
+          "c1": "Tag und Monat",
+          "c2": "Gesamtumsatz",
+          "c3": "Umsatzausfall"
+        },
+        "m6": {
+          "title": "Export und Rechnung",
+          "copy": "Weiterverwenden.",
+          "c1": "Zeitraum im selben Monat",
+          "c2": "Excel-Export",
+          "c3": "Rechnung erzeugen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Von Stunden zum Gewinn",
+        "lead": "Was das Team kostet und das Projekt einbringt.",
+        "n1": {
+          "title": "Kosten und Marge",
+          "copy": "Welches Projekt verdient."
+        },
+        "n2": {
+          "title": "Projektmanagement",
+          "copy": "Verträge und Abrechnung."
+        },
+        "n3": {
+          "title": "HRMS",
+          "copy": "Anwesenheit, Urlaub, Personen."
+        }
+      },
+      "cta": {
+        "title": "Keine Stunden mehr per Mail sammeln",
+        "text": "Sehen Sie Ihre Teams in Synax."
+      },
+      "sheet": {
+        "sample": "Beispieldaten",
+        "title": "Täglicher Stundenzettel",
+        "allowance": "Bezahlter Urlaub diesen Monat: 1",
+        "full": "8-h-Tag",
+        "long": "10-h-Tag",
+        "paid": "Bezahlt frei",
+        "unpaid": "Unbezahlt",
+        "holiday": "Feiertag",
+        "paidShort": "BU",
+        "unpaidShort": "UU",
+        "holidayShort": "FT",
+        "worked": "Tage",
+        "hours": "Stunden",
+        "day": "Tag {n}: {mark}",
+        "noPaid": "Kein bezahlter Urlaub mehr in diesem Monat.",
+        "hint": "Probieren: Markierung wählen, dann Tag klicken"
+      }
+    },
+    "projectBilling": {
+      "name": "Projektabrechnung",
+      "seoTitle": "Projektabrechnung und Zahlungseingänge verfolgen",
+      "seoDescription": "Vertragswert, berechnet, erhalten und offen je Projekt, Monat für Monat, mit Rechnungskopien und Excel-Export.",
+      "eyebrow": "Projekte · Abrechnung",
+      "titleHead": "Berechnet, erhalten,",
+      "titleTail": "noch offen",
+      "lead": "Rechnungen und Eingänge je Projekt, Monat für Monat, und der offene Betrag.",
+      "more": "Berechnetes und Offenes ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen zum Monatsende",
+        "lead": "Rechnungen liegen hier, Zahlungseingänge dort. Wählen Sie eine Frage.",
+        "q1": "Wie viel berechnet und erhalten?",
+        "a1": "Vier Summen: Vertrag, berechnet, erhalten, offen.",
+        "q2": "Welches Projekt schuldet uns noch?",
+        "a2": "Jede Zeile zeigt Vertrag, berechnet, erhalten, offen und Status.",
+        "q3": "Was war in einem Monat?",
+        "a3": "Die Zeitleiste hält Rechnung und Eingang je Monat.",
+        "q4": "Wo ist die Rechnungskopie?",
+        "a4": "Am Monat angehängt, mit Eingangsdatum."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Jahressummen",
+        "v1": {
+          "r1": "Vertragswert gesamt",
+          "x1": "₹36,00,000",
+          "r2": "Berechnet",
+          "x2": "₹14,00,000",
+          "r3": "Erhalten",
+          "x3": "₹11,60,000",
+          "r4": "Offen",
+          "x4": "₹2,40,000"
+        },
+        "h2": "Offen je Projekt",
+        "v2": {
+          "r1": "Projekt A",
+          "x1": "₹1,40,000",
+          "r2": "Projekt B",
+          "x2": "₹0",
+          "r3": "Projekt C",
+          "x3": "₹1,00,000",
+          "r4": "Projekt D",
+          "x4": "₹0"
+        },
+        "h3": "Projekt A · April",
+        "v3": {
+          "r1": "Rechnungsbetrag",
+          "x1": "₹1,00,000",
+          "r2": "Erhalten",
+          "x2": "₹60,000",
+          "r3": "Offen",
+          "x3": "₹40,000",
+          "r4": "Status",
+          "x4": "In Arbeit"
+        },
+        "h4": "Rechnung und Eingang",
+        "v4": {
+          "r1": "Anhang",
+          "x1": "PDF, JPG oder PNG",
+          "r2": "Eingegangen am",
+          "x2": "28. April",
+          "r3": "Suche",
+          "x3": "Projekt, Kunde oder Status",
+          "r4": "Export",
+          "x4": "Excel"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Vertrag, Abzüge, Abrechnung",
+        "contract": "Vertragsbetrag: {amount}",
+        "deduction": "Abzüge: {amount}",
+        "billed": "Berechnet: {amount}",
+        "result": "Vertragswert {value} · davon {n}% berechnet"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Vertrag zum Geldeingang",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Vertrag",
+          "copy": "Der Wert."
+        },
+        "s2": {
+          "title": "Rechnung",
+          "copy": "Betrag des Monats."
+        },
+        "s3": {
+          "title": "Anhängen",
+          "copy": "Die Kopie."
+        },
+        "s4": {
+          "title": "Eingang",
+          "copy": "Betrag und Datum."
+        },
+        "s5": {
+          "title": "Nachfassen",
+          "copy": "Was offen ist."
+        },
+        "s6": {
+          "title": "Export",
+          "copy": "Nach Excel."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Abrechnung an einem Ort",
+        "lead": "Sechs Teile der Projektabrechnung.",
+        "m1": {
+          "title": "Vier Summen",
+          "copy": "Das Jahr auf einen Blick.",
+          "c1": "Vertragswert",
+          "c2": "Berechnet und erhalten",
+          "c3": "Offen"
+        },
+        "m2": {
+          "title": "Projektliste",
+          "copy": "Eine Zeile je Projekt.",
+          "c1": "Vertrag",
+          "c2": "Offen",
+          "c3": "Status"
+        },
+        "m3": {
+          "title": "Zeitleiste",
+          "copy": "Monat für Monat.",
+          "c1": "Rechnungsbetrag",
+          "c2": "Erhalten",
+          "c3": "Datum"
+        },
+        "m4": {
+          "title": "Rechnungskopie",
+          "copy": "Beim Monat abgelegt.",
+          "c1": "PDF",
+          "c2": "JPG",
+          "c3": "PNG"
+        },
+        "m5": {
+          "title": "Schnell finden",
+          "copy": "Liste eingrenzen.",
+          "c1": "Jahr",
+          "c2": "Suche",
+          "c3": "Filter"
+        },
+        "m6": {
+          "title": "Unterlagen",
+          "copy": "Vollständig.",
+          "c1": "Excel-Export",
+          "c2": "Abgeschlossene Projekte",
+          "c3": "Monatstrend"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rund um die Abrechnung",
+        "lead": "Was das Geld verdient.",
+        "n1": {
+          "title": "Kosten und Marge",
+          "copy": "Welches Projekt verdient."
+        },
+        "n2": {
+          "title": "Team und Stunden",
+          "copy": "Wer und wie lange."
+        },
+        "n3": {
+          "title": "Projektmanagement",
+          "copy": "Verträge und Hinweise."
+        }
+      },
+      "cta": {
+        "title": "Offenen Beträgen nicht mehr nachlaufen",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "timeline": {
+        "sample": "Beispieldaten",
+        "title": "Projektabrechnung · ein Jahr",
+        "months": "Jan,Feb,Mär,Apr,Mai,Jun,Jul,Aug,Sep,Okt,Nov,Dez",
+        "contract": "Vertragswert",
+        "billed": "Berechnet",
+        "received": "Erhalten",
+        "outstanding": "Offen",
+        "ofContract": "{n} vom Vertrag",
+        "year": "dieses Projekt",
+        "invoiceAmount": "Rechnung · {month}: {amount}",
+        "receivedAmount": "Erhalten: {amount}",
+        "hint": "Probieren: Monat wählen, Beträge eingeben"
+      }
+    },
+    "projectAnalytics": {
+      "name": "Analysen",
+      "seoTitle": "Projektanalysen und Umsatzausblick",
+      "seoDescription": "Aus Stundenzetteln Verdientes gegen das Vertragstempo, Hinweise, Jahresvergleich, Kunden- und Finanzsicht und 12-Monats-Ausblick.",
+      "eyebrow": "Projekte · Analysen",
+      "titleHead": "Verdient jeder Vertrag",
+      "titleTail": "rechtzeitig?",
+      "lead": "Was Ihre Stundenzettel verdient haben gegen das, was der Vertrag erwartet, mit Hinweis bei fehlenden Stunden.",
+      "more": "Verdientes gegen Verträge ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen der Geschäftsführung",
+        "lead": "Die Lücke zeigt sich erst nach Monatsende. Wählen Sie eine Frage.",
+        "q1": "Verdienen wir im Vertragstempo?",
+        "a1": "Kumulierter Ertrag gegen das Vertragstempo, je Projekt.",
+        "q2": "Was braucht heute Aufmerksamkeit?",
+        "a2": "Hinweise: Ertrag hinter Plan, fehlende Zettel, überzogene Projekte.",
+        "q3": "Besser als letztes Jahr?",
+        "a3": "Umsatz, berechnet, erhalten und Projekte nebeneinander.",
+        "q4": "Hängen wir an einem Kunden?",
+        "a4": "Die Konzentration zeigt den Anteil des größten und der fünf größten."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Überblick",
+        "v1": {
+          "r1": "Vertragsumsatz",
+          "x1": "₹86,00,000",
+          "r2": "Verdient (Stunden)",
+          "x2": "₹71,00,000",
+          "r3": "Berechnet",
+          "x3": "₹64,00,000",
+          "r4": "Lead-Abschluss",
+          "x4": "25%"
+        },
+        "h2": "Hinweise",
+        "v2": {
+          "r1": "Ertrag hinter Plan",
+          "x1": "Risiko",
+          "r2": "Zettel fehlen",
+          "x2": "Beobachten",
+          "r3": "Über Enddatum",
+          "x3": "Beobachten",
+          "r4": "Vertrag läuft aus",
+          "x4": "Beobachten"
+        },
+        "h3": "Dieses Jahr gegen letztes",
+        "v3": {
+          "r1": "Vertragsumsatz",
+          "x1": "▲ 8,4%",
+          "r2": "Berechnet",
+          "x2": "▲ 6,1%",
+          "r3": "Erhalten",
+          "x3": "▲ 4,9%",
+          "r4": "Aktive Projekte",
+          "x4": "5 · Vorjahr 4"
+        },
+        "h4": "Kundenkonzentration",
+        "v4": {
+          "r1": "Größter Kunde",
+          "x1": "42%",
+          "r2": "Fünf größte",
+          "x2": "91%",
+          "r3": "Fremdwährung",
+          "x3": "60%",
+          "r4": "Kunden",
+          "x4": "8"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: die nächsten 12 Monate",
+        "chance": "Verlängerungschance: {n}%",
+        "worst": "Schlechtester Fall",
+        "base": "Basisfall",
+        "best": "Bester Fall",
+        "worstNote": "Nur feste Verträge",
+        "baseNote": "Erwartete Verlängerungen und gewichtete Leads",
+        "bestNote": "Alle Verlängerungen und hohe Abschlussquote"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Vertrag zum Ausblick",
+        "title": "Sechs Schritte, ein Zahlenstand",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Vertrag",
+          "copy": "Was unterschrieben ist."
+        },
+        "s2": {
+          "title": "Stunden",
+          "copy": "Jeden Tag."
+        },
+        "s3": {
+          "title": "Verdient",
+          "copy": "Gegen das Tempo."
+        },
+        "s4": {
+          "title": "Geld",
+          "copy": "Berechnet und erhalten."
+        },
+        "s5": {
+          "title": "Hinweise",
+          "copy": "Was zu tun ist."
+        },
+        "s6": {
+          "title": "Ausblick",
+          "copy": "Die 12 Monate."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Sechs Sichten auf Ihre Projekte",
+        "lead": "Die Reiter der Projektanalyse, mit Excel- und PDF-Export.",
+        "m1": {
+          "title": "Überblick",
+          "copy": "Der Monat auf einen Blick.",
+          "c1": "Vertrag und verdient",
+          "c2": "Berechnet",
+          "c3": "Hinweise"
+        },
+        "m2": {
+          "title": "Jahresvergleich",
+          "copy": "Heuer und Vorjahr.",
+          "c1": "Monat oder kumuliert",
+          "c2": "Umsatz",
+          "c3": "Projekte"
+        },
+        "m3": {
+          "title": "Projekte",
+          "copy": "Tempo je Projekt.",
+          "c1": "Fehlende Stunden",
+          "c2": "Hinter Plan",
+          "c3": "Über Enddatum"
+        },
+        "m4": {
+          "title": "Kunden und Leads",
+          "copy": "Woher Arbeit kommt.",
+          "c1": "Konzentration",
+          "c2": "Pipeline",
+          "c3": "Termine"
+        },
+        "m5": {
+          "title": "Finanzen",
+          "copy": "Wo das Geld steht.",
+          "c1": "Forderungsalter",
+          "c2": "Bruttomarge",
+          "c3": "Bankkosten"
+        },
+        "m6": {
+          "title": "Ausblick",
+          "copy": "Was kommt.",
+          "c1": "Schlecht, Basis, gut",
+          "c2": "Verlängerung",
+          "c3": "Folgejahr"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Hinter den Zahlen",
+        "lead": "Öffnen Sie, was Arbeit braucht.",
+        "n1": {
+          "title": "Projektabrechnung",
+          "copy": "Berechnet und offen."
+        },
+        "n2": {
+          "title": "Kosten und Marge",
+          "copy": "Welches Projekt verdient."
+        },
+        "n3": {
+          "title": "Team und Stunden",
+          "copy": "Woher die Stunden kommen."
+        }
+      },
+      "cta": {
+        "title": "Die Lücke vor Monatsende finden",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "pace": {
+        "sample": "Beispieldaten",
+        "title": "Ertragstempo · ein Projekt, ein Monat",
+        "value": "Vertrag diesen Monat: {amount}",
+        "chart": "{earned} von {due} verdient",
+        "earned": "Aus Stundenzetteln verdient: {amount}",
+        "pace": "Vertragstempo",
+        "day": "Werktag {n}",
+        "behind": "Ertrag hinter Plan",
+        "behindText": "{n}% des bisher fälligen Werts",
+        "missing": "Stundenzettel fehlen",
+        "missingText": "Werktage ohne Stunden: {n}, etwa {amount} noch nicht gezählt",
+        "onPace": "Jeder Werktag hat Stunden. Der Ertrag liegt im Plan.",
+        "hint": "Probieren: Tag anklicken, Stunden zufügen oder entfernen"
+      }
+    },
+    "projectSignals": {
+      "name": "Hinweise",
+      "seoTitle": "Warnhinweise für Projekte",
+      "seoDescription": "Hinweise auf fehlende Stundenzettel, auslaufende Verträge, überzogene Projekte und Ertrag hinter Plan.",
+      "eyebrow": "Projekte · Hinweise",
+      "titleHead": "Wissen, bevor",
+      "titleTail": "der Monat endet",
+      "lead": "Fehlende Zettel, auslaufende Verträge und Ertrag hinter Plan, mit den betroffenen Projekten.",
+      "more": "Hinweise vor Monatsende sehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen der Geschäftsführung",
+        "lead": "Ein Vertrag läuft aus oder eine Woche Stunden fehlt, und man merkt es zu spät. Wählen Sie eine Frage.",
+        "q1": "Was ist heute zu tun?",
+        "a1": "Jeder Hinweis hat eine Stufe: Risiko oder Beobachten.",
+        "q2": "Wessen Stunden fehlen?",
+        "a2": "Projekte mit Werktagen ohne Stunden werden genannt, mit ungezähltem Betrag.",
+        "q3": "Welche Verträge verlängern?",
+        "a3": "Endet bald und Enddatum vorbei stehen je Projekt.",
+        "q4": "Hängen wir an einem Kunden?",
+        "a4": "Ein Hinweis zeigt den Anteil eines Kunden am Monat."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Hinweise",
+        "v1": {
+          "r1": "Ertrag hinter Plan",
+          "x1": "Risiko",
+          "r2": "Zettel fehlen",
+          "x2": "Beobachten",
+          "r3": "Über geplantem Ende",
+          "x3": "Beobachten",
+          "r4": "Kundenkonzentration",
+          "x4": "Beobachten"
+        },
+        "h2": "Fehlende Stunden",
+        "v2": {
+          "r1": "Projekt A",
+          "x1": "4 Werktage",
+          "r2": "Projekt C",
+          "x2": "2 Werktage",
+          "r3": "Betroffene Projekte",
+          "x3": "2",
+          "r4": "Nicht gezählt",
+          "x4": "₹1,20,000"
+        },
+        "h3": "Enddaten",
+        "v3": {
+          "r1": "Projekt B",
+          "x1": "Endet bald",
+          "r2": "Projekt D",
+          "x2": "Endet bald",
+          "r3": "Projekt C",
+          "x3": "Enddatum vorbei",
+          "r4": "Nächster Schritt",
+          "x4": "Neues Ende vorschlagen"
+        },
+        "h4": "Kundenkonzentration",
+        "v4": {
+          "r1": "Größter Kunde",
+          "x1": "42% des Monats",
+          "r2": "Fünf größte",
+          "x2": "91%",
+          "r3": "Kunden",
+          "x3": "8",
+          "r4": "Stufe",
+          "x4": "Beobachten"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Wann wird markiert?",
+        "days": "Geplantes Ende in {n} Tagen",
+        "overdue": "{n} Tage über dem Ende",
+        "hours": "Werktage ohne Stunden: {n}",
+        "pace": "Verdient: {n}% des Fälligen",
+        "result": "Markierungen: {flags} · Tempo {colour}",
+        "none": "keine",
+        "ending": "Endet bald",
+        "past": "Enddatum vorbei",
+        "missing": "Stunden fehlen",
+        "green": "grün",
+        "amber": "gelb",
+        "red": "rot"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von Stunden zum Handeln",
+        "title": "Sechs Schritte ohne Nachfassen",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Vertrag",
+          "copy": "Daten und Wert."
+        },
+        "s2": {
+          "title": "Stunden",
+          "copy": "Jeden Tag."
+        },
+        "s3": {
+          "title": "Prüfung",
+          "copy": "Termine und Tempo."
+        },
+        "s4": {
+          "title": "Hinweis",
+          "copy": "Risiko oder Beobachten."
+        },
+        "s5": {
+          "title": "Öffnen",
+          "copy": "Die Projekte dahinter."
+        },
+        "s6": {
+          "title": "Handeln",
+          "copy": "Erfassen oder verlängern."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Hinweise zum Handeln",
+        "lead": "Sechs Teile der Hinweise in der Projektanalyse.",
+        "m1": {
+          "title": "Geld",
+          "copy": "Was wegrutschen kann.",
+          "c1": "Verlust",
+          "c2": "Nicht berechnet",
+          "c3": "Hinter Plan"
+        },
+        "m2": {
+          "title": "Stundenzettel",
+          "copy": "Was nicht zählt.",
+          "c1": "Fehlende Stunden",
+          "c2": "Tage ohne Stunden",
+          "c3": "Betrag"
+        },
+        "m3": {
+          "title": "Enddaten",
+          "copy": "Davor und danach.",
+          "c1": "Endet bald",
+          "c2": "Enddatum vorbei",
+          "c3": "Neues Ende vorschlagen"
+        },
+        "m4": {
+          "title": "Kundenrisiko",
+          "copy": "Zu viel an einer Stelle.",
+          "c1": "Größter Kunde",
+          "c2": "Fünf größte",
+          "c3": "Umsatzanteil"
+        },
+        "m5": {
+          "title": "Stufen",
+          "copy": "Was zuerst kommt.",
+          "c1": "Risiko",
+          "c2": "Beobachten",
+          "c3": "Gut"
+        },
+        "m6": {
+          "title": "Vertiefen",
+          "copy": "Vom Hinweis zum Projekt.",
+          "c1": "Alle zeigen",
+          "c2": "Gefilterte Projekte",
+          "c3": "Zettel Tag für Tag"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Wo man handelt",
+        "lead": "Öffnen Sie die Zahlen hinter dem Hinweis.",
+        "n1": {
+          "title": "Analysen",
+          "copy": "Tempo, Jahr, Ausblick."
+        },
+        "n2": {
+          "title": "Team und Stunden",
+          "copy": "Fehlende Stunden erfassen."
+        },
+        "n3": {
+          "title": "Projektabrechnung",
+          "copy": "Verdientes berechnen."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr zu spät erfahren",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "board": {
+        "sample": "Beispieldaten",
+        "pace": "Ertrag hinter Plan",
+        "sheets": "Stundenzettel fehlen",
+        "end": "Über geplantem Ende",
+        "paceText": "Projekte unter dem Vertragstempo",
+        "sheetsText": "Projekte mit Werktagen ohne Stunden",
+        "endText": "Verlängerung bestätigen oder schließen",
+        "risk": "Risiko",
+        "watch": "Beobachten",
+        "projects": "Projekte: {n}",
+        "a": "Projekt A",
+        "b": "Projekt B",
+        "c": "Projekt C",
+        "d": "Projekt D",
+        "leakage": "Verlust",
+        "notInvoiced": "Nicht berechnet",
+        "behind": "Hinter Plan",
+        "missing": "Stunden fehlen",
+        "ending": "Endet bald",
+        "past": "Enddatum vorbei",
+        "hint": "Probieren: Hinweis anklicken, Projekte sehen"
+      }
+    },
+    "projectSetup": {
+      "name": "Projektanlage",
+      "seoTitle": "Software für Projektregister",
+      "seoDescription": "Ein Datensatz je Kundenprojekt: Kunden, Ort, Technologien, Status, Ansprechpartner und unterschriebener Vertrag.",
+      "eyebrow": "Projekte · Anlage",
+      "titleHead": "Ein Datensatz,",
+      "titleTail": "das ganze Projekt",
+      "lead": "Rechnungskunde, Endkunde, Ort, Technologien und Status in einem Formular.",
+      "more": "So wird ein Projekt angelegt",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen aller",
+        "lead": "Projektdetails liegen in Mails und privaten Tabellen. Wählen Sie eine Frage.",
+        "q1": "Wo sind die Projektdaten?",
+        "a1": "Ein Datensatz mit Name, Kunden, Ort, Beschreibung und Technologien.",
+        "q2": "Wen berechnen, wer ist Endkunde?",
+        "a2": "Beide Namen stehen getrennt.",
+        "q3": "Welche Projekte laufen?",
+        "a3": "Jedes hat einen Status: nicht begonnen, in Arbeit, abgeschlossen.",
+        "q4": "Kam es aus einem Lead?",
+        "a4": "Das Projekt übernimmt die ID eines gewonnenen Leads."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Ein Projektdatensatz",
+        "v1": {
+          "r1": "Projektname",
+          "x1": "Kundenportal",
+          "r2": "Standort",
+          "x2": "Pune",
+          "r3": "Technologien",
+          "x3": "React, Node.js",
+          "r4": "Status",
+          "x4": "In Arbeit"
+        },
+        "h2": "Kunden und Kontakte",
+        "v2": {
+          "r1": "Rechnungskunde",
+          "x1": "Kunde A",
+          "r2": "Endkunde",
+          "x2": "Kunde B",
+          "r3": "Vorgesetzter beim Kunden",
+          "x3": "Kontakt 1",
+          "r4": "Projektleiter beim Kunden",
+          "x4": "Kontakt 2"
+        },
+        "h3": "Projektliste",
+        "v3": {
+          "r1": "Kundenportal",
+          "x1": "In Arbeit",
+          "r2": "Mobile App",
+          "x2": "In Arbeit",
+          "r3": "Datenmigration",
+          "x3": "Nicht begonnen",
+          "r4": "Support",
+          "x4": "Abgeschlossen"
+        },
+        "h4": "Vom Lead zum Projekt",
+        "v4": {
+          "r1": "Lead",
+          "x1": "Gewonnen",
+          "r2": "Onboarding-ID",
+          "x2": "PRJ-104",
+          "r3": "Datum",
+          "x3": "5. Januar",
+          "r4": "Danach",
+          "x4": "Zeitplan und Abrechnung"
+        }
+      },
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Liste nach Status",
+        "notStarted": "Nicht begonnen",
+        "inProgress": "In Arbeit",
+        "completed": "Abgeschlossen",
+        "a": "Kundenportal",
+        "b": "Mobile App",
+        "c": "Datenmigration",
+        "d": "Support",
+        "aText": "Kunde A · React, Node.js",
+        "bText": "Kunde C · Flutter",
+        "cText": "Kunde D · SQL",
+        "dText": "Kunde E · .NET"
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Lead zum unterschriebenen Projekt",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Lead gewonnen",
+          "copy": "Er liefert die ID."
+        },
+        "s2": {
+          "title": "Projekt",
+          "copy": "Kunden und Technik."
+        },
+        "s3": {
+          "title": "Zeitplan",
+          "copy": "Daten und Stunden."
+        },
+        "s4": {
+          "title": "Abrechnung",
+          "copy": "Wert und Zyklus."
+        },
+        "s5": {
+          "title": "Team",
+          "copy": "Kontakte."
+        },
+        "s6": {
+          "title": "Vertrag",
+          "copy": "Unterschrift hochladen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Ein Formular, ein Stand",
+        "lead": "Sechs Teile der Projektanlage.",
+        "m1": {
+          "title": "Identität",
+          "copy": "Was das Projekt ist.",
+          "c1": "ID",
+          "c2": "Name",
+          "c3": "Beschreibung"
+        },
+        "m2": {
+          "title": "Kunden",
+          "copy": "Für wen.",
+          "c1": "Rechnungskunde",
+          "c2": "Endkunde",
+          "c3": "Standort"
+        },
+        "m3": {
+          "title": "Technologien",
+          "copy": "Was genutzt wird.",
+          "c1": "Hinzufügen",
+          "c2": "Mehrere",
+          "c3": "Durchsuchbar"
+        },
+        "m4": {
+          "title": "Status",
+          "copy": "Wo es steht.",
+          "c1": "Nicht begonnen",
+          "c2": "In Arbeit",
+          "c3": "Abgeschlossen"
+        },
+        "m5": {
+          "title": "Ansprechpartner",
+          "copy": "Mit wem sprechen.",
+          "c1": "Kundenmanager",
+          "c2": "Projektleiter",
+          "c3": "Koordinator"
+        },
+        "m6": {
+          "title": "Projektliste",
+          "copy": "Alles an einem Ort.",
+          "c1": "Suche",
+          "c2": "Status",
+          "c3": "Excel-Bericht"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Nach der Anlage",
+        "lead": "Wozu der Datensatz dient.",
+        "n1": {
+          "title": "Team und Stunden",
+          "copy": "Entwickler zuordnen."
+        },
+        "n2": {
+          "title": "Projektabrechnung",
+          "copy": "Berechnen und nachfassen."
+        },
+        "n3": {
+          "title": "Hinweise",
+          "copy": "Früh gewarnt."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr nach Details fragen",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "form": {
+        "sample": "Beispieldaten",
+        "title": "Projekt anlegen",
+        "sections": "1 von 5: Projekt",
+        "save": "Projekt speichern",
+        "invalid": "Das Projektformular ist ungültig.",
+        "added": "Projekt angelegt.",
+        "hint": "Probieren: Feld leeren oder füllen, dann speichern",
+        "id": "Onboarding-ID",
+        "idValue": "PRJ-104",
+        "name": "Projektname",
+        "nameValue": "Kundenportal",
+        "billing": "Rechnungskunde",
+        "billingValue": "Kunde A",
+        "end": "Endkunde",
+        "endValue": "Kunde B",
+        "location": "Kundenstandort",
+        "locationValue": "Pune",
+        "status": "Status",
+        "statusValue": "In Arbeit",
+        "description": "Beschreibung",
+        "descriptionValue": "Portal und Support",
+        "technologies": "Technologien",
+        "technologiesValue": "React, Node.js"
+      }
+    },
+    "projectContract": {
+      "try": {
+        "sample": "Beispieldaten",
+        "title": "Probieren Sie es: Zeitplan setzen",
+        "morning": "Früh",
+        "afternoon": "Nachmittag",
+        "evening": "Abend",
+        "hours": "Arbeitstag: {n} Stunden",
+        "leave": "Bezahlter Urlaub je Monat: {n}",
+        "result": "Schicht {shift} · {from} bis {to} · {leave} Urlaubstag je Monat"
+      },
+      "name": "Vertrag und Zeitplan",
+      "seoTitle": "Software für Projektverträge und Zeitpläne",
+      "seoDescription": "Start und Ende, Schicht und Stunden, bezahlter Urlaub, unterschriebener Vertrag und Verlängerung vor dem Ende.",
+      "eyebrow": "Projekte · Vertrag",
+      "titleHead": "Kein Vertrag",
+      "titleTail": "läuft unbemerkt aus",
+      "lead": "Daten, Arbeitszeiten und Vertrag am Projekt; die Verlängerung öffnet vor dem Ende.",
+      "more": "Verträge und Verlängerungen ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen, die zu spät kommen",
+        "lead": "Die Unterschrift liegt in einer Mail und das Ende verstreicht. Wählen Sie eine Frage.",
+        "q1": "Wann endet der Vertrag?",
+        "a1": "Start und Ende stehen am Projekt.",
+        "q2": "Wo ist die Unterschrift?",
+        "a2": "Sie ist am Projekt hochgeladen, mit dem neuesten Vertrag.",
+        "q3": "Welche Zeiten gelten?",
+        "a3": "Beginn, Ende, Schicht und bezahlter Urlaub sind erfasst.",
+        "q4": "Wie verlängern?",
+        "a4": "Ab 15 Tagen vor Ende neues Datum mit neuem Vertrag vorschlagen."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Vertragsdaten",
+        "v1": {
+          "r1": "Start",
+          "x1": "1. April",
+          "r2": "Ende",
+          "x2": "31. März",
+          "r3": "Status",
+          "x3": "In Arbeit",
+          "r4": "Vertrag",
+          "x4": "Hochgeladen"
+        },
+        "h2": "Verträge",
+        "v2": {
+          "r1": "Neuester Vertrag",
+          "x1": "Ansehen",
+          "r2": "Projekt A",
+          "x2": "Hochgeladen",
+          "r3": "Projekt B",
+          "x3": "Hochgeladen",
+          "r4": "Projekt C",
+          "x4": "Kein Vertrag"
+        },
+        "h3": "Zeitplan",
+        "v3": {
+          "r1": "Schicht",
+          "x1": "Früh",
+          "r2": "Beginn",
+          "x2": "09:00",
+          "r3": "Ende",
+          "x3": "18:00",
+          "r4": "Bezahlter Urlaub je Monat",
+          "x4": "1"
+        },
+        "h4": "Verlängerung",
+        "v4": {
+          "r1": "Tage bis Ende",
+          "x1": "12",
+          "r2": "Neues Ende",
+          "x2": "30. September",
+          "r3": "Neuer Vertrag",
+          "x3": "Angehängt",
+          "r4": "Endgrund",
+          "x4": "Beim Abschluss erfasst"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Unterschrift zur Verlängerung",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Daten",
+          "copy": "Start und Ende."
+        },
+        "s2": {
+          "title": "Zeiten",
+          "copy": "Schicht und Stunden."
+        },
+        "s3": {
+          "title": "Urlaub",
+          "copy": "Bezahlte Tage."
+        },
+        "s4": {
+          "title": "Hochladen",
+          "copy": "Den Vertrag."
+        },
+        "s5": {
+          "title": "Beobachten",
+          "copy": "Das Ende naht."
+        },
+        "s6": {
+          "title": "Verlängern",
+          "copy": "Datum und Vertrag."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Die Vereinbarung beim Projekt",
+        "lead": "Sechs Teile von Vertrag und Zeitplan.",
+        "m1": {
+          "title": "Vertragsdaten",
+          "copy": "Die Laufzeit.",
+          "c1": "Start",
+          "c2": "Ende",
+          "c3": "Endgrund"
+        },
+        "m2": {
+          "title": "Arbeitszeit",
+          "copy": "Was vereinbart ist.",
+          "c1": "Beginn",
+          "c2": "Ende",
+          "c3": "Schicht"
+        },
+        "m3": {
+          "title": "Bezahlter Urlaub",
+          "copy": "Das Monatskontingent.",
+          "c1": "0 bis 10 Tage",
+          "c2": "Je Projekt",
+          "c3": "In Stundenzetteln"
+        },
+        "m4": {
+          "title": "Vertrag",
+          "copy": "Die Kopie zur Hand.",
+          "c1": "Hochladen",
+          "c2": "Neuesten ansehen",
+          "c3": "Am Projekt"
+        },
+        "m5": {
+          "title": "Verlängerung",
+          "copy": "Bevor er ausläuft.",
+          "c1": "Neues Ende",
+          "c2": "Neuer Vertrag",
+          "c3": "Einreichen"
+        },
+        "m6": {
+          "title": "Hinweise",
+          "copy": "Rechtzeitig.",
+          "c1": "Endet bald",
+          "c2": "Enddatum vorbei",
+          "c3": "Hinweise"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Wenn der Vertrag steht",
+        "lead": "Geld festlegen und Team zuordnen.",
+        "n1": {
+          "title": "Abrechnungskonditionen",
+          "copy": "Wert und Zyklus."
+        },
+        "n2": {
+          "title": "Team und Stunden",
+          "copy": "Entwickler und Zettel."
+        },
+        "n3": {
+          "title": "Hinweise",
+          "copy": "Auslaufende Projekte."
+        }
+      },
+      "cta": {
+        "title": "Keine abgelaufenen Verträge mehr",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "watch": {
+        "sample": "Beispieldaten",
+        "title": "Projekt A · Vertrag",
+        "signed": "Vertrag hochgeladen",
+        "notSigned": "Kein Vertrag",
+        "days": "Tage bis Ende: {n}",
+        "propose": "Neues Enddatum vorschlagen",
+        "openText": "Offen: neues Datum und neuen Vertrag zufügen",
+        "closedText": "Öffnet 15 Tage vor Ende oder ohne Vertrag",
+        "newDate": "Neues Ende",
+        "newFile": "Neuer Vertrag",
+        "submit": "Einreichen",
+        "need": "Bitte neues Enddatum und Vertragsdatei wählen.",
+        "done": "Neues Ende und Vertrag hinzugefügt.",
+        "hint": "Probieren: Tage ändern, dann verlängern"
+      }
+    },
+    "projectTerms": {
+      "name": "Abrechnungskonditionen",
+      "seoTitle": "Software für Abrechnungskonditionen",
+      "seoDescription": "Gesamtkosten, Abzüge, Währung, GST, Rechnungsdatum, Zyklus, Art und Bankkonto je Projekt.",
+      "eyebrow": "Projekte · Konditionen",
+      "titleHead": "Einmal vereinbart,",
+      "titleTail": "gleich abgerechnet",
+      "lead": "Wert, Währung, GST und Zyklus am Projekt, jeder Monat wie vereinbart.",
+      "more": "Abrechnungskonditionen ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Die Fragen zur Rechnung",
+        "lead": "Satz, Steuer und Datum erinnert jeder anders. Wählen Sie eine Frage.",
+        "q1": "Was ist das Projekt wert?",
+        "a1": "Gesamtkosten minus Abzüge ergibt den Wert.",
+        "q2": "Welche Währung und Steuer?",
+        "a2": "Währung und mit oder ohne GST stehen fest.",
+        "q3": "Wann wird berechnet?",
+        "a3": "Datum und Zyklus, gleicher oder nächster Monat.",
+        "q4": "Wohin kommt das Geld?",
+        "a4": "Das Bankkonto wird am Projekt gewählt."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Wert",
+        "v1": {
+          "r1": "Gesamtkosten",
+          "x1": "INR 12,00,000",
+          "r2": "Abzüge",
+          "x2": "INR 1,00,000",
+          "r3": "Projektwert",
+          "x3": "INR 11,00,000",
+          "r4": "Währung",
+          "x4": "INR"
+        },
+        "h2": "Steuer und Art",
+        "v2": {
+          "r1": "GST",
+          "x1": "Mit GST",
+          "r2": "Rechnungsart",
+          "x2": "Stundenzettel",
+          "r3": "Projekt B",
+          "x3": "Ohne GST",
+          "r4": "Art Projekt B",
+          "x4": "Manuell"
+        },
+        "h3": "Zeitpunkt",
+        "v3": {
+          "r1": "Rechnungstag",
+          "x1": "5",
+          "r2": "Zyklus",
+          "x2": "Folgemonat",
+          "r3": "Tag Projekt B",
+          "x3": "1",
+          "r4": "Zyklus Projekt B",
+          "x4": "Gleicher Monat"
+        },
+        "h4": "Bank und Währungen",
+        "v4": {
+          "r1": "Konto",
+          "x1": "Am Projekt gewählt",
+          "r2": "Währungen",
+          "x2": "INR, USD, GBP, EURO",
+          "r3": "Außerdem",
+          "x3": "CAD, AUD, ZAR",
+          "r4": "Gewählt",
+          "x4": "Einmal je Projekt"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Wert zur Rechnung",
+        "title": "Sechs Angaben, einmal gemacht",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Wert",
+          "copy": "Kosten und Abzug."
+        },
+        "s2": {
+          "title": "Währung",
+          "copy": "Sieben zur Wahl."
+        },
+        "s3": {
+          "title": "Steuer",
+          "copy": "Mit oder ohne GST."
+        },
+        "s4": {
+          "title": "Datum",
+          "copy": "Tag im Monat."
+        },
+        "s5": {
+          "title": "Zyklus",
+          "copy": "Gleicher oder nächster."
+        },
+        "s6": {
+          "title": "Bank",
+          "copy": "Wohin gezahlt wird."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Konditionen schwarz auf weiß",
+        "lead": "Sechs Teile des Abrechnungsblocks.",
+        "m1": {
+          "title": "Projektwert",
+          "copy": "Berechnet.",
+          "c1": "Gesamtkosten",
+          "c2": "Abzüge",
+          "c3": "Wert"
+        },
+        "m2": {
+          "title": "Währung",
+          "copy": "Die des Kunden.",
+          "c1": "INR und USD",
+          "c2": "GBP und EURO",
+          "c3": "CAD, AUD, ZAR"
+        },
+        "m3": {
+          "title": "GST",
+          "copy": "Wie vereinbart.",
+          "c1": "Mit GST",
+          "c2": "Ohne GST",
+          "c3": "Je Projekt"
+        },
+        "m4": {
+          "title": "Rechnungsdatum",
+          "copy": "Wann stellen.",
+          "c1": "Tag im Monat",
+          "c2": "Gleicher Monat",
+          "c3": "Folgemonat"
+        },
+        "m5": {
+          "title": "Rechnungsart",
+          "copy": "Wie erstellt.",
+          "c1": "Manuell",
+          "c2": "Stundenzettel",
+          "c3": "Je Projekt"
+        },
+        "m6": {
+          "title": "Bankkonto",
+          "copy": "Wohin zahlen.",
+          "c1": "Am Projekt gewählt",
+          "c2": "Firmenkonten",
+          "c3": "Einmal je Projekt"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Von Konditionen zum Geld",
+        "lead": "Berechnen, was vereinbart ist.",
+        "n1": {
+          "title": "Projektabrechnung",
+          "copy": "Berechnet, erhalten, offen."
+        },
+        "n2": {
+          "title": "Vertrag und Zeitplan",
+          "copy": "Daten und Verlängerung."
+        },
+        "n3": {
+          "title": "Analysen",
+          "copy": "Verdient gegen Vertrag."
+        }
+      },
+      "cta": {
+        "title": "Abrechnen wie vereinbart",
+        "text": "Sehen Sie Ihre Projekte in Synax."
+      },
+      "form": {
+        "sample": "Beispieldaten",
+        "total": "Gesamtkosten: {amount}",
+        "deduction": "Abzüge: {amount}",
+        "day": "Rechnungstag: {n}",
+        "gst": "GST",
+        "withGst": "Mit GST",
+        "withoutGst": "Ohne GST",
+        "cycle": "Zyklus",
+        "same": "Gleicher Monat",
+        "next": "Folgemonat",
+        "type": "Rechnungsart",
+        "manual": "Manuell",
+        "sheet": "Stundenzettel",
+        "value": "Projektwert",
+        "raisedSame": "Rechnungstag {n} · Zyklus gleicher Monat · {gst} · {type}",
+        "raisedNext": "Rechnungstag {n} · Zyklus Folgemonat · {gst} · {type}",
+        "hint": "Probieren: Konditionen ändern"
+      }
+    },
+    "assetRegister": {
+      "name": "Anlagenregister",
+      "seoTitle": "Software für das Geräteverzeichnis",
+      "seoDescription": "Ein Register für Laptops, PCs, Tablets, Handys und Kopfhörer mit Zählern und Garantieende.",
+      "eyebrow": "Geräte · Register",
+      "titleHead": "Jedes Gerät,",
+      "titleTail": "gezählt und gelistet",
+      "lead": "Laptops, PCs, Tablets, Handys und Kopfhörer in einem Register.",
+      "more": "Register ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "laptop": "Laptop",
+        "desktop": "PC",
+        "tablet": "Tablet",
+        "mobile": "Handy",
+        "headphone": "Kopfhörer",
+        "all": "Alle",
+        "assigned": "Zugewiesen",
+        "warrantyEnd": "Garantieende",
+        "hint": "Probieren: Typ wählen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Fragen ohne schnelle Antwort",
+        "lead": "Listen liegen in privaten Tabellen. Wählen Sie eine Frage.",
+        "q1": "Wie viele Laptops?",
+        "a1": "Jeder Reiter zeigt die Zahl.",
+        "q2": "Wie viele sind vergeben?",
+        "a2": "Eigener Reiter mit Zahl.",
+        "q3": "Wo ist die Seriennummer?",
+        "a3": "Suchen und sortieren.",
+        "q4": "Noch Garantie?",
+        "a4": "Datum grün oder rot."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Zahlen je Typ",
+        "v1": {
+          "r1": "Laptop",
+          "x1": "3",
+          "r2": "PC",
+          "x2": "0",
+          "r3": "Tablet",
+          "x3": "1",
+          "r4": "Alle",
+          "x4": "6"
+        },
+        "h2": "Eine Zeile",
+        "v2": {
+          "r1": "Firma",
+          "x1": "Firma A",
+          "r2": "Seriennummer",
+          "x2": "SN-LAP-001",
+          "r3": "Anlagennummer",
+          "x3": "ASTLTPKHD001",
+          "r4": "Ladegerät",
+          "x4": "CH-01"
+        },
+        "h3": "Daten",
+        "v3": {
+          "r1": "Kaufdatum",
+          "x1": "17.11.2026",
+          "r2": "Garantiebeginn",
+          "x2": "17.11.2026",
+          "r3": "Garantieende",
+          "x3": "16.11.2027",
+          "r4": "Ausstattung",
+          "x4": "16 GB, 512 GB"
+        },
+        "h4": "Aktionen",
+        "v4": {
+          "r1": "Anlegen",
+          "x1": "Neuer Satz",
+          "r2": "Zuweisen",
+          "x2": "Ausgeben",
+          "r3": "Bearbeiten",
+          "x3": "Ändern",
+          "r4": "Löschen",
+          "x4": "Entfernen"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Kauf zur Liste",
+        "title": "Vom Kauf zur Liste",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Anlegen",
+          "copy": "Satz öffnen."
+        },
+        "s2": {
+          "title": "Typ",
+          "copy": "Felder folgen."
+        },
+        "s3": {
+          "title": "Nummer",
+          "copy": "Auto oder manuell."
+        },
+        "s4": {
+          "title": "Daten",
+          "copy": "Kauf und Garantie."
+        },
+        "s5": {
+          "title": "Speichern",
+          "copy": "In der Liste."
+        },
+        "s6": {
+          "title": "Zuweisen",
+          "copy": "An eine Person."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Eine Liste für die Geräte",
+        "lead": "Sechs Funktionen.",
+        "m1": {
+          "title": "Reiter",
+          "copy": "Nach Typ.",
+          "c1": "Laptop, PC",
+          "c2": "Tablet, Handy",
+          "c3": "Kopfhörer"
+        },
+        "m2": {
+          "title": "Zähler",
+          "copy": "Auf einen Blick.",
+          "c1": "Je Typ",
+          "c2": "Alle",
+          "c3": "Zugewiesen"
+        },
+        "m3": {
+          "title": "Zugewiesen",
+          "copy": "Wer hat was.",
+          "c1": "Mitarbeiter",
+          "c2": "Projekt",
+          "c3": "Datum"
+        },
+        "m4": {
+          "title": "Suche",
+          "copy": "Schnell finden.",
+          "c1": "Suchfeld",
+          "c2": "Sortieren",
+          "c3": "Seiten"
+        },
+        "m5": {
+          "title": "Spalten",
+          "copy": "Das Wichtige.",
+          "c1": "Serie",
+          "c2": "Nummer",
+          "c3": "Garantie"
+        },
+        "m6": {
+          "title": "Pflege",
+          "copy": "Aktuell.",
+          "c1": "Anlegen",
+          "c2": "Ändern",
+          "c3": "Löschen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Nach dem Register",
+        "lead": "Ergänzen und ausgeben.",
+        "n1": {
+          "title": "Gerätedaten",
+          "copy": "Die Nummerierung."
+        },
+        "n2": {
+          "title": "Garantie",
+          "copy": "Enddaten."
+        },
+        "n3": {
+          "title": "Zuweisung",
+          "copy": "Wer es hat."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr von Hand zählen",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetDetails": {
+      "name": "Gerätedaten",
+      "seoTitle": "Software für Anlagennummern",
+      "seoDescription": "Typ, automatische Anlagennummer, Firma, Seriennummer und Ausstattung.",
+      "eyebrow": "Geräte · Daten",
+      "titleHead": "Jedes Stück,",
+      "titleTail": "seine Nummer",
+      "lead": "Die Nummer besteht aus Kategorie, Standort und laufender Zahl.",
+      "more": "Nummerierung ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "asset": "Anlage",
+        "category": "Kategoriecode",
+        "location": "Standortcode",
+        "run": "Laufende Nr. (NNN)",
+        "number": "Anlagennummer · Automatik",
+        "hint": "Probieren: Codes wählen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Zwei Laptops, ein Name",
+        "lead": "Ohne feste Nummer wird verwechselt. Wählen Sie eine Frage.",
+        "q1": "Welcher ist das?",
+        "a1": "Eigene Nummer und Serie.",
+        "q2": "Wohin gehört er?",
+        "a2": "Der Standort steckt in der Nummer.",
+        "q3": "Was ist drin?",
+        "a3": "Die Ausstattung ist erfasst.",
+        "q4": "Alte Nummern behalten?",
+        "a4": "Manuell eingeben."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Anlagennummer",
+        "v1": {
+          "r1": "Präfix",
+          "x1": "AST",
+          "r2": "Kategorie",
+          "x2": "LTP",
+          "r3": "Standort",
+          "x3": "KHD",
+          "r4": "Laufende Nr.",
+          "x4": "001"
+        },
+        "h2": "Laptop-Satz",
+        "v2": {
+          "r1": "Typ",
+          "x1": "Laptop",
+          "r2": "Firma",
+          "x2": "Firma A",
+          "r3": "Serie",
+          "x3": "SN-LAP-001",
+          "r4": "Ausstattung",
+          "x4": "16 GB, 512 GB"
+        },
+        "h3": "Andere Typen",
+        "v3": {
+          "r1": "Kopfhörer",
+          "x1": "Kabel oder Funk",
+          "r2": "Ladegerät",
+          "x2": "CH-01",
+          "r3": "Notizen",
+          "x3": "Optional",
+          "r4": "Lieferant",
+          "x4": "Lieferant A"
+        },
+        "h4": "Modus",
+        "v4": {
+          "r1": "Auto",
+          "x1": "Aus Codes",
+          "r2": "Manuell",
+          "x2": "Eingetippt",
+          "r3": "Beispiel",
+          "x3": "ASTLTPQLT001",
+          "r4": "Gespeichert",
+          "x4": "Beim Gerät"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "So entsteht eine Nummer",
+        "title": "So entsteht eine Nummer",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Typ",
+          "copy": "Wählen."
+        },
+        "s2": {
+          "title": "Modus",
+          "copy": "Auto oder manuell."
+        },
+        "s3": {
+          "title": "Kategorie",
+          "copy": "Code wählen."
+        },
+        "s4": {
+          "title": "Standort",
+          "copy": "Code wählen."
+        },
+        "s5": {
+          "title": "Nummer",
+          "copy": "Drei Stellen."
+        },
+        "s6": {
+          "title": "Speichern",
+          "copy": "Angelegt."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Was im Satz steht",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Typ",
+          "copy": "Erste Wahl.",
+          "c1": "Laptop, PC",
+          "c2": "Tablet, Handy",
+          "c3": "Kopfhörer"
+        },
+        "m2": {
+          "title": "Kategorie",
+          "copy": "Art.",
+          "c1": "LTP Laptop",
+          "c2": "Viele Codes",
+          "c3": "Feste Liste"
+        },
+        "m3": {
+          "title": "Standort",
+          "copy": "Wo.",
+          "c1": "KHD, KSN",
+          "c2": "TRM, QLT",
+          "c3": "PRD, MNT"
+        },
+        "m4": {
+          "title": "Ausstattung",
+          "copy": "Inhalt.",
+          "c1": "RAM",
+          "c2": "Speicher",
+          "c3": "Prozessor"
+        },
+        "m5": {
+          "title": "Firma",
+          "copy": "Herkunft.",
+          "c1": "Name",
+          "c2": "Lieferant",
+          "c3": "Serie"
+        },
+        "m6": {
+          "title": "Zubehör",
+          "copy": "Dazu.",
+          "c1": "Ladegerät",
+          "c2": "Kopfhörer",
+          "c3": "Notizen"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Danach",
+        "lead": "Daten und Personen.",
+        "n1": {
+          "title": "Garantie",
+          "copy": "Kauf und Ende."
+        },
+        "n2": {
+          "title": "Register",
+          "copy": "Alles in einer Liste."
+        },
+        "n3": {
+          "title": "Zuweisung",
+          "copy": "Ausgeben."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr raten",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetWarranty": {
+      "name": "Garantie",
+      "seoTitle": "Software zur Garantieverfolgung",
+      "seoDescription": "Kaufdatum, Garantiebeginn und -ende je Gerät, grün laufend und rot abgelaufen.",
+      "eyebrow": "Geräte · Garantie",
+      "titleHead": "Melden,",
+      "titleTail": "bevor sie abläuft",
+      "lead": "Daten stehen am Gerät; abgelaufene Garantie erscheint rot.",
+      "more": "Garantiedaten ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "purchase": "Kaufdatum",
+        "start": "Garantiebeginn",
+        "end": "Garantieende",
+        "hint": "Probieren: Gerät wählen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Zahlen, obwohl gedeckt",
+        "lead": "Die Rechnung liegt weg und das Datum ist vergessen. Wählen Sie eine Frage.",
+        "q1": "Noch gedeckt?",
+        "a1": "Ende in Grün.",
+        "q2": "Welche sind abgelaufen?",
+        "a2": "Datum in Rot.",
+        "q3": "Wann gekauft?",
+        "a3": "Kaufdatum im Satz.",
+        "q4": "Nach Ende sortieren?",
+        "a4": "Ja, per Spalte."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Daten eines Geräts",
+        "v1": {
+          "r1": "Kauf",
+          "x1": "17.11.2026",
+          "r2": "Beginn",
+          "x2": "17.11.2026",
+          "r3": "Ende",
+          "x3": "16.11.2027",
+          "r4": "Farbe",
+          "x4": "Grün"
+        },
+        "h2": "Abgelaufen",
+        "v2": {
+          "r1": "Gerät",
+          "x1": "ASTLTPPRD003",
+          "r2": "Ende",
+          "x2": "26.12.2026",
+          "r3": "Farbe",
+          "x3": "Rot",
+          "r4": "Dann",
+          "x4": "Vor Reparatur prüfen"
+        },
+        "h3": "Nach Ende sortiert",
+        "v3": {
+          "r1": "ASTDTSKHD001",
+          "x1": "31.07.2026",
+          "r2": "ASTLTPPRD003",
+          "x2": "26.12.2026",
+          "r3": "ASTLTPQLT002",
+          "x3": "05.05.2027",
+          "r4": "ASTLTPKHD001",
+          "x4": "16.11.2027"
+        },
+        "h4": "Pflichtfelder",
+        "v4": {
+          "r1": "Kauf",
+          "x1": "Pflicht",
+          "r2": "Beginn",
+          "x2": "Pflicht",
+          "r3": "Ende",
+          "x3": "Pflicht",
+          "r4": "Notizen",
+          "x4": "Optional"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Rechnung zum Datum",
+        "title": "Von der Rechnung zum Datum",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Kauf",
+          "copy": "Daten sichern."
+        },
+        "s2": {
+          "title": "Anlegen",
+          "copy": "Satz öffnen."
+        },
+        "s3": {
+          "title": "Datum",
+          "copy": "Kauf."
+        },
+        "s4": {
+          "title": "Garantie",
+          "copy": "Beginn und Ende."
+        },
+        "s5": {
+          "title": "Beobachten",
+          "copy": "Grün oder rot."
+        },
+        "s6": {
+          "title": "Reparatur",
+          "copy": "Wartung erfassen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Daten am Gerät",
+        "lead": "Sechs Punkte.",
+        "m1": {
+          "title": "Kauf",
+          "copy": "Wann.",
+          "c1": "Im Satz",
+          "c2": "In der Liste",
+          "c3": "Sortierbar"
+        },
+        "m2": {
+          "title": "Beginn",
+          "copy": "Deckung.",
+          "c1": "Pflicht",
+          "c2": "In der Liste",
+          "c3": "Sortierbar"
+        },
+        "m3": {
+          "title": "Ende",
+          "copy": "Ablauf.",
+          "c1": "Pflicht",
+          "c2": "Grün laufend",
+          "c3": "Rot vorbei"
+        },
+        "m4": {
+          "title": "Liste",
+          "copy": "Alle Daten.",
+          "c1": "Drei Spalten",
+          "c2": "Suche",
+          "c3": "Sortieren"
+        },
+        "m5": {
+          "title": "Ändern",
+          "copy": "Korrigieren.",
+          "c1": "Öffnen",
+          "c2": "Ändern",
+          "c3": "Speichern"
+        },
+        "m6": {
+          "title": "Notizen",
+          "copy": "Rest.",
+          "c1": "Optional",
+          "c2": "Am Gerät",
+          "c3": "Freitext"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Danach",
+        "lead": "Reparaturen und Halter.",
+        "n1": {
+          "title": "Wartung",
+          "copy": "Reparatur und Kosten."
+        },
+        "n2": {
+          "title": "Register",
+          "copy": "Alle Geräte."
+        },
+        "n3": {
+          "title": "Zuweisung",
+          "copy": "Wer es hat."
+        }
+      },
+      "cta": {
+        "title": "Keine gedeckten Reparaturen mehr zahlen",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetAssign": {
+      "name": "Zuweisung",
+      "seoTitle": "Software zur Geräteausgabe",
+      "seoDescription": "Laptop und Zubehör an Mitarbeiter und Projekt zuweisen, mit Datum und Status.",
+      "eyebrow": "Geräte · Zuweisung",
+      "titleHead": "Wer hat",
+      "titleTail": "was, seit wann",
+      "lead": "Ein Formular gibt Rechner und Zubehör aus, mit Projekt, Datum und Status.",
+      "more": "Zuweisungen ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "primary": "Laptop · Hauptgerät",
+        "employee": "Mitarbeiter 1",
+        "project": "Projekt A",
+        "charger": "Ladegerät",
+        "headphone": "Kopfhörer",
+        "mobile": "Handy",
+        "screen": "Monitor",
+        "keyboard": "Tastatur",
+        "mouse": "Maus",
+        "provided": "Ausgegeben",
+        "notProvided": "Nicht ausgegeben",
+        "status": "Status",
+        "active": "Aktiv",
+        "inactive": "Inaktiv",
+        "returned": "Zurückgegeben",
+        "hint": "Probieren: Zubehör oder Status"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Wer hat das Ladegerät?",
+        "lead": "Übergaben ohne Notiz. Wählen Sie eine Frage.",
+        "q1": "Wer hat den Laptop?",
+        "a1": "Die Liste zeigt die Person.",
+        "q2": "Was ging mit?",
+        "a2": "Jedes Zubehör ist markiert.",
+        "q3": "Für welches Projekt?",
+        "a3": "Steht in der Zuweisung.",
+        "q4": "Zurück?",
+        "a4": "Status Zurückgegeben."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Zuweisung",
+        "v1": {
+          "r1": "Mitarbeiter",
+          "x1": "Mitarbeiter 1",
+          "r2": "Projekt",
+          "x2": "Projekt A",
+          "r3": "Datum",
+          "x3": "05.12.2026",
+          "r4": "Status",
+          "x4": "Aktiv"
+        },
+        "h2": "Hauptgerät",
+        "v2": {
+          "r1": "Typ",
+          "x1": "Laptop",
+          "r2": "Firma",
+          "x2": "Firma A",
+          "r3": "Serie",
+          "x3": "SN-LAP-001",
+          "r4": "Kommentar",
+          "x4": "Neu im Team"
+        },
+        "h3": "Zubehör",
+        "v3": {
+          "r1": "Ladegerät",
+          "x1": "Ausgegeben",
+          "r2": "Kopfhörer",
+          "x2": "Ausgegeben",
+          "r3": "Maus",
+          "x3": "Ausgegeben",
+          "r4": "Monitor",
+          "x4": "Nicht ausgegeben"
+        },
+        "h4": "Liste",
+        "v4": {
+          "r1": "Mitarbeiter 1",
+          "x1": "Laptop",
+          "r2": "Mitarbeiter 2",
+          "x2": "PC",
+          "r3": "Mitarbeiter 3",
+          "x3": "Tablet",
+          "r4": "Spalten",
+          "x4": "Zubehör und Datum"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Lager zum Platz",
+        "title": "Vom Lager zum Platz",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Wer",
+          "copy": "Projekt und Person."
+        },
+        "s2": {
+          "title": "Datum",
+          "copy": "Zuweisung."
+        },
+        "s3": {
+          "title": "Gerät",
+          "copy": "Typ und Serie."
+        },
+        "s4": {
+          "title": "Zubehör",
+          "copy": "Markieren."
+        },
+        "s5": {
+          "title": "Zuweisen",
+          "copy": "Aktiv."
+        },
+        "s6": {
+          "title": "Rückgabe",
+          "copy": "Status setzen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Die Übergabe, notiert",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Person",
+          "copy": "Wer.",
+          "c1": "Mitarbeiter",
+          "c2": "Projekt",
+          "c3": "Nach Namen"
+        },
+        "m2": {
+          "title": "Hauptgerät",
+          "copy": "Das Stück.",
+          "c1": "Laptop",
+          "c2": "PC",
+          "c3": "Tablet"
+        },
+        "m3": {
+          "title": "Zubehör",
+          "copy": "Dazu.",
+          "c1": "Ladegerät, Maus",
+          "c2": "Tastatur, Monitor",
+          "c3": "Handy, Kopfhörer"
+        },
+        "m4": {
+          "title": "Nummern",
+          "copy": "Welches.",
+          "c1": "Serie",
+          "c2": "Ladegerät",
+          "c3": "Aus Liste"
+        },
+        "m5": {
+          "title": "Status",
+          "copy": "Stand.",
+          "c1": "Aktiv",
+          "c2": "Inaktiv",
+          "c3": "Zurückgegeben"
+        },
+        "m6": {
+          "title": "Kommentar",
+          "copy": "Notiz.",
+          "c1": "Freitext",
+          "c2": "Im Satz",
+          "c3": "Änderbar"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Nach der Übergabe",
+        "lead": "Geräte pflegen.",
+        "n1": {
+          "title": "Register",
+          "copy": "Zahlen je Typ."
+        },
+        "n2": {
+          "title": "Wartung",
+          "copy": "Reparaturen."
+        },
+        "n3": {
+          "title": "Gerätedaten",
+          "copy": "Nummern."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr herumfragen",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetMaintenance": {
+      "name": "Wartung",
+      "seoTitle": "Software für Gerätewartung",
+      "seoDescription": "Wartungseinträge je Gerät: Datum, Dienstleister, Kosten, Problem und Status.",
+      "eyebrow": "Geräte · Wartung",
+      "titleHead": "Jede Reparatur,",
+      "titleTail": "am Gerät",
+      "lead": "Datum, Dienstleister, Kosten, Problem und Status stehen am Gerät.",
+      "more": "Wartung ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "title": "ASTLTPKHD001 · Wartung",
+        "add": "Eintrag",
+        "a": "Dienstleister A",
+        "b": "Dienstleister B",
+        "battery": "Akku ersetzt",
+        "screen": "Bildschirm flackert",
+        "key": "Taste klemmt",
+        "pending": "Offen",
+        "progress": "In Arbeit",
+        "completed": "Erledigt",
+        "cancelled": "Abgebrochen",
+        "hint": "Probieren: Eintrag oder Status"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Wieder derselbe Laptop",
+        "lead": "Reparaturen werden bezahlt und vergessen. Wählen Sie eine Frage.",
+        "q1": "Schon repariert?",
+        "a1": "Einträge am Gerät.",
+        "q2": "Von wem?",
+        "a2": "Dienstleister je Eintrag.",
+        "q3": "Wie teuer?",
+        "a3": "Kosten je Eintrag.",
+        "q4": "Fertig?",
+        "a4": "Der Status zeigt es."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Ein Eintrag",
+        "v1": {
+          "r1": "Datum",
+          "x1": "18.12.2026",
+          "r2": "Dienstleister",
+          "x2": "Dienstleister B",
+          "r3": "Kosten",
+          "x3": "₹6,200",
+          "r4": "Status",
+          "x4": "In Arbeit"
+        },
+        "h2": "Problem",
+        "v2": {
+          "r1": "Beschreibung",
+          "x1": "Bildschirm flackert",
+          "r2": "Gerät",
+          "x2": "ASTLTPKHD001",
+          "r3": "Gespeichert",
+          "x3": "Beim Gerät",
+          "r4": "Neu",
+          "x4": "Eintrag"
+        },
+        "h3": "Einträge",
+        "v3": {
+          "r1": "04.12.2026",
+          "x1": "Erledigt",
+          "r2": "18.12.2026",
+          "x2": "In Arbeit",
+          "r3": "29.12.2026",
+          "x3": "Offen",
+          "r4": "Bleibt",
+          "x4": "Am Gerät"
+        },
+        "h4": "Vier Status",
+        "v4": {
+          "r1": "Offen",
+          "x1": "Wartet",
+          "r2": "In Arbeit",
+          "x2": "Beim Dienstleister",
+          "r3": "Erledigt",
+          "x3": "Fertig",
+          "r4": "Abgebrochen",
+          "x4": "Nicht gemacht"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Defekt zur Reparatur",
+        "title": "Vom Defekt zur Reparatur",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Defekt",
+          "copy": "Gemeldet."
+        },
+        "s2": {
+          "title": "Gerät",
+          "copy": "Bearbeiten."
+        },
+        "s3": {
+          "title": "Eintrag",
+          "copy": "Datum und Firma."
+        },
+        "s4": {
+          "title": "Kosten",
+          "copy": "Betrag."
+        },
+        "s5": {
+          "title": "Status",
+          "copy": "Verfolgen."
+        },
+        "s6": {
+          "title": "Speichern",
+          "copy": "Beim Gerät."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Ein Heft je Gerät",
+        "lead": "Sechs Felder.",
+        "m1": {
+          "title": "Datum",
+          "copy": "Wann.",
+          "c1": "Datum",
+          "c2": "Je Eintrag",
+          "c3": "Im Satz"
+        },
+        "m2": {
+          "title": "Dienstleister",
+          "copy": "Wer.",
+          "c1": "Firma",
+          "c2": "Am Gerät",
+          "c3": "Je Eintrag"
+        },
+        "m3": {
+          "title": "Kosten",
+          "copy": "Wie viel.",
+          "c1": "Betrag",
+          "c2": "Je Eintrag",
+          "c3": "Am Gerät"
+        },
+        "m4": {
+          "title": "Problem",
+          "copy": "Was.",
+          "c1": "Beschreibung",
+          "c2": "Je Eintrag",
+          "c3": "Klartext"
+        },
+        "m5": {
+          "title": "Status",
+          "copy": "Wo.",
+          "c1": "Offen",
+          "c2": "In Arbeit",
+          "c3": "Erledigt"
+        },
+        "m6": {
+          "title": "Beim Gerät",
+          "copy": "Nichts extra.",
+          "c1": "Am Gerät",
+          "c2": "Einträge",
+          "c3": "Neu"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rundherum",
+        "lead": "Garantie und Halter.",
+        "n1": {
+          "title": "Garantie",
+          "copy": "Erst prüfen."
+        },
+        "n2": {
+          "title": "Register",
+          "copy": "Alle Geräte."
+        },
+        "n3": {
+          "title": "Zuweisung",
+          "copy": "Wer es hat."
+        }
+      },
+      "cta": {
+        "title": "Nicht mehr blind reparieren",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetReturns": {
+      "name": "Rückgaben",
+      "seoTitle": "Software für Geräterückgabe",
+      "seoDescription": "Rückgabe mit Datum und Zustand erfassen oder die Zuweisung eines verlorenen Geräts abschließen.",
+      "eyebrow": "Geräte · Rückgabe",
+      "titleHead": "Zurücknehmen,",
+      "titleTail": "mit Zustand",
+      "lead": "Die Rückgabe wird mit Datum, Zustand und Anmerkung erfasst. Verlorenes lässt sich abschließen.",
+      "more": "Rückgaben ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "emp1": "Mitarbeiter 1",
+        "emp2": "Mitarbeiter 2",
+        "emp3": "Mitarbeiter 3",
+        "assigned": "Zugewiesen",
+        "available": "Verfügbar",
+        "lost": "Verloren",
+        "closed": "Abgeschlossen",
+        "returnTitle": "Zurückgeben",
+        "closeTitle": "Verlust abschließen",
+        "returnDate": "Rückgabedatum",
+        "resolutionDate": "Abschlussdatum",
+        "condition": "Zustand bei Rückgabe",
+        "recorded": "Erfasster Zustand",
+        "good": "Gut",
+        "scratched": "Zerkratzt",
+        "damaged": "Beschädigt",
+        "undo": "Neu beginnen",
+        "returnedMessage": "Gerät {code} zurückgegeben.",
+        "closedMessage": "Zuweisung von {code} abgeschlossen.",
+        "hint": "Probieren: wählen und zurückgeben"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Zurück oder nicht?",
+        "lead": "Übergaben ohne Notiz. Wählen Sie eine Frage.",
+        "q1": "Ist es zurück?",
+        "a1": "Die Rückgabe hat ein Datum.",
+        "q2": "In welchem Zustand?",
+        "a2": "Er wird notiert.",
+        "q3": "Verloren, und nun?",
+        "a3": "Zuweisung abschließen.",
+        "q4": "Wer hatte es?",
+        "a4": "Der Verlauf zeigt es."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Rückgabe",
+        "v1": {
+          "r1": "Datum",
+          "x1": "29.12.2026",
+          "r2": "Zustand",
+          "x2": "Gut",
+          "r3": "Anmerkung",
+          "x3": "Mit Ladegerät",
+          "r4": "Knopf",
+          "x4": "Zurückgeben"
+        },
+        "h2": "Zustand",
+        "v2": {
+          "r1": "Bei Ausgabe",
+          "x1": "Gut",
+          "r2": "Bei Rückgabe",
+          "x2": "Zerkratzt",
+          "r3": "Beide",
+          "x3": "Erfasst",
+          "r4": "Anmerkung",
+          "x4": "Freitext"
+        },
+        "h3": "Verlust",
+        "v3": {
+          "r1": "Status",
+          "x1": "Verloren",
+          "r2": "Datum",
+          "x2": "29.12.2026",
+          "r3": "Zustand",
+          "x3": "Nicht gefunden",
+          "r4": "Knopf",
+          "x4": "Abschließen"
+        },
+        "h4": "Vorher, nachher",
+        "v4": {
+          "r1": "Vorher",
+          "x1": "Zugewiesen",
+          "r2": "Aktion",
+          "x2": "Rückgabe",
+          "r3": "Meldung",
+          "x3": "Zurückgegeben",
+          "r4": "Verlauf",
+          "x4": "Neuer Eintrag"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Platz ins Lager",
+        "title": "Vom Platz ins Lager",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Öffnen",
+          "copy": "HR-Register."
+        },
+        "s2": {
+          "title": "Finden",
+          "copy": "Code oder Serie."
+        },
+        "s3": {
+          "title": "Rückgabe",
+          "copy": "Aktion wählen."
+        },
+        "s4": {
+          "title": "Datum",
+          "copy": "Wann."
+        },
+        "s5": {
+          "title": "Zustand",
+          "copy": "Notieren."
+        },
+        "s6": {
+          "title": "Speichern",
+          "copy": "Erfasst."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Eine Rückgabe, notiert",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Aktion",
+          "copy": "Bei Zugewiesenen.",
+          "c1": "In der Liste",
+          "c2": "Ein Klick",
+          "c3": "Nach Recht"
+        },
+        "m2": {
+          "title": "Datum",
+          "copy": "Wann.",
+          "c1": "Formular",
+          "c2": "Gespeichert",
+          "c3": "Im Verlauf"
+        },
+        "m3": {
+          "title": "Zustand",
+          "copy": "Wie.",
+          "c1": "Bei Ausgabe",
+          "c2": "Bei Rückgabe",
+          "c3": "Vergleich"
+        },
+        "m4": {
+          "title": "Anmerkung",
+          "copy": "Rest.",
+          "c1": "Freitext",
+          "c2": "Zur Rückgabe",
+          "c3": "Im Verlauf"
+        },
+        "m5": {
+          "title": "Verlust",
+          "copy": "Abschließen.",
+          "c1": "Datum",
+          "c2": "Zustand",
+          "c3": "Anmerkung"
+        },
+        "m6": {
+          "title": "Das Gerät",
+          "copy": "Details.",
+          "c1": "Marke, Modell",
+          "c2": "Serie",
+          "c3": "Standort"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Danach",
+        "lead": "Zurückblicken, neu ausgeben.",
+        "n1": {
+          "title": "Verlauf",
+          "copy": "Jedes Ereignis."
+        },
+        "n2": {
+          "title": "Zuweisung",
+          "copy": "Neu ausgeben."
+        },
+        "n3": {
+          "title": "Register",
+          "copy": "Alle Geräte."
+        }
+      },
+      "cta": {
+        "title": "Nichts geht bei der Rückgabe verloren",
+        "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "assetHistory": {
+      "name": "Geräteverlauf",
+      "seoTitle": "Software für den Geräteverlauf",
+      "seoDescription": "Verlauf je Gerät: erfasst, zugewiesen, zurückgegeben, mit Datum, Mitarbeiter und Bearbeiter.",
+      "eyebrow": "Geräte · Verlauf",
+      "titleHead": "Jede Übergabe,",
+      "titleTail": "festgehalten",
+      "lead": "Jedes Gerät führt seine Ereignisse mit Datum, Mitarbeiter und Bearbeiter.",
+      "more": "Verlauf ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Wie es weitergeht"
+      },
+      "hero": {
+        "sample": "Beispieldaten",
+        "title": "Geräteverlauf",
+        "registered": "Erfasst",
+        "assigned": "Zugewiesen",
+        "returned": "Zurück",
+        "employee": "Mitarbeiter",
+        "status": "Status",
+        "by": "Bearbeiter",
+        "admin": "Admin",
+        "emp1": "Mitarbeiter 1",
+        "emp2": "Mitarbeiter 2",
+        "available": "Verfügbar",
+        "assignedStatus": "Zugewiesen",
+        "hint": "Probieren: Ereignis wählen"
+      },
+      "problems": {
+        "tag": "Was heute schiefläuft",
+        "title": "Wer hatte es vorher?",
+        "lead": "Die Geschichte steckt in Köpfen. Wählen Sie eine Frage.",
+        "q1": "Wer hatte es?",
+        "a1": "Jede Zuweisung nennt die Person.",
+        "q2": "Wann zurück?",
+        "a2": "Die Rückgabe hat ein Datum.",
+        "q3": "Wer hat es erfasst?",
+        "a3": "Der Bearbeiter steht dabei.",
+        "q4": "Was hat sich geändert?",
+        "a4": "Status vorher und nachher."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Ein Ereignis",
+        "v1": {
+          "r1": "Art",
+          "x1": "Zugewiesen",
+          "r2": "Datum",
+          "x2": "05.10.2026",
+          "r3": "Mitarbeiter",
+          "x3": "Mitarbeiter 2",
+          "r4": "Bearbeiter",
+          "x4": "Admin"
+        },
+        "h2": "Status",
+        "v2": {
+          "r1": "Vorher",
+          "x1": "Verfügbar",
+          "r2": "Nachher",
+          "x2": "Zugewiesen",
+          "r3": "Bei Rückgabe",
+          "x3": "Verfügbar",
+          "r4": "Sichtbar",
+          "x4": "Am Ereignis"
+        },
+        "h3": "Die Folge",
+        "v3": {
+          "r1": "02.02.2026",
+          "x1": "Erfasst",
+          "r2": "09.02.2026",
+          "x2": "Zugewiesen",
+          "r3": "30.09.2026",
+          "x3": "Zurück",
+          "r4": "05.10.2026",
+          "x4": "Zugewiesen"
+        },
+        "h4": "Öffnen",
+        "v4": {
+          "r1": "Aus",
+          "x1": "Der Liste",
+          "r2": "Aktion",
+          "x2": "Verlauf ansehen",
+          "r3": "Je",
+          "x3": "Gerät",
+          "r4": "Anmerkung",
+          "x4": "Gespeichert"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "So entsteht der Verlauf",
+        "title": "So entsteht der Verlauf",
+        "lead": "Zeigen Sie auf einen Schritt, um mehr zu sehen.",
+        "s1": {
+          "title": "Erfassen",
+          "copy": "Erstes Ereignis."
+        },
+        "s2": {
+          "title": "Zuweisen",
+          "copy": "An eine Person."
+        },
+        "s3": {
+          "title": "Nutzen",
+          "copy": "Bei ihr."
+        },
+        "s4": {
+          "title": "Rückgabe",
+          "copy": "Mit Zustand."
+        },
+        "s5": {
+          "title": "Erneut",
+          "copy": "Nächste Person."
+        },
+        "s6": {
+          "title": "Ansehen",
+          "copy": "Der Verlauf."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Was ein Ereignis enthält",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Ereignis",
+          "copy": "Was.",
+          "c1": "Erfasst",
+          "c2": "Zugewiesen",
+          "c3": "Zurück"
+        },
+        "m2": {
+          "title": "Datum",
+          "copy": "Wann.",
+          "c1": "Wirksam am",
+          "c2": "Je Ereignis",
+          "c3": "Geordnet"
+        },
+        "m3": {
+          "title": "Status",
+          "copy": "Änderung.",
+          "c1": "Vorher",
+          "c2": "Nachher",
+          "c3": "Sichtbar"
+        },
+        "m4": {
+          "title": "Person",
+          "copy": "Wer.",
+          "c1": "Name",
+          "c2": "Code",
+          "c3": "Abteilung"
+        },
+        "m5": {
+          "title": "Anmerkung",
+          "copy": "Notiz.",
+          "c1": "Freitext",
+          "c2": "Je Ereignis",
+          "c3": "Bleibt"
+        },
+        "m6": {
+          "title": "Finden",
+          "copy": "Dann ansehen.",
+          "c1": "Code",
+          "c2": "Name",
+          "c3": "Serie"
+        }
+      },
+      "next": {
+        "tag": "Wie es weitergeht",
+        "title": "Rundherum",
+        "lead": "Rückgaben und Liste.",
+        "n1": {
+          "title": "Rückgaben",
+          "copy": "Erfassen."
+        },
+        "n2": {
+          "title": "Register",
+          "copy": "Alle Geräte."
+        },
+        "n3": {
+          "title": "Zuweisung",
+          "copy": "Ausgeben."
+        }
+      },
+      "cta": {
+        "title": "Nicht auf Erinnerung verlassen",
+        "text": "Sehen Sie Ihre Geräte in Synax."
       }
     }
   }
