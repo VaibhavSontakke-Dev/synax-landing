@@ -23,6 +23,30 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — Manufacturing ERP: our clients section
+
+Shows the client logos (the home page block), plus quotes from `_data/client-quotes.ts` once real ones are added. `manufacturing-erp/client-quotes.tsx` (new), `index.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Sales, purchase & stores: the papers
+
+New section with five sample papers of one order; 'What comes next' now links to the feature pages. `feature-pages/erp-sales/paper-desk.tsx` (new), `index.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Manufacturing ERP: final pass
+
+Part passport switches between a machined and a moulded part; the nine 'Also built in' cards are now a by-role board; repeated headline fixed; Excel import FAQ. `manufacturing-erp/passport.tsx`, `more.tsx`, `team-board.tsx` (new), `closing.tsx`, `messages/*.json`. Rollback: revert the commit.
+
+### Pending (next commit) — Project Management: Leads & meetings page
+
+Ninth Project feature page, from the portal's lead list, lead form and meeting dashboard. `feature-pages/project-leads/`, `_data/features.ts`, sub route, `products-menu.tsx`, `project-asset.tsx`, `messages/*.json`. Rollback: revert the commit and delete the folder.
+
+### Pending (next commit) — Staffing: Customers & approvals page
+
+Ninth Staffing feature page. Rate card, approval matrix, roles and skills masters are placeholders in the portal and are not claimed. `feature-pages/staffing-customers/`, `_data/features.ts`, sub route, `products-menu.tsx`, `staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the folder.
+
+### Pending (next commit) — Staffing: two feature pages
+
+Performance & replacements and Dashboard & reports, with popup entries and product-page links. `feature-pages/staffing-replacements/`, `staffing-reports/`, `_data/features.ts`, sub route, `products-menu.tsx`, `staffing.tsx`, `messages/*.json`. Rollback: revert the commit and delete the two folders.
+
 ### Pending (next commit) — Fix Vercel type error
 
 `industry-icons.ts` was missing icons for `projects` and `assets`. Rollback: revert the commit.

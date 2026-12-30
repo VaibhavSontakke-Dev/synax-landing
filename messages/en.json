@@ -133,7 +133,19 @@
           "title": "Invoices & payments",
           "text": "Billing that follows the work done."
         },
-        "video": "See how a requirement becomes a deployment and an invoice."
+        "video": "See how a requirement becomes a deployment and an invoice.",
+        "f7": {
+          "title": "Performance & replacements",
+          "text": "Deployment health, risks and replacements."
+        },
+        "f8": {
+          "title": "Dashboard & reports",
+          "text": "Pipeline, approvals, revenue, margin and overdue."
+        },
+        "f9": {
+          "title": "Customers & approvals",
+          "text": "Accounts, approval queue and audit trail."
+        }
       },
       "projects": {
         "f1": {
@@ -168,7 +180,11 @@
           "title": "Team & hours",
           "text": "Developers, billable days, leave and lost revenue."
         },
-        "video": "Follow a project from its contract to the money received."
+        "video": "Follow a project from its contract to the money received.",
+        "f9": {
+          "title": "Leads & meetings",
+          "text": "From the first application to a won project."
+        }
       },
       "assets": {
         "f1": {
@@ -3200,7 +3216,9 @@
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
         "a8": "Support is available through the in-app help desk and by email.",
-        "lead": "What manufacturers ask before they start."
+        "lead": "What manufacturers ask before they start.",
+        "q9": "We run on Excel today. Can we bring our data in?",
+        "a9": "Yes, for the heavy lists. Material and part master, bills of material, price revisions, gauges, FAIR records and the skill matrix can be imported from Excel. Ask us about anything else you want to bring in your demo."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -3317,12 +3335,12 @@
         "industries": "Industries",
         "faq": "FAQ",
         "problems": "The problem",
-        "more": "More built in",
+        "more": "Your team",
         "quality": "Quality"
       },
       "problems": {
         "tag": "What goes wrong today",
-        "title": "The audit is on Monday. Where is the file?",
+        "title": "Four calls every factory gets",
         "lead": "Four questions every factory gets. See how each one is answered today, and in Synax.",
         "pick": "This happens to us",
         "picked": "Yes, this is us",
@@ -3367,9 +3385,9 @@
         "text": "A short walkthrough with a Senwell Group systems engineer."
       },
       "more": {
-        "tag": "Also built in",
-        "title": "The daily questions, already answered",
-        "lead": "Reports, shop-floor checks, maintenance, quality cost and follow-ups come with the same records.",
+        "tag": "For your team",
+        "title": "Who gets their answer each morning",
+        "lead": "Pick a person in your factory and see what they stop chasing.",
         "m1": {
           "title": "Reports hub",
           "copy": "Sales, purchase, stock, production, quality and dispatch reports, with Excel registers."
@@ -3405,6 +3423,52 @@
         "m9": {
           "title": "AS9100D clause map",
           "copy": "See which screen holds the records for each AS9100D clause, ready for your next audit."
+        },
+        "roles": {
+          "owner": "Owner",
+          "production": "Production head",
+          "quality": "Quality head",
+          "stores": "Stores",
+          "accounts": "Accounts"
+        },
+        "q1": "How did we do on orders, purchase and dispatch?",
+        "q2": "Which machine needs attention?",
+        "q4": "A customer has complained. Where are we on it?",
+        "q8": "Who is allowed to run this operation?",
+        "q9": "Are we ready for the clause the auditor picks?",
+        "q5": "Which vendor is still holding our material?",
+        "q3": "What is rejection costing us?",
+        "q7": "Can this job start?",
+        "q6": "What do I ask when no report fits?",
+        "q10": "Who needs help on the floor right now?",
+        "q11": "How much of the customer's material is left?",
+        "q12": "What came in at the gate?",
+        "q13": "Is the IRN done for today's invoices?",
+        "q14": "Has this reached Tally?",
+        "q15": "What do we owe our vendors?",
+        "m10": {
+          "title": "Andon calls",
+          "copy": "A call raised from the shop floor is recorded, with the job it belongs to."
+        },
+        "m11": {
+          "title": "Customer material ledger",
+          "copy": "Received, issued, returned and scrap against each inward challan."
+        },
+        "m12": {
+          "title": "Gate and goods inward",
+          "copy": "Goods are received against the order and inspected before they reach stock."
+        },
+        "m13": {
+          "title": "E-invoice and e-way bill",
+          "copy": "The IRN is generated when an invoice is approved, through your GST provider."
+        },
+        "m14": {
+          "title": "Tally bridge",
+          "copy": "Vouchers go across to Tally, so your books stay where they are."
+        },
+        "m15": {
+          "title": "Vendor payables",
+          "copy": "Payables, debit notes and credit notes sit with the purchase records."
         }
       },
       "quality": {
@@ -3448,6 +3512,47 @@
           "dispatch": "Dispatch",
           "rejected": "Rejected"
         }
+      },
+      "passportKinds": "Choose the kind of part",
+      "passportKind": {
+        "precision": "Machined part",
+        "rubber": "Moulded part"
+      },
+      "passportTraceRubber": "Traced back to its PO, formula, mix lot and mould",
+      "passportRubber": {
+        "p1": {
+          "title": "Customer PO line",
+          "note": "Quote and revision"
+        },
+        "p2": {
+          "title": "Compound formula",
+          "note": "Ingredients and weights"
+        },
+        "p3": {
+          "title": "Mix lot",
+          "note": "Weighed on the scale"
+        },
+        "p4": {
+          "title": "Mould and cure",
+          "note": "Cure recipe followed"
+        },
+        "p5": {
+          "title": "Process log",
+          "note": "Moulding and post-cure"
+        },
+        "p6": {
+          "title": "Inspection",
+          "note": "Results and rejections"
+        },
+        "p7": {
+          "title": "Invoice and dispatch",
+          "note": "Challan, IRN and e-way bill"
+        }
+      },
+      "clients": {
+        "tag": "Our clients",
+        "title": "What our clients say",
+        "lead": "In their own words."
       }
     },
     "hrms": {
@@ -6388,7 +6493,8 @@
       "jump": {
         "calls": "Monday's calls",
         "desks": "Who does what",
-        "next": "What comes next"
+        "next": "What comes next",
+        "papers": "The papers"
       },
       "views": {
         "sample": "Sample data",
@@ -6612,6 +6718,92 @@
           "d2": "Follows open payables.",
           "d3": "Sees what is due.",
           "passes": "Passes on a payables list you can act on."
+        }
+      },
+      "papers": {
+        "tag": "The papers",
+        "title": "Open any paper of the order",
+        "lead": "Every one starts from the one before it, so the details are not typed again. Pick a paper.",
+        "sample": "Sample data · layout is illustrative",
+        "quote": {
+          "name": "Quotation",
+          "no": "QT-0042 · against RFQ-0042",
+          "stamp": "Sent",
+          "why": "Price more than one quantity in the same quotation, so the customer's next question is already answered.",
+          "r1": "100 flanges",
+          "x1": "₹ 420 each",
+          "r2": "500 flanges",
+          "x2": "₹ 385 each",
+          "r3": "Lead time",
+          "x3": "21 days",
+          "r4": "Valid until",
+          "x4": "30 April",
+          "r5": "Payment terms",
+          "x5": "30 days"
+        },
+        "review": {
+          "name": "Contract review",
+          "no": "Customer PO CPO-0017",
+          "stamp": "Reviewed",
+          "why": "A delivery date is accepted only after quality and capacity have been looked at, not promised on the phone.",
+          "r1": "Technical requirements",
+          "x1": "Reviewed",
+          "r2": "Quality requirements",
+          "x2": "Reviewed",
+          "r3": "Capacity",
+          "x3": "Reviewed",
+          "r4": "Commercial points",
+          "x4": "Clarified",
+          "r5": "Risk and action items",
+          "x5": "Owner and date set"
+        },
+        "gate": {
+          "name": "Store inward",
+          "no": "Gate entry · against PO-RM-0005",
+          "stamp": "At the gate",
+          "why": "Send more than you ordered and the extra needs approval, so you do not quietly pay for it.",
+          "r1": "PO quantity",
+          "x1": "100",
+          "r2": "This gate entry",
+          "x2": "80",
+          "r3": "Balance to come",
+          "x3": "20",
+          "r4": "Vendor invoice",
+          "x4": "INV-4471",
+          "r5": "Challan",
+          "x5": "CH-118"
+        },
+        "grn": {
+          "name": "Goods receipt note",
+          "no": "GRN-0012",
+          "stamp": "Received",
+          "why": "One register answers “has it come?”, with accepted and rejected quantity beside it.",
+          "r1": "Purchase order",
+          "x1": "PO-RM-0005",
+          "r2": "Invoice no.",
+          "x2": "INV-4471",
+          "r3": "Received",
+          "x3": "80",
+          "r4": "Accepted",
+          "x4": "75",
+          "r5": "Rejected",
+          "x5": "5"
+        },
+        "debit": {
+          "name": "Debit note",
+          "no": "DN-0003 · GRN-0012",
+          "stamp": "Pending approval",
+          "why": "Rejected material is recovered from the vendor, not forgotten at payment time.",
+          "r1": "Rejected quantity",
+          "x1": "5",
+          "r2": "Rate per unit",
+          "x2": "₹ 200",
+          "r3": "Amount",
+          "x3": "₹ 1,000",
+          "r4": "Store inward ref",
+          "x4": "Linked",
+          "r5": "Decision",
+          "x5": "Approve or reject"
         }
       }
     },
@@ -12082,6 +12274,792 @@
       "cta": {
         "title": "Stop relying on memory",
         "text": "See how your own assets would look in Synax."
+      }
+    },
+    "replacements": {
+      "name": "Performance & replacements",
+      "seoTitle": "Deployment Performance and Replacement Software",
+      "seoDescription": "Watch allocation and bill rate for each deployment, keep a risk register and track replacement requests by priority and date.",
+      "eyebrow": "Staffing · Performance & replacements",
+      "titleHead": "Spot trouble early,",
+      "titleTail": "replace in time",
+      "lead": "How each deployment is doing, which ones carry risk and who needs replacing, in one workspace.",
+      "more": "See performance and replacements",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions a delivery head asks",
+        "lead": "Trouble on a placement is often heard about when the customer is already unhappy. Pick a question.",
+        "q1": "How is each placement doing?",
+        "a1": "The performance table shows resource, project, allocation, bill rate and status.",
+        "q2": "Which ones are at risk?",
+        "a2": "The risk register lists each risk with its priority and the date a replacement is required by.",
+        "q3": "What is urgent?",
+        "a3": "High and critical priorities are counted and shown first.",
+        "q4": "Has it been closed?",
+        "a4": "Each request keeps its status until it is closed."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Deployment performance",
+        "v1": {
+          "r1": "Developer 1 · Project A",
+          "x1": "100%",
+          "r2": "Tester 1 · Project A",
+          "x2": "50%",
+          "r3": "Developer 2 · Project B",
+          "x3": "100%",
+          "r4": "DevOps 1 · Project C",
+          "x4": "75%"
+        },
+        "h2": "Risk register",
+        "v2": {
+          "r1": "Tester 1",
+          "x1": "High",
+          "r2": "Developer 2",
+          "x2": "Medium",
+          "r3": "DevOps 1",
+          "x3": "Low",
+          "r4": "Open risks",
+          "x4": "3"
+        },
+        "h3": "Replacement request",
+        "v3": {
+          "r1": "Deployment",
+          "x1": "Tester 1",
+          "r2": "Priority",
+          "x2": "High",
+          "r3": "Required by",
+          "x3": "15 January",
+          "r4": "Reason",
+          "x4": "Leaving"
+        },
+        "h4": "Totals",
+        "v4": {
+          "r1": "Total deployments",
+          "x1": "4",
+          "r2": "Active deployments",
+          "x2": "4",
+          "r3": "Average allocation",
+          "x3": "81%",
+          "r4": "Open risks",
+          "x4": "1"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From a risk to its closure",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Watch",
+          "copy": "Check allocation and status."
+        },
+        "s2": {
+          "title": "Notice",
+          "copy": "Pick the deployment."
+        },
+        "s3": {
+          "title": "Raise",
+          "copy": "Add the risk or replacement."
+        },
+        "s4": {
+          "title": "Set",
+          "copy": "Priority and required-by date."
+        },
+        "s5": {
+          "title": "Fill",
+          "copy": "Find the next person."
+        },
+        "s6": {
+          "title": "Close",
+          "copy": "Mark it closed."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Placement health in one place",
+        "lead": "Six parts that replace the follow-up calls.",
+        "m1": {
+          "title": "Performance table",
+          "copy": "Every deployment at a glance.",
+          "c1": "Resource",
+          "c2": "Project",
+          "c3": "Allocation %"
+        },
+        "m2": {
+          "title": "Counters",
+          "copy": "The state of the whole team.",
+          "c1": "Total",
+          "c2": "Active",
+          "c3": "Average allocation"
+        },
+        "m3": {
+          "title": "Risk register",
+          "copy": "What needs watching.",
+          "c1": "Priority",
+          "c2": "Required by",
+          "c3": "Status"
+        },
+        "m4": {
+          "title": "Replacement request",
+          "copy": "Raised against the deployment.",
+          "c1": "Deployment",
+          "c2": "Reason",
+          "c3": "Priority"
+        },
+        "m5": {
+          "title": "Required-by date",
+          "copy": "So it is not forgotten.",
+          "c1": "Date",
+          "c2": "Open",
+          "c3": "Closed"
+        },
+        "m6": {
+          "title": "High priority",
+          "copy": "Seen before the rest.",
+          "c1": "High",
+          "c2": "Critical",
+          "c3": "Open risks"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Around the placement",
+        "lead": "See where the replacement comes from.",
+        "n1": {
+          "title": "Deployments",
+          "copy": "Who is placed where."
+        },
+        "n2": {
+          "title": "Candidates",
+          "copy": "Who can step in."
+        },
+        "n3": {
+          "title": "Dashboard & reports",
+          "copy": "The whole business on one screen."
+        }
+      },
+      "cta": {
+        "title": "Hear about trouble before your customer does",
+        "text": "See your own deployments and risks in Synax."
+      },
+      "board": {
+        "total": "Total deployments",
+        "active": "Active deployments",
+        "avg": "Avg allocation",
+        "risks": "Open risks",
+        "p1": "Developer 1",
+        "p2": "Tester 1",
+        "p3": "Developer 2",
+        "p4": "DevOps 1",
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High",
+        "raise": "Raise a risk for {name}:",
+        "openRisk": "Risk open for {name}",
+        "close": "Mark closed",
+        "done": "Closed. The open risk is cleared.",
+        "sample": "Sample data"
+      }
+    },
+    "staffingReports": {
+      "name": "Dashboard & reports",
+      "seoTitle": "Staffing Dashboard and Reports Software",
+      "seoDescription": "Staffing dashboard with fill rate, offer acceptance and pending approvals, plus revenue, margin and ageing reports.",
+      "eyebrow": "Staffing · Dashboard & reports",
+      "titleHead": "Your business,",
+      "titleTail": "on one screen",
+      "lead": "The hiring pipeline, what is waiting on you, and the revenue, margin and overdue money behind it.",
+      "more": "See the dashboard and reports",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions an owner asks",
+        "lead": "The numbers are in five sheets and are old by the time they are joined. Pick a question.",
+        "q1": "How healthy is the pipeline?",
+        "a1": "Fill rate, interview conversion and offer acceptance are on the dashboard.",
+        "q2": "What is waiting on me?",
+        "a2": "The urgent action queue shows approvals, overdue interviews, offer follow-ups and onboarding delays.",
+        "q3": "Where do we make money?",
+        "a3": "The margin report shows bill rate and cost rate for each resource and project.",
+        "q4": "Who has not paid?",
+        "a4": "The ageing report shows invoice, customer, due date, amount and days overdue."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Dashboard",
+        "v1": {
+          "r1": "Fill rate",
+          "x1": "72%",
+          "r2": "Interview conversion",
+          "x2": "46%",
+          "r3": "Offer acceptance",
+          "x3": "80%",
+          "r4": "Pending approvals",
+          "x4": "3"
+        },
+        "h2": "Urgent action queue",
+        "v2": {
+          "r1": "Approval queue",
+          "x1": "3",
+          "r2": "Overdue interviews",
+          "x2": "1",
+          "r3": "Offer follow-up",
+          "x3": "2",
+          "r4": "Onboarding delays",
+          "x4": "1"
+        },
+        "h3": "Margin report",
+        "v3": {
+          "r1": "Developer 1 · bill rate",
+          "x1": "₹1,50,000",
+          "r2": "Cost rate",
+          "x2": "₹1,10,000",
+          "r3": "Tester 1 · bill rate",
+          "x3": "₹90,000",
+          "r4": "Cost rate",
+          "x4": "₹72,000"
+        },
+        "h4": "Ageing report",
+        "v4": {
+          "r1": "Customer A · INV-014",
+          "x1": "24 days",
+          "r2": "Customer B · INV-011",
+          "x2": "12 days",
+          "r3": "Customer A · INV-017",
+          "x3": "3 days",
+          "r4": "Customer C · INV-009",
+          "x4": "41 days"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From the morning look to action",
+        "title": "Six things, one screen",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Open",
+          "copy": "Pick the activity window."
+        },
+        "s2": {
+          "title": "Read",
+          "copy": "Fill rate and conversion."
+        },
+        "s3": {
+          "title": "Act",
+          "copy": "Clear the urgent queue."
+        },
+        "s4": {
+          "title": "Plan",
+          "copy": "See upcoming interviews."
+        },
+        "s5": {
+          "title": "Check",
+          "copy": "Revenue and margin."
+        },
+        "s6": {
+          "title": "Collect",
+          "copy": "Follow overdue invoices."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Answers without a spreadsheet",
+        "lead": "Six parts of the dashboard and reports.",
+        "m1": {
+          "title": "Key figures",
+          "copy": "How hiring is going.",
+          "c1": "Fill rate",
+          "c2": "Conversion",
+          "c3": "Offer acceptance"
+        },
+        "m2": {
+          "title": "Urgent action queue",
+          "copy": "What cannot wait.",
+          "c1": "Approvals",
+          "c2": "Overdue interviews",
+          "c3": "Onboarding delays"
+        },
+        "m3": {
+          "title": "Pipeline health",
+          "copy": "Candidates by stage.",
+          "c1": "Sourced",
+          "c2": "Shortlisted",
+          "c3": "Interviewed"
+        },
+        "m4": {
+          "title": "Revenue report",
+          "copy": "Billed and collected.",
+          "c1": "Invoiced",
+          "c2": "Collected",
+          "c3": "Customer"
+        },
+        "m5": {
+          "title": "Margin report",
+          "copy": "What each person earns you.",
+          "c1": "Resource",
+          "c2": "Bill rate",
+          "c3": "Cost rate"
+        },
+        "m6": {
+          "title": "Ageing report",
+          "copy": "Money that is late.",
+          "c1": "Invoice",
+          "c2": "Due date",
+          "c3": "Days overdue"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Act on the numbers",
+        "lead": "Go where the figure comes from.",
+        "n1": {
+          "title": "Invoices & payments",
+          "copy": "Bill and collect."
+        },
+        "n2": {
+          "title": "Deployments",
+          "copy": "Rates for each person."
+        },
+        "n3": {
+          "title": "Performance & replacements",
+          "copy": "Placements at risk."
+        }
+      },
+      "cta": {
+        "title": "Stop joining sheets on month end",
+        "text": "See your own numbers on one screen in Synax."
+      },
+      "desk": {
+        "sample": "Sample data",
+        "dash": {
+          "tab": "Dashboard",
+          "title": "Dashboard",
+          "r1": "Fill rate",
+          "x1": "72%",
+          "r2": "Interview conversion",
+          "x2": "46%",
+          "r3": "Offer acceptance",
+          "x3": "80%"
+        },
+        "revenue": {
+          "tab": "Revenue",
+          "title": "Revenue report",
+          "r1": "Customer A · invoiced",
+          "x1": "₹4,20,000",
+          "r2": "Customer A · collected",
+          "x2": "₹3,00,000",
+          "r3": "Customer B · invoiced",
+          "x3": "₹2,10,000"
+        },
+        "margin": {
+          "tab": "Margin",
+          "title": "Margin report",
+          "r1": "Developer 1",
+          "x1": "₹40,000",
+          "r2": "Developer 2",
+          "x2": "₹31,000",
+          "r3": "Tester 1",
+          "x3": "₹18,000"
+        },
+        "aging": {
+          "tab": "Ageing",
+          "title": "Ageing report",
+          "r1": "INV-017 · due",
+          "x1": "3 days late",
+          "r2": "INV-011 · due",
+          "x2": "12 days late",
+          "r3": "INV-009 · due",
+          "x3": "41 days late"
+        }
+      }
+    },
+    "customersApprovals": {
+      "name": "Customers & approvals",
+      "seoTitle": "Staffing Customer, Approval and Audit Trail Software",
+      "seoDescription": "Keep customer accounts with their projects, decide requests from one approval queue and read the audit trail of who did what.",
+      "eyebrow": "Staffing · Customers & approvals",
+      "titleHead": "Know your customers,",
+      "titleTail": "and who approved what",
+      "lead": "Customer accounts with their projects, one queue for approvals and a trail of every action.",
+      "more": "See customers and approvals",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions that start arguments",
+        "lead": "Approvals happen on calls and chats, and later nobody can show who agreed. Pick a question.",
+        "q1": "What do we know about this customer?",
+        "a1": "The account holds contact person, billing email, addresses, projects, child clients and account owner.",
+        "q2": "What is waiting for approval?",
+        "a2": "The approvals queue lists module, reference, assigned role, status and who requested it.",
+        "q3": "Who said yes, or no?",
+        "a3": "A request is approved or rejected, with remarks, and keeps that status.",
+        "q4": "What was changed?",
+        "a4": "The audit trail shows action, record, person, time and the values before and after."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Customer account",
+        "v1": {
+          "r1": "Customer",
+          "x1": "Customer A",
+          "r2": "Account owner",
+          "x2": "Sales 1",
+          "r3": "Projects",
+          "x3": "3",
+          "r4": "Status",
+          "x4": "Active"
+        },
+        "h2": "Approvals queue",
+        "v2": {
+          "r1": "Requirement · REQ-021",
+          "x1": "Pending",
+          "r2": "Offer · OFR-008",
+          "x2": "Pending",
+          "r3": "Requirement · REQ-019",
+          "x3": "Approved",
+          "r4": "Offer · OFR-006",
+          "x4": "Rejected"
+        },
+        "h3": "Approval detail",
+        "v3": {
+          "r1": "Module",
+          "x1": "Requirement",
+          "r2": "Requested by",
+          "x2": "Recruiter 1",
+          "r3": "Assigned role",
+          "x3": "Admin",
+          "r4": "Status",
+          "x4": "Pending"
+        },
+        "h4": "Audit trail",
+        "v4": {
+          "r1": "Action",
+          "x1": "Update",
+          "r2": "Actor",
+          "x2": "Admin 1",
+          "r3": "Before",
+          "x3": "Pending",
+          "r4": "After",
+          "x4": "Approved"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From account to audit",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Account",
+          "copy": "Create the customer."
+        },
+        "s2": {
+          "title": "Projects",
+          "copy": "Add projects and addresses."
+        },
+        "s3": {
+          "title": "Request",
+          "copy": "Raise the requirement."
+        },
+        "s4": {
+          "title": "Queue",
+          "copy": "It waits for approval."
+        },
+        "s5": {
+          "title": "Decide",
+          "copy": "Approve or reject."
+        },
+        "s6": {
+          "title": "Trace",
+          "copy": "Read the trail."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Accounts and control",
+        "lead": "Six parts behind the hiring work.",
+        "m1": {
+          "title": "Customer accounts",
+          "copy": "Who you work for.",
+          "c1": "Contact person",
+          "c2": "Billing email",
+          "c3": "Account owner"
+        },
+        "m2": {
+          "title": "Projects and clients",
+          "copy": "How the account is built.",
+          "c1": "Projects",
+          "c2": "Child clients",
+          "c3": "Addresses"
+        },
+        "m3": {
+          "title": "Account status",
+          "copy": "Where it stands.",
+          "c1": "Active",
+          "c2": "On hold",
+          "c3": "Inactive"
+        },
+        "m4": {
+          "title": "Approvals queue",
+          "copy": "One place to decide.",
+          "c1": "Module",
+          "c2": "Requested by",
+          "c3": "Remarks"
+        },
+        "m5": {
+          "title": "Audit trail",
+          "copy": "What happened, and when.",
+          "c1": "Actor",
+          "c2": "Before",
+          "c3": "After"
+        },
+        "m6": {
+          "title": "Technology list",
+          "copy": "Your skill families.",
+          "c1": "Code",
+          "c2": "Category",
+          "c3": "Status"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "Put the account to work",
+        "lead": "See what is raised against it.",
+        "n1": {
+          "title": "Requirements",
+          "copy": "What the customer needs."
+        },
+        "n2": {
+          "title": "Offers & onboarding",
+          "copy": "Approvals and joining."
+        },
+        "n3": {
+          "title": "Dashboard & reports",
+          "copy": "What is waiting on you."
+        }
+      },
+      "cta": {
+        "title": "Never argue about who approved it",
+        "text": "See your own approval flow in Synax."
+      },
+      "desk": {
+        "queue": "Approvals queue",
+        "trail": "Audit trail",
+        "empty": "Nothing decided yet.",
+        "approve": "Approve",
+        "reject": "Reject",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "logApproved": "Admin 1 · approved",
+        "logRejected": "Admin 1 · rejected",
+        "again": "Start again",
+        "sample": "Sample data",
+        "r1": "Requirement · REQ-021",
+        "by1": "Requested by Recruiter 1",
+        "r2": "Offer · OFR-008",
+        "by2": "Requested by Recruiter 2",
+        "r3": "Requirement · REQ-022",
+        "by3": "Requested by Sales 1"
+      }
+    },
+    "projectLeads": {
+      "name": "Leads & meetings",
+      "seoTitle": "Project Lead and Meeting Tracking Software",
+      "seoDescription": "Track leads with client contacts, replies and meetings, see the lead funnel and export the list to Excel.",
+      "eyebrow": "Project Management · Leads & meetings",
+      "titleHead": "Win the project,",
+      "titleTail": "then deliver it",
+      "lead": "Every lead with its client contacts, replies and meetings, and a funnel that shows where they stop.",
+      "more": "See leads and meetings",
+      "jump": {
+        "problems": "The problem",
+        "flow": "How it works",
+        "inside": "What is inside",
+        "next": "What comes next"
+      },
+      "problems": {
+        "tag": "What goes wrong today",
+        "title": "The questions a sales head asks",
+        "lead": "Follow-ups live in personal chats and calendars, so good leads go quiet. Pick a question.",
+        "q1": "Did we already apply to this?",
+        "a1": "A lead that matches an earlier one is flagged while you save it.",
+        "q2": "When can everyone meet?",
+        "a2": "Free meeting slots show who is busy, and a time clash is warned.",
+        "q3": "What happens next?",
+        "a3": "Each lead keeps its client replies, meetings, feedback and next action.",
+        "q4": "How many turn into projects?",
+        "a4": "The funnel counts applications, replies, meetings held and leads converted."
+      },
+      "views": {
+        "sample": "Sample data",
+        "h1": "Earlier lead found",
+        "v1": {
+          "r1": "Client",
+          "x1": "Client A",
+          "r2": "Project",
+          "x2": "Web portal",
+          "r3": "Applied",
+          "x3": "4 March",
+          "r4": "Status",
+          "x4": "Matches an earlier lead"
+        },
+        "h2": "Free meeting slots",
+        "v2": {
+          "r1": "Morning",
+          "x1": "Everyone free",
+          "r2": "Afternoon",
+          "x2": "Some busy",
+          "r3": "Evening",
+          "x3": "All busy",
+          "r4": "Meeting length",
+          "x4": "30 minutes"
+        },
+        "h3": "Lead record",
+        "v3": {
+          "r1": "Client reply",
+          "x1": "Asked for a demo",
+          "r2": "Meeting",
+          "x2": "Round 2 · upcoming",
+          "r3": "Feedback",
+          "x3": "Liked the plan",
+          "r4": "Next action",
+          "x4": "Send the estimate"
+        },
+        "h4": "Lead funnel",
+        "v4": {
+          "r1": "Applications made",
+          "x1": "40",
+          "r2": "Replies",
+          "x2": "16",
+          "r3": "Meetings held",
+          "x3": "9",
+          "r4": "Converted",
+          "x4": "3"
+        }
+      },
+      "flow": {
+        "tag": "How it works",
+        "label": "From application to project",
+        "title": "Six steps, one record",
+        "lead": "Point at a step to see what happens there.",
+        "s1": {
+          "title": "Add",
+          "copy": "Client, role and source."
+        },
+        "s2": {
+          "title": "Contact",
+          "copy": "Save the people."
+        },
+        "s3": {
+          "title": "Reply",
+          "copy": "Log each response."
+        },
+        "s4": {
+          "title": "Meet",
+          "copy": "Book a free slot."
+        },
+        "s5": {
+          "title": "Follow",
+          "copy": "Record feedback."
+        },
+        "s6": {
+          "title": "Convert",
+          "copy": "Add the onboarding date."
+        }
+      },
+      "inside": {
+        "tag": "What is inside",
+        "title": "Nothing left in someone's inbox",
+        "lead": "Six parts of lead management.",
+        "m1": {
+          "title": "Lead record",
+          "copy": "Everything asked for.",
+          "c1": "Technologies",
+          "c2": "Budget / rate",
+          "c3": "Client country"
+        },
+        "m2": {
+          "title": "Client contacts",
+          "copy": "Who you talk to.",
+          "c1": "Designation",
+          "c2": "Email or phone",
+          "c3": "LinkedIn"
+        },
+        "m3": {
+          "title": "Meetings",
+          "copy": "Booked without clashes.",
+          "c1": "Attendees",
+          "c2": "Rounds",
+          "c3": "Meeting link"
+        },
+        "m4": {
+          "title": "Replies and feedback",
+          "copy": "What the client said.",
+          "c1": "Responses",
+          "c2": "Feedback",
+          "c3": "Next action"
+        },
+        "m5": {
+          "title": "Lead funnel",
+          "copy": "Where leads stop.",
+          "c1": "By person",
+          "c2": "By source",
+          "c3": "By period"
+        },
+        "m6": {
+          "title": "Excel export",
+          "copy": "Take it to the review.",
+          "c1": "Lead list",
+          "c2": "My meetings",
+          "c3": "Meeting dashboard"
+        }
+      },
+      "next": {
+        "tag": "What comes next",
+        "title": "After the win",
+        "lead": "Turn the lead into delivery.",
+        "n1": {
+          "title": "Project setup",
+          "copy": "Create the client project."
+        },
+        "n2": {
+          "title": "Project billing",
+          "copy": "Billed and received."
+        },
+        "n3": {
+          "title": "Analytics",
+          "copy": "Earned against value."
+        }
+      },
+      "cta": {
+        "title": "Stop losing leads to silence",
+        "text": "See your own lead funnel in Synax."
+      },
+      "funnel": {
+        "applied": "Applied",
+        "replied": "Replied",
+        "meeting": "Meeting",
+        "converted": "Converted",
+        "hint": "Try it: pick a lead to move it one step on",
+        "lead": "Lead {n}",
+        "again": "Start again",
+        "sample": "Sample data"
       }
     }
   }

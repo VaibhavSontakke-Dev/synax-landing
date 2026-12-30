@@ -26,6 +26,9 @@ const PAGES = [
   ["deployments", "deployments"],
   ["timesheets", "timesheets"],
   ["invoices", "invoices-payments"],
+  ["replacements", "performance-replacements"],
+  ["staffingReports", "dashboard-reports"],
+  ["customersApprovals", "customers-approvals"],
 ] as const;
 
 /** One hard question each; `sub` is the feature page that answers it. */

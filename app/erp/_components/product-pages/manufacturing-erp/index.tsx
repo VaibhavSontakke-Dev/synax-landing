@@ -10,6 +10,7 @@ import { ErpModules } from "./modules";
 import { ErpMore } from "./more";
 import { ErpIndustries } from "./industries";
 import { ErpClosing } from "./closing";
+import { ErpClientQuotes } from "./client-quotes";
 import { ErpDemoCall } from "./demo-call";
 
 /**
@@ -33,6 +34,7 @@ export function ManufacturingErpPage() {
       <ErpDemoCall />
       <TallyGst />
       <ErpIndustries />
+      <ErpClientQuotes />
       <ErpClosing />
     </main>
   );

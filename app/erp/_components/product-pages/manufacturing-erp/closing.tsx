@@ -18,8 +18,8 @@ export function ErpClosing() {
           // the machines one is the connect cards (the MES question below covers it).
           "How long does onboarding take?",
         ],
-        // Written for this product (messages "ProductPage.precision.faq"); they come first. 4 = the certificate of conformance, 6 = no separate MES, 7 = where data is stored (from the Privacy Policy), 8 = support (from the Terms).
-        (["4", "6", "7", "8"] as const).map((n) => ({ q: tf(`q${n}`), a: tf(`a${n}`) })),
+        // Written for this product (messages "ProductPage.precision.faq"); they come first. 4 = the certificate of conformance, 6 = no separate MES, 7 = where data is stored (from the Privacy Policy), 8 = support (from the Terms), 9 = Excel import.
+        (["9", "4", "6", "7", "8"] as const).map((n) => ({ q: tf(`q${n}`), a: tf(`a${n}`) })),
       )}
     />
   );

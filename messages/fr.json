@@ -133,7 +133,19 @@
           "title": "Factures et paiements",
           "text": "Une facturation qui suit le travail réalisé."
         },
-        "video": "Voyez un besoin devenir une mission et une facture."
+        "video": "Voyez un besoin devenir une mission et une facture.",
+        "f7": {
+          "title": "Performance et remplacements",
+          "text": "Santé des missions, risques et remplacements."
+        },
+        "f8": {
+          "title": "Tableau de bord et rapports",
+          "text": "Vivier, approbations, revenus, marge et retards."
+        },
+        "f9": {
+          "title": "Clients et approbations",
+          "text": "Comptes, file d'approbation et journal."
+        }
       },
       "projects": {
         "f1": {
@@ -168,7 +180,11 @@
           "title": "Équipe et heures",
           "text": "Développeurs, jours facturables, congés et revenu perdu."
         },
-        "video": "Suivez un projet, du contrat à l'argent reçu."
+        "video": "Suivez un projet, du contrat à l'argent reçu.",
+        "f9": {
+          "title": "Prospects et réunions",
+          "text": "De la candidature au projet gagné."
+        }
       },
       "assets": {
         "f1": {
@@ -3200,7 +3216,9 @@
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
         "a8": "Support is available through the in-app help desk and by email.",
-        "lead": "Les questions des industriels avant de démarrer."
+        "lead": "Les questions des industriels avant de démarrer.",
+        "q9": "Nous travaillons sur Excel. Peut-on reprendre nos données ?",
+        "a9": "Oui, pour les grandes listes : articles, nomenclatures, révisions de prix, instruments, FAIR et matrice de compétences s'importent depuis Excel. Parlez-nous du reste lors de la démo."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -3317,12 +3335,12 @@
         "industries": "Industries",
         "faq": "FAQ",
         "problems": "The problem",
-        "more": "Aussi inclus",
+        "more": "Votre équipe",
         "quality": "Qualité"
       },
       "problems": {
         "tag": "What goes wrong today",
-        "title": "The audit is on Monday. Where is the file?",
+        "title": "Quatre appels que reçoit toute usine",
         "lead": "Quatre questions que tout atelier reçoit. Voyez la réponse aujourd'hui, et dans Synax.",
         "pick": "Cela nous arrive",
         "picked": "Oui, c'est nous",
@@ -3367,9 +3385,9 @@
         "text": "A short walkthrough with a Senwell Group systems engineer."
       },
       "more": {
-        "tag": "Aussi inclus",
-        "title": "Les questions du quotidien, déjà traitées",
-        "lead": "Rapports, contrôles atelier, maintenance, coût qualité et relances viennent des mêmes enregistrements.",
+        "tag": "Pour votre équipe",
+        "title": "Qui a sa réponse chaque matin",
+        "lead": "Choisissez une personne de l'usine et voyez ce qu'elle n'a plus à courir chercher.",
         "m1": {
           "title": "Centre de rapports",
           "copy": "Ventes, achats, stock, production, qualité et expédition, avec registres Excel."
@@ -3405,6 +3423,52 @@
         "m9": {
           "title": "Correspondance AS9100D",
           "copy": "Voyez quel écran contient les enregistrements de chaque clause AS9100D, pour votre prochain audit."
+        },
+        "roles": {
+          "owner": "Dirigeant",
+          "production": "Production",
+          "quality": "Qualité",
+          "stores": "Magasin",
+          "accounts": "Comptabilité"
+        },
+        "q1": "Où en sont commandes, achats et expéditions ?",
+        "q2": "Quelle machine demande de l'attention ?",
+        "q4": "Un client s'est plaint. Où en est-on ?",
+        "q8": "Qui peut réaliser cette opération ?",
+        "q9": "Sommes-nous prêts pour la clause de l'auditeur ?",
+        "q5": "Quel fournisseur garde encore notre matière ?",
+        "q3": "Que nous coûtent les rebuts ?",
+        "q7": "Ce travail peut-il démarrer ?",
+        "q6": "Que demander quand aucun rapport ne convient ?",
+        "q10": "Qui a besoin d'aide à l'atelier ?",
+        "q11": "Combien reste-t-il de matière client ?",
+        "q12": "Qu'est-il arrivé à la réception ?",
+        "q13": "L'IRN est-il fait ?",
+        "q14": "Est-ce arrivé dans Tally ?",
+        "q15": "Que devons-nous aux fournisseurs ?",
+        "m10": {
+          "title": "Appels andon",
+          "copy": "Un appel de l'atelier est enregistré avec le travail concerné."
+        },
+        "m11": {
+          "title": "Registre matière client",
+          "copy": "Reçu, sorti, retourné et rebut par bon d'entrée."
+        },
+        "m12": {
+          "title": "Réception",
+          "copy": "Les marchandises sont reçues sur commande et contrôlées avant stock."
+        },
+        "m13": {
+          "title": "Facture électronique et e-way bill",
+          "copy": "L'IRN est généré à l'approbation de la facture, via votre prestataire GST."
+        },
+        "m14": {
+          "title": "Passerelle Tally",
+          "copy": "Les écritures passent dans Tally, vos livres restent en place."
+        },
+        "m15": {
+          "title": "Dettes fournisseurs",
+          "copy": "Dettes, notes de débit et de crédit avec les achats."
         }
       },
       "quality": {
@@ -3448,6 +3512,47 @@
           "dispatch": "Expédition",
           "rejected": "Rejeté"
         }
+      },
+      "passportKinds": "Choisir le type de pièce",
+      "passportKind": {
+        "precision": "Pièce usinée",
+        "rubber": "Pièce moulée"
+      },
+      "passportTraceRubber": "Remonte à la commande, la formule, le lot de mélange et le moule",
+      "passportRubber": {
+        "p1": {
+          "title": "Ligne de commande",
+          "note": "Devis et révision"
+        },
+        "p2": {
+          "title": "Formule",
+          "note": "Ingrédients et poids"
+        },
+        "p3": {
+          "title": "Lot de mélange",
+          "note": "Pesé sur la balance"
+        },
+        "p4": {
+          "title": "Moule et cuisson",
+          "note": "Recette suivie"
+        },
+        "p5": {
+          "title": "Journal",
+          "note": "Moulage et post-cuisson"
+        },
+        "p6": {
+          "title": "Contrôle",
+          "note": "Résultats et rebuts"
+        },
+        "p7": {
+          "title": "Facture et expédition",
+          "note": "Bon, IRN et e-way bill"
+        }
+      },
+      "clients": {
+        "tag": "Nos clients",
+        "title": "Ce que disent nos clients",
+        "lead": "Avec leurs mots."
       }
     },
     "hrms": {
@@ -6388,7 +6493,8 @@
       "jump": {
         "calls": "Les appels du lundi",
         "desks": "Qui fait quoi",
-        "next": "La suite"
+        "next": "La suite",
+        "papers": "Les documents"
       },
       "views": {
         "sample": "Données d'exemple",
@@ -6612,6 +6718,92 @@
           "d2": "Suit les dettes ouvertes.",
           "d3": "Voit les échéances.",
           "passes": "Transmet une liste à traiter."
+        }
+      },
+      "papers": {
+        "tag": "Les documents",
+        "title": "Ouvrez chaque document de la commande",
+        "lead": "Chacun part du précédent, rien n'est ressaisi. Choisissez un document.",
+        "sample": "Données fictives · mise en page illustrative",
+        "quote": {
+          "name": "Devis",
+          "no": "QT-0042 · demande RFQ-0042",
+          "stamp": "Envoyé",
+          "why": "Chiffrez plusieurs quantités dans le même devis, la question suivante a déjà sa réponse.",
+          "r1": "100 brides",
+          "x1": "₹ 420 pièce",
+          "r2": "500 brides",
+          "x2": "₹ 385 pièce",
+          "r3": "Délai",
+          "x3": "21 jours",
+          "r4": "Valable jusqu'au",
+          "x4": "30 avril",
+          "r5": "Paiement",
+          "x5": "30 jours"
+        },
+        "review": {
+          "name": "Revue de contrat",
+          "no": "Commande CPO-0017",
+          "stamp": "Revue",
+          "why": "Une date n'est acceptée qu'après examen de la qualité et de la capacité.",
+          "r1": "Exigences techniques",
+          "x1": "Revues",
+          "r2": "Exigences qualité",
+          "x2": "Revues",
+          "r3": "Capacité",
+          "x3": "Revue",
+          "r4": "Points commerciaux",
+          "x4": "Clarifiés",
+          "r5": "Risques et actions",
+          "x5": "Responsable et date"
+        },
+        "gate": {
+          "name": "Entrée magasin",
+          "no": "Entrée · commande PO-RM-0005",
+          "stamp": "À l'entrée",
+          "why": "Un excédent livré demande une approbation : vous ne le payez pas sans le savoir.",
+          "r1": "Quantité commandée",
+          "x1": "100",
+          "r2": "Cette entrée",
+          "x2": "80",
+          "r3": "Reste à venir",
+          "x3": "20",
+          "r4": "Facture fournisseur",
+          "x4": "INV-4471",
+          "r5": "Bon de livraison",
+          "x5": "CH-118"
+        },
+        "grn": {
+          "name": "Bon de réception",
+          "no": "GRN-0012",
+          "stamp": "Reçu",
+          "why": "Un seul registre répond à « est-ce arrivé ? », avec l'accepté et le rebut.",
+          "r1": "Commande",
+          "x1": "PO-RM-0005",
+          "r2": "Facture",
+          "x2": "INV-4471",
+          "r3": "Reçu",
+          "x3": "80",
+          "r4": "Accepté",
+          "x4": "75",
+          "r5": "Rejeté",
+          "x5": "5"
+        },
+        "debit": {
+          "name": "Note de débit",
+          "no": "DN-0003 · GRN-0012",
+          "stamp": "En attente",
+          "why": "La matière rejetée est récupérée auprès du fournisseur, pas oubliée au paiement.",
+          "r1": "Quantité rejetée",
+          "x1": "5",
+          "r2": "Prix unitaire",
+          "x2": "₹ 200",
+          "r3": "Montant",
+          "x3": "₹ 1,000",
+          "r4": "Réf. entrée",
+          "x4": "Liée",
+          "r5": "Décision",
+          "x5": "Approuver ou refuser"
         }
       }
     },
@@ -12082,6 +12274,792 @@
       "cta": {
         "title": "Ne comptez plus sur la mémoire",
         "text": "Voyez vos équipements dans Synax."
+      }
+    },
+    "replacements": {
+      "name": "Performance et remplacements",
+      "seoTitle": "Logiciel de suivi des missions et remplacements",
+      "seoDescription": "Suivez l'allocation et le taux de chaque mission, tenez un registre des risques et les demandes de remplacement.",
+      "eyebrow": "Staffing · Performance et remplacements",
+      "titleHead": "Voyez venir,",
+      "titleTail": "remplacez à temps",
+      "lead": "L'état de chaque mission, les risques et les remplacements à faire, au même endroit.",
+      "more": "Voir performance et remplacements",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Fonctionnement",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions d'un directeur de mission",
+        "lead": "On apprend souvent un problème quand le client est déjà mécontent. Choisissez une question.",
+        "q1": "Comment va chaque mission ?",
+        "a1": "Le tableau montre ressource, projet, allocation, taux facturé et statut.",
+        "q2": "Lesquelles sont à risque ?",
+        "a2": "Le registre liste chaque risque, sa priorité et la date de remplacement voulue.",
+        "q3": "Qu'est-ce qui presse ?",
+        "a3": "Les priorités élevées et critiques sont comptées et affichées d'abord.",
+        "q4": "Est-ce clos ?",
+        "a4": "Chaque demande garde son statut jusqu'à sa clôture."
+      },
+      "views": {
+        "sample": "Données fictives",
+        "h1": "Performance des missions",
+        "v1": {
+          "r1": "Développeur 1 · Projet A",
+          "x1": "100%",
+          "r2": "Testeur 1 · Projet A",
+          "x2": "50%",
+          "r3": "Développeur 2 · Projet B",
+          "x3": "100%",
+          "r4": "DevOps 1 · Projet C",
+          "x4": "75%"
+        },
+        "h2": "Registre des risques",
+        "v2": {
+          "r1": "Testeur 1",
+          "x1": "Élevée",
+          "r2": "Développeur 2",
+          "x2": "Moyenne",
+          "r3": "DevOps 1",
+          "x3": "Faible",
+          "r4": "Risques ouverts",
+          "x4": "3"
+        },
+        "h3": "Demande de remplacement",
+        "v3": {
+          "r1": "Mission",
+          "x1": "Testeur 1",
+          "r2": "Priorité",
+          "x2": "Élevée",
+          "r3": "Requis pour",
+          "x3": "15 janvier",
+          "r4": "Motif",
+          "x4": "Départ"
+        },
+        "h4": "Totaux",
+        "v4": {
+          "r1": "Missions",
+          "x1": "4",
+          "r2": "Missions actives",
+          "x2": "4",
+          "r3": "Allocation moyenne",
+          "x3": "81%",
+          "r4": "Risques ouverts",
+          "x4": "1"
+        }
+      },
+      "flow": {
+        "tag": "Fonctionnement",
+        "label": "Du risque à sa clôture",
+        "title": "Six étapes, une fiche",
+        "lead": "Pointez une étape.",
+        "s1": {
+          "title": "Surveiller",
+          "copy": "Allocation et statut."
+        },
+        "s2": {
+          "title": "Repérer",
+          "copy": "Choisir la mission."
+        },
+        "s3": {
+          "title": "Ouvrir",
+          "copy": "Ajouter le risque."
+        },
+        "s4": {
+          "title": "Fixer",
+          "copy": "Priorité et date."
+        },
+        "s5": {
+          "title": "Pourvoir",
+          "copy": "Trouver le suivant."
+        },
+        "s6": {
+          "title": "Clore",
+          "copy": "Marquer comme clos."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "La santé des missions réunie",
+        "lead": "Six éléments qui remplacent les relances.",
+        "m1": {
+          "title": "Tableau de performance",
+          "copy": "Toutes les missions.",
+          "c1": "Ressource",
+          "c2": "Projet",
+          "c3": "Allocation %"
+        },
+        "m2": {
+          "title": "Compteurs",
+          "copy": "L'état de l'équipe.",
+          "c1": "Total",
+          "c2": "Actives",
+          "c3": "Allocation moyenne"
+        },
+        "m3": {
+          "title": "Registre des risques",
+          "copy": "À surveiller.",
+          "c1": "Priorité",
+          "c2": "Date voulue",
+          "c3": "Statut"
+        },
+        "m4": {
+          "title": "Remplacement",
+          "copy": "Lié à la mission.",
+          "c1": "Mission",
+          "c2": "Motif",
+          "c3": "Priorité"
+        },
+        "m5": {
+          "title": "Date voulue",
+          "copy": "Pour ne pas oublier.",
+          "c1": "Date",
+          "c2": "Ouvert",
+          "c3": "Clos"
+        },
+        "m6": {
+          "title": "Priorité élevée",
+          "copy": "Vue en premier.",
+          "c1": "Élevée",
+          "c2": "Critique",
+          "c3": "Risques ouverts"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Autour de la mission",
+        "lead": "D'où vient le remplaçant.",
+        "n1": {
+          "title": "Missions",
+          "copy": "Qui est placé où."
+        },
+        "n2": {
+          "title": "Candidats",
+          "copy": "Qui peut reprendre."
+        },
+        "n3": {
+          "title": "Tableau de bord",
+          "copy": "Toute l'activité."
+        }
+      },
+      "cta": {
+        "title": "Sachez avant votre client",
+        "text": "Voyez vos missions et risques dans Synax."
+      },
+      "board": {
+        "total": "Missions",
+        "active": "Actives",
+        "avg": "Allocation moy.",
+        "risks": "Risques ouverts",
+        "p1": "Développeur 1",
+        "p2": "Testeur 1",
+        "p3": "Développeur 2",
+        "p4": "DevOps 1",
+        "low": "Faible",
+        "medium": "Moyenne",
+        "high": "Élevée",
+        "raise": "Ouvrir un risque pour {name} :",
+        "openRisk": "Risque ouvert : {name}",
+        "close": "Clore",
+        "done": "Clos. Le risque est levé.",
+        "sample": "Données fictives"
+      }
+    },
+    "staffingReports": {
+      "name": "Tableau de bord et rapports",
+      "seoTitle": "Tableau de bord et rapports de placement",
+      "seoDescription": "Taux de pourvoi, acceptation des offres, approbations, revenus, marge et balance âgée.",
+      "eyebrow": "Staffing · Tableau de bord",
+      "titleHead": "Votre activité,",
+      "titleTail": "sur un écran",
+      "lead": "Le vivier, ce qui vous attend, puis revenus, marge et impayés.",
+      "more": "Voir le tableau de bord",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Fonctionnement",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions d'un dirigeant",
+        "lead": "Les chiffres sont dans cinq tableurs, et déjà vieux une fois réunis. Choisissez une question.",
+        "q1": "Le vivier est-il sain ?",
+        "a1": "Taux de pourvoi, conversion et acceptation sont au tableau de bord.",
+        "q2": "Qu'est-ce qui m'attend ?",
+        "a2": "La file urgente montre approbations, entretiens en retard, relances et retards d'intégration.",
+        "q3": "Où gagnons-nous ?",
+        "a3": "Le rapport de marge montre taux facturé et coût par ressource et projet.",
+        "q4": "Qui n'a pas payé ?",
+        "a4": "La balance âgée montre facture, client, échéance, montant et jours de retard."
+      },
+      "views": {
+        "sample": "Données fictives",
+        "h1": "Tableau de bord",
+        "v1": {
+          "r1": "Taux de pourvoi",
+          "x1": "72%",
+          "r2": "Conversion entretiens",
+          "x2": "46%",
+          "r3": "Acceptation des offres",
+          "x3": "80%",
+          "r4": "Approbations en attente",
+          "x4": "3"
+        },
+        "h2": "File urgente",
+        "v2": {
+          "r1": "Approbations",
+          "x1": "3",
+          "r2": "Entretiens en retard",
+          "x2": "1",
+          "r3": "Relances d'offres",
+          "x3": "2",
+          "r4": "Retards d'intégration",
+          "x4": "1"
+        },
+        "h3": "Rapport de marge",
+        "v3": {
+          "r1": "Développeur 1 · facturé",
+          "x1": "₹1,50,000",
+          "r2": "Coût",
+          "x2": "₹1,10,000",
+          "r3": "Testeur 1 · facturé",
+          "x3": "₹90,000",
+          "r4": "Coût",
+          "x4": "₹72,000"
+        },
+        "h4": "Balance âgée",
+        "v4": {
+          "r1": "Client A · INV-014",
+          "x1": "24 jours",
+          "r2": "Client B · INV-011",
+          "x2": "12 jours",
+          "r3": "Client A · INV-017",
+          "x3": "3 jours",
+          "r4": "Client C · INV-009",
+          "x4": "41 jours"
+        }
+      },
+      "flow": {
+        "tag": "Fonctionnement",
+        "label": "Du coup d'œil à l'action",
+        "title": "Six choses, un écran",
+        "lead": "Pointez une étape.",
+        "s1": {
+          "title": "Ouvrir",
+          "copy": "Choisir la période."
+        },
+        "s2": {
+          "title": "Lire",
+          "copy": "Pourvoi et conversion."
+        },
+        "s3": {
+          "title": "Agir",
+          "copy": "Vider la file."
+        },
+        "s4": {
+          "title": "Prévoir",
+          "copy": "Entretiens à venir."
+        },
+        "s5": {
+          "title": "Vérifier",
+          "copy": "Revenus et marge."
+        },
+        "s6": {
+          "title": "Encaisser",
+          "copy": "Suivre les retards."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Des réponses sans tableur",
+        "lead": "Six parties du tableau de bord.",
+        "m1": {
+          "title": "Chiffres clés",
+          "copy": "Où en est le recrutement.",
+          "c1": "Pourvoi",
+          "c2": "Conversion",
+          "c3": "Acceptation"
+        },
+        "m2": {
+          "title": "File urgente",
+          "copy": "Ce qui presse.",
+          "c1": "Approbations",
+          "c2": "Entretiens",
+          "c3": "Intégrations"
+        },
+        "m3": {
+          "title": "Vivier",
+          "copy": "Candidats par étape.",
+          "c1": "Sourcés",
+          "c2": "Présélectionnés",
+          "c3": "Reçus"
+        },
+        "m4": {
+          "title": "Revenus",
+          "copy": "Facturé et encaissé.",
+          "c1": "Facturé",
+          "c2": "Encaissé",
+          "c3": "Client"
+        },
+        "m5": {
+          "title": "Marge",
+          "copy": "Ce que rapporte chacun.",
+          "c1": "Ressource",
+          "c2": "Facturé",
+          "c3": "Coût"
+        },
+        "m6": {
+          "title": "Balance âgée",
+          "copy": "L'argent en retard.",
+          "c1": "Facture",
+          "c2": "Échéance",
+          "c3": "Jours de retard"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Agir sur les chiffres",
+        "lead": "Aller à la source.",
+        "n1": {
+          "title": "Factures et paiements",
+          "copy": "Facturer et encaisser."
+        },
+        "n2": {
+          "title": "Missions",
+          "copy": "Taux par personne."
+        },
+        "n3": {
+          "title": "Remplacements",
+          "copy": "Missions à risque."
+        }
+      },
+      "cta": {
+        "title": "Arrêtez de coller des tableurs",
+        "text": "Voyez vos chiffres sur un écran."
+      },
+      "desk": {
+        "sample": "Données fictives",
+        "dash": {
+          "tab": "Bord",
+          "title": "Tableau de bord",
+          "r1": "Taux de pourvoi",
+          "x1": "72%",
+          "r2": "Conversion",
+          "x2": "46%",
+          "r3": "Acceptation",
+          "x3": "80%"
+        },
+        "revenue": {
+          "tab": "Revenus",
+          "title": "Rapport de revenus",
+          "r1": "Client A · facturé",
+          "x1": "₹4,20,000",
+          "r2": "Client A · encaissé",
+          "x2": "₹3,00,000",
+          "r3": "Client B · facturé",
+          "x3": "₹2,10,000"
+        },
+        "margin": {
+          "tab": "Marge",
+          "title": "Rapport de marge",
+          "r1": "Développeur 1",
+          "x1": "₹40,000",
+          "r2": "Développeur 2",
+          "x2": "₹31,000",
+          "r3": "Testeur 1",
+          "x3": "₹18,000"
+        },
+        "aging": {
+          "tab": "Retards",
+          "title": "Balance âgée",
+          "r1": "INV-017",
+          "x1": "3 jours",
+          "r2": "INV-011",
+          "x2": "12 jours",
+          "r3": "INV-009",
+          "x3": "41 jours"
+        }
+      }
+    },
+    "customersApprovals": {
+      "name": "Clients et approbations",
+      "seoTitle": "Logiciel clients, approbations et journal d'audit",
+      "seoDescription": "Comptes clients avec projets, file d'approbation unique et journal de qui a fait quoi.",
+      "eyebrow": "Staffing · Clients et approbations",
+      "titleHead": "Connaissez vos clients,",
+      "titleTail": "et qui a approuvé",
+      "lead": "Les comptes et leurs projets, une seule file d'approbation et la trace de chaque action.",
+      "more": "Voir clients et approbations",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Fonctionnement",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions qui fâchent",
+        "lead": "On approuve au téléphone, puis personne ne peut le prouver. Choisissez une question.",
+        "q1": "Que sait-on de ce client ?",
+        "a1": "Le compte réunit contact, e-mail de facturation, adresses, projets, filiales et responsable.",
+        "q2": "Qu'est-ce qui attend ?",
+        "a2": "La file montre module, référence, rôle assigné, statut et demandeur.",
+        "q3": "Qui a dit oui ou non ?",
+        "a3": "La demande est approuvée ou refusée, avec remarques, et garde ce statut.",
+        "q4": "Qu'est-ce qui a changé ?",
+        "a4": "Le journal montre action, fiche, personne, heure et valeurs avant et après."
+      },
+      "views": {
+        "sample": "Données fictives",
+        "h1": "Compte client",
+        "v1": {
+          "r1": "Client",
+          "x1": "Client A",
+          "r2": "Responsable",
+          "x2": "Commercial 1",
+          "r3": "Projets",
+          "x3": "3",
+          "r4": "Statut",
+          "x4": "Actif"
+        },
+        "h2": "File d'approbation",
+        "v2": {
+          "r1": "Besoin · REQ-021",
+          "x1": "En attente",
+          "r2": "Offre · OFR-008",
+          "x2": "En attente",
+          "r3": "Besoin · REQ-019",
+          "x3": "Approuvé",
+          "r4": "Offre · OFR-006",
+          "x4": "Refusée"
+        },
+        "h3": "Détail",
+        "v3": {
+          "r1": "Module",
+          "x1": "Besoin",
+          "r2": "Demandé par",
+          "x2": "Recruteur 1",
+          "r3": "Rôle assigné",
+          "x3": "Admin",
+          "r4": "Statut",
+          "x4": "En attente"
+        },
+        "h4": "Journal d'audit",
+        "v4": {
+          "r1": "Action",
+          "x1": "Mise à jour",
+          "r2": "Auteur",
+          "x2": "Admin 1",
+          "r3": "Avant",
+          "x3": "En attente",
+          "r4": "Après",
+          "x4": "Approuvé"
+        }
+      },
+      "flow": {
+        "tag": "Fonctionnement",
+        "label": "Du compte à l'audit",
+        "title": "Six étapes, une fiche",
+        "lead": "Pointez une étape.",
+        "s1": {
+          "title": "Compte",
+          "copy": "Créer le client."
+        },
+        "s2": {
+          "title": "Projets",
+          "copy": "Ajouter projets et adresses."
+        },
+        "s3": {
+          "title": "Demande",
+          "copy": "Saisir le besoin."
+        },
+        "s4": {
+          "title": "File",
+          "copy": "Il attend l'approbation."
+        },
+        "s5": {
+          "title": "Décider",
+          "copy": "Approuver ou refuser."
+        },
+        "s6": {
+          "title": "Tracer",
+          "copy": "Lire le journal."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Comptes et contrôle",
+        "lead": "Six éléments derrière le recrutement.",
+        "m1": {
+          "title": "Comptes clients",
+          "copy": "Pour qui vous travaillez.",
+          "c1": "Contact",
+          "c2": "E-mail de facturation",
+          "c3": "Responsable"
+        },
+        "m2": {
+          "title": "Projets et filiales",
+          "copy": "La structure du compte.",
+          "c1": "Projets",
+          "c2": "Filiales",
+          "c3": "Adresses"
+        },
+        "m3": {
+          "title": "Statut du compte",
+          "copy": "Où il en est.",
+          "c1": "Actif",
+          "c2": "En pause",
+          "c3": "Inactif"
+        },
+        "m4": {
+          "title": "File d'approbation",
+          "copy": "Un seul endroit.",
+          "c1": "Module",
+          "c2": "Demandeur",
+          "c3": "Remarques"
+        },
+        "m5": {
+          "title": "Journal d'audit",
+          "copy": "Quoi et quand.",
+          "c1": "Auteur",
+          "c2": "Avant",
+          "c3": "Après"
+        },
+        "m6": {
+          "title": "Liste des technologies",
+          "copy": "Vos familles de compétences.",
+          "c1": "Code",
+          "c2": "Catégorie",
+          "c3": "Statut"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Faire travailler le compte",
+        "lead": "Ce qui s'y rattache.",
+        "n1": {
+          "title": "Besoins",
+          "copy": "Ce que veut le client."
+        },
+        "n2": {
+          "title": "Offres et intégration",
+          "copy": "Approbations et arrivée."
+        },
+        "n3": {
+          "title": "Tableau de bord",
+          "copy": "Ce qui vous attend."
+        }
+      },
+      "cta": {
+        "title": "Plus de débat sur qui a approuvé",
+        "text": "Voyez votre circuit dans Synax."
+      },
+      "desk": {
+        "queue": "File d'approbation",
+        "trail": "Journal d'audit",
+        "empty": "Aucune décision.",
+        "approve": "Approuver",
+        "reject": "Refuser",
+        "approved": "Approuvé",
+        "rejected": "Refusé",
+        "logApproved": "Admin 1 · approuvé",
+        "logRejected": "Admin 1 · refusé",
+        "again": "Recommencer",
+        "sample": "Données fictives",
+        "r1": "Besoin · REQ-021",
+        "by1": "Demandé par Recruteur 1",
+        "r2": "Offre · OFR-008",
+        "by2": "Demandé par Recruteur 2",
+        "r3": "Besoin · REQ-022",
+        "by3": "Demandé par Commercial 1"
+      }
+    },
+    "projectLeads": {
+      "name": "Prospects et réunions",
+      "seoTitle": "Logiciel de suivi des prospects et réunions",
+      "seoDescription": "Suivez prospects, contacts, réponses et réunions, voyez l'entonnoir et exportez vers Excel.",
+      "eyebrow": "Gestion de projet · Prospects",
+      "titleHead": "Gagnez le projet,",
+      "titleTail": "puis livrez-le",
+      "lead": "Chaque prospect avec contacts, réponses et réunions, et un entonnoir qui montre où cela bloque.",
+      "more": "Voir prospects et réunions",
+      "jump": {
+        "problems": "Le problème",
+        "flow": "Fonctionnement",
+        "inside": "Contenu",
+        "next": "La suite"
+      },
+      "problems": {
+        "tag": "Ce qui coince aujourd'hui",
+        "title": "Les questions d'un directeur commercial",
+        "lead": "Les relances vivent dans des messageries privées et les bons prospects s'éteignent. Choisissez une question.",
+        "q1": "Avons-nous déjà postulé ?",
+        "a1": "Un prospect semblable à un ancien est signalé à l'enregistrement.",
+        "q2": "Quand se réunir ?",
+        "a2": "Les créneaux libres montrent qui est pris et signalent les conflits.",
+        "q3": "Et ensuite ?",
+        "a3": "Chaque prospect garde réponses, réunions, avis et prochaine action.",
+        "q4": "Combien deviennent des projets ?",
+        "a4": "L'entonnoir compte candidatures, réponses, réunions tenues et conversions."
+      },
+      "views": {
+        "sample": "Données fictives",
+        "h1": "Prospect déjà vu",
+        "v1": {
+          "r1": "Client",
+          "x1": "Client A",
+          "r2": "Projet",
+          "x2": "Portail web",
+          "r3": "Candidature",
+          "x3": "4 mars",
+          "r4": "Statut",
+          "x4": "Semblable à un ancien"
+        },
+        "h2": "Créneaux libres",
+        "v2": {
+          "r1": "Matin",
+          "x1": "Tous libres",
+          "r2": "Après-midi",
+          "x2": "Certains pris",
+          "r3": "Soir",
+          "x3": "Tous pris",
+          "r4": "Durée",
+          "x4": "30 minutes"
+        },
+        "h3": "Fiche prospect",
+        "v3": {
+          "r1": "Réponse",
+          "x1": "Demande une démo",
+          "r2": "Réunion",
+          "x2": "Tour 2 · à venir",
+          "r3": "Avis",
+          "x3": "Plan apprécié",
+          "r4": "Prochaine action",
+          "x4": "Envoyer le devis"
+        },
+        "h4": "Entonnoir",
+        "v4": {
+          "r1": "Candidatures",
+          "x1": "40",
+          "r2": "Réponses",
+          "x2": "16",
+          "r3": "Réunions tenues",
+          "x3": "9",
+          "r4": "Convertis",
+          "x4": "3"
+        }
+      },
+      "flow": {
+        "tag": "Fonctionnement",
+        "label": "De la candidature au projet",
+        "title": "Six étapes, une fiche",
+        "lead": "Pointez une étape.",
+        "s1": {
+          "title": "Ajouter",
+          "copy": "Client, rôle, source."
+        },
+        "s2": {
+          "title": "Contacts",
+          "copy": "Saisir les personnes."
+        },
+        "s3": {
+          "title": "Réponse",
+          "copy": "Noter chaque retour."
+        },
+        "s4": {
+          "title": "Réunion",
+          "copy": "Choisir un créneau."
+        },
+        "s5": {
+          "title": "Suivre",
+          "copy": "Noter l'avis."
+        },
+        "s6": {
+          "title": "Convertir",
+          "copy": "Date de démarrage."
+        }
+      },
+      "inside": {
+        "tag": "Contenu",
+        "title": "Rien ne reste dans une boîte mail",
+        "lead": "Six parties.",
+        "m1": {
+          "title": "Fiche prospect",
+          "copy": "Ce qui est demandé.",
+          "c1": "Technologies",
+          "c2": "Budget / taux",
+          "c3": "Pays"
+        },
+        "m2": {
+          "title": "Contacts",
+          "copy": "Vos interlocuteurs.",
+          "c1": "Fonction",
+          "c2": "E-mail ou téléphone",
+          "c3": "LinkedIn"
+        },
+        "m3": {
+          "title": "Réunions",
+          "copy": "Sans conflit.",
+          "c1": "Participants",
+          "c2": "Tours",
+          "c3": "Lien"
+        },
+        "m4": {
+          "title": "Réponses et avis",
+          "copy": "Ce qu'a dit le client.",
+          "c1": "Réponses",
+          "c2": "Avis",
+          "c3": "Prochaine action"
+        },
+        "m5": {
+          "title": "Entonnoir",
+          "copy": "Où cela bloque.",
+          "c1": "Par personne",
+          "c2": "Par source",
+          "c3": "Par période"
+        },
+        "m6": {
+          "title": "Export Excel",
+          "copy": "Pour la revue.",
+          "c1": "Liste",
+          "c2": "Mes réunions",
+          "c3": "Tableau des réunions"
+        }
+      },
+      "next": {
+        "tag": "La suite",
+        "title": "Après la victoire",
+        "lead": "Passer à la livraison.",
+        "n1": {
+          "title": "Création du projet",
+          "copy": "Créer le projet client."
+        },
+        "n2": {
+          "title": "Facturation",
+          "copy": "Facturé et reçu."
+        },
+        "n3": {
+          "title": "Analytique",
+          "copy": "Gagné face à la valeur."
+        }
+      },
+      "cta": {
+        "title": "Ne perdez plus de prospects",
+        "text": "Voyez votre entonnoir dans Synax."
+      },
+      "funnel": {
+        "applied": "Candidature",
+        "replied": "Réponse",
+        "meeting": "Réunion",
+        "converted": "Converti",
+        "hint": "Essayez : choisissez un prospect pour l'avancer",
+        "lead": "Prospect {n}",
+        "again": "Recommencer",
+        "sample": "Données fictives"
       }
     }
   }

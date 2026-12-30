@@ -133,7 +133,19 @@
           "title": "Rechnungen und Zahlungen",
           "text": "Abrechnung, die der geleisteten Arbeit folgt."
         },
-        "video": "So wird aus einer Anforderung ein Einsatz und eine Rechnung."
+        "video": "So wird aus einer Anforderung ein Einsatz und eine Rechnung.",
+        "f7": {
+          "title": "Leistung & Ersatz",
+          "text": "Zustand der Einsätze, Risiken und Ersatz."
+        },
+        "f8": {
+          "title": "Dashboard & Berichte",
+          "text": "Pipeline, Freigaben, Umsatz, Marge und Verzug."
+        },
+        "f9": {
+          "title": "Kunden & Freigaben",
+          "text": "Konten, Freigabeliste und Protokoll."
+        }
       },
       "projects": {
         "f1": {
@@ -168,7 +180,11 @@
           "title": "Team und Stunden",
           "text": "Entwickler, abrechenbare Tage, Urlaub und Umsatzausfall."
         },
-        "video": "Ein Projekt vom Vertrag bis zum Zahlungseingang."
+        "video": "Ein Projekt vom Vertrag bis zum Zahlungseingang.",
+        "f9": {
+          "title": "Leads & Termine",
+          "text": "Von der Bewerbung zum gewonnenen Projekt."
+        }
       },
       "assets": {
         "f1": {
@@ -3200,7 +3216,9 @@
         "a7": "Synax runs on Google Cloud, with its application servers in Mumbai; some service providers may process data outside India. Each company has its own isolated workspace, and the roles you configure decide who sees what. Your company owns its data.",
         "q8": "Who helps us if something goes wrong?",
         "a8": "Support is available through the in-app help desk and by email.",
-        "lead": "Was Hersteller vor dem Start fragen."
+        "lead": "Was Hersteller vor dem Start fragen.",
+        "q9": "Wir arbeiten mit Excel. Können wir Daten übernehmen?",
+        "a9": "Ja, für die großen Listen: Artikelstamm, Stücklisten, Preisänderungen, Messmittel, FAIR-Daten und Qualifikationsmatrix lassen sich aus Excel importieren. Fragen Sie in der Demo nach weiteren Daten."
       },
       "shop": {
         "tag": "Shop floor and machines",
@@ -3317,12 +3335,12 @@
         "industries": "Industries",
         "faq": "FAQ",
         "problems": "The problem",
-        "more": "Außerdem",
+        "more": "Ihr Team",
         "quality": "Qualität"
       },
       "problems": {
         "tag": "What goes wrong today",
-        "title": "The audit is on Monday. Where is the file?",
+        "title": "Vier Anrufe, die jedes Werk kennt",
         "lead": "Vier Fragen, die jede Fabrik bekommt. So wird jede heute beantwortet, und so in Synax.",
         "pick": "Das passiert bei uns",
         "picked": "Ja, das sind wir",
@@ -3367,9 +3385,9 @@
         "text": "A short walkthrough with a Senwell Group systems engineer."
       },
       "more": {
-        "tag": "Außerdem enthalten",
-        "title": "Die täglichen Fragen, schon beantwortet",
-        "lead": "Berichte, Prüfungen in der Fertigung, Wartung, Qualitätskosten und Nachfassen kommen aus denselben Datensätzen.",
+        "tag": "Für Ihr Team",
+        "title": "Wer morgens seine Antwort bekommt",
+        "lead": "Wählen Sie eine Person im Werk und sehen Sie, was sie nicht mehr suchen muss.",
         "m1": {
           "title": "Berichtszentrale",
           "copy": "Verkauf, Einkauf, Lager, Produktion, Qualität und Versand, mit Excel-Registern."
@@ -3405,6 +3423,52 @@
         "m9": {
           "title": "AS9100D-Klauselübersicht",
           "copy": "Sehen Sie, welche Ansicht die Nachweise zu jeder AS9100D-Klausel enthält, bereit für Ihr nächstes Audit."
+        },
+        "roles": {
+          "owner": "Inhaber",
+          "production": "Fertigung",
+          "quality": "Qualität",
+          "stores": "Lager",
+          "accounts": "Buchhaltung"
+        },
+        "q1": "Wie stehen Aufträge, Einkauf und Versand?",
+        "q2": "Welche Maschine braucht Aufmerksamkeit?",
+        "q4": "Ein Kunde reklamiert. Wie weit sind wir?",
+        "q8": "Wer darf diesen Arbeitsgang ausführen?",
+        "q9": "Sind wir für die Frage des Auditors bereit?",
+        "q5": "Welcher Lieferant hat noch unser Material?",
+        "q3": "Was kostet uns der Ausschuss?",
+        "q7": "Kann dieser Auftrag starten?",
+        "q6": "Was, wenn kein Bericht passt?",
+        "q10": "Wer braucht gerade Hilfe in der Halle?",
+        "q11": "Wie viel Kundenmaterial ist übrig?",
+        "q12": "Was kam am Tor an?",
+        "q13": "Ist die IRN erzeugt?",
+        "q14": "Ist es in Tally angekommen?",
+        "q15": "Was schulden wir Lieferanten?",
+        "m10": {
+          "title": "Andon-Rufe",
+          "copy": "Ein Ruf aus der Halle wird mit dem Auftrag erfasst."
+        },
+        "m11": {
+          "title": "Kundenmaterial-Konto",
+          "copy": "Erhalten, ausgegeben, zurück und Ausschuss je Lieferschein."
+        },
+        "m12": {
+          "title": "Wareneingang",
+          "copy": "Ware wird zur Bestellung erfasst und vor dem Lagern geprüft."
+        },
+        "m13": {
+          "title": "E-Rechnung und E-Way Bill",
+          "copy": "Die IRN entsteht bei Freigabe der Rechnung über Ihren GST-Anbieter."
+        },
+        "m14": {
+          "title": "Tally-Brücke",
+          "copy": "Belege gehen nach Tally, Ihre Bücher bleiben dort."
+        },
+        "m15": {
+          "title": "Verbindlichkeiten",
+          "copy": "Verbindlichkeiten, Belastungen und Gutschriften beim Einkauf."
         }
       },
       "quality": {
@@ -3448,6 +3512,47 @@
           "dispatch": "Versand",
           "rejected": "Abgelehnt"
         }
+      },
+      "passportKinds": "Teileart wählen",
+      "passportKind": {
+        "precision": "Zerspantes Teil",
+        "rubber": "Formteil"
+      },
+      "passportTraceRubber": "Rückverfolgbar bis Bestellung, Rezeptur, Mischlos und Form",
+      "passportRubber": {
+        "p1": {
+          "title": "Bestellposition",
+          "note": "Angebot und Stand"
+        },
+        "p2": {
+          "title": "Rezeptur",
+          "note": "Zutaten und Gewichte"
+        },
+        "p3": {
+          "title": "Mischlos",
+          "note": "Auf der Waage gewogen"
+        },
+        "p4": {
+          "title": "Form und Vulkanisation",
+          "note": "Nach Rezept"
+        },
+        "p5": {
+          "title": "Protokoll",
+          "note": "Formen und Nachheizen"
+        },
+        "p6": {
+          "title": "Prüfung",
+          "note": "Ergebnisse und Ausschuss"
+        },
+        "p7": {
+          "title": "Rechnung und Versand",
+          "note": "Lieferschein, IRN, E-Way Bill"
+        }
+      },
+      "clients": {
+        "tag": "Unsere Kunden",
+        "title": "Was unsere Kunden sagen",
+        "lead": "In ihren eigenen Worten."
       }
     },
     "hrms": {
@@ -6388,7 +6493,8 @@
       "jump": {
         "calls": "Anrufe am Montag",
         "desks": "Wer macht was",
-        "next": "Wie es weitergeht"
+        "next": "Wie es weitergeht",
+        "papers": "Die Belege"
       },
       "views": {
         "sample": "Beispieldaten",
@@ -6612,6 +6718,92 @@
           "d2": "Verfolgt offene Posten.",
           "d3": "Sieht Fälliges.",
           "passes": "Gibt eine Liste zum Handeln weiter."
+        }
+      },
+      "papers": {
+        "tag": "Die Belege",
+        "title": "Öffnen Sie jeden Beleg des Auftrags",
+        "lead": "Jeder baut auf dem vorigen auf, nichts wird neu getippt. Wählen Sie einen Beleg.",
+        "sample": "Beispieldaten · Darstellung beispielhaft",
+        "quote": {
+          "name": "Angebot",
+          "no": "QT-0042 · zu RFQ-0042",
+          "stamp": "Gesendet",
+          "why": "Mehrere Mengen in einem Angebot bepreisen, dann ist die nächste Frage schon beantwortet.",
+          "r1": "100 Flansche",
+          "x1": "₹ 420 je Stück",
+          "r2": "500 Flansche",
+          "x2": "₹ 385 je Stück",
+          "r3": "Lieferzeit",
+          "x3": "21 Tage",
+          "r4": "Gültig bis",
+          "x4": "30. April",
+          "r5": "Zahlung",
+          "x5": "30 Tage"
+        },
+        "review": {
+          "name": "Vertragsprüfung",
+          "no": "Bestellung CPO-0017",
+          "stamp": "Geprüft",
+          "why": "Ein Termin wird erst zugesagt, wenn Qualität und Kapazität geprüft sind.",
+          "r1": "Technische Anforderungen",
+          "x1": "Geprüft",
+          "r2": "Qualitätsanforderungen",
+          "x2": "Geprüft",
+          "r3": "Kapazität",
+          "x3": "Geprüft",
+          "r4": "Kaufmännisches",
+          "x4": "Geklärt",
+          "r5": "Risiken und Aufgaben",
+          "x5": "Mit Person und Datum"
+        },
+        "gate": {
+          "name": "Wareneingang",
+          "no": "Toreingang · zu PO-RM-0005",
+          "stamp": "Am Tor",
+          "why": "Mehr geliefert als bestellt braucht eine Freigabe, so zahlen Sie es nicht unbemerkt.",
+          "r1": "Bestellmenge",
+          "x1": "100",
+          "r2": "Dieser Eingang",
+          "x2": "80",
+          "r3": "Noch offen",
+          "x3": "20",
+          "r4": "Lieferantenrechnung",
+          "x4": "INV-4471",
+          "r5": "Lieferschein",
+          "x5": "CH-118"
+        },
+        "grn": {
+          "name": "Wareneingangsschein",
+          "no": "GRN-0012",
+          "stamp": "Erhalten",
+          "why": "Ein Register beantwortet „ist es da?“, mit angenommener und abgelehnter Menge.",
+          "r1": "Bestellung",
+          "x1": "PO-RM-0005",
+          "r2": "Rechnung",
+          "x2": "INV-4471",
+          "r3": "Erhalten",
+          "x3": "80",
+          "r4": "Angenommen",
+          "x4": "75",
+          "r5": "Abgelehnt",
+          "x5": "5"
+        },
+        "debit": {
+          "name": "Belastungsanzeige",
+          "no": "DN-0003 · GRN-0012",
+          "stamp": "Offen",
+          "why": "Abgelehntes Material wird beim Lieferanten eingefordert, nicht beim Zahlen vergessen.",
+          "r1": "Abgelehnte Menge",
+          "x1": "5",
+          "r2": "Stückpreis",
+          "x2": "₹ 200",
+          "r3": "Betrag",
+          "x3": "₹ 1,000",
+          "r4": "Eingangsbezug",
+          "x4": "Verknüpft",
+          "r5": "Entscheidung",
+          "x5": "Freigeben oder ablehnen"
         }
       }
     },
@@ -12082,6 +12274,792 @@
       "cta": {
         "title": "Nicht auf Erinnerung verlassen",
         "text": "Sehen Sie Ihre Geräte in Synax."
+      }
+    },
+    "replacements": {
+      "name": "Leistung & Ersatz",
+      "seoTitle": "Software für Einsatzleistung und Ersatz",
+      "seoDescription": "Auslastung und Satz je Einsatz, Risikoregister und Ersatzanfragen nach Priorität und Termin.",
+      "eyebrow": "Staffing · Leistung & Ersatz",
+      "titleHead": "Früh erkennen,",
+      "titleTail": "rechtzeitig ersetzen",
+      "lead": "Wie jeder Einsatz läuft, wo Risiken sind und wer ersetzt werden muss.",
+      "more": "Leistung und Ersatz ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Danach"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Fragen der Einsatzleitung",
+        "lead": "Probleme hört man oft erst, wenn der Kunde schon unzufrieden ist. Wählen Sie eine Frage.",
+        "q1": "Wie läuft jeder Einsatz?",
+        "a1": "Die Tabelle zeigt Person, Projekt, Auslastung, Satz und Status.",
+        "q2": "Wo ist Risiko?",
+        "a2": "Das Register nennt jedes Risiko mit Priorität und Ersatztermin.",
+        "q3": "Was eilt?",
+        "a3": "Hohe und kritische Prioritäten werden gezählt und zuerst gezeigt.",
+        "q4": "Ist es erledigt?",
+        "a4": "Jede Anfrage behält ihren Status bis zum Abschluss."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Einsatzleistung",
+        "v1": {
+          "r1": "Entwickler 1 · Projekt A",
+          "x1": "100%",
+          "r2": "Tester 1 · Projekt A",
+          "x2": "50%",
+          "r3": "Entwickler 2 · Projekt B",
+          "x3": "100%",
+          "r4": "DevOps 1 · Projekt C",
+          "x4": "75%"
+        },
+        "h2": "Risikoregister",
+        "v2": {
+          "r1": "Tester 1",
+          "x1": "Hoch",
+          "r2": "Entwickler 2",
+          "x2": "Mittel",
+          "r3": "DevOps 1",
+          "x3": "Niedrig",
+          "r4": "Offene Risiken",
+          "x4": "3"
+        },
+        "h3": "Ersatzanfrage",
+        "v3": {
+          "r1": "Einsatz",
+          "x1": "Tester 1",
+          "r2": "Priorität",
+          "x2": "Hoch",
+          "r3": "Benötigt bis",
+          "x3": "15. Januar",
+          "r4": "Grund",
+          "x4": "Austritt"
+        },
+        "h4": "Summen",
+        "v4": {
+          "r1": "Einsätze",
+          "x1": "4",
+          "r2": "Aktive Einsätze",
+          "x2": "4",
+          "r3": "Ø Auslastung",
+          "x3": "81%",
+          "r4": "Offene Risiken",
+          "x4": "1"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Risiko zum Abschluss",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Auf einen Schritt zeigen.",
+        "s1": {
+          "title": "Beobachten",
+          "copy": "Auslastung und Status."
+        },
+        "s2": {
+          "title": "Erkennen",
+          "copy": "Einsatz wählen."
+        },
+        "s3": {
+          "title": "Melden",
+          "copy": "Risiko erfassen."
+        },
+        "s4": {
+          "title": "Festlegen",
+          "copy": "Priorität und Termin."
+        },
+        "s5": {
+          "title": "Besetzen",
+          "copy": "Nachfolge finden."
+        },
+        "s6": {
+          "title": "Schließen",
+          "copy": "Als erledigt markieren."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Einsätze an einem Ort",
+        "lead": "Sechs Teile statt Nachfragen.",
+        "m1": {
+          "title": "Leistungstabelle",
+          "copy": "Alle Einsätze.",
+          "c1": "Person",
+          "c2": "Projekt",
+          "c3": "Auslastung %"
+        },
+        "m2": {
+          "title": "Zähler",
+          "copy": "Stand des Teams.",
+          "c1": "Gesamt",
+          "c2": "Aktiv",
+          "c3": "Ø Auslastung"
+        },
+        "m3": {
+          "title": "Risikoregister",
+          "copy": "Zu beobachten.",
+          "c1": "Priorität",
+          "c2": "Termin",
+          "c3": "Status"
+        },
+        "m4": {
+          "title": "Ersatzanfrage",
+          "copy": "Am Einsatz erfasst.",
+          "c1": "Einsatz",
+          "c2": "Grund",
+          "c3": "Priorität"
+        },
+        "m5": {
+          "title": "Termin",
+          "copy": "Damit nichts liegen bleibt.",
+          "c1": "Datum",
+          "c2": "Offen",
+          "c3": "Erledigt"
+        },
+        "m6": {
+          "title": "Hohe Priorität",
+          "copy": "Zuerst sichtbar.",
+          "c1": "Hoch",
+          "c2": "Kritisch",
+          "c3": "Offene Risiken"
+        }
+      },
+      "next": {
+        "tag": "Danach",
+        "title": "Rund um den Einsatz",
+        "lead": "Woher der Ersatz kommt.",
+        "n1": {
+          "title": "Einsätze",
+          "copy": "Wer wo arbeitet."
+        },
+        "n2": {
+          "title": "Kandidaten",
+          "copy": "Wer einspringen kann."
+        },
+        "n3": {
+          "title": "Dashboard & Berichte",
+          "copy": "Alles auf einem Bildschirm."
+        }
+      },
+      "cta": {
+        "title": "Vor Ihrem Kunden Bescheid wissen",
+        "text": "Sehen Sie Ihre Einsätze und Risiken in Synax."
+      },
+      "board": {
+        "total": "Einsätze",
+        "active": "Aktiv",
+        "avg": "Ø Auslastung",
+        "risks": "Offene Risiken",
+        "p1": "Entwickler 1",
+        "p2": "Tester 1",
+        "p3": "Entwickler 2",
+        "p4": "DevOps 1",
+        "low": "Niedrig",
+        "medium": "Mittel",
+        "high": "Hoch",
+        "raise": "Risiko für {name} melden:",
+        "openRisk": "Offenes Risiko: {name}",
+        "close": "Abschließen",
+        "done": "Erledigt. Das Risiko ist geschlossen.",
+        "sample": "Beispieldaten"
+      }
+    },
+    "staffingReports": {
+      "name": "Dashboard & Berichte",
+      "seoTitle": "Staffing-Dashboard und Berichte",
+      "seoDescription": "Besetzungsquote, Angebotsannahme, Freigaben, Umsatz, Marge und Altersbericht.",
+      "eyebrow": "Staffing · Dashboard & Berichte",
+      "titleHead": "Ihr Geschäft,",
+      "titleTail": "auf einen Blick",
+      "lead": "Pipeline, offene Aufgaben sowie Umsatz, Marge und Verzug.",
+      "more": "Dashboard und Berichte ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Danach"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Fragen der Geschäftsführung",
+        "lead": "Zahlen liegen in fünf Tabellen und sind zusammengeführt schon alt. Wählen Sie eine Frage.",
+        "q1": "Wie gesund ist die Pipeline?",
+        "a1": "Besetzungsquote, Konversion und Annahme stehen im Dashboard.",
+        "q2": "Was wartet auf mich?",
+        "a2": "Die Eilliste zeigt Freigaben, überfällige Gespräche, Angebote und Einstiege.",
+        "q3": "Wo verdienen wir?",
+        "a3": "Der Margenbericht zeigt Satz und Kosten je Person und Projekt.",
+        "q4": "Wer hat nicht gezahlt?",
+        "a4": "Der Altersbericht zeigt Rechnung, Kunde, Fälligkeit, Betrag und Verzugstage."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Dashboard",
+        "v1": {
+          "r1": "Besetzungsquote",
+          "x1": "72%",
+          "r2": "Gesprächskonversion",
+          "x2": "46%",
+          "r3": "Angebotsannahme",
+          "x3": "80%",
+          "r4": "Offene Freigaben",
+          "x4": "3"
+        },
+        "h2": "Eilliste",
+        "v2": {
+          "r1": "Freigaben",
+          "x1": "3",
+          "r2": "Überfällige Gespräche",
+          "x2": "1",
+          "r3": "Angebote nachfassen",
+          "x3": "2",
+          "r4": "Verzögerte Einstiege",
+          "x4": "1"
+        },
+        "h3": "Margenbericht",
+        "v3": {
+          "r1": "Entwickler 1 · Satz",
+          "x1": "₹1,50,000",
+          "r2": "Kosten",
+          "x2": "₹1,10,000",
+          "r3": "Tester 1 · Satz",
+          "x3": "₹90,000",
+          "r4": "Kosten",
+          "x4": "₹72,000"
+        },
+        "h4": "Altersbericht",
+        "v4": {
+          "r1": "Kunde A · INV-014",
+          "x1": "24 Tage",
+          "r2": "Kunde B · INV-011",
+          "x2": "12 Tage",
+          "r3": "Kunde A · INV-017",
+          "x3": "3 Tage",
+          "r4": "Kunde C · INV-009",
+          "x4": "41 Tage"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Blick zur Aktion",
+        "title": "Sechs Dinge, ein Bildschirm",
+        "lead": "Auf einen Schritt zeigen.",
+        "s1": {
+          "title": "Öffnen",
+          "copy": "Zeitraum wählen."
+        },
+        "s2": {
+          "title": "Lesen",
+          "copy": "Quoten prüfen."
+        },
+        "s3": {
+          "title": "Handeln",
+          "copy": "Eilliste abarbeiten."
+        },
+        "s4": {
+          "title": "Planen",
+          "copy": "Nächste Gespräche."
+        },
+        "s5": {
+          "title": "Prüfen",
+          "copy": "Umsatz und Marge."
+        },
+        "s6": {
+          "title": "Einziehen",
+          "copy": "Verzug verfolgen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Antworten ohne Tabelle",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Kennzahlen",
+          "copy": "Stand der Besetzung.",
+          "c1": "Besetzung",
+          "c2": "Konversion",
+          "c3": "Annahme"
+        },
+        "m2": {
+          "title": "Eilliste",
+          "copy": "Was nicht wartet.",
+          "c1": "Freigaben",
+          "c2": "Gespräche",
+          "c3": "Einstiege"
+        },
+        "m3": {
+          "title": "Pipeline",
+          "copy": "Kandidaten je Stufe.",
+          "c1": "Gefunden",
+          "c2": "Vorausgewählt",
+          "c3": "Interviewt"
+        },
+        "m4": {
+          "title": "Umsatzbericht",
+          "copy": "Berechnet und erhalten.",
+          "c1": "Berechnet",
+          "c2": "Erhalten",
+          "c3": "Kunde"
+        },
+        "m5": {
+          "title": "Margenbericht",
+          "copy": "Ertrag je Person.",
+          "c1": "Person",
+          "c2": "Satz",
+          "c3": "Kosten"
+        },
+        "m6": {
+          "title": "Altersbericht",
+          "copy": "Verspätetes Geld.",
+          "c1": "Rechnung",
+          "c2": "Fälligkeit",
+          "c3": "Verzugstage"
+        }
+      },
+      "next": {
+        "tag": "Danach",
+        "title": "Auf Zahlen reagieren",
+        "lead": "Zur Quelle gehen.",
+        "n1": {
+          "title": "Rechnungen & Zahlungen",
+          "copy": "Abrechnen und einziehen."
+        },
+        "n2": {
+          "title": "Einsätze",
+          "copy": "Sätze je Person."
+        },
+        "n3": {
+          "title": "Leistung & Ersatz",
+          "copy": "Einsätze mit Risiko."
+        }
+      },
+      "cta": {
+        "title": "Keine Tabellen mehr zusammenkleben",
+        "text": "Sehen Sie Ihre Zahlen auf einem Bildschirm."
+      },
+      "desk": {
+        "sample": "Beispieldaten",
+        "dash": {
+          "tab": "Dashboard",
+          "title": "Dashboard",
+          "r1": "Besetzungsquote",
+          "x1": "72%",
+          "r2": "Konversion",
+          "x2": "46%",
+          "r3": "Annahme",
+          "x3": "80%"
+        },
+        "revenue": {
+          "tab": "Umsatz",
+          "title": "Umsatzbericht",
+          "r1": "Kunde A · berechnet",
+          "x1": "₹4,20,000",
+          "r2": "Kunde A · erhalten",
+          "x2": "₹3,00,000",
+          "r3": "Kunde B · berechnet",
+          "x3": "₹2,10,000"
+        },
+        "margin": {
+          "tab": "Marge",
+          "title": "Margenbericht",
+          "r1": "Entwickler 1",
+          "x1": "₹40,000",
+          "r2": "Entwickler 2",
+          "x2": "₹31,000",
+          "r3": "Tester 1",
+          "x3": "₹18,000"
+        },
+        "aging": {
+          "tab": "Verzug",
+          "title": "Altersbericht",
+          "r1": "INV-017",
+          "x1": "3 Tage",
+          "r2": "INV-011",
+          "x2": "12 Tage",
+          "r3": "INV-009",
+          "x3": "41 Tage"
+        }
+      }
+    },
+    "customersApprovals": {
+      "name": "Kunden & Freigaben",
+      "seoTitle": "Software für Kunden, Freigaben und Protokoll",
+      "seoDescription": "Kundenkonten mit Projekten, eine Freigabeliste und ein Protokoll, wer was getan hat.",
+      "eyebrow": "Staffing · Kunden & Freigaben",
+      "titleHead": "Kunden kennen,",
+      "titleTail": "Freigaben belegen",
+      "lead": "Kundenkonten mit Projekten, eine Freigabeliste und eine Spur jeder Aktion.",
+      "more": "Kunden und Freigaben ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Danach"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Fragen, die Streit auslösen",
+        "lead": "Freigaben passieren am Telefon, später kann sie niemand belegen. Wählen Sie eine Frage.",
+        "q1": "Was wissen wir über den Kunden?",
+        "a1": "Das Konto enthält Ansprechpartner, Rechnungs-E-Mail, Adressen, Projekte, Unterkunden und Verantwortliche.",
+        "q2": "Was wartet auf Freigabe?",
+        "a2": "Die Liste zeigt Modul, Referenz, Rolle, Status und Antragsteller.",
+        "q3": "Wer sagte Ja oder Nein?",
+        "a3": "Die Anfrage wird mit Bemerkung freigegeben oder abgelehnt und behält den Status.",
+        "q4": "Was wurde geändert?",
+        "a4": "Das Protokoll zeigt Aktion, Datensatz, Person, Zeit sowie Werte davor und danach."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Kundenkonto",
+        "v1": {
+          "r1": "Kunde",
+          "x1": "Kunde A",
+          "r2": "Verantwortlich",
+          "x2": "Vertrieb 1",
+          "r3": "Projekte",
+          "x3": "3",
+          "r4": "Status",
+          "x4": "Aktiv"
+        },
+        "h2": "Freigabeliste",
+        "v2": {
+          "r1": "Anforderung · REQ-021",
+          "x1": "Offen",
+          "r2": "Angebot · OFR-008",
+          "x2": "Offen",
+          "r3": "Anforderung · REQ-019",
+          "x3": "Freigegeben",
+          "r4": "Angebot · OFR-006",
+          "x4": "Abgelehnt"
+        },
+        "h3": "Freigabedetail",
+        "v3": {
+          "r1": "Modul",
+          "x1": "Anforderung",
+          "r2": "Angefragt von",
+          "x2": "Recruiter 1",
+          "r3": "Rolle",
+          "x3": "Admin",
+          "r4": "Status",
+          "x4": "Offen"
+        },
+        "h4": "Protokoll",
+        "v4": {
+          "r1": "Aktion",
+          "x1": "Änderung",
+          "r2": "Person",
+          "x2": "Admin 1",
+          "r3": "Davor",
+          "x3": "Offen",
+          "r4": "Danach",
+          "x4": "Freigegeben"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Vom Konto zum Protokoll",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Auf einen Schritt zeigen.",
+        "s1": {
+          "title": "Konto",
+          "copy": "Kunden anlegen."
+        },
+        "s2": {
+          "title": "Projekte",
+          "copy": "Projekte und Adressen."
+        },
+        "s3": {
+          "title": "Anfrage",
+          "copy": "Bedarf erfassen."
+        },
+        "s4": {
+          "title": "Liste",
+          "copy": "Wartet auf Freigabe."
+        },
+        "s5": {
+          "title": "Entscheiden",
+          "copy": "Freigeben oder ablehnen."
+        },
+        "s6": {
+          "title": "Nachsehen",
+          "copy": "Protokoll lesen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Konten und Kontrolle",
+        "lead": "Sechs Teile hinter der Besetzung.",
+        "m1": {
+          "title": "Kundenkonten",
+          "copy": "Für wen Sie arbeiten.",
+          "c1": "Ansprechpartner",
+          "c2": "Rechnungs-E-Mail",
+          "c3": "Verantwortliche"
+        },
+        "m2": {
+          "title": "Projekte und Unterkunden",
+          "copy": "Aufbau des Kontos.",
+          "c1": "Projekte",
+          "c2": "Unterkunden",
+          "c3": "Adressen"
+        },
+        "m3": {
+          "title": "Kontostatus",
+          "copy": "Wo es steht.",
+          "c1": "Aktiv",
+          "c2": "Pausiert",
+          "c3": "Inaktiv"
+        },
+        "m4": {
+          "title": "Freigabeliste",
+          "copy": "Ein Ort für Entscheidungen.",
+          "c1": "Modul",
+          "c2": "Antragsteller",
+          "c3": "Bemerkung"
+        },
+        "m5": {
+          "title": "Protokoll",
+          "copy": "Was und wann.",
+          "c1": "Person",
+          "c2": "Davor",
+          "c3": "Danach"
+        },
+        "m6": {
+          "title": "Technologieliste",
+          "copy": "Ihre Skill-Gruppen.",
+          "c1": "Code",
+          "c2": "Kategorie",
+          "c3": "Status"
+        }
+      },
+      "next": {
+        "tag": "Danach",
+        "title": "Das Konto nutzen",
+        "lead": "Was darauf angelegt wird.",
+        "n1": {
+          "title": "Anforderungen",
+          "copy": "Was der Kunde braucht."
+        },
+        "n2": {
+          "title": "Angebote & Einstieg",
+          "copy": "Freigaben und Start."
+        },
+        "n3": {
+          "title": "Dashboard & Berichte",
+          "copy": "Was auf Sie wartet."
+        }
+      },
+      "cta": {
+        "title": "Nie wieder streiten, wer freigab",
+        "text": "Sehen Sie Ihren Ablauf in Synax."
+      },
+      "desk": {
+        "queue": "Freigabeliste",
+        "trail": "Protokoll",
+        "empty": "Noch nichts entschieden.",
+        "approve": "Freigeben",
+        "reject": "Ablehnen",
+        "approved": "Freigegeben",
+        "rejected": "Abgelehnt",
+        "logApproved": "Admin 1 · freigegeben",
+        "logRejected": "Admin 1 · abgelehnt",
+        "again": "Neu starten",
+        "sample": "Beispieldaten",
+        "r1": "Anforderung · REQ-021",
+        "by1": "Von Recruiter 1",
+        "r2": "Angebot · OFR-008",
+        "by2": "Von Recruiter 2",
+        "r3": "Anforderung · REQ-022",
+        "by3": "Von Vertrieb 1"
+      }
+    },
+    "projectLeads": {
+      "name": "Leads & Termine",
+      "seoTitle": "Software für Leads und Termine im Projektgeschäft",
+      "seoDescription": "Leads mit Kontakten, Antworten und Terminen verfolgen, Trichter sehen und nach Excel exportieren.",
+      "eyebrow": "Projektmanagement · Leads & Termine",
+      "titleHead": "Projekt gewinnen,",
+      "titleTail": "dann liefern",
+      "lead": "Jeder Lead mit Kontakten, Antworten und Terminen, dazu ein Trichter, der zeigt, wo es stockt.",
+      "more": "Leads und Termine ansehen",
+      "jump": {
+        "problems": "Das Problem",
+        "flow": "So funktioniert es",
+        "inside": "Inhalt",
+        "next": "Danach"
+      },
+      "problems": {
+        "tag": "Was heute schiefgeht",
+        "title": "Fragen der Vertriebsleitung",
+        "lead": "Nachfassen steckt in privaten Chats und Kalendern, gute Leads verstummen. Wählen Sie eine Frage.",
+        "q1": "Haben wir uns schon beworben?",
+        "a1": "Ein Lead, der einem früheren gleicht, wird beim Speichern markiert.",
+        "q2": "Wann können alle?",
+        "a2": "Freie Zeiten zeigen, wer belegt ist, und warnen bei Überschneidung.",
+        "q3": "Was kommt als Nächstes?",
+        "a3": "Jeder Lead behält Antworten, Termine, Feedback und nächste Aktion.",
+        "q4": "Wie viele werden Projekte?",
+        "a4": "Der Trichter zählt Bewerbungen, Antworten, Termine und Abschlüsse."
+      },
+      "views": {
+        "sample": "Beispieldaten",
+        "h1": "Früherer Lead",
+        "v1": {
+          "r1": "Kunde",
+          "x1": "Kunde A",
+          "r2": "Projekt",
+          "x2": "Webportal",
+          "r3": "Beworben",
+          "x3": "4. März",
+          "r4": "Status",
+          "x4": "Gleicht früherem Lead"
+        },
+        "h2": "Freie Termine",
+        "v2": {
+          "r1": "Vormittag",
+          "x1": "Alle frei",
+          "r2": "Nachmittag",
+          "x2": "Teils belegt",
+          "r3": "Abend",
+          "x3": "Alle belegt",
+          "r4": "Dauer",
+          "x4": "30 Minuten"
+        },
+        "h3": "Lead-Datensatz",
+        "v3": {
+          "r1": "Antwort",
+          "x1": "Demo gewünscht",
+          "r2": "Termin",
+          "x2": "Runde 2 · geplant",
+          "r3": "Feedback",
+          "x3": "Plan gefiel",
+          "r4": "Nächste Aktion",
+          "x4": "Angebot senden"
+        },
+        "h4": "Trichter",
+        "v4": {
+          "r1": "Bewerbungen",
+          "x1": "40",
+          "r2": "Antworten",
+          "x2": "16",
+          "r3": "Termine",
+          "x3": "9",
+          "r4": "Gewonnen",
+          "x4": "3"
+        }
+      },
+      "flow": {
+        "tag": "So funktioniert es",
+        "label": "Von der Bewerbung zum Projekt",
+        "title": "Sechs Schritte, ein Datensatz",
+        "lead": "Auf einen Schritt zeigen.",
+        "s1": {
+          "title": "Anlegen",
+          "copy": "Kunde, Rolle, Quelle."
+        },
+        "s2": {
+          "title": "Kontakte",
+          "copy": "Personen speichern."
+        },
+        "s3": {
+          "title": "Antwort",
+          "copy": "Rückmeldung notieren."
+        },
+        "s4": {
+          "title": "Termin",
+          "copy": "Freie Zeit buchen."
+        },
+        "s5": {
+          "title": "Nachfassen",
+          "copy": "Feedback erfassen."
+        },
+        "s6": {
+          "title": "Gewinnen",
+          "copy": "Startdatum setzen."
+        }
+      },
+      "inside": {
+        "tag": "Inhalt",
+        "title": "Nichts bleibt im Postfach",
+        "lead": "Sechs Teile.",
+        "m1": {
+          "title": "Lead-Datensatz",
+          "copy": "Was gefragt ist.",
+          "c1": "Technologien",
+          "c2": "Budget / Satz",
+          "c3": "Land"
+        },
+        "m2": {
+          "title": "Kundenkontakte",
+          "copy": "Ihre Ansprechpartner.",
+          "c1": "Funktion",
+          "c2": "E-Mail oder Telefon",
+          "c3": "LinkedIn"
+        },
+        "m3": {
+          "title": "Termine",
+          "copy": "Ohne Überschneidung.",
+          "c1": "Teilnehmer",
+          "c2": "Runden",
+          "c3": "Link"
+        },
+        "m4": {
+          "title": "Antworten und Feedback",
+          "copy": "Was der Kunde sagte.",
+          "c1": "Antworten",
+          "c2": "Feedback",
+          "c3": "Nächste Aktion"
+        },
+        "m5": {
+          "title": "Trichter",
+          "copy": "Wo es stockt.",
+          "c1": "Je Person",
+          "c2": "Je Quelle",
+          "c3": "Je Zeitraum"
+        },
+        "m6": {
+          "title": "Excel-Export",
+          "copy": "Für die Besprechung.",
+          "c1": "Lead-Liste",
+          "c2": "Meine Termine",
+          "c3": "Terminübersicht"
+        }
+      },
+      "next": {
+        "tag": "Danach",
+        "title": "Nach dem Zuschlag",
+        "lead": "In die Lieferung gehen.",
+        "n1": {
+          "title": "Projekt anlegen",
+          "copy": "Kundenprojekt erstellen."
+        },
+        "n2": {
+          "title": "Abrechnung",
+          "copy": "Berechnet und erhalten."
+        },
+        "n3": {
+          "title": "Analysen",
+          "copy": "Erlös gegen Wert."
+        }
+      },
+      "cta": {
+        "title": "Keine Leads mehr verlieren",
+        "text": "Sehen Sie Ihren Trichter in Synax."
+      },
+      "funnel": {
+        "applied": "Beworben",
+        "replied": "Antwort",
+        "meeting": "Termin",
+        "converted": "Gewonnen",
+        "hint": "Probieren: Lead wählen und eine Stufe weiter",
+        "lead": "Lead {n}",
+        "again": "Neu starten",
+        "sample": "Beispieldaten"
       }
     }
   }

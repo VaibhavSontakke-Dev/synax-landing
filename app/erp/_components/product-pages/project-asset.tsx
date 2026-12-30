@@ -31,7 +31,7 @@ const EXTRA: Record<"projects" | "assets", { steps: string[]; asks: string[]; pa
   projects: {
     steps: ["setup", "billing-terms", "team-hours", "project-billing"],
     asks: ["analytics", "project-billing", "signals", "contract-schedule"],
-    pages: [["costMargin", "cost-margin"], ["teamHours", "team-hours"], ["projectBilling", "project-billing"], ["projectAnalytics", "analytics"], ["projectSignals", "signals"], ["projectSetup", "setup"], ["projectContract", "contract-schedule"], ["projectTerms", "billing-terms"]],
+    pages: [["costMargin", "cost-margin"], ["teamHours", "team-hours"], ["projectBilling", "project-billing"], ["projectAnalytics", "analytics"], ["projectSignals", "signals"], ["projectSetup", "setup"], ["projectContract", "contract-schedule"], ["projectTerms", "billing-terms"], ["projectLeads", "leads-meetings"]],
   },
   assets: {
     steps: ["register", "warranty", "assignment", "returns"],

@@ -7,8 +7,9 @@ import { SpotlightHero } from "../shared/spotlight-hero";
 import { HandOffs } from "./hand-offs";
 import { MondayCalls } from "./monday-calls";
 import { OrderStory } from "./order-story";
+import { PaperDesk } from "./paper-desk";
 
-const SECTIONS = ["calls", "desks", "next"] as const;
+const SECTIONS = ["calls", "papers", "desks", "next"] as const;
 
 /**
  * Manufacturing ERP → Sales, purchase & stores (/products/manufacturing-erp/sales-purchase-stores). It has its own
@@ -40,14 +41,20 @@ export function SalesPage() {
         </div>
       </Block>
 
-      <Block id="desks" tag={t("desks.tag")} title={t("desks.title")} lead={t("desks.lead")}>
+      <Block id="papers" tag={t("papers.tag")} title={t("papers.title")} lead={t("papers.lead")}>
+        <div className="mx-auto max-w-5xl">
+          <PaperDesk />
+        </div>
+      </Block>
+
+      <Block id="desks" tag={t("desks.tag")} title={t("desks.title")} lead={t("desks.lead")} tone="white">
         <div className="mx-auto max-w-4xl">
           <HandOffs />
         </div>
       </Block>
 
-      <Block id="next" tag={t("next.tag")} title={t("next.title")} lead={t("next.lead")} tone="white">
-        <NextLinks items={["shop-floor", "customer-material", "accounts"].map((id, i) => ({ href: `${erp}#${id}`, title: t(`next.n${i + 1}.title`), copy: t(`next.n${i + 1}.copy`) }))} />
+      <Block id="next" tag={t("next.tag")} title={t("next.title")} lead={t("next.lead")}>
+        <NextLinks items={["route-cards", "customer-material", "gst-tally"].map((sub, i) => ({ href: `${erp}/${sub}`, title: t(`next.n${i + 1}.title`), copy: t(`next.n${i + 1}.copy`) }))} />
       </Block>
 
       <CtaBand tone="light" product={name} title={t("cta.title")} text={t("cta.text")} />

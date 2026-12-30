@@ -3,20 +3,20 @@
 import { useTranslations } from "next-intl";
 import { SectionTag } from "./section-tag";
 
-/** "Our trusted clients": shown on the home page only. Words: "Home.clients". */
-export function Clients() {
+/** "Our trusted clients", on the home page and Manufacturing ERP. `animate` needs the home page's reveal script. Words: "Home.clients". */
+export function Clients({ animate = true }: { animate?: boolean }) {
   const t = useTranslations("Home");
   return (
     <section className="py-10 sm:py-12 bg-surface border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div data-anim-stagger="rise" className="text-center max-w-xl mx-auto mb-10 space-y-2">
+        <div data-anim-stagger={animate ? "rise" : undefined} className="text-center max-w-xl mx-auto mb-10 space-y-2">
           <SectionTag>{t("clients.tag")}</SectionTag>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">{t("clients.title")}</h2>
           <p className="text-sm text-slate-600">{t("clients.lead")}</p>
         </div>
 
         {/* The four logos are made for light backgrounds (dark lettering), so in dark mode each sits on a white plate. */}
-        <div data-anim-stagger="scale" className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
+        <div data-anim-stagger={animate ? "scale" : undefined} className="grid grid-cols-2 md:grid-cols-4 gap-6 items-center">
           {/* Client 1: Senwell Exports */}
           <a
             href="https://senwellexports.com/"
