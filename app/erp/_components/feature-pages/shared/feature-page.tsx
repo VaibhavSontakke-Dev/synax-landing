@@ -20,6 +20,7 @@ export function FeaturePage({
   featureKey,
   product,
   hero,
+  overview,
   views,
   tryIt,
   moduleIcons,
@@ -29,6 +30,8 @@ export function FeaturePage({
   product: ProductKey;
   /** The picture under the headline, different on every page. */
   hero: React.ReactNode;
+  /** An extra section of its own (with its Block), straight after the jump bar. */
+  overview?: React.ReactNode;
   views: React.ReactNode[];
   /** Left out when there is no real ERP action to try. */
   tryIt?: React.ReactNode;
@@ -53,6 +56,8 @@ export function FeaturePage({
         {hero}
       </SpotlightHero>
       <JumpBar items={SECTIONS.map((id) => ({ id, label: t(`jump.${id}`) }))} />
+
+      {overview}
 
       <Block id="problems" tag={t("problems.tag")} title={t("problems.title")} lead={t("problems.lead")} tone="white">
         <ProblemSwitcher namespace={namespace} views={views} />

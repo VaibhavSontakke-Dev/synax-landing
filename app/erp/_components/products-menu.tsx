@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Activity, History, Undo2,
-  ArrowRight, Banknote, BarChart3, FolderKanban, Laptop, ListChecks, TriangleAlert, Boxes, Briefcase, CalendarCheck, CalendarClock, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
+  ArrowRight, Banknote, BarChart3, FolderKanban, Laptop, ListChecks, TriangleAlert, Boxes, Briefcase, CalendarCheck, CalendarClock, ListTodo, ClipboardList, Clock, Factory, Fingerprint, FlaskConical,
   Gauge, IdCard, MessageSquare, Play, Receipt, Route, ShieldCheck, ShoppingCart, Sparkles, Target, Wrench, UserCheck, UserPlus, UserSearch, Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -43,7 +43,7 @@ const FILM: Partial<Record<MainKey, string>> = {
 /** Icons of each product's features, in the order of Nav.menu.<product>.f1, f2, … (six, or or eight). */
 const FEATURE_ICONS: Record<MainKey, LucideIcon[]> = {
   precision: [ShoppingCart, Route, Gauge, Boxes, ShieldCheck, Receipt, FlaskConical, Wrench],
-  hrms: [UserPlus, IdCard, Fingerprint, UserCheck, Banknote, Target, CalendarClock, BarChart3],
+  hrms: [UserPlus, IdCard, Fingerprint, UserCheck, Banknote, Target, CalendarClock, BarChart3, ListTodo],
   staffing: [ClipboardList, UserSearch, UserPlus, UserCheck, Clock, Receipt, Activity, BarChart3, ShieldCheck],
   projects: [ClipboardList, CalendarCheck, Receipt, Banknote, BarChart3, TriangleAlert, Gauge, Users, Target],
   assets: [Laptop, IdCard, ShieldCheck, UserCheck, Undo2, History, Wrench],
@@ -189,7 +189,7 @@ export function ProductsMenu({ className }: { className: string }) {
             <div className="mt-4 rounded-xl border border-sky-200 bg-sky-50 p-3">
               <p className="text-[11px] font-bold tracking-wider text-brand uppercase">{tm("hrms.also")}</p>
               <div className="mt-2 flex flex-wrap items-center gap-2">
-                {(["a1", "a2", "a3", "a4"] as const).map((a) => (
+                {(["a1", "a2", "a3"] as const).map((a) => (
                   <span key={a} className="rounded-full border border-sky-200 bg-surface px-3 py-1 text-xs font-semibold text-slate-700">
                     {tm(`hrms.${a}`)}
                   </span>

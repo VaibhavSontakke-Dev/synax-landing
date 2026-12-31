@@ -46,7 +46,7 @@ export function OeeCheck() {
   return (
     <div className="rounded-3xl border border-slate-200 bg-surface p-4 shadow-xl">
       <p className="flex items-center gap-2 text-sm font-bold text-slate-900">
-        <MousePointerClick className="size-4 text-accent-strong" aria-hidden="true" /> {t("title")}
+        <MousePointerClick className="size-4 text-brand" aria-hidden="true" /> {t("title")}
       </p>
       <div className="mt-3 grid grid-cols-2 gap-3">
         {fields.map((i) => (

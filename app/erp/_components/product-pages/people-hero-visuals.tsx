@@ -1,7 +1,9 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { HERO_CX, HeroCard, HeroFrame, HeroLiveCard, HeroSample, useHeroTick } from "./erp-hero-visual";
+import { Link } from "@/i18n/navigation";
+import { hrefFor } from "../../_data/products";
+import { HERO_CX, HERO_LINKS, HeroCard, HeroFrame, HeroLiveCard, HeroSample, useHeroTick } from "./erp-hero-visual";
 
 /**
  * The hero pictures of the HRMS and Staffing pages, in the same style as the Manufacturing ERP one (see erp-hero-visual.tsx for the
@@ -28,6 +30,30 @@ const PUNCHES = [
   { id: "EMP-0118", time: "09:05" },
 ];
 
+/** The feature page each of the six cards opens, in the order of HERO_LINKS (the line that lights up with it). */
+const CARD_PAGES = [
+  { sub: "attendance-leave", tag: "biometric", at: [24, 24] },
+  { sub: "payroll", tag: "payroll", at: [496, 24] },
+  { sub: "attendance-leave", tag: "attendance", at: [8, 174] },
+  { sub: "joining-records", tag: "joining", at: [512, 174] },
+  { sub: "self-service", tag: "self", at: [44, 340] },
+  { sub: "joining-records", tag: "audit", at: [476, 340] },
+] as const;
+
+/** A card as a link: on hover or keyboard focus its border and its line to the terminal turn orange. */
+function CardLink({ i, label, children }: { i: number; label: string; children: React.ReactNode }) {
+  const { sub, at } = CARD_PAGES[i];
+  return (
+    <Link href={`${hrefFor("hrms")}/${sub}`} aria-label={label} className="group cursor-pointer outline-none [&:focus-visible_.hero-box]:stroke-orange-500 [&:focus-visible_.hero-box]:stroke-[3] [&:hover_.hero-box]:stroke-orange-500 [&:hover_.hero-box]:stroke-[3]">
+      <path d={HERO_LINKS[i]} fill="none" stroke="#f97316" strokeWidth="3" strokeLinecap="round" className="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100" />
+      {children}
+      <text x={at[0] + 146} y={at[1] + 22} textAnchor="middle" fontSize="14" fontWeight="800" fill="#f97316" aria-hidden="true">
+        →
+      </text>
+    </Link>
+  );
+}
+
 export function HrmsHeroVisual() {
   const t = useTranslations("ProductPage.hrms.hero");
   // Payroll approval steps 1 to 4, then again. Reduced motion keeps it at 3.
@@ -36,7 +62,7 @@ export function HrmsHeroVisual() {
   const punch = PUNCHES[useHeroTick(PUNCHES.length)];
 
   return (
-    <HeroFrame label={t("alt")}>
+    <HeroFrame label={t("alt")} interactive>
       <circle cx={CX} cy={CY} r="130" fill="none" stroke="#1e3a8a" strokeOpacity=".18" strokeWidth="1.5" />
       <circle className="synax-erp-spin" cx={CX} cy={CY} r="116" fill="none" stroke="#f97316" strokeOpacity=".6" strokeWidth="2" strokeDasharray="3 9" strokeLinecap="round" />
       <ellipse cx={CX} cy="346" rx="96" ry="9" fill="#0f172a" opacity=".16" />
@@ -114,18 +140,30 @@ export function HrmsHeroVisual() {
       </g>
 
       <g fontFamily="system-ui,-apple-system,Segoe UI,sans-serif">
-        <HeroCard x={24} y={24} tag={t("biometric.tag")} tagW={62} title={t("biometric.title")} sub={t("biometric.sub")} delay="0s" />
-        <HeroLiveCard tag={t("payroll.tag")} title={t("payroll.title", { n: step })} fill={step / 4} />
-        <HeroCard x={8} y={174} tag={t("attendance.tag")} tagW={70} title={t("attendance.title")} delay="-3s">
-          <g>
-            {STRIP.map((c, i) => (
-              <rect key={i} x={11 + i * 9.2} y="49" width="7.4" height="6" rx="1.6" fill={STRIP_FILL[c]} />
-            ))}
-          </g>
-        </HeroCard>
-        <HeroCard x={512} y={174} tag={t("joining.tag")} tagW={58} title={t("joining.title")} sub={t("joining.sub")} accent delay="-4.2s" />
-        <HeroCard x={44} y={340} tag={t("self.tag")} tagW={82} title={t("self.title")} sub={t("self.sub")} delay="-2.2s" />
-        <HeroCard x={476} y={340} tag={t("audit.tag")} tagW={76} title={t("audit.title")} sub={t("audit.sub")} delay="-5s" />
+        <CardLink i={0} label={t("biometric.title")}>
+          <HeroCard x={24} y={24} tag={t("biometric.tag")} tagW={62} title={t("biometric.title")} sub={t("biometric.sub")} delay="0s" />
+        </CardLink>
+        <CardLink i={1} label={t("payroll.title", { n: 4 })}>
+          <HeroLiveCard tag={t("payroll.tag")} title={t("payroll.title", { n: step })} fill={step / 4} />
+        </CardLink>
+        <CardLink i={2} label={t("attendance.title")}>
+          <HeroCard x={8} y={174} tag={t("attendance.tag")} tagW={70} title={t("attendance.title")} delay="-3s">
+            <g>
+              {STRIP.map((c, i) => (
+                <rect key={i} x={11 + i * 9.2} y="49" width="7.4" height="6" rx="1.6" fill={STRIP_FILL[c]} />
+              ))}
+            </g>
+          </HeroCard>
+        </CardLink>
+        <CardLink i={3} label={t("joining.title")}>
+          <HeroCard x={512} y={174} tag={t("joining.tag")} tagW={58} title={t("joining.title")} sub={t("joining.sub")} accent delay="-4.2s" />
+        </CardLink>
+        <CardLink i={4} label={t("self.title")}>
+          <HeroCard x={44} y={340} tag={t("self.tag")} tagW={82} title={t("self.title")} sub={t("self.sub")} delay="-2.2s" />
+        </CardLink>
+        <CardLink i={5} label={t("audit.title")}>
+          <HeroCard x={476} y={340} tag={t("audit.tag")} tagW={76} title={t("audit.title")} sub={t("audit.sub")} delay="-5s" />
+        </CardLink>
       </g>
       <HeroSample text={t("sample")} />
     </HeroFrame>

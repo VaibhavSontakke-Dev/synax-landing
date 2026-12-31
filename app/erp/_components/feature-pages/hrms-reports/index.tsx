@@ -1,6 +1,7 @@
 import { CalendarDays, DoorOpen, Download, Filter, Gauge, UserPlus } from "lucide-react";
 import { hrefFor } from "../../../_data/products";
 import { FeaturePage } from "../shared/feature-page";
+import { DashboardNumbers } from "./dashboard-numbers";
 import { OwnerDashboard } from "./owner-dashboard";
 import { ReportsView } from "./problem-views";
 import { ReportBuilder } from "./report-builder";
@@ -12,6 +13,7 @@ export function ReportsPage() {
       featureKey="reports"
       product="hrms"
       hero={<OwnerDashboard />}
+      overview={<DashboardNumbers />}
       views={[0, 1, 2, 3].map((i) => (
         <ReportsView key={i} index={i} />
       ))}

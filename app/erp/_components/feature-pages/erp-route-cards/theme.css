@@ -1,0 +1,66 @@
+/*
+ * Route cards and Sales, purchase & stores: the colours of the Synax PRO logo. Navy headings and panels, royal blue for actions, green (the
+ * logo's arrow) as the accent, a touch of gold. The site's colour tokens are re-pointed inside ".rc-theme", so shared
+ * pieces on this page (buttons, jump bar, section frame) follow without being edited.
+ */
+.rc-theme {
+  --t-brand: #1252b8;
+  --t-brand-line: #1565d8;
+  --t-brand-solid: #1565d8;
+  --t-brand-solid-hover: #0f52b5;
+  --t-accent: #15803d;
+  --t-accent-strong: #15803d;
+}
+.rc-theme :is(h1, h2) {
+  color: #0b2a6b;
+}
+/* Section labels and their short rules in green. */
+.rc-theme section header > p:first-child {
+  color: #15803d;
+}
+.rc-theme section header > p:first-child > span,
+.rc-theme .bg-orange-600 {
+  background-color: #15803d;
+}
+.rc-theme [class*="bg-[#0f1b33]"] {
+  background-color: #0b2257;
+}
+
+[data-theme="dark"] .rc-theme {
+  --t-brand: #93c5fd;
+  --t-brand-line: #60a5fa;
+  --t-brand-solid: #2563eb;
+  --t-brand-solid-hover: #3b82f6;
+  --t-accent: #86efac;
+  --t-accent-strong: #86efac;
+}
+[data-theme="dark"] .rc-theme :is(h1, h2) {
+  color: #e8f0ff;
+}
+[data-theme="dark"] .rc-theme section header > p:first-child {
+  color: #86efac;
+}
+[data-theme="dark"] .rc-theme section header > p:first-child > span,
+[data-theme="dark"] .rc-theme .bg-orange-600 {
+  background-color: #86efac;
+}
+
+/* The hero uses the logo's blues (the "Synax" lettering) instead of green; the job's current operation gets gold. */
+.rc-theme section[aria-labelledby="feature-heading"] {
+  --t-accent-strong: #1565d8;
+}
+.rc-theme #feature-heading span {
+  background: linear-gradient(90deg, #1565d8, #0284c7);
+  background-clip: text;
+  color: transparent;
+}
+[data-theme="dark"] .rc-theme section[aria-labelledby="feature-heading"] {
+  --t-accent-strong: #93c5fd;
+}
+[data-theme="dark"] .rc-theme #feature-heading span {
+  background-image: linear-gradient(90deg, #60a5fa, #67e8f9);
+}
+.rc-theme .rc-current {
+  border-color: #f5b301;
+  outline: 2px solid #f5b301;
+}

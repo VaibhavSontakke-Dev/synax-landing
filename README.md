@@ -23,6 +23,193 @@ Rule: **every commit updates this section** (newest first) so any change can be 
 and rolled back. Entries are identified by the commit subject — find the commit with
 `git log --grep "<subject>"`. Roll back one with `git revert <hash>`.
 
+### Pending (next commit) — HRMS module map without the three link tiles
+
+- Removed the Synax AI, Manufacturing ERP and Staffing tiles; "Works with the rest of Synax" lower on the page already covers them.
+- Files: `product-pages/hrms-map.tsx`, `messages/{en,fr,de}.json`.
+- Rollback: revert those changes.
+
+### Pending (next commit) — Dashboard numbers on HR reports
+
+- New section on /products/hrms/hr-reports listing what the ERP's HRMS Analytics Dashboard counts; the module map's Dashboard box links to it.
+- Files: `hrms-reports/dashboard-numbers.tsx` (new), `hrms-reports/index.tsx`, `shared/feature-page.tsx`, `hrms-map.tsx`, `messages/{en,fr,de}.json` (fr/de are drafts).
+- Rollback: revert those files and delete `dashboard-numbers.tsx`.
+
+### Pending (next commit) — HRMS module map steps on scroll
+
+- The module map stays in place while scrolling steps through Everyone, Employee, Manager and HR team, like the lifecycle. Tighter layout on phones; the three links sit below it there.
+- Employees now see Pay and managers see Self-service in the filter.
+- Files: `product-pages/use-scroll-steps.ts` (new, shared), `hrms-map.tsx`, `hrms-lifecycle.tsx`.
+- Rollback: revert those files.
+
+### Pending (next commit) — HRMS module map
+
+- New "all of HRMS" map after the lifecycle: journey, daily use and base layers, a role filter, and links to Synax AI, Manufacturing ERP and Staffing. It replaces the "Every month" and "Standalone or integrated" sections.
+- Files: `product-pages/hrms-map.tsx` (new), `hrms.tsx`, `hrms-connect.tsx` (deleted), `messages/{en,fr,de}.json` (fr/de are drafts).
+- Rollback: restore `hrms-connect.tsx`, `hrms.tsx` and the `month`, `plantOffice` and `connect` strings from git.
+
+### Pending (next commit) — HRMS lifecycle scroll stepping on narrow and short windows
+
+- Scrolling now steps through the stages on phones and narrow panes too (the chat and links sit below the pinned block) and in short windows (the block is scaled down, to 70% at least).
+- Files: `product-pages/hrms-lifecycle.tsx`.
+- Rollback: revert that file's pinning changes.
+
+### Pending (next commit) — HRMS hero cards open their pages
+
+- The six cards in the HRMS hero picture are links, with an arrow and an orange border and line on hover or focus.
+- Files: `product-pages/people-hero-visuals.tsx`, `erp-hero-visual.tsx`.
+- Rollback: revert the link wrapper in those files.
+
+### Pending (next commit) — Work management board: simpler and self-playing
+
+- Removed the department buttons, used everyday tasks, and the board now moves one task a step by itself (waits under the mouse; still for reduced motion).
+- Files: `feature-pages/hrms-work/task-board.tsx`, `messages/{en,fr,de}.json` (`FeaturePage.work`).
+- Rollback: ask for the department buttons to be put back.
+
+### Pending (next commit) — Work management board: drag and drop, Verification column
+
+- Sample tasks can be dragged between columns (arrows stay for phones and keyboards), and the board has the ERP's fourth column, Verification.
+- Files: `feature-pages/hrms-work/task-board.tsx`, `messages/{en,fr,de}.json` (`FeaturePage.work`).
+- Rollback: revert those changes.
+
+### Pending (next commit) — Work management in factory language
+
+- The board now switches between five departments with shop-floor tasks, a new "one task, five questions" strip explains the fields, and the page's text is in plain words.
+- Files: `feature-pages/hrms-work/{index,task-board,one-task}.tsx`, `messages/{en,fr,de}.json` (`FeaturePage.work`; fr/de are drafts).
+- Rollback: these are uncommitted changes; ask for the earlier wording to be put back.
+
+### Pending (next commit) — HRMS self-service in three modules
+
+- Replaced the four text cards with the ERP's nine Self Service items grouped as My time, My records and My requests, beside a sample screen that answers one employee question each.
+- Files: `product-pages/hrms-self.tsx` (new), `hrms.tsx`, `messages/{en,fr,de}.json` (`ProductPage.hrms.self`; fr/de are drafts).
+- Rollback: delete the new file and restore the four cards in `hrms.tsx` with their `self.s1`–`s4` strings.
+
+### Pending (next commit) — HRMS: suite merged into the lifecycle
+
+- One section after the hero: the scroll-driven lifecycle with a Synax AI chat that asks a question for the current stage, and links to the four other HRMS pages. The separate suite section is removed.
+- Files: `product-pages/hrms-lifecycle.tsx`, `hrms-ask.tsx` (new), `hrms-suite.tsx` (deleted), `hrms.tsx`, `messages/{en,fr,de}.json` (fr/de are drafts).
+- Rollback: these are uncommitted changes; ask for the two sections to be put back.
+
+### Pending (next commit) — HRMS lifecycle advances on scroll
+
+- On wide screens the lifecycle stays in place while scrolling moves through its seven stages, then the page scrolls on. Phones and short windows keep the timed walk-through.
+- Files: `app/erp/_components/product-pages/hrms-lifecycle.tsx`.
+- Rollback: revert the scroll pinning in that file.
+
+### Pending (next commit) — HRMS feature page: Work management
+
+- New page /products/hrms/work-management with a sample task board, built only on the ERP's DWM board, New task and New project screens (My Day, DWM Team and Repeating Tasks opened as "Page not found", so they are not claimed). Added as the ninth suite tile and a Products menu item.
+- Files: `feature-pages/hrms-work/*` (new), `_data/features.ts`, `products/[slug]/[sub]/page.tsx`, `products-menu.tsx`, `product-pages/hrms-suite.tsx`, `messages/{en,fr,de}.json` (fr/de are drafts).
+- Rollback: delete the new folder and revert these files' Work management entries.
+
+### Pending (next commit) — HRMS lifecycle: Interview stage
+
+- The lifecycle has seven stages: Interview is its own stage after Recruitment. A line below points to Staffing for deployments, which HRMS does not have.
+- Files: `product-pages/hrms-lifecycle.tsx`, `_data/features.ts`, `messages/{en,fr,de}.json` (`ProductPage.hrms.lifecycle`, `Modules`; fr/de are drafts).
+- Rollback: revert these files' lifecycle changes.
+
+### Pending (next commit) — HRMS suite: typing chat and own wording
+
+- The Synax AI card types a question, thinks and answers, cycling through four sample questions; the section's heading and labels were rewritten.
+- Files: `app/erp/_components/product-pages/hrms-suite.tsx`, `messages/{en,fr,de}.json` (`ProductPage.hrms.suite`; fr/de are drafts).
+- Rollback: these files are uncommitted work; ask for the static version to be put back.
+
+### Pending (next commit) — HRMS page: complete suite section after the hero
+
+- New section on /products/hrms right after the hero: the eight HRMS modules as linked tiles beside a sample Synax AI conversation.
+- Files: `app/erp/_components/product-pages/hrms-suite.tsx` (new), `hrms.tsx`, `messages/{en,fr,de}.json` (`ProductPage.hrms.suite`, `.jump.suite`; fr/de are drafts).
+- Rollback: delete the new file and revert `hrms.tsx` and the new message keys.
+
+### Pending (next commit) — Sales hero follows the ERP's documents
+
+- Replaced the 100-ring order slip with one delivery walked through vendor PO, gate entry, store inward, inward inspection and debit note, using the ERP's field names, excess-approval rule and five dispositions.
+- Files: `app/erp/_components/feature-pages/erp-sales/hero.tsx`, `messages/{en,fr,de}.json` (`FeaturePage.sales.desk`; fr/de are drafts).
+- Rollback: the earlier heroes are uncommitted work; ask for one to be put back from the session.
+
+### Pending (next commit) — Sales page hero made hands-on
+
+- Replaced the dark order desk with a light order slip: 100 rings for 100 flanges, two sliders (arrived, failed inspection) and Sales, Purchase and Stores cards that highlight their pieces.
+- Files: `app/erp/_components/feature-pages/erp-sales/hero.tsx`, `messages/{en,fr,de}.json` (`FeaturePage.sales.desk`; fr/de are drafts).
+- Rollback: the earlier hero is uncommitted work, so `git checkout` would not restore it; ask for it to be put back from the session backup.
+
+### Pending (next commit) — Maintenance & reports page rebuilt
+
+- New layout for /products/manufacturing-erp/maintenance-reports: machine control-centre hero, five problems, nine-stage maintenance workflow, six capabilities with the MTTR/MTBF demo, a Report Hub explorer (8 areas, table or chart), machine-to-report connection, value by role, industries, demo and expert links.
+- Features and report names were read from the ERP screens (maintenance orders, PM plans, tool life, reliability, Report Hub catalogue of 19 reports); nothing was saved and no report was run.
+- Files: `app/erp/_components/feature-pages/erp-maintenance/` (index, hero, reports; kept reliability-check; removed work-order, problem-views), `messages/{en,fr,de}.json` (`FeaturePage.maintenance`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-maintenance messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Rubber compounds page rebuilt
+
+- New layout for /products/manufacturing-erp/rubber-compounds: batch explorer hero, five problems, nine-stage compound workflow, one sample batch in four tabs, six capabilities with sample screens, the weighing and batch-size demos, industries, value by role, why Synax, demo and expert links.
+- Features were read from the ERP screens and code (formulas and approval, mixing orders, connected-scale weighing, stock lots, lab release, moulds and cure recipes, process log, rubber trace); nothing was saved or tried in the portal.
+- Files: `app/erp/_components/feature-pages/erp-rubber/` (index, hero, record; kept weigh-screen, batch-calculator, recipe; removed problem-views), `messages/{en,fr,de}.json` (`FeaturePage.rubber`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-rubber messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — GST & Tally page rebuilt
+
+- New layout for /products/manufacturing-erp/gst-tally: three-invoice demonstration hero, six problems, nine-stage invoice flow, the four Tally voucher types, capabilities with sample screens and the invoice check, finance view with what stays outside Synax, who it suits, why Synax, demo and expert links.
+- Features were read from the ERP screens and code (ClearTax or Masters India e-invoice and e-way bill, four voucher formats, ledger mapping, posting queue); nothing was saved or tried in the portal.
+- Files: `app/erp/_components/feature-pages/erp-gst-tally/` (index, hero, vouchers; kept invoice-check; removed invoice-journey, problem-views), `messages/{en,fr,de}.json` (`FeaturePage.gstTally`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-gst-tally messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Quality & audit page rebuilt
+
+- New layout for /products/manufacturing-erp/quality-audit: demonstration traceability hero, six problems, nine-stage quality flow, a nonconformance case, capabilities with sample screens and the gauge check, audit readiness with the customer audit pack, industries, why Synax, demo and expert links.
+- Features were read from the ERP screens and code (NCR with containment and separate approval, CAPA, AS9102 first article, PPAP, calibration locking, suppliers, registers, audit pack); nothing was saved or tried in the portal.
+- Files: `app/erp/_components/feature-pages/erp-quality/` (index, hero, ncr-case, audit-pack; kept gauge-check; removed trace-chain, problem-views), `erp-customer-material/{problems,flow,capabilities}.tsx` (now accept a message root, output unchanged), `messages/{en,fr,de}.json` (`FeaturePage.quality`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-quality messages`, delete the new files and remove the `root` props (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Customer material page rebuilt
+
+- New layout for /products/manufacturing-erp/customer-material: demonstration material journey hero, six business problems, nine-stage lifecycle, one-material walkthrough, capabilities with sample screens, management view with the customer portal link and an ITC-04 line for India, industries, why Synax, demo and expert links.
+- Features were read from the ERP screens and code (gate entry with material ID ranges, customer material statement, scrap approval, returns, ageing over 90 days, customer portal links); nothing was saved or tried in the portal.
+- Files: `app/erp/_components/feature-pages/erp-customer-material/` (index, hero, problems, flow, follow, capabilities, portal; removed age-check, material-grid, problem-views), `messages/{en,fr,de}.json` (`FeaturePage.customerMaterial`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-customer-material messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Route Cards and Sales pages use the Machine Monitoring colours
+
+- For now both pages use navy and orange; the logo-colour trial is switched off and the colour theme will be decided later. `erp-route-cards/theme.css` is kept, unused.
+- Files: `app/erp/_components/feature-pages/erp-route-cards/`, `erp-sales/` (colour classes only).
+- Rollback: import `theme.css` again and add `className="rc-theme"` to each page's `<main>`.
+
+### Pending (next commit) — Sales, Purchase & Stores shortened and recoloured
+
+- The three desk sections are now one section with tabs; the repeated "What changes for the business" block is removed; the page uses the logo colours.
+- Files: `app/erp/_components/feature-pages/erp-sales/` (new `desks.tsx`; `index.tsx`, `department.tsx`), `erp-route-cards/theme.css` (shared by both pages), `messages/{en,fr,de}.json` (`FeaturePage.sales`: added `desks`, `jump.desks`; removed `gains`; fr/de are drafts).
+- Rollback: the previous version of this page was not committed, so restore by undoing these edits.
+
+### Pending (next commit) — Route Cards in the logo colours (trial)
+
+- /products/manufacturing-erp/route-cards only: navy headings and panels, royal blue buttons, green section labels, a blue gradient in the hero, gold on the current operation. The site header, footer and other pages are unchanged.
+- Files: `app/erp/_components/feature-pages/erp-route-cards/` (new `theme.css`; `index.tsx`, `hero.tsx`).
+- Rollback: delete `theme.css`, its import and the `rc-theme` class in `index.tsx`; in `hero.tsx` set the headline span back to `text-brand` and the eyebrow to `text-brand`.
+
+### Pending (next commit) — Machine monitoring page rebuilt
+
+- New layout for /products/manufacturing-erp/machine-monitoring: demonstration control-room hero, lost-hours questions, seven-stage flow, connection-method comparison, machine screen with stop reasons, downtime and shift OEE (with the OEE calculator), capabilities, industry examples, why Synax, demo and contact close. Keeps the page's earlier navy and orange colour theme.
+- Features were read from the ERP portal screens and code; no gateway is registered in the portal company, so nothing was checked against a live machine.
+- Files: `app/erp/_components/feature-pages/erp-machines/` (index, hero, data, day-bar, problems, flow, connect, floor; restyled oee-check; removed shift-timeline, problem-views), `messages/{en,fr,de}.json` (`FeaturePage.machines`; fr/de are drafts). Reuses `erp-sales/section` and `erp-sales/table` unchanged.
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-machines messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Route cards page rebuilt
+
+- New layout for /products/manufacturing-erp/route-cards: live job-card hero (8 operations, fits one laptop screen), paper vs route card, seven-stage flow, route sheet for a sample CNC housing, operator screen, rush job, capabilities and management views.
+- Features shown were checked in the ERP portal (screens and code).
+- Files: `app/erp/_components/feature-pages/erp-route-cards/` (index, hero, job, problems, flow, route-sheet, visibility; restyled operator-screen and rush-job; removed shop-walk, paper-or-card), `messages/{en,fr,de}.json` (`FeaturePage.routeCards`; fr/de are drafts). Reuses `erp-sales/section` and `erp-sales/table` unchanged.
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-route-cards messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Sales, purchase & stores page rebuilt
+
+- New layout for /products/manufacturing-erp/sales-purchase-stores: order desk hero, five problems, three-lane flow, tabbed Sales / Purchase / Stores features (what, why, how, problem solved), five reports, operational value, FAQ. White, navy and sky blue.
+- Features shown were checked in the ERP portal (screens and code). Order fulfilment left out (access denied).
+- Files: `app/erp/_components/feature-pages/erp-sales/` (index, section, table, hero, problems, flow, department, reports; removed order-story, monday-calls, hand-offs, paper-desk), `messages/{en,fr,de}.json` (`FeaturePage.sales`; fr/de are drafts).
+- Rollback: `git checkout -- app/erp/_components/feature-pages/erp-sales messages` and delete the new files (this also drops other uncommitted message edits).
+
+### Pending (next commit) — Route cards: operator screen and fourth check
+
+Hero now has the PO review check too; new 'At the machine' section from the portal's shop-floor terminal. `feature-pages/erp-route-cards/`, `messages/*.json`. Rollback: revert the commit.
+
 ### Pending (next commit) — Manufacturing ERP: our clients section
 
 Shows the client logos (the home page block), plus quotes from `_data/client-quotes.ts` once real ones are added. `manufacturing-erp/client-quotes.tsx` (new), `index.tsx`, `messages/*.json`. Rollback: revert the commit.

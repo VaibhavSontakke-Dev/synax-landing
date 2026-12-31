@@ -46,7 +46,7 @@ export function RushJob() {
                 <span className="w-20 shrink-0 text-xs font-extrabold text-slate-900">{m.name}</span>
                 <span className="relative h-5 flex-1 overflow-hidden rounded-full bg-slate-200">
                   <span
-                    className={`absolute inset-y-0 left-0 transition-all duration-500 ${total > 100 ? "bg-red-600" : total >= 85 ? "bg-orange-500" : "bg-emerald-600"}`}
+                    className={`absolute inset-y-0 left-0 transition-all duration-500 ${total > 100 ? "bg-red-600" : total >= 85 ? "bg-amber-500" : "bg-emerald-600"}`}
                     style={{ width: `${Math.min(total, 100)}%` }}
                   />
                   {planned && <span className="absolute inset-y-0 border-l-2 border-white" style={{ left: `${Math.min(now, 98)}%` }} />}

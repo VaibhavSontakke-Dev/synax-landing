@@ -1,8 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { BarChart3, Building2, CalendarDays, Check, Factory, FileText, Fingerprint, LogOut, UserCog } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-import { industryHref } from "../../_data/industries";
+import { Check } from "lucide-react";
 import { hrefFor, routeFor } from "../../_data/products";
 import { Block } from "../site-page";
 import { JumpBar } from "../jump-bar";
@@ -11,7 +9,8 @@ import { DemoButton, TourButton } from "../demo-buttons";
 import { SectionTag } from "../section-tag";
 import { HrmsHeroVisual } from "./people-hero-visuals";
 import { HrmsLifecycle } from "./hrms-lifecycle";
-import { HrmsConnect } from "./hrms-connect";
+import { HrmsMap } from "./hrms-map";
+import { HrmsSelf } from "./hrms-self";
 import { HeroBand, ProductTail, faqItems, relatedProduct } from "./shared";
 
 /**
@@ -20,14 +19,9 @@ import { HeroBand, ProductTail, faqItems, relatedProduct } from "./shared";
  */
 
 
-/** What an employee does for themselves (the portal's Self Service menu); words are "ProductPage.hrms.self.s<n>". */
-const SELF_SERVICE: LucideIcon[] = [CalendarDays, FileText, UserCog, LogOut];
-
 /** One hard question each; `sub` is the feature page that answers it. */
 const MOMENTS = ["attendance-leave", "self-service", "payroll", "performance-exit"].map((sub, i) => ({ id: `m${i + 1}`, href: `${hrefFor("hrms")}/${sub}` }));
-const SECTIONS = ["problems", "lifecycle", "self-service", "month", "plant-office"] as const;
-
-const MONTHLY = ["m1", "m2", "m3", "m4"] as const;
+const SECTIONS = ["lifecycle", "map", "problems", "self-service"] as const;
 
 export function HrmsPage() {
   const t = useTranslations("ProductPage.hrms");
@@ -71,104 +65,33 @@ export function HrmsPage() {
 
       <JumpBar items={SECTIONS.map((id) => ({ id, label: t(`jump.${id}`) }))} />
 
-      <Block id="problems" tag={t("problems.tag")} title={t("problems.title")} lead={t("problems.lead")} tone="white">
-        <QuestionRows namespace="ProductPage.hrms.problems" moments={MOMENTS} product="HRMS" />
-      </Block>
-
       {/* Lifecycle */}
       <Block
         id="lifecycle"
         tag={t("lifecycle.tag")}
         title={t("lifecycle.title")}
         lead={t("lifecycle.lead")}
+        tone="white"
       >
         <HrmsLifecycle />
       </Block>
 
+      <Block id="map" tag={t("map.tag")} title={t("map.title")} lead={t("map.lead")}>
+        <HrmsMap />
+      </Block>
+
+      <Block id="problems" tag={t("problems.tag")} title={t("problems.title")} lead={t("problems.lead")} tone="white">
+        <QuestionRows namespace="ProductPage.hrms.problems" moments={MOMENTS} product="HRMS" />
+      </Block>
+
       {/* Employee self-service */}
-      <Block id="self-service" tag={t("self.tag")} title={t("self.title")} lead={t("self.lead")} tone="white">
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {SELF_SERVICE.map((Icon, i) => (
-            <li key={i} className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
-              <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
-                <Icon className="size-5" aria-hidden="true" />
-              </span>
-              <h3 className="mt-3 text-base font-bold text-slate-900">{t(`self.s${i + 1}.title`)}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t(`self.s${i + 1}.copy`)}</p>
-            </li>
-          ))}
-        </ul>
+      <Block id="self-service" tag={t("self.tag")} title={t("self.title")} lead={t("self.lead")}>
+        <HrmsSelf />
         <p className="mt-5 text-center">
           <Link href={`${hrefFor("hrms")}/self-service`} className="text-sm font-semibold text-brand hover:underline">
             {tfp("selfService.more")} →
           </Link>
         </p>
-      </Block>
-
-      {/* Monthly cycle */}
-      <Block
-        id="month"
-        tag={t("month.tag")}
-        title={t("month.title")}
-        lead={t("month.lead")}
-      >
-        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {MONTHLY.map((m, i) => (
-            <li key={m} className={`rounded-2xl border border-t-4 border-slate-200 bg-surface p-4 shadow-sm ${i === 3 ? "border-t-orange-600" : "border-t-blue-900"}`}>
-              <p className="text-[11px] font-bold tracking-wider text-slate-500 uppercase">{t("month.step", { n: i + 1 })}</p>
-              <p className="mt-1 text-sm font-bold text-slate-900">{t(`month.${m}`)}</p>
-            </li>
-          ))}
-        </ol>
-        <p className="mt-5 text-center">
-          <Link href={`${hrefFor("hrms")}/shifts-policies`} className="text-sm font-semibold text-brand hover:underline">
-            {tfp("shifts.more")} →
-          </Link>
-          <Link href={`${hrefFor("hrms")}/hr-reports`} className="ml-6 text-sm font-semibold text-brand hover:underline">
-            {tfp("reports.more")} →
-          </Link>
-        </p>
-      </Block>
-
-      {/* Plant and office */}
-      <Block
-        id="plant-office"
-        tag={t("plantOffice.tag")}
-        title={t("plantOffice.title")}
-        lead={t("plantOffice.lead")}
-        tone="white"
-      >
-        <HrmsConnect />
-        <div className="mx-auto mt-5 grid max-w-4xl gap-5 md:grid-cols-2">
-          <div className="rounded-2xl border border-t-4 border-slate-200 border-t-blue-900 bg-surface p-5 shadow-sm">
-            <span className="flex size-10 items-center justify-center rounded-xl border border-sky-200 bg-sky-100 text-brand">
-              <Factory className="size-5" aria-hidden="true" />
-            </span>
-            <h3 className="mt-3 text-base font-bold text-slate-900">{t("plantOffice.plantTitle")}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t("plantOffice.plantCopy")}</p>
-            <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-brand">
-              <Fingerprint className="size-4" aria-hidden="true" />
-              {t.rich("plantOffice.plantLink", {
-                link: (chunks) => (
-                  <Link href={industryHref("plant-workforce-hcm")} className="underline">
-                    {chunks}
-                  </Link>
-                ),
-              })}
-            </p>
-          </div>
-          <div className="rounded-2xl border border-t-4 border-slate-200 border-t-orange-600 bg-surface p-5 shadow-sm">
-            <span className="flex size-10 items-center justify-center rounded-xl border border-orange-200 bg-orange-50 text-accent-strong">
-              <Building2 className="size-5" aria-hidden="true" />
-            </span>
-            <h3 className="mt-3 text-base font-bold text-slate-900">{t("plantOffice.officeTitle")}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t("plantOffice.officeCopy")}</p>
-            <p className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-accent-strong">
-              <BarChart3 className="size-4" aria-hidden="true" />
-              {t("plantOffice.officeNote")}
-            </p>
-          </div>
-        </div>
       </Block>
 
       <ProductTail

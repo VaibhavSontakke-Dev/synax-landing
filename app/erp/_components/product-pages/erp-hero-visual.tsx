@@ -27,10 +27,10 @@ export const HERO_LINKS = [
 ];
 
 /** Frame and SVG shell (680 x 470) shared by the pictures. */
-export function HeroFrame({ label, viewBox = "0 0 680 470", children }: { label: string; /** A tighter box crops the empty edges; give the frame the same aspect ratio. */ viewBox?: string; children: React.ReactNode }) {
+export function HeroFrame({ label, viewBox = "0 0 680 470", interactive = false, children }: { /** The picture holds links, so it must not be read as one image. */ interactive?: boolean; label: string; /** A tighter box crops the empty edges; give the frame the same aspect ratio. */ viewBox?: string; children: React.ReactNode }) {
   return (
     <div className="keep-light-palette relative size-full overflow-hidden rounded-3xl border border-slate-200 bg-[#e8f3fc]">
-      <svg viewBox={viewBox} role="img" aria-label={label} className="block size-full" preserveAspectRatio="xMidYMid meet">
+      <svg viewBox={viewBox} role={interactive ? "group" : "img"} aria-label={label} className="block size-full" preserveAspectRatio="xMidYMid meet">
         <HeroDefs />
         <rect width="680" height="470" fill="#e8f3fc" />
         <rect width="680" height="470" fill="url(#erp-dots)" opacity=".7" />
@@ -86,7 +86,7 @@ export function HeroCard({ x, y, tag, tagW, title, sub, accent = false, delay, c
   return (
     <g transform={`translate(${x},${y})`}>
       <g className="synax-erp-bob" style={{ animationDelay: delay }}>
-        <rect width="160" height="62" rx="12" fill="#ffffff" stroke={accent ? "#fdba74" : "#cbd5e1"} strokeWidth={accent ? 1.5 : 1} />
+        <rect className="hero-box" width="160" height="62" rx="12" fill="#ffffff" stroke={accent ? "#fdba74" : "#cbd5e1"} strokeWidth={accent ? 1.5 : 1} />
         <rect x="11" y="10" width={tagW} height="15" rx="7.5" fill={accent ? "#ffedd5" : "#e0f2fe"} />
         <text x={11 + tagW / 2} y="21" textAnchor="middle" fontSize="8.5" fontWeight="700" fill={accent ? "#9a4a0a" : "#1e3a8a"} letterSpacing=".4">
           {tag}
@@ -110,7 +110,7 @@ export function HeroLiveCard({ tag, title, fill, delay = "-1.6s" }: { tag: strin
   return (
     <g transform="translate(496,24)">
       <g className="synax-erp-bob" style={{ animationDelay: delay }}>
-        <rect width="160" height="62" rx="12" fill="#14275f" />
+        <rect className="hero-box" width="160" height="62" rx="12" fill="#14275f" />
         <rect x="11" y="10" width="72" height="15" rx="7.5" fill="#1e3a8a" />
         <circle cx="22" cy="17.5" r="3" fill="#7dd3fc" className="synax-erp-pulse" />
         <text x="57" y="21" textAnchor="middle" fontSize="8.5" fontWeight="700" fill="#bfdbfe" letterSpacing=".4">
